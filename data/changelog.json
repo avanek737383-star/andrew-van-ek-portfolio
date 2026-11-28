@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T20:17:02+00:00",
-  "sourceHead": "8822bc35c83e21698864a2fae87404f920562690",
-  "count": 790,
+  "generatedAt": "2026-11-28T22:17:16+00:00",
+  "sourceHead": "25603e1563124233bf9dd22000eafbb7d50e57d8",
+  "count": 793,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "25603e1563124233bf9dd22000eafbb7d50e57d8",
+      "date": "2026-11-28T16:59:21-05:00",
+      "subject": "Document VAAM uploads, release scheduling, playlist cleanup and profile refresh",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2efee8402bac1c66567e1608df00b2be753bf2f4",
+      "date": "2026-11-28T16:50:09-05:00",
+      "subject": "Update live Scam Defense telemetry: 534 calls, 313m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "d13e0466f8c54113c9119f270a615ed2b04a8b6f",
+      "date": "2026-11-28T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "8822bc35c83e21698864a2fae87404f920562690",
       "date": "2026-11-28T15:12:39-05:00",
