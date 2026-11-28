@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T16:17:02+00:00",
-  "sourceHead": "6d76e762706c0ed871b5ce42b25da60bec7e9127",
-  "count": 775,
+  "generatedAt": "2026-11-28T17:17:02+00:00",
+  "sourceHead": "737450dbb320e0ca47cd7ce5121883cd2f177ec3",
+  "count": 779,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "737450dbb320e0ca47cd7ce5121883cd2f177ec3",
+      "date": "2026-11-28T12:05:34-05:00",
+      "subject": "Update live Scam Defense telemetry: 490 calls, 273m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "ae403a5fd93a698cb5136f346d155feef49b46b2",
+      "date": "2026-11-28T11:40:06-05:00",
+      "subject": "Document Codex CLI Computer Use native pipe fix and self-healing wrapper",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1e1891d54d4199913dd44cae27887f778873fa48",
+      "date": "2026-11-28T11:35:53-05:00",
+      "subject": "Document evidence-first SMS facts and adaptive progress notices",
+      "category": "Feature"
+    },
+    {
+      "sha": "63e836584cf6b999a1fc2a8d5a71295eedbc2c00",
+      "date": "2026-11-28T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "6d76e762706c0ed871b5ce42b25da60bec7e9127",
       "date": "2026-11-28T11:02:13-05:00",
