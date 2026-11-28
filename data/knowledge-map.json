@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T14:55:20+00:00",
+  "generatedAt": "2026-11-28T15:39:29+00:00",
   "stats": {
-    "totalProjects": 106,
-    "totalNodes": 353,
-    "totalLinks": 731,
+    "totalProjects": 107,
+    "totalNodes": 356,
+    "totalLinks": 738,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,60 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "openpuff-tailnet-password-studio-title",
+      "name": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "November 28, 2026",
+      "val": 20,
+      "color": "#c084fc",
+      "summary": "Built a double-clickable macOS Desktop password generator (Password Generator.command) backed by a zero-dependency Python 3 web server and offline single-page UI tailored for OpenPuff steganography triple-password workflows, strict institutional password policies, and private ...",
+      "tech": [
+        "Python 3",
+        "Tailscale Serve",
+        "mkcert TLS",
+        "Antigravity AI"
+      ],
+      "tasks": [
+        {
+          "title": "Double-Clickable Desktop Launcher & Clean Signal Teardown",
+          "desc": "Created ~/Desktop/Password Generator.command and ~/src/password-generator/server.py using Python 3\u2019s standard library (http.server, ssl, sec..."
+        },
+        {
+          "title": "GVSU Student Account Policy Preset & Forbidden-Substring Filtering",
+          "desc": "Added a 1-click GVSU Student (20ch) preset and a case-insensitive Forbidden Substrings exclusion field honoring GVSU\u2019s student password spec..."
+        }
+      ],
+      "url": "projects.html#openpuff-tailnet-password-studio-title"
+    },
+    {
+      "id": "task-openpuff-tailnet-password-studio-title-0",
+      "name": "Double-Clickable Desktop Launcher & Clean Signal Teardown",
+      "type": "task",
+      "parentProject": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
+      "parentId": "openpuff-tailnet-password-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Created ~/Desktop/Password Generator.command and ~/src/password-generator/server.py using Python 3\u2019s standard library (http.server, ssl, sec...",
+      "url": "projects.html#openpuff-tailnet-password-studio-title"
+    },
+    {
+      "id": "task-openpuff-tailnet-password-studio-title-1",
+      "name": "GVSU Student Account Policy Preset & Forbidden-Substring Filtering",
+      "type": "task",
+      "parentProject": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
+      "parentId": "openpuff-tailnet-password-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Added a 1-click GVSU Student (20ch) preset and a case-insensitive Forbidden Substrings exclusion field honoring GVSU\u2019s student password spec...",
+      "url": "projects.html#openpuff-tailnet-password-studio-title"
     },
     {
       "id": "ipad-ios12-glpi-netclock-title",
@@ -6242,6 +6296,48 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "openpuff-tailnet-password-studio-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "task-openpuff-tailnet-password-studio-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "task-openpuff-tailnet-password-studio-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "ipad-ios12-glpi-netclock-title",
