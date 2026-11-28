@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T04:17:01+00:00",
-  "sourceHead": "08f1e3f8f9c73d1b3e250ed1fc4e93ffffb7c1f3",
-  "count": 767,
+  "generatedAt": "2026-11-28T15:17:07+00:00",
+  "sourceHead": "efdae4b9d35f8680c13123938eecf919a499d735",
+  "count": 770,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "efdae4b9d35f8680c13123938eecf919a499d735",
+      "date": "2026-11-28T09:55:35-05:00",
+      "subject": "Document ONLYOFFICE paste defaults and remote Mac shortcut exploration",
+      "category": "Feature"
+    },
+    {
+      "sha": "27fcdc09b5453d3588ba2314b9f01c353b0c605b",
+      "date": "2026-11-28T09:41:15-05:00",
+      "subject": "Document persistent linear trend graph in Blood Pressure Tracker project",
+      "category": "Feature"
+    },
+    {
+      "sha": "9bcb61b0b020b282d396c97e18f965ce3e946b9c",
+      "date": "2026-11-27T23:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "08f1e3f8f9c73d1b3e250ed1fc4e93ffffb7c1f3",
       "date": "2026-11-27T22:36:14-05:00",
