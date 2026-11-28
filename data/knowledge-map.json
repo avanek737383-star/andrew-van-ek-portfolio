@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T15:39:29+00:00",
+  "generatedAt": "2026-11-28T15:58:16+00:00",
   "stats": {
     "totalProjects": 107,
     "totalNodes": 356,
-    "totalLinks": 738,
+    "totalLinks": 739,
     "domains": 6,
     "techBridges": 10
   },
@@ -562,7 +562,7 @@
       "domainName": "AI & Agentic Systems",
       "status": "in-progress",
       "statusLabel": "In Progress",
-      "date": "Updated November 27, 2026",
+      "date": "Updated November 28, 2026",
       "val": 24,
       "color": "#f59e0b",
       "summary": "I wanted to ask my own local AI a question by sending a normal text from my iPhone. The existing homelab phone number already handled voice conversations, so I asked ChatGPT / Codex (OpenAI) to inspect the system over SSH and add SMS. It grew into a small personal research ass...",
@@ -582,7 +582,7 @@
         },
         {
           "title": "Local text and vision",
-          "desc": "a Liquid 1.2B text model runs through the existing model-host connection; a separate local 1.6B vision service handles an owner\u2019s JPEG, PNG ..."
+          "desc": "an SMS-specific model setting now selects an already-installed Llama 3.2 3B text model through the existing model-host connection; a separat..."
         },
         {
           "title": "Arithmetic and reply polish",
@@ -624,7 +624,7 @@
       "status": "in-progress",
       "val": 5,
       "color": "#facc15",
-      "summary": "a Liquid 1.2B text model runs through the existing model-host connection; a separate local 1.6B vision service handles an owner\u2019s JPEG, PNG ...",
+      "summary": "an SMS-specific model setting now selects an already-installed Llama 3.2 3B text model through the existing model-host connection; a separat...",
       "url": "projects.html#sms-local-ai-digests-title"
     },
     {
@@ -6449,6 +6449,12 @@
     {
       "source": "sms-local-ai-digests-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sms-local-ai-digests-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
