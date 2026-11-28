@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T15:17:07+00:00",
-  "sourceHead": "efdae4b9d35f8680c13123938eecf919a499d735",
-  "count": 770,
+  "generatedAt": "2026-11-28T16:17:02+00:00",
+  "sourceHead": "6d76e762706c0ed871b5ce42b25da60bec7e9127",
+  "count": 775,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "6d76e762706c0ed871b5ce42b25da60bec7e9127",
+      "date": "2026-11-28T11:02:13-05:00",
+      "subject": "Document _to process yt Output .mp4 extraction and cleanup",
+      "category": "Feature"
+    },
+    {
+      "sha": "afc61f271790cbc5babe9433dc6ce4a03619753e",
+      "date": "2026-11-28T10:58:45-05:00",
+      "subject": "Document in-progress SMS assistant context, weather and delivery fixes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4b4765ad081b3674814cfd4ddba92001a4cdb454",
+      "date": "2026-11-28T10:50:36-05:00",
+      "subject": "Update live Scam Defense telemetry: 360 calls, 273m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "05c4bcb9face083cf183d2cce737447ffeab5a49",
+      "date": "2026-11-28T10:39:30-05:00",
+      "subject": "Add OpenPuff & Custom Password Studio to projects page",
+      "category": "Feature"
+    },
+    {
+      "sha": "6a7e0d2d281a6554a091979113caf0da1404710f",
+      "date": "2026-11-28T10:17:07-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "efdae4b9d35f8680c13123938eecf919a499d735",
       "date": "2026-11-28T09:55:35-05:00",
