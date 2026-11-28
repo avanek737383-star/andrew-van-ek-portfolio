@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T19:17:02+00:00",
-  "sourceHead": "e8201c4abe5930cb4dbea5d2b84ace39e3d8f1aa",
-  "count": 784,
+  "generatedAt": "2026-11-28T20:17:02+00:00",
+  "sourceHead": "8822bc35c83e21698864a2fae87404f920562690",
+  "count": 790,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "8822bc35c83e21698864a2fae87404f920562690",
+      "date": "2026-11-28T15:12:39-05:00",
+      "subject": "Document MacPorts updates and GitHub Copilot CLI installation",
+      "category": "Feature"
+    },
+    {
+      "sha": "ad7a8724a016ae9d1005dcd96b38cb09e98bc285",
+      "date": "2026-11-28T14:50:16-05:00",
+      "subject": "Document Linux Mint LM Studio 0.4.29+2 update fix and CRD session change",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "f4911ec209bb7ed330b561de40c816d6dd49fe96",
+      "date": "2026-11-28T14:36:40-05:00",
+      "subject": "Document Debian Mac kernel 6.12.118 boot safety audit and NVM npm v12 upgrade",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c655d9b512759e1fab31883ec9ca50cfaa26b09d",
+      "date": "2026-11-28T14:25:42-05:00",
+      "subject": "Document SMS progress routing fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "48825ac13aec352bbaa5a7513a1ba2a3e1f3b2ae",
+      "date": "2026-11-28T14:21:45-05:00",
+      "subject": "Document Scam Defense follow-up fixes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7f29be80c9f8c506e7dc946003e0a4dfca447656",
+      "date": "2026-11-28T14:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "e8201c4abe5930cb4dbea5d2b84ace39e3d8f1aa",
       "date": "2026-11-28T14:16:33-05:00",
