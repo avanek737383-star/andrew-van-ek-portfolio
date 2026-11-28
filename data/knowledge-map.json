@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:10:27+00:00",
+  "generatedAt": "2026-11-28T14:41:15+00:00",
   "stats": {
     "totalProjects": 106,
     "totalNodes": 353,
@@ -1068,12 +1068,12 @@
           "desc": "Features one-click CSV Export for spreadsheet ingestion into electronic health record (EHR) systems, as well as a dedicated, CSS print-media..."
         },
         {
-          "title": "Photo and browser validation",
-          "desc": "Codex exercised the local Apple Vision and LCD-decoding pipeline against four existing JPEG monitor photos, checked a result against its vis..."
+          "title": "Persistent Linear Trend Graph (November 28, 2026)",
+          "desc": "At Andrew\u2019s request for a persistent linear chart below all logged readings to track cardiovascular change over time, added a zero-dependenc..."
         },
         {
-          "title": "Browser and home-screen icons",
-          "desc": "Codex inspected the heart/ECG artwork and confirmed HTTP 200 responses, correct image content types, and valid dimensions for the 64-pixel P..."
+          "title": "Photo and browser validation",
+          "desc": "Codex exercised the local Apple Vision and LCD-decoding pipeline against four existing JPEG monitor photos, checked a result against its vis..."
         }
       ],
       "url": "projects.html#macos-vision-blood-pressure-tracker-title"
@@ -1104,6 +1104,18 @@
     },
     {
       "id": "task-macos-vision-blood-pressure-tracker-title-2",
+      "name": "Persistent Linear Trend Graph (November 28, 2026)",
+      "type": "task",
+      "parentProject": "Autonomous Local Blood Pressure & Pulse Tracker for macOS \u2014 Zero-Cloud Apple Vision OCR, EXIF Metadata Timestamp Harvesting, Automated HEIC-to-JPEG Image Pipeline, AHA Clinical Staging, and Documents-Folder Persistence",
+      "parentId": "macos-vision-blood-pressure-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "At Andrew\u2019s request for a persistent linear chart below all logged readings to track cardiovascular change over time, added a zero-dependenc...",
+      "url": "projects.html#macos-vision-blood-pressure-tracker-title"
+    },
+    {
+      "id": "task-macos-vision-blood-pressure-tracker-title-3",
       "name": "Photo and browser validation",
       "type": "task",
       "parentProject": "Autonomous Local Blood Pressure & Pulse Tracker for macOS \u2014 Zero-Cloud Apple Vision OCR, EXIF Metadata Timestamp Harvesting, Automated HEIC-to-JPEG Image Pipeline, AHA Clinical Staging, and Documents-Folder Persistence",
@@ -1112,18 +1124,6 @@
       "val": 5,
       "color": "#10b981",
       "summary": "Codex exercised the local Apple Vision and LCD-decoding pipeline against four existing JPEG monitor photos, checked a result against its vis...",
-      "url": "projects.html#macos-vision-blood-pressure-tracker-title"
-    },
-    {
-      "id": "task-macos-vision-blood-pressure-tracker-title-3",
-      "name": "Browser and home-screen icons",
-      "type": "task",
-      "parentProject": "Autonomous Local Blood Pressure & Pulse Tracker for macOS \u2014 Zero-Cloud Apple Vision OCR, EXIF Metadata Timestamp Harvesting, Automated HEIC-to-JPEG Image Pipeline, AHA Clinical Staging, and Documents-Folder Persistence",
-      "parentId": "macos-vision-blood-pressure-tracker-title",
-      "status": "completed",
-      "val": 5,
-      "color": "#10b981",
-      "summary": "Codex inspected the heart/ECG artwork and confirmed HTTP 200 responses, correct image content types, and valid dimensions for the 64-pixel P...",
       "url": "projects.html#macos-vision-blood-pressure-tracker-title"
     },
     {
