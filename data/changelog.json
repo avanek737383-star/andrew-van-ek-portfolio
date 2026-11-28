@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T18:17:02+00:00",
-  "sourceHead": "507ebea2ce5bc0696f8750e38945e426619c2394",
-  "count": 782,
+  "generatedAt": "2026-11-28T19:17:02+00:00",
+  "sourceHead": "e8201c4abe5930cb4dbea5d2b84ace39e3d8f1aa",
+  "count": 784,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e8201c4abe5930cb4dbea5d2b84ace39e3d8f1aa",
+      "date": "2026-11-28T14:16:33-05:00",
+      "subject": "Document kernel 7.0.0-44 boot safety audit, npm v12 upgrade, and Realistic Vision LCM lock triage",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "83c31c72332d7aec3ea10066bcb65e56b9a047ee",
+      "date": "2026-11-28T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "507ebea2ce5bc0696f8750e38945e426619c2394",
       "date": "2026-11-28T12:24:52-05:00",
