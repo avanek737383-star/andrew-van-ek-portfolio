@@ -101,6 +101,27 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="alpine-hdd-migration-title">
+<h2 id="alpine-hdd-migration-title">Keeping an Aging Alpine Linux HDD Safe: Storage Audit &amp; GNU ddrescue Migration</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Alpine Linux &middot; Seagate SATA HDD &middot; SMART Diagnostics &middot; Docker VFS &middot; GNU ddrescue &middot; USB-to-SATA &middot; <time datetime="2026-11-29">Started November 29, 2026</time></span></p>
+<p>An Alpine Linux system’s package upgrades stalled during a <code>kmod</code>/<code>depmod</code> trigger, while the root filesystem was 84% used and Docker’s reported storage did not explain all observed disk usage. A read-only investigation found that the system drive is an aging, rotating Seagate HDD. SMART reports an overall “PASSED” status, but also five reallocated sectors and historical unrecoverable read errors; the current pending and offline-uncorrectable sector counts are zero. The drive is being treated as unreliable, not declared immediately dead.</p>
+<h3>What the investigation established</h3>
+<ul>
+<li><strong>Upgrade state:</strong> package operations reached the kmod trigger, whose helper runs <code>depmod</code> for installed kernel modules. The installed package database still showed the old versions, so a successful upgrade was not verified. No further upgrade was attempted after the disk-health findings.</li>
+<li><strong>Storage accounting:</strong> the 86 GB root filesystem had about 68 GB used. Docker uses the VFS storage driver and reported roughly 11 GB across images, container layers, and volumes; deeper physical-size scans timed out, so the exact Docker footprint and remaining usage discrepancy are unresolved.</li>
+<li><strong>Drive health:</strong> the captured kernel log contained no matching disk or ext4 I/O errors, but that does not negate SMART’s historical read errors or prove the drive is healthy. No long self-test or destructive surface test was run.</li>
+</ul>
+<h3>Next steps</h3>
+<ol>
+<li>Back up irreplaceable files to verified healthy storage before doing more work on the source HDD.</li>
+<li>Power down and connect the source HDD and a sufficiently large replacement disk to another computer with reliable USB-to-SATA adapters. Boot Linux rescue media and ensure neither disk is auto-mounted.</li>
+<li>Identify both whole disks by model and serial, then use GNU <code>ddrescue</code> for an initial no-scrape pass. Keep its mapfile on separate healthy storage; consider only a limited retry if the source remains responsive.</li>
+<li>Verify the clone and boot or otherwise validate the replacement before retiring the original. Afterward, finish Alpine updates and resume a focused Docker and disk-usage audit.</li>
+</ol>
+<p class="credit"><strong>AI collaboration credit:</strong> Andrew Van Ek described the upgrade and storage symptoms and chose the cautious migration approach. <strong>GitHub Copilot CLI</strong> performed the read-only package, filesystem, Docker, and SMART investigation, interpreted the results, prepared the ddrescue migration plan, and authored this project entry. A disk clone and successful Alpine upgrade have not yet been completed.</p>
+<ul class="chips"><li>Alpine Linux</li><li>SMART Diagnostics</li><li>GNU ddrescue</li><li>USB-to-SATA</li><li>Docker VFS</li><li>Storage Recovery</li><li>GitHub Copilot CLI</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="openpuff-tailnet-password-studio-title">
 <h2 id="openpuff-tailnet-password-studio-title">OpenPuff &amp; Custom Password Studio for macOS &amp; Tailscale &mdash; Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon &amp; Local mkcert HTTPS</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>macOS &middot; Python 3 &middot; Tailscale Serve &middot; mkcert TLS &middot; Antigravity AI &middot; <time datetime="2026-11-28">November 28, 2026</time></span></p>
@@ -5660,8 +5681,8 @@
 			</main>
 			<footer>
 				<p class="footer-pill">&copy; 2026 Andrew Van Ek. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="mailto:avanek737383@gmail.com">avanek737383@gmail.com</a></p>
-				<p class="footer-pill">Last modified: <time datetime="2026-11-27T11:36:13-05:00">Nov 27, 2026, 11:36 AM EST</time></p>
-				<p class="footer-version footer-pill">Version v2.6.446 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
+				<p class="footer-pill">Last modified: <time datetime="2026-11-29T17:10:21-05:00">Nov 29, 2026, 5:10 PM EST</time></p>
+				<p class="footer-version footer-pill">Version v2.6.447 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
 			</footer>
 		</div>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
