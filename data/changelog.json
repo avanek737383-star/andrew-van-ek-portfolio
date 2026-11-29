@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T21:18:34+00:00",
-  "sourceHead": "cb18d2ffa0ce2aaafc7c2832dafc0f5960e83c07",
-  "count": 811,
+  "generatedAt": "2026-11-29T22:17:11+00:00",
+  "sourceHead": "49ce0cd3a7d949a9f6b8388c4fcab967a115686f",
+  "count": 816,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "49ce0cd3a7d949a9f6b8388c4fcab967a115686f",
+      "date": "2026-11-29T17:07:13-05:00",
+      "subject": "docs: document Blood Pressure Tracker LCD label-row OCR fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "08a8d69a13ffb1892ed2cd7523fc0cf637ee2e26",
+      "date": "2026-11-29T16:59:17-05:00",
+      "subject": "docs: record AI music memory safeguards and stereo verification",
+      "category": "Local AI"
+    },
+    {
+      "sha": "535da0b3f849e391deb8948cac86aa9d143d8e5b",
+      "date": "2026-11-29T16:38:21-05:00",
+      "subject": "docs: document Brave-first SMS search",
+      "category": "Feature"
+    },
+    {
+      "sha": "60086c8ce5c8e0fae181f20ed650f930e5ae94d4",
+      "date": "2026-11-29T16:26:02-05:00",
+      "subject": "Document Apple Account sign-in VM troubleshooting",
+      "category": "Feature"
+    },
+    {
+      "sha": "53c4e532f1e692677037232da7aaaa5bcd87229c",
+      "date": "2026-11-29T16:18:40-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cb18d2ffa0ce2aaafc7c2832dafc0f5960e83c07",
       "date": "2026-11-29T16:12:09-05:00",
