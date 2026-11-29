@@ -7812,8 +7812,8 @@ footer {
         min-height: 40px !important;
     }
     .portfolio-phone-toggle {
-        width: 48px !important;
-        height: 48px !important;
+        width: 40px !important;
+        height: 40px !important;
         padding: 0 !important;
         border-radius: 50% !important;
         display: flex !important;
