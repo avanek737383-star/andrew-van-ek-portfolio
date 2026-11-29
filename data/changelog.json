@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T18:17:15+00:00",
-  "sourceHead": "05ffcc4ed7697eca70f5b62bb57b0d67d979fd4f",
-  "count": 804,
+  "generatedAt": "2026-11-29T20:17:05+00:00",
+  "sourceHead": "90cb6f50717502cbedc13366ef361e184e6bb09a",
+  "count": 808,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "90cb6f50717502cbedc13366ef361e184e6bb09a",
+      "date": "2026-11-29T15:00:17-05:00",
+      "subject": "docs: credit Codex case memory and speech-rate dashboard update",
+      "category": "Feature"
+    },
+    {
+      "sha": "ac320eec52a6ac88458c9e27fd42080070daa181",
+      "date": "2026-11-29T14:56:24-05:00",
+      "subject": "docs(portfolio): document scam dashboard persona fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "041a3fbdaecfc12db994480856b87a19571344a5",
+      "date": "2026-11-29T14:51:50-05:00",
+      "subject": "docs: append Copilot notes to project entries",
+      "category": "Feature"
+    },
+    {
+      "sha": "b6c502ea2c7dd04318f188cd4475a6634cfa6964",
+      "date": "2026-11-29T13:17:16-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "05ffcc4ed7697eca70f5b62bb57b0d67d979fd4f",
       "date": "2026-11-29T12:17:16-05:00",
