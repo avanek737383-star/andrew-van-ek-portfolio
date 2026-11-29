@@ -35,6 +35,7 @@
 </head>
 
 	<body>
+		<h1 class="sr-only">Andrew Van Ek — IT and technology portfolio</h1>
 		<div class="container">
 							<nav class="tablet-desktop">
 			<ul id="site-navigation">
@@ -280,12 +281,12 @@
 						<div class="telemetry-title-group">
 							<span class="telemetry-eyebrow">Atmospheric Observations</span>
 							<h3 id="weather-widget-title">Hyperlocal Atmospheric Telemetry</h3>
-							<p class="telemetry-desc">Live meteorological observations, 24-hour barometric trends, and 7-day extended forecasts powered by Open-Meteo. Defaults to Cupertino, CA with opt-in browser geolocation.</p>
+							<p class="telemetry-desc">Live meteorological observations, 24-hour barometric trends, and 7-day extended forecasts powered by Open-Meteo. Defaults to Allendale, MI with opt-in browser geolocation.</p>
 						</div>
 						<div class="weather-header-actions">
 							<div class="weather-location-pill" id="weather-location-pill">
 								<span class="weather-loc-pin" aria-hidden="true">📍</span>
-								<span class="weather-loc-name" id="weather-city-label">Cupertino, CA</span>
+								<span class="weather-loc-name" id="weather-city-label">Allendale, MI</span>
 								<span class="weather-loc-tag" id="weather-loc-tag">Default</span>
 							</div>
 							<div class="weather-btn-group">
@@ -398,7 +399,7 @@
 						</div>
 						<div class="telemetry-status-box">
 							<span class="telemetry-live-badge"><span class="telemetry-pulse"></span> Edge Geo Online</span>
-							<span class="telemetry-refresh-tag" id="geo-total-visitors">382 Recorded Events</span>
+							<span class="telemetry-refresh-tag" id="geo-total-visitors">Waiting for live data</span>
 						</div>
 					</div>
 
@@ -460,15 +461,15 @@
 							<div class="geo-donut-wrap">
 								<svg width="170" height="170" viewBox="0 0 170 170" class="geo-donut-svg" role="img" aria-label="Interactive Donut chart of traffic percentages">
 									<!-- Clean radial-cut SVG paths with interactive hover -->
-									<path id="donut-slice-na" class="donut-slice" data-region="North America" data-pct="65%" data-count="248" fill="#0284c7" d="M 86.19 17.01 A 68 68 0 1 1 30.69 125.92 L 48.26 112.68 A 46 46 0 1 0 85.80 39.01 Z"/>
-									<path id="donut-slice-eu" class="donut-slice" data-region="Europe" data-pct="21%" data-count="82" fill="#10b981" d="M 29.30 124.00 A 68 68 0 0 1 31.86 42.58 L 49.05 56.30 A 46 46 0 0 0 47.32 111.38 Z"/>
-									<path id="donut-slice-apac" class="donut-slice" data-region="Asia-Pacific" data-pct="9%" data-count="33" fill="#f59e0b" d="M 33.37 40.75 A 68 68 0 0 1 62.86 20.70 L 70.02 41.51 A 46 46 0 0 0 50.07 55.06 Z"/>
-									<path id="donut-slice-latam" class="donut-slice" data-region="Latin America" data-pct="3%" data-count="12" fill="#8b5cf6" d="M 65.12 19.97 A 68 68 0 0 1 75.30 17.70 L 78.44 39.47 A 46 46 0 0 0 71.55 41.01 Z"/>
-									<path id="donut-slice-other" class="donut-slice" data-region="Other / Unassigned" data-pct="2%" data-count="7" fill="#64748b" d="M 77.66 17.40 A 68 68 0 0 1 83.81 17.01 L 84.20 39.01 A 46 46 0 0 0 80.03 39.27 Z"/>
+									<path id="donut-slice-na" class="donut-slice" data-region="North America" fill="#0284c7" style="display:none"/>
+									<path id="donut-slice-eu" class="donut-slice" data-region="Europe" fill="#10b981" style="display:none"/>
+									<path id="donut-slice-apac" class="donut-slice" data-region="Asia-Pacific" fill="#f59e0b" style="display:none"/>
+									<path id="donut-slice-latam" class="donut-slice" data-region="Latin America" fill="#8b5cf6" style="display:none"/>
+									<path id="donut-slice-other" class="donut-slice" data-region="Other / Unassigned" fill="#64748b" style="display:none"/>
 								</svg>
 								<div class="geo-donut-center" id="geo-donut-center">
-									<strong id="donut-center-val">100%</strong>
-									<span id="donut-center-sub">Global</span>
+									<strong id="donut-center-val">—</strong>
+									<span id="donut-center-sub">Waiting for data</span>
 								</div>
 							</div>
 							<ul class="geo-breakdown-list" id="geo-breakdown-list">
@@ -477,35 +478,35 @@
 										<span class="geo-dot geo-dot-na"></span>
 										<span>North America</span>
 									</div>
-									<strong class="geo-breakdown-stat" id="stat-geo-na">65% <small style="font-weight:400;color:#64748b;">(248)</small></strong>
+									<strong class="geo-breakdown-stat" id="stat-geo-na">—</strong>
 								</li>
 								<li class="geo-breakdown-item" data-region="Europe">
 									<div class="geo-breakdown-label-wrap">
 										<span class="geo-dot geo-dot-eu"></span>
 										<span>Europe</span>
 									</div>
-									<strong class="geo-breakdown-stat" id="stat-geo-eu">21% <small style="font-weight:400;color:#64748b;">(82)</small></strong>
+									<strong class="geo-breakdown-stat" id="stat-geo-eu">—</strong>
 								</li>
 								<li class="geo-breakdown-item" data-region="Asia-Pacific">
 									<div class="geo-breakdown-label-wrap">
 										<span class="geo-dot geo-dot-apac"></span>
 										<span>Asia-Pacific</span>
 									</div>
-									<strong class="geo-breakdown-stat" id="stat-geo-apac">9% <small style="font-weight:400;color:#64748b;">(33)</small></strong>
+									<strong class="geo-breakdown-stat" id="stat-geo-apac">—</strong>
 								</li>
 								<li class="geo-breakdown-item" data-region="Latin America">
 									<div class="geo-breakdown-label-wrap">
 										<span class="geo-dot geo-dot-latam"></span>
 										<span>Latin America</span>
 									</div>
-									<strong class="geo-breakdown-stat" id="stat-geo-latam">3% <small style="font-weight:400;color:#64748b;">(12)</small></strong>
+									<strong class="geo-breakdown-stat" id="stat-geo-latam">—</strong>
 								</li>
 								<li class="geo-breakdown-item" data-region="Other / Unassigned">
 									<div class="geo-breakdown-label-wrap">
 										<span class="geo-dot geo-dot-other"></span>
 										<span>Other / Unassigned</span>
 									</div>
-									<strong class="geo-breakdown-stat" id="stat-geo-other">2% <small style="font-weight:400;color:#64748b;">(7)</small></strong>
+									<strong class="geo-breakdown-stat" id="stat-geo-other">—</strong>
 								</li>
 							</ul>
 						</div>

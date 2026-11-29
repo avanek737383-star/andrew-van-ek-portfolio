@@ -2057,6 +2057,8 @@
 
 				var total = data.total;
 				geoTotalEl.textContent = total.toLocaleString() + " Recorded Events";
+				if (centerVal) centerVal.textContent = total.toLocaleString();
+				if (centerSub) centerSub.textContent = "Requests";
 
 				var regions = data.regions;
 				var naCount = regions["North America"] || 0;
@@ -2100,6 +2102,7 @@
 					el.setAttribute("d", makeDonutSlice(85, 85, 46, 68, currentAngle, nextAngle, 2.0));
 					el.setAttribute("data-pct", item.pct + "%");
 					el.setAttribute("data-count", item.count);
+					el.style.display = "";
 					currentAngle = nextAngle;
 				});
 
@@ -2118,10 +2121,10 @@
 		if (!weatherSec) return;
 
 		var DEFAULT_LOC = {
-			name: "Cupertino, CA",
+			name: "Allendale, MI",
 			isDefault: true,
-			lat: 37.3230,
-			lon: -122.0322
+			lat: 42.9723,
+			lon: -85.9536
 		};
 
 		var currentUnit = localStorage.getItem("portfolio_weather_unit") || "F";
@@ -2169,7 +2172,7 @@
 				cityTag.style.background = currentLoc.isDefault ? "#e0f2fe" : "#d1fae5";
 			}
 			if (geoBtnText) {
-				geoBtnText.textContent = currentLoc.isDefault ? "Use My Location" : "Reset to Cupertino";
+				geoBtnText.textContent = currentLoc.isDefault ? "Use My Location" : "Reset to Allendale";
 			}
 		}
 
@@ -2520,7 +2523,7 @@
 		if (geoBtn) {
 			geoBtn.addEventListener("click", function() {
 				if (!currentLoc.isDefault) {
-					// Reset to Cupertino
+					// Reset to Allendale
 					currentLoc = DEFAULT_LOC;
 					localStorage.removeItem("portfolio_weather_loc");
 					updateLocationUI();
@@ -4535,8 +4538,9 @@
 		// 8. Universal Multi-Seasonal Theme Engine (Christmas, Thanksgiving, Valentine's & Mobile Shake)
 		var seasonalParticleAnimId = null;
 		var seasonalCanvas = null;
+		var seasonalToastTimer = null;
 
-		var ALL_SEASONAL_THEMES = ["christmas-theme", "thanksgiving-theme", "valentines-theme", "halloween-theme", "stpatricks-theme", "patriotic-theme"];
+		var ALL_SEASONAL_THEMES = ["christmas-theme", "thanksgiving-theme", "valentines-theme", "halloween-theme", "stpatricks-theme", "patriotic-theme", "winter-theme"];
 
 		function clearAllSeasonalThemes() {
 			ALL_SEASONAL_THEMES.forEach(function (t) {
@@ -4547,8 +4551,22 @@
 		}
 
 		function showSeasonalToast(msg) {
-			// Suppressed per user preference on both desktop and mobile
-			return;
+			if (document.documentElement.classList.contains("karaoke-standalone")) return;
+			var toast = document.getElementById("seasonal-theme-toast");
+			if (!toast) {
+				toast = document.createElement("div");
+				toast.id = "seasonal-theme-toast";
+				toast.className = "seasonal-toast-banner";
+				toast.setAttribute("role", "status");
+				toast.setAttribute("aria-live", "polite");
+				document.body.appendChild(toast);
+			}
+			toast.textContent = String(msg).replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+			toast.classList.add("is-visible");
+			if (seasonalToastTimer) window.clearTimeout(seasonalToastTimer);
+			seasonalToastTimer = window.setTimeout(function () {
+				toast.classList.remove("is-visible");
+			}, 3200);
 		}
 
 		function startSeasonalParticles(type) {
@@ -4795,22 +4813,25 @@
 
 			if (themeName === "thanksgiving") {
 				startSeasonalParticles("thanksgiving");
-				showSeasonalToast("🦃 <strong>Thanksgiving Harvest Active!</strong> Amber foliage & autumn leaves. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("🦃 <strong>Thanksgiving Harvest Active!</strong> Amber foliage & autumn leaves. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else if (themeName === "valentines") {
 				startSeasonalParticles("valentines");
-				showSeasonalToast("💖 <strong>Valentine's Day Active!</strong> Rose & ruby theme with floating hearts. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("💖 <strong>Valentine's Day Active!</strong> Rose & ruby theme with floating hearts. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else if (themeName === "halloween") {
 				startSeasonalParticles("halloween");
-				showSeasonalToast("🎃 <strong>Halloween Mode Active!</strong> Pumpkin and amber leaves. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("🎃 <strong>Halloween Mode Active!</strong> Pumpkin and amber leaves. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else if (themeName === "stpatricks") {
 				startSeasonalParticles("stpatricks");
-				showSeasonalToast("☘️ <strong>St. Patrick's Day Mode Active!</strong> Emerald and gold sparkles. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("☘️ <strong>St. Patrick's Day Mode Active!</strong> Emerald and gold sparkles. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else if (themeName === "patriotic") {
 				startSeasonalParticles("patriotic");
-				showSeasonalToast("🇺🇸 <strong>Patriotic Mode Active!</strong> Red, white, and blue confetti. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("🇺🇸 <strong>Patriotic Mode Active!</strong> Red, white, and blue confetti. <em>(Shake a supported device or tap Secrets to turn off)</em>");
+			} else if (themeName === "winter") {
+				startSeasonalParticles("winter");
+				showSeasonalToast("❄️ <strong>Winter Mode Active!</strong> Icy blue and silver with snowfall. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else {
 				startSeasonalParticles("christmas");
-				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & light-blue snow. <em>(Shake phone or tap Secrets to turn off)</em>");
+				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & light-blue snow. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			}
 			return true;
 		}
@@ -4837,6 +4858,10 @@
 			// Christmas & Winter Holidays: Dec 1 - Jan 6
 			else if ((month === 11) || (month === 0 && day <= 6)) {
 				setSeasonalTheme("christmas", true);
+			}
+			// Winter: Jan 7 - Feb 6
+			else if ((month === 0 && day >= 7) || (month === 1 && day <= 6)) {
+				setSeasonalTheme("winter", true);
 			}
 			// Valentine's Day: Feb 7 - Feb 15
 			else if (month === 1 && day >= 7 && day <= 15) {
@@ -4921,11 +4946,13 @@
 				if (key === "halloween" || key === "spooky") { setSeasonalTheme("halloween"); return true; }
 				if (key === "stpatricks" || key === "shamrock") { setSeasonalTheme("stpatricks"); return true; }
 				if (key === "patriotic" || key === "july4") { setSeasonalTheme("patriotic"); return true; }
+				if (key === "winter") { setSeasonalTheme("winter"); return true; }
 				return false;
 			},
 			list: [
 				{ id: "thanksgiving", name: "Thanksgiving Harvest 🦃", code: "thanksgiving", desc: "Autumn amber palette with falling golden leaves (Active for late Nov!)" },
 				{ id: "christmas", name: "Christmas Mode 🎄", code: "christmas", desc: "Evergreen navbar, berry red accents & lightly light-blue snowfall" },
+				{ id: "winter", name: "Winter ❄️", code: "winter", desc: "Icy blue and silver palette with the snowfall particle effect (Jan 7–Feb 6)" },
 				{ id: "valentines", name: "Valentine's Day 💖", code: "valentines", desc: "Rose & ruby palette inversion with floating hearts & sparkles" },
 				{ id: "halloween", name: "Halloween 🎃", code: "halloween", desc: "Near-black and deep purple with pumpkin orange and falling amber leaves" },
 				{ id: "stpatricks", name: "St. Patrick's Day ☘️", code: "stpatricks", desc: "Emerald green and gold with floating sparkles (Mar 10–17)" },
@@ -4951,7 +4978,7 @@
 			btn.id = "footer-easter-egg-btn";
 			btn.className = "footer-easter-egg-btn";
 			btn.setAttribute("aria-label", "Explore interactive secrets & easter eggs");
-			btn.innerHTML = '🎁 Secrets &amp; Easter Eggs <span class="egg-count-badge">13</span>';
+			btn.innerHTML = '🎁 Secrets &amp; Easter Eggs <span class="egg-count-badge">14</span>';
 
 			footer.appendChild(btn);
 
@@ -4967,7 +4994,7 @@
 				'<div class="easter-drawer-header">',
 				'  <div>',
 				'    <h3>🎁 Secrets &amp; Seasonal Themes</h3>',
-				'    <p style="margin:4px 0 0; font-size:0.85rem; color:#94a3b8;">Type any keyword anywhere on desktop, search for it, or tap a pill below to launch on mobile (shake phone to turn off!):</p>',
+				'    <p style="margin:4px 0 0; font-size:0.85rem; color:#94a3b8;">Type any keyword anywhere on desktop, search for it, or tap a pill below to launch. Shake support varies by device.</p>',
 				'  </div>',
 				'  <button type="button" class="easter-drawer-close" aria-label="Close dialog">&times;</button>',
 				'</div>'

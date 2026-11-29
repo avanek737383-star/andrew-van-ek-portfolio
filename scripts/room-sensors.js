@@ -12,7 +12,7 @@
     'room-sound-value', 'room-sound-description', 'room-sound-meter',
     'room-accel-value', 'room-accel-description', 'room-accel-meter',
     'room-ram-value', 'room-ram-description', 'room-ram-meter', 'room-ram-badge',
-    'room-sensors-updated', 'room-mining-status'
+    'room-sensors-updated', 'room-mining-status', 'stat-edge-hashrate'
   ].map(id => [id, document.getElementById(id)]));
 
   let latest = null, receivedAt = 0, reachable = true, pending = false;
@@ -30,7 +30,7 @@
       for (const id of ['stat-edge-ram-pct','stat-edge-accel']) {
         const el=document.getElementById(id); if(el)el.textContent='—';
       }
-      for (const id of ['stat-edge-ram-detail','stat-edge-accel-detail']) {
+      for (const id of ['stat-edge-ram-detail','stat-edge-accel-detail','stat-edge-hashrate']) {
         const el=document.getElementById(id); if(el)el.textContent='Reading unavailable';
       }
       text('room-temperature-value', '—'); text('room-light-value', '—');
@@ -106,12 +106,12 @@
     }
 
     // 5. Microcontroller RAM
-    if (latest.ram_used_kb !== null && latest.ram_used_kb !== undefined && latest.ram_total_kb) {
+    if (Number.isFinite(latest.ram_used_kb) && Number.isFinite(latest.ram_total_kb) && latest.ram_total_kb > 0) {
       const ramKb = latest.ram_used_kb;
       const totalKb = latest.ram_total_kb;
-      const ramPct = latest.ram_percent !== null ? latest.ram_percent : Math.round((ramKb / totalKb) * 100);
+      const ramPct = Number.isFinite(latest.ram_percent) ? latest.ram_percent : (ramKb / totalKb) * 100;
       text('room-ram-value', ramKb.toFixed(1));
-      text('room-ram-description', `${ramKb.toFixed(1)} KB used of ${Math.round(totalKb)} KB heap (${ramPct.toFixed(1)}% memory load)`);
+      text('room-ram-description', `${ramKb.toFixed(1)} KB used of ${totalKb.toFixed(1)} KB heap (${ramPct.toFixed(1)}% memory load)`);
       if (ids['room-ram-meter']) {
         ids['room-ram-meter'].style.setProperty('--position', clamp(ramPct) + '%');
       }
@@ -127,7 +127,7 @@
     const ramBarEl = document.getElementById('stat-edge-ram-bar');
     if (ramPctEl && latest && Number.isFinite(latest.ram_percent)) {
       ramPctEl.textContent = `${Math.round(latest.ram_percent)}%`;
-      if (ramDetailEl) ramDetailEl.textContent = Number.isFinite(latest.ram_used_kb) && Number.isFinite(latest.ram_total_kb) ? `${latest.ram_used_kb.toFixed(1)} KB utilized of ${Math.round(latest.ram_total_kb)} KB reported heap` : 'Memory detail unavailable';
+      if (ramDetailEl) ramDetailEl.textContent = Number.isFinite(latest.ram_used_kb) && Number.isFinite(latest.ram_total_kb) ? `${latest.ram_used_kb.toFixed(1)} KB utilized of ${latest.ram_total_kb.toFixed(1)} KB reported heap` : 'Memory detail unavailable';
       if (ramBarEl) ramBarEl.style.width = `${clamp(latest.ram_percent)}%`;
     }
 
@@ -146,14 +146,16 @@
     text('room-sensors-updated', `Last sample ${ageText}`);
     const mining = latest.mining;
     const miningAge = mining ? (Date.parse(latest.served_at) - Date.parse(mining.updated_at)) / 1000 + elapsed : Infinity;
-    if (state === 'live' && mining && miningAge <= 90 && mining.status === 'mining') {
+    if (state === 'live' && mining && miningAge <= 90 && mining.status === 'mining' && Number.isFinite(mining.hashrate_hs)) {
       const rate = mining.hashrate_hs >= 1000 ? (mining.hashrate_hs / 1000).toFixed(1) + ' kH/s' : Math.round(mining.hashrate_hs) + ' H/s';
       text('room-mining-status', `Mining · ${rate} (${latest.cpu_info || '100% CPU'})`);
+      text('stat-edge-hashrate', `Duino hashrate: ${rate}`);
       if (ids['room-mining-status']) {
         ids['room-mining-status'].title = `${mining.accepted_shares} accepted shares since the host started`;
       }
     } else {
       text('room-mining-status', state === 'live' && mining && miningAge <= 90 ? 'Miner reconnecting' : 'Miner status unavailable');
+      text('stat-edge-hashrate', 'Hashrate unavailable');
     }
   }
 

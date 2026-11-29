@@ -4,8 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Robo-Karaoke Studio | Andrew Van Ek Portfolio</title>
+<meta name="description" content="Standalone Robo-Karaoke player with synchronized lyrics and audio controls.">
 <link rel="stylesheet" href="css/styles.css?v=20261126-site-audit-446">
-<script>if(window.self!==window.top)document.documentElement.classList.add("karaoke-embedded");else document.documentElement.classList.add("karaoke-standalone");</script>
+<script>
+(function () {
+  var root = document.documentElement;
+  var standalone = window.self === window.top;
+  root.classList.add(standalone ? "karaoke-standalone" : "karaoke-embedded");
+  var screenMin = Math.min(window.screen.width || window.innerWidth, window.screen.height || window.innerHeight);
+  if (standalone && navigator.maxTouchPoints > 0 && window.matchMedia("(pointer: coarse)").matches &&
+      screenMin <= 600 && Math.min(window.innerWidth, window.innerHeight) <= 900 && window.innerHeight > window.innerWidth) {
+    root.classList.add("karaoke-portrait-pending");
+  }
+})();
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Chakra+Petch:wght@600;700&display=swap');
 
@@ -514,6 +526,55 @@ body > .karaoke-stage { top:calc(85px + var(--karaoke-nav-offset)); }
   html.karaoke-standalone body>.hud-top .hud-top-right .close-tab-btn { position:fixed; top:max(12px,env(safe-area-inset-top)); right:max(12px,env(safe-area-inset-right)); z-index:20; }
 }
 html.karaoke-standalone body.is-landscape-mobile .hud-top-right .close-tab-btn { position:fixed; top:max(12px,env(safe-area-inset-top)); right:max(12px,env(safe-area-inset-right)); z-index:20; }
+html.karaoke-standalone body > .rotate-portrait-hint {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:2147483647;
+  width:100%;
+  max-width:none;
+  height:100vh;
+  height:100dvh;
+  min-height:100vh;
+  margin:0;
+  padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));
+  transform:none;
+  -webkit-transform:none;
+  border:0;
+  border-radius:0;
+  background:#030712;
+  box-shadow:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+  text-align:center;
+}
+html.karaoke-standalone.karaoke-portrait-pending body > .rotate-portrait-hint,
+html.karaoke-standalone body.is-portrait-mobile > .rotate-portrait-hint { display:flex!important; }
+html.karaoke-standalone body > .rotate-portrait-hint .rotate-portrait-icon { font-size:clamp(48px,14vw,76px); }
+html.karaoke-standalone body > .rotate-portrait-hint .rotate-portrait-copy strong { font-size:clamp(20px,5vw,28px); }
+html.karaoke-standalone body > .rotate-portrait-hint .rotate-portrait-copy span { max-width:32rem; font-size:1rem; }
+html.karaoke-embedded .portrait-close-btn { display:none!important; }
+.portrait-close-btn {
+  position:absolute;
+  top:max(12px,env(safe-area-inset-top));
+  right:max(12px,env(safe-area-inset-right));
+  width:48px;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid #fecaca;
+  border-radius:50%;
+  background:#dc2626;
+  color:#fff;
+  font-size:28px;
+  font-weight:700;
+  cursor:pointer;
+}
 </style>
 </head>
 <body>
@@ -606,10 +667,11 @@ html.karaoke-standalone body.is-landscape-mobile .hud-top-right .close-tab-btn {
   </div>
 </div>
 
-<div class="rotate-portrait-hint" id="rotatePortraitHint" role="status" aria-live="polite" aria-hidden="true">
+<div class="rotate-portrait-hint" id="rotatePortraitHint" aria-labelledby="portraitRotateTitle" aria-hidden="true">
+  <button type="button" class="portrait-close-btn" id="portraitCloseBtn" aria-label="Close video tab and return to website" title="Close video tab">&times;</button>
   <span class="rotate-portrait-icon" aria-hidden="true">📱↻</span>
   <div class="rotate-portrait-copy">
-    <strong>Rotate your phone to landscape</strong>
+    <strong id="portraitRotateTitle">Rotate your phone to landscape</strong>
     <span>Turn your phone sideways so the video player and lyrics look right.</span>
   </div>
 </div>
@@ -983,10 +1045,19 @@ window.addEventListener('keydown', (e) => {
 (function () {
   const rotateHint = document.getElementById('rotatePortraitHint');
   const closeTabBtn = document.getElementById('closeTabBtn');
+  const portraitCloseBtn = document.getElementById('portraitCloseBtn');
   const orientationMq = window.matchMedia('(orientation: portrait)');
   const coarseMq = window.matchMedia('(pointer: coarse)');
+  const standalone = document.documentElement.classList.contains('karaoke-standalone');
+  let resumeAfterPortrait = false;
 
   function isMobileDevice() {
+    return (navigator.maxTouchPoints || 0) > 0 && coarseMq.matches &&
+      Math.min(window.screen.width || window.innerWidth, window.screen.height || window.innerHeight) <= 600 &&
+      Math.min(window.innerWidth, window.innerHeight) <= 900;
+  }
+
+  function isEmbeddedMobileDevice() {
     const narrowViewport = Math.min(window.innerWidth, window.innerHeight) <= 900;
     const hasTouch = (navigator.maxTouchPoints || 0) > 0;
     return coarseMq.matches || hasTouch || narrowViewport;
@@ -1011,17 +1082,37 @@ window.addEventListener('keydown', (e) => {
   }
 
   function syncMobileOrientationUI() {
-    const mobile = isMobileDevice();
+    const mobile = standalone ? isMobileDevice() : isEmbeddedMobileDevice();
     const portrait = isPortraitOrientation();
     const showPortraitHint = mobile && portrait;
     const showLandscapeClose = mobile && !portrait;
 
     document.body.classList.toggle('is-portrait-mobile', showPortraitHint);
     document.body.classList.toggle('is-landscape-mobile', showLandscapeClose);
+    document.documentElement.classList.toggle('karaoke-portrait-pending', standalone && showPortraitHint);
 
     if (rotateHint) {
       rotateHint.style.display = showPortraitHint ? 'flex' : 'none';
       rotateHint.setAttribute('aria-hidden', showPortraitHint ? 'false' : 'true');
+      if (standalone && showPortraitHint) {
+        rotateHint.setAttribute('role', 'dialog');
+        rotateHint.setAttribute('aria-modal', 'true');
+      } else {
+        rotateHint.removeAttribute('role');
+        rotateHint.removeAttribute('aria-modal');
+      }
+    }
+
+    if (standalone && showPortraitHint && !audio.paused && !resumeAfterPortrait) {
+      resumeAfterPortrait = true;
+      audio.pause();
+    } else if (standalone && !showPortraitHint && resumeAfterPortrait) {
+      resumeAfterPortrait = false;
+      audio.play().catch(() => {
+        playBtn.textContent = '▶';
+        vcrState.className = 'vcr-play';
+        vcrStateText.textContent = 'TAP PLAY TO RESUME';
+      });
     }
   }
 
@@ -1044,8 +1135,7 @@ window.addEventListener('keydown', (e) => {
   window.addEventListener('resize', syncMobileOrientationUI);
   window.addEventListener('pageshow', scheduleOrientationSync);
 
-  if (closeTabBtn) {
-    closeTabBtn.addEventListener('click', () => {
+  function closeKaraokeTab() {
       if (!audio.paused) {
         audio.pause();
       }
@@ -1059,11 +1149,13 @@ window.addEventListener('keydown', (e) => {
           window.location.href = 'about.html';
         }
       }, 150);
-    });
   }
+  if (closeTabBtn) closeTabBtn.addEventListener('click', closeKaraokeTab);
+  if (portraitCloseBtn) portraitCloseBtn.addEventListener('click', closeKaraokeTab);
 })();
 </script>
-<footer><p class="footer-pill">Last modified: <time datetime="2026-11-26T22:06:04-05:00" title="November 26, 2026 at 10:06:04 PM EST">Nov 26, 2026, 10:06 PM EST</time></p>
+<footer><p class="footer-pill"><a href="privacy.html">Privacy Policy</a></p>
+<p class="footer-pill">Last modified: <time datetime="2026-11-26T22:06:04-05:00" title="November 26, 2026 at 10:06:04 PM EST">Nov 26, 2026, 10:06 PM EST</time></p>
 <p class="footer-version footer-pill">Version v2.6.446 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
 </footer>
 <script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
