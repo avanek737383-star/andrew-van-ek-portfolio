@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T03:17:20+00:00",
-  "sourceHead": "87551c835b1d765827b544d417c404ecb80ce8a1",
-  "count": 796,
+  "generatedAt": "2026-11-29T15:17:13+00:00",
+  "sourceHead": "b8441e279f5457426c46aa815362c591fcf826c7",
+  "count": 798,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b8441e279f5457426c46aa815362c591fcf826c7",
+      "date": "2026-11-29T10:12:57-05:00",
+      "subject": "Add seasonal themes and fix standalone karaoke",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2b9320da6a9ba97fa27086faad3c35d61c67f6d0",
+      "date": "2026-11-28T22:17:21-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "87551c835b1d765827b544d417c404ecb80ce8a1",
       "date": "2026-11-28T20:17:15-05:00",
