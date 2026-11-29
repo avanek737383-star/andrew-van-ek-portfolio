@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T20:12:34+00:00",
+  "generatedAt": "2026-11-29T22:13:20+00:00",
   "stats": {
-    "totalProjects": 107,
-    "totalNodes": 356,
-    "totalLinks": 739,
+    "totalProjects": 109,
+    "totalNodes": 364,
+    "totalLinks": 752,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,6 +415,77 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
+      "id": "alpine-hdd-migration-title",
+      "name": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started November 29, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "An Alpine Linux system\u2019s package upgrades stalled during a kmod/depmod trigger, while the root filesystem was 84% used and Docker\u2019s reported storage did not explain all observed disk usage. A read-only investigation found that the system drive is an aging, rotating Seagate HDD...",
+      "tech": [
+        "Seagate SATA HDD",
+        "SMART Diagnostics",
+        "Docker VFS",
+        "GNU ddrescue",
+        "USB-to-SATA"
+      ],
+      "tasks": [
+        {
+          "title": "Upgrade state",
+          "desc": "package operations reached the kmod trigger, whose helper runs depmod for installed kernel modules. The installed package database still sho..."
+        },
+        {
+          "title": "Storage accounting",
+          "desc": "the 86 GB root filesystem had about 68 GB used. Docker uses the VFS storage driver and reported roughly 11 GB across images, container layer..."
+        },
+        {
+          "title": "Drive health",
+          "desc": "the captured kernel log contained no matching disk or ext4 I/O errors, but that does not negate SMART\u2019s historical read errors or prove the ..."
+        }
+      ],
+      "url": "projects.html#alpine-hdd-migration-title"
+    },
+    {
+      "id": "task-alpine-hdd-migration-title-0",
+      "name": "Upgrade state",
+      "type": "task",
+      "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "parentId": "alpine-hdd-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "package operations reached the kmod trigger, whose helper runs depmod for installed kernel modules. The installed package database still sho...",
+      "url": "projects.html#alpine-hdd-migration-title"
+    },
+    {
+      "id": "task-alpine-hdd-migration-title-1",
+      "name": "Storage accounting",
+      "type": "task",
+      "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "parentId": "alpine-hdd-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the 86 GB root filesystem had about 68 GB used. Docker uses the VFS storage driver and reported roughly 11 GB across images, container layer...",
+      "url": "projects.html#alpine-hdd-migration-title"
+    },
+    {
+      "id": "task-alpine-hdd-migration-title-2",
+      "name": "Drive health",
+      "type": "task",
+      "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "parentId": "alpine-hdd-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the captured kernel log contained no matching disk or ext4 I/O errors, but that does not negate SMART\u2019s historical read errors or prove the ...",
+      "url": "projects.html#alpine-hdd-migration-title"
+    },
+    {
       "id": "openpuff-tailnet-password-studio-title",
       "name": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
       "type": "project",
@@ -467,6 +538,76 @@
       "color": "#10b981",
       "summary": "Added a 1-click GVSU Student (20ch) preset and a case-insensitive Forbidden Substrings exclusion field honoring GVSU\u2019s student password spec...",
       "url": "projects.html#openpuff-tailnet-password-studio-title"
+    },
+    {
+      "id": "smart-plug-alexa-emulator-web-title",
+      "name": "Turning On a Smart Plug the Hard Way (Alexa via PlayCover, BlueStacks, and the Web)",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "November 29, 2026",
+      "val": 22,
+      "color": "#c084fc",
+      "summary": "The goal was simple: sign into the Amazon Alexa app on my Mac to turn on a smart plug. Getting there took two emulator attempts\u2014and then revealed that the easiest route was already open in Chrome.",
+      "tech": [
+        "PlayCover",
+        "BlueStacks Air",
+        "Amazon Alexa (iOS and Android)",
+        "Chrome"
+      ],
+      "tasks": [
+        {
+          "title": "PlayCover dead end",
+          "desc": "The iOS Alexa app (com.amazon.echo) rendered a completely black, frozen window. Quitting and relaunching did not make it paint, which also m..."
+        },
+        {
+          "title": "BlueStacks Air OTP trap",
+          "desc": "BlueStacks Air and the Android Alexa app worked dramatically better. Requesting a new OTP first opened a \u201cVerification required\u201d interstitia..."
+        },
+        {
+          "title": "The punchline",
+          "desc": "alexa.amazon.com was already signed in in Chrome and provides the same device controls natively\u2014no emulator required."
+        }
+      ],
+      "url": "projects.html#smart-plug-alexa-emulator-web-title"
+    },
+    {
+      "id": "task-smart-plug-alexa-emulator-web-title-0",
+      "name": "PlayCover dead end",
+      "type": "task",
+      "parentProject": "Turning On a Smart Plug the Hard Way (Alexa via PlayCover, BlueStacks, and the Web)",
+      "parentId": "smart-plug-alexa-emulator-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "The iOS Alexa app (com.amazon.echo) rendered a completely black, frozen window. Quitting and relaunching did not make it paint, which also m...",
+      "url": "projects.html#smart-plug-alexa-emulator-web-title"
+    },
+    {
+      "id": "task-smart-plug-alexa-emulator-web-title-1",
+      "name": "BlueStacks Air OTP trap",
+      "type": "task",
+      "parentProject": "Turning On a Smart Plug the Hard Way (Alexa via PlayCover, BlueStacks, and the Web)",
+      "parentId": "smart-plug-alexa-emulator-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "BlueStacks Air and the Android Alexa app worked dramatically better. Requesting a new OTP first opened a \u201cVerification required\u201d interstitia...",
+      "url": "projects.html#smart-plug-alexa-emulator-web-title"
+    },
+    {
+      "id": "task-smart-plug-alexa-emulator-web-title-2",
+      "name": "The punchline",
+      "type": "task",
+      "parentProject": "Turning On a Smart Plug the Hard Way (Alexa via PlayCover, BlueStacks, and the Web)",
+      "parentId": "smart-plug-alexa-emulator-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "alexa.amazon.com was already signed in in Chrome and provides the same device controls natively\u2014no emulator required.",
+      "url": "projects.html#smart-plug-alexa-emulator-web-title"
     },
     {
       "id": "ipad-ios12-glpi-netclock-title",
@@ -560,29 +701,29 @@
       "type": "project",
       "domain": "ai-agents",
       "domainName": "AI & Agentic Systems",
-      "status": "in-progress",
-      "statusLabel": "In Progress",
-      "date": "Updated November 28, 2026",
+      "status": "completed",
+      "statusLabel": "Live",
+      "date": "Updated November 29, 2026",
       "val": 24,
-      "color": "#f59e0b",
+      "color": "#c084fc",
       "summary": "I wanted to ask my own local AI a question by sending a normal text from my iPhone. The existing homelab phone number already handled voice conversations, so I asked ChatGPT / Codex (OpenAI) to inspect the system over SSH and add SMS. It grew into a small personal research ass...",
       "tech": [
+        "SMS & MMS",
         "Owner-Only Web Research",
-        "Local AI",
         "Opt-In Digests"
       ],
       "tasks": [
         {
           "title": "A strict private/public split",
-          "desc": "general AI chat, picture understanding, web research, personal emojis and reaction feedback are limited to my exact approved number. My pers..."
+          "desc": "general AI chat, picture understanding, web research, emojis and reaction feedback are limited to my exact approved number. Emojis are permi..."
         },
         {
           "title": "Durable, authenticated handling",
           "desc": "signed webhooks, exact sender checks, private SQLite storage, duplicate message protection, a background queue and signed delivery receipts...."
         },
         {
-          "title": "Local text and vision",
-          "desc": "an SMS-specific model setting now selects an already-installed Llama 3.2 3B text model through the existing model-host connection; a separat..."
+          "title": "Configured text and local vision",
+          "desc": "the SMS text model is selected by runtime configuration. The separately inspected NUC website-chat gateway reports Liquid FM 1.2B (LFM-2.5);..."
         },
         {
           "title": "Arithmetic and reply polish",
@@ -597,10 +738,10 @@
       "type": "task",
       "parentProject": "Texting My Local AI: Private SMS/MMS Research Assistant & Opt-In Website Digests",
       "parentId": "sms-local-ai-digests-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
-      "summary": "general AI chat, picture understanding, web research, personal emojis and reaction feedback are limited to my exact approved number. My pers...",
+      "color": "#10b981",
+      "summary": "general AI chat, picture understanding, web research, emojis and reaction feedback are limited to my exact approved number. Emojis are permi...",
       "url": "projects.html#sms-local-ai-digests-title"
     },
     {
@@ -609,22 +750,22 @@
       "type": "task",
       "parentProject": "Texting My Local AI: Private SMS/MMS Research Assistant & Opt-In Website Digests",
       "parentId": "sms-local-ai-digests-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "signed webhooks, exact sender checks, private SQLite storage, duplicate message protection, a background queue and signed delivery receipts....",
       "url": "projects.html#sms-local-ai-digests-title"
     },
     {
       "id": "task-sms-local-ai-digests-title-2",
-      "name": "Local text and vision",
+      "name": "Configured text and local vision",
       "type": "task",
       "parentProject": "Texting My Local AI: Private SMS/MMS Research Assistant & Opt-In Website Digests",
       "parentId": "sms-local-ai-digests-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
-      "summary": "an SMS-specific model setting now selects an already-installed Llama 3.2 3B text model through the existing model-host connection; a separat...",
+      "color": "#10b981",
+      "summary": "the SMS text model is selected by runtime configuration. The separately inspected NUC website-chat gateway reports Liquid FM 1.2B (LFM-2.5);...",
       "url": "projects.html#sms-local-ai-digests-title"
     },
     {
@@ -633,9 +774,9 @@
       "type": "task",
       "parentProject": "Texting My Local AI: Private SMS/MMS Research Assistant & Opt-In Website Digests",
       "parentId": "sms-local-ai-digests-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "common supported unit conversions use fixed-factor calculations rather than relabeling numbers. Reply limits reserve space for formatting an...",
       "url": "projects.html#sms-local-ai-digests-title"
     },
@@ -3162,10 +3303,10 @@
       "domainName": "AI & Agentic Systems",
       "status": "completed",
       "statusLabel": "Completed Project",
-      "date": "November 25, 2026",
+      "date": "November 29, 2026",
       "val": 24,
       "color": "#c084fc",
-      "summary": "Andrew reported an unexpected quiet gap near 0:35 in a finalized track and clarified that the active generator was Stable Audio Open, distinct from the separate ACE-Step project. OpenAI Codex traced AI Music Generator.command to the Gradio application and confirmed that the ex...",
+      "summary": "Andrew reported macOS exhausting available application memory while Stable Audio Open was running from AI Music Generator.command on his 16 GiB Apple Silicon Mac, and requested explicit limits. OpenAI Codex traced the shortcut to the application, found full-precision model loa...",
       "tech": [
         "Apple Silicon Metal (MPS)",
         "Gradio Web Studio",
@@ -3176,70 +3317,70 @@
       ],
       "tasks": [
         {
-          "title": "Quiet-edge trimming and retained-sample accounting",
-          "desc": "Added trim_segment_edges() to trim near-silent openings and endings while retaining interior musical pauses. The generation loop now counts ..."
+          "title": "Two layers of memory protection",
+          "desc": "Set a 6 GiB PyTorch Metal allocation limit. The desktop shortcut now runs the server through an independent memory_guard.py supervisor, chec..."
         },
         {
-          "title": "Stable Audio as the sole installed generator",
-          "desc": "Removed the MusicGen backend and both small-model choices, made stabilityai/stable-audio-open-1.0 the default, and corrected the Gradio mode..."
+          "title": "Lower working memory",
+          "desc": "Load Stable Audio in half precision on MPS and enable the installed Oobleck decoder\u2019s overlapping time windows, using 128 latent frames with..."
         },
         {
-          "title": "Verification and limits",
-          "desc": "Three model-free regression tests passed for edge trimming, retained interior pauses, silent-input rejection, stereo crossfade length and en..."
+          "title": "Cleanup and concurrency",
+          "desc": "Release segment output tensors and unused device cache between clips; unload model weights after every completed, failed or closed generatio..."
         },
         {
-          "title": "Arrangement boundary",
-          "desc": "These are independently generated clips with timeline prompts and crossfades, rather than autoregressive audio continuation. Musical key, be..."
+          "title": "Verified short generation",
+          "desc": "With Hugging Face Hub networking disabled, two consecutive Stable Audio smoke generations completed on MPS in half precision with tiled deco..."
         }
       ],
       "url": "projects.html#local-ai-music-studio-title"
     },
     {
       "id": "task-local-ai-music-studio-title-0",
-      "name": "Quiet-edge trimming and retained-sample accounting",
+      "name": "Two layers of memory protection",
       "type": "task",
       "parentProject": "Local AI Music Studio: Stable Audio Open 1.0 on Apple Silicon Metal (MPS), Section-Guided Clip Stitching & Stereo Mastering",
       "parentId": "local-ai-music-studio-title",
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Added trim_segment_edges() to trim near-silent openings and endings while retaining interior musical pauses. The generation loop now counts ...",
+      "summary": "Set a 6 GiB PyTorch Metal allocation limit. The desktop shortcut now runs the server through an independent memory_guard.py supervisor, chec...",
       "url": "projects.html#local-ai-music-studio-title"
     },
     {
       "id": "task-local-ai-music-studio-title-1",
-      "name": "Stable Audio as the sole installed generator",
+      "name": "Lower working memory",
       "type": "task",
       "parentProject": "Local AI Music Studio: Stable Audio Open 1.0 on Apple Silicon Metal (MPS), Section-Guided Clip Stitching & Stereo Mastering",
       "parentId": "local-ai-music-studio-title",
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Removed the MusicGen backend and both small-model choices, made stabilityai/stable-audio-open-1.0 the default, and corrected the Gradio mode...",
+      "summary": "Load Stable Audio in half precision on MPS and enable the installed Oobleck decoder\u2019s overlapping time windows, using 128 latent frames with...",
       "url": "projects.html#local-ai-music-studio-title"
     },
     {
       "id": "task-local-ai-music-studio-title-2",
-      "name": "Verification and limits",
+      "name": "Cleanup and concurrency",
       "type": "task",
       "parentProject": "Local AI Music Studio: Stable Audio Open 1.0 on Apple Silicon Metal (MPS), Section-Guided Clip Stitching & Stereo Mastering",
       "parentId": "local-ai-music-studio-title",
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Three model-free regression tests passed for edge trimming, retained interior pauses, silent-input rejection, stereo crossfade length and en...",
+      "summary": "Release segment output tensors and unused device cache between clips; unload model weights after every completed, failed or closed generatio...",
       "url": "projects.html#local-ai-music-studio-title"
     },
     {
       "id": "task-local-ai-music-studio-title-3",
-      "name": "Arrangement boundary",
+      "name": "Verified short generation",
       "type": "task",
       "parentProject": "Local AI Music Studio: Stable Audio Open 1.0 on Apple Silicon Metal (MPS), Section-Guided Clip Stitching & Stereo Mastering",
       "parentId": "local-ai-music-studio-title",
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "These are independently generated clips with timeline prompts and crossfades, rather than autoregressive audio continuation. Musical key, be...",
+      "summary": "With Hugging Face Hub networking disabled, two consecutive Stable Audio smoke generations completed on MPS in half precision with tiled deco...",
       "url": "projects.html#local-ai-music-studio-title"
     },
     {
@@ -5523,7 +5664,7 @@
       "domainName": "AI & Agentic Systems",
       "status": "in-progress",
       "statusLabel": "In Progress",
-      "date": "November 28, 2026",
+      "date": "November 29, 2026",
       "val": 24,
       "color": "#f59e0b",
       "summary": "I am building a private phone dashboard to explore how an AI character responds to simulated scam calls. I worked with Antigravity CLI to recover an earlier prototype, consolidate the project files, restore desktop launch controls, and connect Twilio telephone audio to a local...",
@@ -6297,6 +6438,54 @@
   ],
   "links": [
     {
+      "source": "domain-homelab-infra",
+      "target": "alpine-hdd-migration-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "task-alpine-hdd-migration-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "task-alpine-hdd-migration-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "task-alpine-hdd-migration-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-ai-agents",
       "target": "openpuff-tailnet-password-studio-title",
       "type": "domain-project",
@@ -6335,6 +6524,36 @@
     {
       "source": "openpuff-tailnet-password-studio-title",
       "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "smart-plug-alexa-emulator-web-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "smart-plug-alexa-emulator-web-title",
+      "target": "task-smart-plug-alexa-emulator-web-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "smart-plug-alexa-emulator-web-title",
+      "target": "task-smart-plug-alexa-emulator-web-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "smart-plug-alexa-emulator-web-title",
+      "target": "task-smart-plug-alexa-emulator-web-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "smart-plug-alexa-emulator-web-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
