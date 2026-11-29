@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T15:17:13+00:00",
-  "sourceHead": "b8441e279f5457426c46aa815362c591fcf826c7",
-  "count": 798,
+  "generatedAt": "2026-11-29T16:17:11+00:00",
+  "sourceHead": "d14a683fbcfe750954248abec24608418cac0450",
+  "count": 802,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d14a683fbcfe750954248abec24608418cac0450",
+      "date": "2026-11-29T11:02:52-05:00",
+      "subject": "Shrink mobile hotline control",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "0a50e17c868f74397b67190291c659a2070eff89",
+      "date": "2026-11-29T11:01:21-05:00",
+      "subject": "Log Winter Secrets drawer fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "62a4b710d6c1ff19ef396d5b692bed54ae629b72",
+      "date": "2026-11-29T10:58:29-05:00",
+      "subject": "Complete seasonal, stats, UX, and karaoke audit",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fd5412856aff34369fc6b93b42642272da931125",
+      "date": "2026-11-29T10:17:14-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "b8441e279f5457426c46aa815362c591fcf826c7",
       "date": "2026-11-29T10:12:57-05:00",
