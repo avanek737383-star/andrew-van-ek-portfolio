@@ -4552,6 +4552,7 @@
 		}
 
 		function startSeasonalParticles(type) {
+			if (document.documentElement.classList.contains("karaoke-standalone")) return;
 			if (seasonalCanvas) stopSeasonalParticles();
 
 			seasonalCanvas = document.createElement("canvas");
@@ -4586,6 +4587,20 @@
 						rotSpeed: (Math.random() - 0.5) * 3,
 						color: (Math.random() > 0.5) ? "#d97706" : (Math.random() > 0.5 ? "#b45309" : "#dc2626")
 					});
+				} else if (type === "halloween") {
+					// Pumpkin and amber autumn leaves
+					particles.push({
+						x: Math.random() * width,
+						y: Math.random() * height,
+						size: 6 + Math.random() * 8,
+						speedY: 0.8 + Math.random() * 1.5,
+						speedX: 0.4 + Math.random() * 0.8,
+						wobble: Math.random() * Math.PI * 2,
+						wobbleSpeed: 0.02 + Math.random() * 0.03,
+						rot: Math.random() * 360,
+						rotSpeed: (Math.random() - 0.5) * 3,
+						color: Math.random() > 0.5 ? "#f97316" : "#fbbf24"
+					});
 				} else if (type === "valentines") {
 					// Floating Hearts & Sparkles
 					particles.push({
@@ -4598,6 +4613,35 @@
 						wobbleSpeed: 0.02 + Math.random() * 0.02,
 						opacity: 0.5 + Math.random() * 0.45,
 						color: (Math.random() > 0.5) ? "#f43f5e" : "#fb7185"
+					});
+				} else if (type === "stpatricks") {
+					// Emerald and gold floating sparkles
+					particles.push({
+						x: Math.random() * width,
+						y: Math.random() * height,
+						size: 3 + Math.random() * 4,
+						speedY: -(0.3 + Math.random() * 0.8),
+						speedX: (Math.random() - 0.5) * 0.7,
+						wobble: Math.random() * Math.PI * 2,
+						wobbleSpeed: 0.02 + Math.random() * 0.03,
+						opacity: 0.55 + Math.random() * 0.4,
+						color: Math.random() > 0.5 ? "#22c55e" : "#facc15"
+					});
+				} else if (type === "patriotic") {
+					// Red, white, and blue falling confetti
+					var colors = ["#dc2626", "#ffffff", "#2563eb"];
+					particles.push({
+						x: Math.random() * width,
+						y: Math.random() * height,
+						width: 3 + Math.random() * 4,
+						height: 7 + Math.random() * 8,
+						speedY: 0.9 + Math.random() * 1.6,
+						speedX: (Math.random() - 0.5) * 0.8,
+						wobble: Math.random() * Math.PI * 2,
+						wobbleSpeed: 0.02 + Math.random() * 0.03,
+						rot: Math.random() * 360,
+						rotSpeed: (Math.random() - 0.5) * 4,
+						color: colors[Math.floor(Math.random() * colors.length)]
 					});
 				} else {
 					// Christmas: Lightly Light-Blue Snowfall
@@ -4622,7 +4666,7 @@
 				particles.forEach(function (p) {
 					p.wobble += p.wobbleSpeed;
 
-					if (type === "thanksgiving") {
+					if (type === "thanksgiving" || type === "halloween") {
 						p.y += p.speedY;
 						p.x += Math.sin(p.wobble) * 1.2 + p.speedX;
 						p.rot += p.rotSpeed;
@@ -4655,6 +4699,45 @@
 						ctx.bezierCurveTo(p.x - h / 2, p.y - h / 2, p.x - h, p.y + h / 3, p.x, p.y + h);
 						ctx.bezierCurveTo(p.x + h, p.y + h / 3, p.x + h / 2, p.y - h / 2, p.x, p.y);
 						ctx.fill();
+						ctx.globalAlpha = 1.0;
+					} else if (type === "stpatricks") {
+						p.y += p.speedY;
+						p.x += Math.sin(p.wobble) * 0.8 + p.speedX;
+						if (p.y < -12) { p.y = height + 12; p.x = Math.random() * width; }
+						if (p.x > width + 12) p.x = -12;
+						if (p.x < -12) p.x = width + 12;
+						ctx.save();
+						ctx.translate(p.x, p.y);
+						ctx.rotate(p.wobble);
+						ctx.globalAlpha = p.opacity;
+						ctx.fillStyle = p.color;
+						ctx.beginPath();
+						ctx.moveTo(0, -p.size);
+						ctx.lineTo(p.size * 0.35, -p.size * 0.35);
+						ctx.lineTo(p.size, 0);
+						ctx.lineTo(p.size * 0.35, p.size * 0.35);
+						ctx.lineTo(0, p.size);
+						ctx.lineTo(-p.size * 0.35, p.size * 0.35);
+						ctx.lineTo(-p.size, 0);
+						ctx.lineTo(-p.size * 0.35, -p.size * 0.35);
+						ctx.closePath();
+						ctx.fill();
+						ctx.restore();
+						ctx.globalAlpha = 1.0;
+					} else if (type === "patriotic") {
+						p.y += p.speedY;
+						p.x += p.speedX + Math.sin(p.wobble) * 0.7;
+						p.rot += p.rotSpeed;
+						if (p.y > height + 16) { p.y = -16; p.x = Math.random() * width; }
+						if (p.x > width + 16) p.x = -16;
+						if (p.x < -16) p.x = width + 16;
+						ctx.save();
+						ctx.translate(p.x, p.y);
+						ctx.rotate((p.rot * Math.PI) / 180);
+						ctx.fillStyle = p.color;
+						ctx.globalAlpha = 0.85;
+						ctx.fillRect(-p.width / 2, -p.height / 2, p.width, p.height);
+						ctx.restore();
 						ctx.globalAlpha = 1.0;
 					} else {
 						p.y += p.speedY;
@@ -4716,6 +4799,15 @@
 			} else if (themeName === "valentines") {
 				startSeasonalParticles("valentines");
 				showSeasonalToast("💖 <strong>Valentine's Day Active!</strong> Rose & ruby theme with floating hearts. <em>(Shake phone or tap Secrets to turn off)</em>");
+			} else if (themeName === "halloween") {
+				startSeasonalParticles("halloween");
+				showSeasonalToast("🎃 <strong>Halloween Mode Active!</strong> Pumpkin and amber leaves. <em>(Shake phone or tap Secrets to turn off)</em>");
+			} else if (themeName === "stpatricks") {
+				startSeasonalParticles("stpatricks");
+				showSeasonalToast("☘️ <strong>St. Patrick's Day Mode Active!</strong> Emerald and gold sparkles. <em>(Shake phone or tap Secrets to turn off)</em>");
+			} else if (themeName === "patriotic") {
+				startSeasonalParticles("patriotic");
+				showSeasonalToast("🇺🇸 <strong>Patriotic Mode Active!</strong> Red, white, and blue confetti. <em>(Shake phone or tap Secrets to turn off)</em>");
 			} else {
 				startSeasonalParticles("christmas");
 				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & light-blue snow. <em>(Shake phone or tap Secrets to turn off)</em>");
@@ -4749,6 +4841,18 @@
 			// Valentine's Day: Feb 7 - Feb 15
 			else if (month === 1 && day >= 7 && day <= 15) {
 				setSeasonalTheme("valentines", true);
+			}
+			// Halloween: Oct 1 - Oct 31
+			else if (month === 9 && day >= 1 && day <= 31) {
+				setSeasonalTheme("halloween", true);
+			}
+			// St. Patrick's Day: Mar 10 - Mar 17
+			else if (month === 2 && day >= 10 && day <= 17) {
+				setSeasonalTheme("stpatricks", true);
+			}
+			// Patriotic week: Jul 1 - Jul 7
+			else if (month === 6 && day >= 1 && day <= 7) {
+				setSeasonalTheme("patriotic", true);
 			}
 		}
 
@@ -4814,12 +4918,18 @@
 				if (key === "christmas" || key === "xmas") { setSeasonalTheme("christmas"); return true; }
 				if (key === "thanksgiving" || key === "autumn" || key === "harvest") { setSeasonalTheme("thanksgiving"); return true; }
 				if (key === "valentines" || key === "valentine" || key === "hearts") { setSeasonalTheme("valentines"); return true; }
+				if (key === "halloween" || key === "spooky") { setSeasonalTheme("halloween"); return true; }
+				if (key === "stpatricks" || key === "shamrock") { setSeasonalTheme("stpatricks"); return true; }
+				if (key === "patriotic" || key === "july4") { setSeasonalTheme("patriotic"); return true; }
 				return false;
 			},
 			list: [
 				{ id: "thanksgiving", name: "Thanksgiving Harvest 🦃", code: "thanksgiving", desc: "Autumn amber palette with falling golden leaves (Active for late Nov!)" },
 				{ id: "christmas", name: "Christmas Mode 🎄", code: "christmas", desc: "Evergreen navbar, berry red accents & lightly light-blue snowfall" },
 				{ id: "valentines", name: "Valentine's Day 💖", code: "valentines", desc: "Rose & ruby palette inversion with floating hearts & sparkles" },
+				{ id: "halloween", name: "Halloween 🎃", code: "halloween", desc: "Near-black and deep purple with pumpkin orange and falling amber leaves" },
+				{ id: "stpatricks", name: "St. Patrick's Day ☘️", code: "stpatricks", desc: "Emerald green and gold with floating sparkles (Mar 10–17)" },
+				{ id: "patriotic", name: "Patriotic Week 🇺🇸", code: "patriotic", desc: "Midnight navy with red, white, and blue confetti (Jul 1–7)" },
 				{ id: "mac", name: "Macintosh 1984 🖥️", code: "mac", desc: "Authentic 1984 Mac 128K, CRT 'hello.', 6-color Apple logo & startup chime" },
 				{ id: "andrew", name: "Andrew Logo Blast 🚀", code: "andrew", desc: "Radial particle fireworks explosion of website logo" },
 				{ id: "500t", name: "500 Tasks Milestone 🏆", code: "500t", desc: "Antigravity CLI zero-G confetti celebration & synth arpeggio" },
@@ -4841,7 +4951,7 @@
 			btn.id = "footer-easter-egg-btn";
 			btn.className = "footer-easter-egg-btn";
 			btn.setAttribute("aria-label", "Explore interactive secrets & easter eggs");
-			btn.innerHTML = '🎁 Secrets &amp; Easter Eggs <span class="egg-count-badge">10</span>';
+			btn.innerHTML = '🎁 Secrets &amp; Easter Eggs <span class="egg-count-badge">13</span>';
 
 			footer.appendChild(btn);
 

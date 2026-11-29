@@ -9281,252 +9281,409 @@ html.valentines-theme {
     --s-border-accent: rgba(244, 63, 94, 0.45);
     --s-shadow: rgba(225, 29, 72, 0.14);
 }
+body.halloween-theme,
+html.halloween-theme {
+    --s-dark: #10091b;
+    --s-dark-2: #21132f;
+    --s-dark-3: #180d26;
+    --s-dark-grad: linear-gradient(135deg, #130b20 0%, #2b1740 55%, #10091b 100%);
+    --s-dark-banner: rgba(76, 29, 149, 0.48);
+    --s-primary: #c2410c;
+    --s-primary-hover: #9a3412;
+    --s-heading: #5b21b6;
+    --s-accent: #f97316;
+    --s-accent-bright: #fbbf24;
+    --s-accent-text-on-dark: #fed7aa;
+    --s-tint: #fff7ed;
+    --s-tint-2: #ffedd5;
+    --s-border-light: #fed7aa;
+    --s-border-accent: rgba(249, 115, 22, 0.45);
+    --s-shadow: rgba(124, 58, 237, 0.16);
+}
+body.stpatricks-theme,
+html.stpatricks-theme {
+    --s-dark: #032617;
+    --s-dark-2: #064e3b;
+    --s-dark-3: #043b2d;
+    --s-dark-grad: linear-gradient(135deg, #043b2d 0%, #065f46 55%, #032617 100%);
+    --s-dark-banner: rgba(6, 95, 70, 0.5);
+    --s-primary: #047857;
+    --s-primary-hover: #065f46;
+    --s-heading: #065f46;
+    --s-accent: #d4af37;
+    --s-accent-bright: #facc15;
+    --s-accent-text-on-dark: #fef3c7;
+    --s-tint: #ecfdf5;
+    --s-tint-2: #d1fae5;
+    --s-border-light: #a7f3d0;
+    --s-border-accent: rgba(212, 175, 55, 0.48);
+    --s-shadow: rgba(4, 120, 87, 0.16);
+}
+body.patriotic-theme,
+html.patriotic-theme {
+    --s-dark: #08152e;
+    --s-dark-2: #172554;
+    --s-dark-3: #102047;
+    --s-dark-grad: linear-gradient(135deg, #0b1733 0%, #1e3a8a 55%, #08152e 100%);
+    --s-dark-banner: rgba(30, 58, 138, 0.52);
+    --s-primary: #1d4ed8;
+    --s-primary-hover: #1e40af;
+    --s-heading: #1e3a8a;
+    --s-accent: #dc2626;
+    --s-accent-bright: #fca5a5;
+    --s-accent-text-on-dark: #dbeafe;
+    --s-tint: #eff6ff;
+    --s-tint-2: #dbeafe;
+    --s-border-light: #bfdbfe;
+    --s-border-accent: rgba(220, 38, 38, 0.42);
+    --s-shadow: rgba(29, 78, 216, 0.16);
+}
+
+/* New seasonal themes: core navigation, cards, actions, footer, and phone dock */
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop,
+:is(html.halloween-theme, html.stpatricks-theme, html.patriotic-theme) nav.tablet-desktop {
+    background-color: var(--s-dark-2) !important;
+    border-bottom: 2px solid var(--s-accent) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop > ul#site-navigation > li > a,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop .nav-dropdown-toggle {
+    color: #ffffff !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop > ul#site-navigation > li > a:hover,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop .nav-dropdown-toggle:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop .nav-dropdown-menu {
+    background: var(--s-dark-3) !important;
+    border-color: var(--s-accent) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop .nav-dropdown-menu a {
+    color: #ffffff !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) nav.tablet-desktop .nav-dropdown-menu a:hover {
+    background: var(--s-primary) !important;
+    color: #ffffff !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) a,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .site-nav a.active,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-eyebrow,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .weather-loc-pin,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .home-radar-title,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-title,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stat-card-label,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .spec-chip-highlight,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-filter-pill.active {
+    color: var(--s-primary) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .headerimg {
+    border-color: var(--s-accent) !important;
+    box-shadow: 0 0 18px var(--s-shadow);
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) h1,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) h2,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) h3,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) h4,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .home-hero-title,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-hero h1,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .predictor-hero h1 {
+    color: var(--s-heading) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .btn-primary,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) button.primary,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-tab.active,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .nav-tab.active,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .egg-count-badge,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .status-badge.project-completed,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-filter-pill.active,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-filter-chip.active {
+    background: var(--s-primary) !important;
+    color: #ffffff !important;
+    border-color: var(--s-primary-hover) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .chips li,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-pill,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .council-main .chip,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bias-badge {
+    background: var(--s-tint) !important;
+    color: var(--s-heading) !important;
+    border-color: var(--s-border-light) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .home-hero,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .project-entry,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-hero,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bias-card,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stat-card,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-card,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-container-card,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .weather-card-panel {
+    border-color: var(--s-border-accent) !important;
+    box-shadow: 0 4px 16px var(--s-shadow) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) hr,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bias-header {
+    border-color: var(--s-border-accent) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .project-status,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .footer-version,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) footer p,
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stat-card-meta {
+    color: var(--s-heading) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) footer {
+    border-top: 1px solid var(--s-border-accent) !important;
+}
+:is(body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-phone-toggle {
+    background: var(--s-primary) !important;
+    border-color: var(--s-accent-bright) !important;
+    color: #ffffff !important;
+}
 
 /* Shared Seasonal Synchronization Across All Light, Dark & Interactive Components */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .nav-arrow {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .nav-arrow {
     color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .nav-search-link[aria-current="page"],
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .nav-mobile-search-form:focus-within {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .nav-search-link[aria-current="page"],
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .nav-mobile-search-form:focus-within {
     border-color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .hero-name,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .edu-school,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-hero-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-suggestions-box h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-no-results h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .quotes-page-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .predictor-hero h1,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sudoku-hero h1,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-hero h1,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card h2,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commendation-gist strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commendation-client-role,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .computing-amount,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .fah-certificate-card__header h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-tracker-header h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-name,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-version,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-header h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-value,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .instrument-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .instrument-main-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gauge-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gauge-digital-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gauge-stat-pill strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .odometer-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .trip-number,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .trip-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tach-speed-num,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tach-stat-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .lab-offline strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .lab-card > strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .lab-chart-card header,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .duco-wallet-user,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-tutorial-section h4,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-tutorial-steps li strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-guardrails-box strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-card-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .inspector-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .meter-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .inspector-stat-pill .pill-value,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .subsea-corridor-card strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .corridor-text strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .digital-time-val,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .clock-digital-time,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .clock-homelab-ribbon strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .changelog-metric-value,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .room-sensors .room-sensor-value,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-modal-item-title {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .hero-name,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .edu-school,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-hero-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-suggestions-box h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-no-results h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .quotes-page-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .predictor-hero h1,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-hero h1,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-hero h1,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card h2,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commendation-gist strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commendation-client-role,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .computing-amount,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .fah-certificate-card__header h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-tracker-header h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-name,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-version,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-header h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-value,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .instrument-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .instrument-main-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gauge-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gauge-digital-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gauge-stat-pill strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .odometer-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .trip-number,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .trip-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tach-speed-num,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tach-stat-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .lab-offline strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .lab-card > strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .lab-chart-card header,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .duco-wallet-user,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-tutorial-section h4,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-tutorial-steps li strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-guardrails-box strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-card-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .inspector-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .meter-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .inspector-stat-pill .pill-value,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .subsea-corridor-card strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .corridor-text strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .digital-time-val,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .clock-digital-time,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .clock-homelab-ribbon strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .changelog-metric-value,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .room-sensors .room-sensor-value,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-modal-item-title {
     color: var(--s-heading) !important;
 }
 
 /* Accent Labels, Eyebrows & Links */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .hero-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .maintenance-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .contact-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .contact-card-label,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .contact-email,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .project-evidence,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .computing-usd,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-sub,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-tracker-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-channel,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-link,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .instrument-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-link,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gauge-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .odometer-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tach-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .lab-privacy,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .duco-wallet-tag,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .duco-subtle-link,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-card-unit,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-card-delta,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .clock-dial-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .big-dial-brand,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .digital-time-zone,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .changelog-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .changelog-metric-highlight,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-hero-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-modal-view-all,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-modal-empty code,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-no-results code,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-hero .gallery-tagline,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-label,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .privacy-hero-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sudoku-hero-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .bias-eyebrow,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .chat-assistant .chat-sender,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .td-msg code,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .room-sensor-card h4 svg {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .hero-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .maintenance-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .contact-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .contact-card-label,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .contact-email,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .project-evidence,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .computing-usd,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-sub,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-tracker-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-channel,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-link,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .instrument-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-link,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gauge-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .odometer-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tach-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .lab-privacy,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .duco-wallet-tag,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .duco-subtle-link,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-card-unit,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-card-delta,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .clock-dial-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .big-dial-brand,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .digital-time-zone,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .changelog-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .changelog-metric-highlight,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-hero-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-modal-view-all,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-modal-empty code,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-no-results code,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-hero .gallery-tagline,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-label,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .privacy-hero-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-hero-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bias-eyebrow,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .chat-assistant .chat-sender,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .td-msg code,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .room-sensor-card h4 svg {
     color: var(--s-primary) !important;
     stroke: var(--s-primary) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .room-sensor-card h4 svg {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .room-sensor-card h4 svg {
     color: inherit !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) body .explain-card a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .evidence-note a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .computing-card > a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .contact-link-list a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .maintenance-index a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .ipod-chapters a {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) body .explain-card a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .evidence-note a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .computing-card > a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .contact-link-list a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .maintenance-index a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .ipod-chapters a {
     color: var(--s-primary) !important;
 }
 
 /* Primary Action Buttons & Active Filter Pills */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .videolinkonly,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .resumelinkonly,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .portfolio-chat-form button,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .chat-user,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-btn-chat,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-action-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tach-rev-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .probe-run-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .wake-lock-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-action-call,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tech-modal-btn-dismiss,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .duco-total-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-tab-btn.active,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .filter-pill.active,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-filter-btn.active,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-mobile-cat-option.active,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-drawer-download-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .module-number,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commendation-badge-ticket,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .chat-toggle-badge,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-pill-launch-btn {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .videolinkonly,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .resumelinkonly,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-chat-form button,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .chat-user,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-btn-chat,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-action-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tach-rev-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .probe-run-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .wake-lock-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-action-call,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tech-modal-btn-dismiss,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .duco-total-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-tab-btn.active,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .filter-pill.active,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-filter-btn.active,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-mobile-cat-option.active,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-drawer-download-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .module-number,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commendation-badge-ticket,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .chat-toggle-badge,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-pill-launch-btn {
     background: var(--s-primary) !important;
     border-color: var(--s-primary) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .telemetry-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-action-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tach-rev-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .probe-run-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-action-call:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-drawer-download-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-pill-card:hover .easter-pill-launch-btn {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .telemetry-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-action-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tach-rev-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .probe-run-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-action-call:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-drawer-download-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-pill-card:hover .easter-pill-launch-btn {
     background: var(--s-primary-hover) !important;
     border-color: var(--s-primary-hover) !important;
     color: #ffffff !important;
 }
 
 /* Soft Tinted Pills, Badges & Light Cards */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commendations-meta-pill,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-credit-pill,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-tag-chip,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .featured-proverb-badge,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commit-version-pill,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tag-feat,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .speedo-badge,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .speedo-ms-chip,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-icon-windows,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .odometer-live-pill,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card button,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .footer-easter-egg-btn {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commendations-meta-pill,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-credit-pill,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-tag-chip,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .featured-proverb-badge,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commit-version-pill,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tag-feat,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .speedo-badge,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .speedo-ms-chip,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-icon-windows,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .odometer-live-pill,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card button,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .footer-easter-egg-btn {
     background: var(--s-tint-2) !important;
     border-color: var(--s-border-light) !important;
     color: var(--s-heading) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .footer-easter-egg-btn:hover {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .footer-easter-egg-btn:hover {
     background: var(--s-primary) !important;
     border-color: var(--s-primary) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .featured-proverb-card {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .featured-proverb-card {
     background: linear-gradient(135deg, var(--s-tint) 0%, var(--s-tint-2) 100%) !important;
     border-color: var(--s-border-accent) !important;
     box-shadow: 0 4px 16px var(--s-shadow) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .hero-quote-dice-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-modal-item:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-modal-item.active {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .hero-quote-dice-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-modal-item:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-modal-item.active {
     background: var(--s-tint) !important;
     border-color: var(--s-border-accent) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commendation-card {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commendation-card {
     border-top-color: var(--s-accent) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-hero,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .quote-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sudoku-hero,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sudoku-input-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .computing-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .fah-certificate-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .wallpaper-gallery-callout,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .room-sensors .room-sensor-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .os-card:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .instrument-card:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .cockpit-gauge-card:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .gallery-card:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .changelog-search-input:focus {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-hero,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .quote-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-hero,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sudoku-input-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .computing-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .fah-certificate-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .wallpaper-gallery-callout,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .room-sensors .room-sensor-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .os-card:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .instrument-card:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .cockpit-gauge-card:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .gallery-card:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .changelog-search-input:focus {
     border-color: var(--s-border-accent) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .explain-card {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .explain-card {
     border-left-color: var(--s-primary) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .project-architecture span:nth-child(odd) {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .project-architecture span:nth-child(odd) {
     color: var(--s-heading) !important;
     border-color: var(--s-border-accent) !important;
     background: var(--s-tint) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .speaking-points-card {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .speaking-points-card {
     background: var(--s-tint) !important;
     border-left-color: var(--s-primary) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .speaking-points-card strong {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .speaking-points-card strong {
     color: var(--s-heading) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .chat-dot,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .tick-dot {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .chat-dot,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .tick-dot {
     background: var(--s-primary) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .lab-chart-card polyline {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .lab-chart-card polyline {
     stroke: var(--s-primary) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .bar-ai,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .bar-chat,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .meter-fill-dl,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) #stat-edge-ram-bar {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bar-ai,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .bar-chat,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .meter-fill-dl,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) #stat-edge-ram-bar {
     background: linear-gradient(90deg, var(--s-primary), var(--s-accent-bright)) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-guardrails-box {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-guardrails-box {
     border-left-color: var(--s-accent) !important;
     background: var(--s-tint) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .changelog-table thead {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .changelog-table thead {
     background: var(--s-dark-2) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .commit-hex-badge {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .commit-hex-badge {
     background: var(--s-dark) !important;
     color: var(--s-accent-bright) !important;
     border-color: var(--s-border-accent) !important;
@@ -9534,7 +9691,7 @@ html.valentines-theme {
 
 /* Mobile Phone Toggle (override @media max-width: 600px vivid blue) */
 @media (max-width: 600px) {
-    :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .portfolio-phone-toggle {
+    :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-phone-toggle {
         background: var(--s-primary) !important;
         border-color: var(--s-accent-bright) !important;
         color: #ffffff !important;
@@ -9542,125 +9699,125 @@ html.valentines-theme {
 }
 
 /* Dark Cards & Containers: Synchronize Surfaces and Enforce Crisp High-Contrast Headings & Links */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment {
     background: var(--s-dark) !important;
     border-color: var(--s-border-accent) !important;
     box-shadow: 0 12px 36px var(--s-shadow) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment-header {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment-header {
     background: var(--s-dark-grad) !important;
     border-bottom-color: var(--s-border-accent) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment-title {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment-title {
     color: #f8fafc !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment-badge {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment-badge {
     background: rgba(255, 255, 255, 0.12) !important;
     color: var(--s-accent-text-on-dark) !important;
     border-color: var(--s-border-accent) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment-desc {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment-desc {
     color: #f1f5f9 !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-experiment-desc a {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-experiment-desc a {
     color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-mobile-banner {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-mobile-banner {
     background: var(--s-dark-banner) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-mobile-banner-text {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-mobile-banner-text {
     color: var(--s-accent-text-on-dark) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-launch-btn {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-launch-btn {
     background: var(--s-primary) !important;
     border: 1px solid var(--s-accent-bright) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .karaoke-launch-btn:hover {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .karaoke-launch-btn:hover {
     background: var(--s-primary-hover) !important;
 }
 
 /* Dark Showcase Cards Across Home, Lab, Projects, AI Predictor, Stats, Phone, Clock & Modals */
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .arch-diagram-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-panel,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-probe-instrument,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .portfolio-phone-header,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-number-banner,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-drawer-modal,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .search-easter-egg-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .runner-hero,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .quote-toast {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .arch-diagram-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-panel,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-probe-instrument,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-phone-header,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-number-banner,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-drawer-modal,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .search-easter-egg-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .runner-hero,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .quote-toast {
     background: var(--s-dark-grad) !important;
     border-color: var(--s-border-accent) !important;
     color: #f8fafc !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-card h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .arch-diagram-card h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .arch-diagram-card h4,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-drawer-header h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .runner-hero h1,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .portfolio-phone-header strong,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .hud-card h2,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .hud-card h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-panel h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-probe-instrument h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .digital-time-val {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-card h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .arch-diagram-card h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .arch-diagram-card h4,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-drawer-header h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .runner-hero h1,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-phone-header strong,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .hud-card h2,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .hud-card h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-panel h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-probe-instrument h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .digital-time-val {
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-badge,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-pill .pill-sub,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-panel-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .probe-title,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .phone-banner-digits,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-pill-card-code,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .big-dial-brand,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .digital-time-zone,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .map-page-body footer a,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sim-body h1,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sim-body h2,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sim-body h3,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .sim-eyebrow {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-badge,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-pill .pill-sub,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-panel-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .probe-title,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .phone-banner-digits,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-pill-card-code,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .big-dial-brand,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .digital-time-zone,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .map-page-body footer a,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sim-body h1,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sim-body h2,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sim-body h3,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .sim-eyebrow {
     color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-btn {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-btn {
     background: var(--s-primary) !important;
     border-color: var(--s-accent-bright) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .stats-teaser-btn:hover {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .stats-teaser-btn:hover {
     background: var(--s-primary-hover) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-pill-card,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .big-clock-bezel,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .digital-date-badge,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .clock-sync-pill,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .clock-tool-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .desk-clock-card.dimmer-active .clock-homelab-ribbon {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-pill-card,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .big-clock-bezel,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .digital-date-badge,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .clock-sync-pill,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .clock-tool-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .desk-clock-card.dimmer-active .clock-homelab-ribbon {
     background: var(--s-dark-3) !important;
     border-color: var(--s-border-accent) !important;
     color: #f8fafc !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .easter-pill-card:hover {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .easter-pill-card:hover {
     background: var(--s-dark-2) !important;
     border-color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-live-dot {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-live-dot {
     background: var(--s-accent-bright) !important;
     box-shadow: 0 0 8px var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-reset-btn,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-overlay-reset {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-reset-btn,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-overlay-reset {
     border-color: var(--s-accent-bright) !important;
     color: var(--s-accent-bright) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-reset-btn:hover,
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .radar-map-overlay-reset:hover {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-reset-btn:hover,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .radar-map-overlay-reset:hover {
     background: var(--s-primary) !important;
     color: #ffffff !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme) .portfolio-phone-header {
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme) .portfolio-phone-header {
     border-bottom-color: var(--s-accent-bright) !important;
 }
 

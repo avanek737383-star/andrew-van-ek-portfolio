@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Robo-Karaoke Studio | Andrew Van Ek Portfolio</title>
 <link rel="stylesheet" href="css/styles.css?v=20261126-site-audit-446">
-<script>if(window.self!==window.top)document.documentElement.classList.add("karaoke-embedded");</script>
+<script>if(window.self!==window.top)document.documentElement.classList.add("karaoke-embedded");else document.documentElement.classList.add("karaoke-standalone");</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Chakra+Petch:wght@600;700&display=swap');
 
@@ -484,13 +484,36 @@
 
 <style>
 html { --karaoke-nav-offset: 64px; }
-html.karaoke-embedded { --karaoke-nav-offset: 0px; }
+html.karaoke-embedded,
+html.karaoke-standalone { --karaoke-nav-offset: 0px; }
 html.karaoke-embedded nav.tablet-desktop, html.karaoke-embedded .portfolio-chat, html.karaoke-embedded .portfolio-phone, html.karaoke-embedded footer { display:none!important; }
-html.karaoke-embedded body { padding-top:0!important; }
+html.karaoke-standalone nav.tablet-desktop, html.karaoke-standalone .portfolio-chat, html.karaoke-standalone .portfolio-phone, html.karaoke-standalone footer { display:none!important; }
+html.karaoke-embedded body,
+html.karaoke-standalone body { padding-top:0!important; }
 body > .hud-top { top:calc(20px + var(--karaoke-nav-offset)); }
 body > .karaoke-stage { top:calc(85px + var(--karaoke-nav-offset)); }
 @media(orientation:portrait) and (max-width:900px),(orientation:portrait) and (pointer:coarse){body>.hud-top{top:calc(12px + var(--karaoke-nav-offset))}body>.karaoke-stage{top:calc(196px + var(--karaoke-nav-offset))}body>.rotate-portrait-hint{top:calc(92px + var(--karaoke-nav-offset))}}
 @media(orientation:landscape) and (max-height:540px){body>.hud-top{top:calc(10px + var(--karaoke-nav-offset))}body>.karaoke-stage{top:calc(62px + var(--karaoke-nav-offset))}}
+@media (orientation:portrait) and (max-width:900px),(orientation:portrait) and (pointer:coarse) {
+  html.karaoke-standalone body>.hud-top { top:calc(12px + var(--karaoke-nav-offset)); left:max(14px,env(safe-area-inset-left)); right:max(14px,env(safe-area-inset-right)); display:flex; flex-direction:column; flex-wrap:nowrap; align-items:stretch; gap:8px; }
+  html.karaoke-standalone body>.hud-top .vcr-badge { align-self:flex-start; max-width:100%; }
+  html.karaoke-standalone body>.hud-top .hud-top-right { width:100%; min-width:0; justify-content:flex-end; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-meta { min-width:0; max-width:100%; padding:6px 12px; border-radius:16px; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-title { font-size:12px; line-height:1.2; overflow-wrap:anywhere; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-sub { font-size:10px; overflow-wrap:anywhere; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .close-tab-btn { display:none!important; }
+  html.karaoke-standalone body>.rotate-portrait-hint { top:122px; }
+  html.karaoke-standalone body>.karaoke-stage { top:220px; }
+}
+@media (orientation:landscape) and (max-height:600px),(orientation:landscape) and (pointer:coarse) and (max-width:1024px) {
+  html.karaoke-standalone body>.hud-top { top:max(12px,env(safe-area-inset-top)); left:max(14px,env(safe-area-inset-left)); right:calc(56px + env(safe-area-inset-right)); flex-wrap:nowrap; gap:10px; }
+  html.karaoke-standalone body>.hud-top .hud-top-right { flex:1; min-width:0; justify-content:flex-end; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-meta { min-width:0; max-width:min(100%,420px); padding:6px 12px; border-radius:16px; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-title { font-size:clamp(10px,1.7vw,14px); line-height:1.2; overflow-wrap:anywhere; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .track-sub { font-size:clamp(9px,1.2vw,11px); overflow-wrap:anywhere; }
+  html.karaoke-standalone body>.hud-top .hud-top-right .close-tab-btn { position:fixed; top:max(12px,env(safe-area-inset-top)); right:max(12px,env(safe-area-inset-right)); z-index:20; }
+}
+html.karaoke-standalone body.is-landscape-mobile .hud-top-right .close-tab-btn { position:fixed; top:max(12px,env(safe-area-inset-top)); right:max(12px,env(safe-area-inset-right)); z-index:20; }
 </style>
 </head>
 <body>
@@ -970,6 +993,9 @@ window.addEventListener('keydown', (e) => {
   }
 
   function isPortraitOrientation() {
+    if (document.documentElement.classList.contains('karaoke-standalone') && window.innerWidth && window.innerHeight && window.innerWidth !== window.innerHeight) {
+      return window.innerHeight > window.innerWidth;
+    }
     if (window.screen && window.screen.orientation && typeof window.screen.orientation.type === 'string') {
       if (window.screen.orientation.type.indexOf('portrait') === 0) return true;
       if (window.screen.orientation.type.indexOf('landscape') === 0) return false;
