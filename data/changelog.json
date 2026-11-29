@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T20:17:05+00:00",
-  "sourceHead": "90cb6f50717502cbedc13366ef361e184e6bb09a",
-  "count": 808,
+  "generatedAt": "2026-11-29T21:18:34+00:00",
+  "sourceHead": "cb18d2ffa0ce2aaafc7c2832dafc0f5960e83c07",
+  "count": 811,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cb18d2ffa0ce2aaafc7c2832dafc0f5960e83c07",
+      "date": "2026-11-29T16:12:09-05:00",
+      "subject": "docs: credit SMS search-context update",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3c3adef72d7a587eccca5d83c888ecfb47a26ab",
+      "date": "2026-11-29T15:57:55-05:00",
+      "subject": "docs: update AI music studio project entry",
+      "category": "Local AI"
+    },
+    {
+      "sha": "3215689aadba65e0c91924e7625a7d612634a01e",
+      "date": "2026-11-29T15:17:05-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "90cb6f50717502cbedc13366ef361e184e6bb09a",
       "date": "2026-11-29T15:00:17-05:00",
