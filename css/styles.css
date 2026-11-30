@@ -4542,6 +4542,14 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
 .wallpaper-gallery-note {
     font-size: 0.88rem;
     color: #475569;
+    margin-left: auto;
+}
+
+@media (max-width: 600px) {
+    .wallpaper-gallery-note {
+        margin-left: 0;
+        flex-basis: 100%;
+    }
 }
 
 
