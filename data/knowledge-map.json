@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T22:13:20+00:00",
+  "generatedAt": "2026-11-30T14:00:29+00:00",
   "stats": {
-    "totalProjects": 109,
-    "totalNodes": 364,
-    "totalLinks": 752,
+    "totalProjects": 114,
+    "totalNodes": 385,
+    "totalLinks": 786,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,19 +415,362 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
-      "id": "alpine-hdd-migration-title",
-      "name": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "id": "realistic-vision-image-generator-2011-title",
+      "name": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
       "type": "project",
-      "domain": "homelab-infra",
-      "domainName": "Homelab & Networking",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "November 30, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "The 2011 MacBook Pro \u2014 the free machine that already mines Monero around the clock \u2014 now also dreams. A full Stable Diffusion WebUI runs on its CPU inside a Debian chroot, generating an endless series of underwater scenes from a single prompt Andrew wrote, and saving every fin...",
+      "tech": [
+        "Debian 12 Chroot",
+        "Stable Diffusion WebUI",
+        "Realistic Vision V6.0",
+        "PyTorch 2.5.1 CPU",
+        "Python API Loop",
+        "rclone"
+      ],
+      "tasks": [
+        {
+          "title": "The chroot",
+          "desc": "the host runs Alpine Linux, whose musl libc cannot run the WebUI\u2019s glibc-based stack, so the whole generator lives in a Debian 12 (bookworm)..."
+        },
+        {
+          "title": "The WebUI",
+          "desc": "AUTOMATIC1111 Stable Diffusion WebUI v1.10.1 running Realistic Vision V6.0 (SD 1.5, fp16) entirely on CPU, with PyTorch pinned to the 2.5.1+..."
+        },
+        {
+          "title": "The loop",
+          "desc": "a small Python script (~/sd-loop.py) drives the WebUI\u2019s API, posting Andrew\u2019s prompt \u2014 \u201ca beautiful underwater picture with white sand, brig..."
+        },
+        {
+          "title": "The size schedule",
+          "desc": "the first image ran at 512\u00d7512 to prove the pipeline end to end; at Andrew\u2019s direction, every generation after that runs at 1920\u00d71080. On th..."
+        }
+      ],
+      "url": "projects.html#realistic-vision-image-generator-2011-title"
+    },
+    {
+      "id": "task-realistic-vision-image-generator-2011-title-0",
+      "name": "The chroot",
+      "type": "task",
+      "parentProject": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
+      "parentId": "realistic-vision-image-generator-2011-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the host runs Alpine Linux, whose musl libc cannot run the WebUI\u2019s glibc-based stack, so the whole generator lives in a Debian 12 (bookworm)...",
+      "url": "projects.html#realistic-vision-image-generator-2011-title"
+    },
+    {
+      "id": "task-realistic-vision-image-generator-2011-title-1",
+      "name": "The WebUI",
+      "type": "task",
+      "parentProject": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
+      "parentId": "realistic-vision-image-generator-2011-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "AUTOMATIC1111 Stable Diffusion WebUI v1.10.1 running Realistic Vision V6.0 (SD 1.5, fp16) entirely on CPU, with PyTorch pinned to the 2.5.1+...",
+      "url": "projects.html#realistic-vision-image-generator-2011-title"
+    },
+    {
+      "id": "task-realistic-vision-image-generator-2011-title-2",
+      "name": "The loop",
+      "type": "task",
+      "parentProject": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
+      "parentId": "realistic-vision-image-generator-2011-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "a small Python script (~/sd-loop.py) drives the WebUI\u2019s API, posting Andrew\u2019s prompt \u2014 \u201ca beautiful underwater picture with white sand, brig...",
+      "url": "projects.html#realistic-vision-image-generator-2011-title"
+    },
+    {
+      "id": "task-realistic-vision-image-generator-2011-title-3",
+      "name": "The size schedule",
+      "type": "task",
+      "parentProject": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
+      "parentId": "realistic-vision-image-generator-2011-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the first image ran at 512\u00d7512 to prove the pipeline end to end; at Andrew\u2019s direction, every generation after that runs at 1920\u00d71080. On th...",
+      "url": "projects.html#realistic-vision-image-generator-2011-title"
+    },
+    {
+      "id": "windows-cua-master-title",
+      "name": "Windows CUA \u201cMaster\u201d: Computer Use for Antigravity CLI, Aiming Tailnet-Wide",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started November 28, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Antigravity CLI (AGY) has no built-in way to see or drive a Windows desktop the way Codex CLI\u2019s @Computer-Use can. This project builds that capability as a local MCP server \u2014 and then goes one step further: because the server speaks Streamable HTTP, the plan is to grow it into...",
+      "tech": [
+        "Python MCP Server",
+        "UI Automation",
+        "SendInput",
+        "Tailscale",
+        "macOS LaunchAgent Peer",
+        "Antigravity CLI"
+      ],
+      "tasks": [
+        {
+          "title": "MCP server",
+          "desc": "(C:\\Users\\Owner\\Documents\\agy-windows-cua): Python server offering both stdio and Streamable HTTP transports (127.0.0.1:8765, with a /health..."
+        },
+        {
+          "title": "Antigravity wiring",
+          "desc": "registered as windows-cua in .gemini/config/mcp_config.json, with a companion SKILL.md runbook (observe first, act one step at a time, re-ve..."
+        },
+        {
+          "title": "Silent supervisor",
+          "desc": "a shell:startup launcher modeled on the existing StartTTSTray setup \u2014 single-instance, hidden, health-checking the server every 15 seconds a..."
+        },
+        {
+          "title": "Verified so far",
+          "desc": "all modules compile, both transports initialize and expose the full toolset, and /health responds. One honest caveat: a process launched fro..."
+        }
+      ],
+      "url": "projects.html#windows-cua-master-title"
+    },
+    {
+      "id": "task-windows-cua-master-title-0",
+      "name": "MCP server",
+      "type": "task",
+      "parentProject": "Windows CUA \u201cMaster\u201d: Computer Use for Antigravity CLI, Aiming Tailnet-Wide",
+      "parentId": "windows-cua-master-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "(C:\\Users\\Owner\\Documents\\agy-windows-cua): Python server offering both stdio and Streamable HTTP transports (127.0.0.1:8765, with a /health...",
+      "url": "projects.html#windows-cua-master-title"
+    },
+    {
+      "id": "task-windows-cua-master-title-1",
+      "name": "Antigravity wiring",
+      "type": "task",
+      "parentProject": "Windows CUA \u201cMaster\u201d: Computer Use for Antigravity CLI, Aiming Tailnet-Wide",
+      "parentId": "windows-cua-master-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "registered as windows-cua in .gemini/config/mcp_config.json, with a companion SKILL.md runbook (observe first, act one step at a time, re-ve...",
+      "url": "projects.html#windows-cua-master-title"
+    },
+    {
+      "id": "task-windows-cua-master-title-2",
+      "name": "Silent supervisor",
+      "type": "task",
+      "parentProject": "Windows CUA \u201cMaster\u201d: Computer Use for Antigravity CLI, Aiming Tailnet-Wide",
+      "parentId": "windows-cua-master-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a shell:startup launcher modeled on the existing StartTTSTray setup \u2014 single-instance, hidden, health-checking the server every 15 seconds a...",
+      "url": "projects.html#windows-cua-master-title"
+    },
+    {
+      "id": "task-windows-cua-master-title-3",
+      "name": "Verified so far",
+      "type": "task",
+      "parentProject": "Windows CUA \u201cMaster\u201d: Computer Use for Antigravity CLI, Aiming Tailnet-Wide",
+      "parentId": "windows-cua-master-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "all modules compile, both transports initialize and expose the full toolset, and /health responds. One honest caveat: a process launched fro...",
+      "url": "projects.html#windows-cua-master-title"
+    },
+    {
+      "id": "sideloading-classic-ipas-title",
+      "name": "Sideloading Classic Games onto the iPhone 16e: Flappy Bird, and a Certain Sword-Swinging Legend",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started November 29, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Apps that are not on the App Store can still be installed on my own iPhone by re-signing the .ipa with my free Apple Personal Team identity \u2014 the same seven-day provisioning machinery the WatchMouse apps already live on, so anything sideloaded simply joins the weekly renewal r...",
+      "tech": [
+        "iOS 27",
+        "Xcode Personal Team",
+        "Provisioning Profiles",
+        "codesign",
+        "devicectl"
+      ],
+      "tasks": [],
+      "url": "projects.html#sideloading-classic-ipas-title"
+    },
+    {
+      "id": "thinkpad-w500-tkpd2009-title",
+      "name": "ThinkPad W500 Onboarding \u2014 TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life",
+      "type": "project",
+      "domain": "forensics-recovery",
+      "domainName": "Digital Forensics & Recovery",
       "status": "in-progress",
       "statusLabel": "In Progress",
       "date": "Started November 29, 2026",
       "val": 22,
       "color": "#f59e0b",
+      "summary": "A 2009-vintage Lenovo ThinkPad W500, bought for  on Facebook Marketplace (pickup scheduled for the evening of Monday, November 30, 2026), is being onboarded the zero-install way: it will boot the custom Slax live USB originally built for the 2011 MacBook Pro \u2014 the stick that m...",
+      "tech": [
+        "Slax Linux",
+        "Debian",
+        "Xfce",
+        "Live USB",
+        "Tailscale",
+        "OpenSSH"
+      ],
+      "tasks": [
+        {
+          "title": "Rebranded for its new machine",
+          "desc": "the USB volume was renamed from DA2011 to TKPD2009, and the mining launchers were renamed to match \u2014 rigs TKPD2009-Lite, TKPD2009-Medium, an..."
+        },
+        {
+          "title": "A wallet bug caught and fixed",
+          "desc": "the Monero address baked into every launcher turned out to be 97 characters \u2014 a stray trailing \u201cUD\u201d past the standard 95 \u2014 and MoneroOcean r..."
+        },
+        {
+          "title": "Still to do",
+          "desc": "first boot on the W500, the one-time Tailscale authorization so it joins the tailnet under its own identity, and a mining sanity run \u2014 the d..."
+        }
+      ],
+      "url": "projects.html#thinkpad-w500-tkpd2009-title"
+    },
+    {
+      "id": "task-thinkpad-w500-tkpd2009-title-0",
+      "name": "Rebranded for its new machine",
+      "type": "task",
+      "parentProject": "ThinkPad W500 Onboarding \u2014 TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life",
+      "parentId": "thinkpad-w500-tkpd2009-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the USB volume was renamed from DA2011 to TKPD2009, and the mining launchers were renamed to match \u2014 rigs TKPD2009-Lite, TKPD2009-Medium, an...",
+      "url": "projects.html#thinkpad-w500-tkpd2009-title"
+    },
+    {
+      "id": "task-thinkpad-w500-tkpd2009-title-1",
+      "name": "A wallet bug caught and fixed",
+      "type": "task",
+      "parentProject": "ThinkPad W500 Onboarding \u2014 TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life",
+      "parentId": "thinkpad-w500-tkpd2009-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the Monero address baked into every launcher turned out to be 97 characters \u2014 a stray trailing \u201cUD\u201d past the standard 95 \u2014 and MoneroOcean r...",
+      "url": "projects.html#thinkpad-w500-tkpd2009-title"
+    },
+    {
+      "id": "task-thinkpad-w500-tkpd2009-title-2",
+      "name": "Still to do",
+      "type": "task",
+      "parentProject": "ThinkPad W500 Onboarding \u2014 TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life",
+      "parentId": "thinkpad-w500-tkpd2009-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "first boot on the W500, the one-time Tailscale authorization so it joins the tailnet under its own identity, and a mining sanity run \u2014 the d...",
+      "url": "projects.html#thinkpad-w500-tkpd2009-title"
+    },
+    {
+      "id": "slax-usb-2011-macbook-title",
+      "name": "A Second Life for a 2011 MacBook Pro: Custom Slax USB with Remote Access & Monero Mining",
+      "type": "project",
+      "domain": "forensics-recovery",
+      "domainName": "Digital Forensics & Recovery",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "Started November 29, 2026",
+      "val": 22,
+      "color": "#34d399",
+      "summary": "When this 2011 MacBook Pro donated its 240 GB WD Green SSD to the Alpine NUC migration below, it was left with an empty drive bay \u2014 and no battery or trackpad. Rather than retire the machine, it is being repurposed as a plug-and-mine appliance that runs entirely from a USB sti...",
+      "tech": [
+        "Debian",
+        "Xfce",
+        "Live USB",
+        "Tailscale",
+        "OpenSSH",
+        "x11vnc"
+      ],
+      "tasks": [
+        {
+          "title": "The stick",
+          "desc": "a 7.7 GB USB drive formatted FAT32/MBR and named DA2011, carrying a custom Slax (Debian edition, Xfce desktop) system \u2014 about 2.7 GB across ..."
+        },
+        {
+          "title": "Baked-in customizations (rootcopy)",
+          "desc": "an avanek user with sudo; an idempotent first-boot setup script that installs and starts the OpenSSH server, sets up x11vnc (authenticating ..."
+        },
+        {
+          "title": "Mining launchers",
+          "desc": "a mining folder on the desktop with Lite / Medium / Heavy scripts (1, 2, and 3 CPU threads; RandomX light mode, sized for the 2011 CPU) poin..."
+        }
+      ],
+      "url": "projects.html#slax-usb-2011-macbook-title"
+    },
+    {
+      "id": "task-slax-usb-2011-macbook-title-0",
+      "name": "The stick",
+      "type": "task",
+      "parentProject": "A Second Life for a 2011 MacBook Pro: Custom Slax USB with Remote Access & Monero Mining",
+      "parentId": "slax-usb-2011-macbook-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "a 7.7 GB USB drive formatted FAT32/MBR and named DA2011, carrying a custom Slax (Debian edition, Xfce desktop) system \u2014 about 2.7 GB across ...",
+      "url": "projects.html#slax-usb-2011-macbook-title"
+    },
+    {
+      "id": "task-slax-usb-2011-macbook-title-1",
+      "name": "Baked-in customizations (rootcopy)",
+      "type": "task",
+      "parentProject": "A Second Life for a 2011 MacBook Pro: Custom Slax USB with Remote Access & Monero Mining",
+      "parentId": "slax-usb-2011-macbook-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "an avanek user with sudo; an idempotent first-boot setup script that installs and starts the OpenSSH server, sets up x11vnc (authenticating ...",
+      "url": "projects.html#slax-usb-2011-macbook-title"
+    },
+    {
+      "id": "task-slax-usb-2011-macbook-title-2",
+      "name": "Mining launchers",
+      "type": "task",
+      "parentProject": "A Second Life for a 2011 MacBook Pro: Custom Slax USB with Remote Access & Monero Mining",
+      "parentId": "slax-usb-2011-macbook-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "a mining folder on the desktop with Lite / Medium / Heavy scripts (1, 2, and 3 CPU threads; RandomX light mode, sized for the 2011 CPU) poin...",
+      "url": "projects.html#slax-usb-2011-macbook-title"
+    },
+    {
+      "id": "alpine-hdd-migration-title",
+      "name": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "Started November 29, 2026",
+      "val": 24,
+      "color": "#38bdf8",
       "summary": "An Alpine Linux system\u2019s package upgrades stalled during a kmod/depmod trigger, while the root filesystem was 84% used and Docker\u2019s reported storage did not explain all observed disk usage. A read-only investigation found that the system drive is an aging, rotating Seagate HDD...",
       "tech": [
         "Seagate SATA HDD",
+        "WD Green SSD",
         "SMART Diagnostics",
         "Docker VFS",
         "GNU ddrescue",
@@ -445,6 +788,10 @@
         {
           "title": "Drive health",
           "desc": "the captured kernel log contained no matching disk or ext4 I/O errors, but that does not negate SMART\u2019s historical read errors or prove the ..."
+        },
+        {
+          "title": "Clone",
+          "desc": "both drives were connected to a Mac over USB-to-SATA and identified by size and partition layout before anything was written: the 91.7 GB Se..."
         }
       ],
       "url": "projects.html#alpine-hdd-migration-title"
@@ -455,9 +802,9 @@
       "type": "task",
       "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
       "parentId": "alpine-hdd-migration-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "package operations reached the kmod trigger, whose helper runs depmod for installed kernel modules. The installed package database still sho...",
       "url": "projects.html#alpine-hdd-migration-title"
     },
@@ -467,9 +814,9 @@
       "type": "task",
       "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
       "parentId": "alpine-hdd-migration-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "the 86 GB root filesystem had about 68 GB used. Docker uses the VFS storage driver and reported roughly 11 GB across images, container layer...",
       "url": "projects.html#alpine-hdd-migration-title"
     },
@@ -479,10 +826,22 @@
       "type": "task",
       "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
       "parentId": "alpine-hdd-migration-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "the captured kernel log contained no matching disk or ext4 I/O errors, but that does not negate SMART\u2019s historical read errors or prove the ...",
+      "url": "projects.html#alpine-hdd-migration-title"
+    },
+    {
+      "id": "task-alpine-hdd-migration-title-3",
+      "name": "Clone",
+      "type": "task",
+      "parentProject": "Keeping an Aging Alpine Linux HDD Safe: Storage Audit & GNU ddrescue Migration",
+      "parentId": "alpine-hdd-migration-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "both drives were connected to a Mac over USB-to-SATA and identified by size and partition layout before anything was written: the 91.7 GB Se...",
       "url": "projects.html#alpine-hdd-migration-title"
     },
     {
@@ -494,7 +853,7 @@
       "status": "completed",
       "statusLabel": "Completed Project",
       "date": "November 28, 2026",
-      "val": 20,
+      "val": 22,
       "color": "#c084fc",
       "summary": "Built a double-clickable macOS Desktop password generator (Password Generator.command) backed by a zero-dependency Python 3 web server and offline single-page UI tailored for OpenPuff steganography triple-password workflows, strict institutional password policies, and private ...",
       "tech": [
@@ -511,6 +870,10 @@
         {
           "title": "GVSU Student Account Policy Preset & Forbidden-Substring Filtering",
           "desc": "Added a 1-click GVSU Student (20ch) preset and a case-insensitive Forbidden Substrings exclusion field honoring GVSU\u2019s student password spec..."
+        },
+        {
+          "title": "Random Mix Preset (November 29, 2026)",
+          "desc": "Added a Random Mix option to the Preset dropdown in index.html: selecting it randomly assigns the per-category character counts for the curr..."
         }
       ],
       "url": "projects.html#openpuff-tailnet-password-studio-title"
@@ -537,6 +900,18 @@
       "val": 5,
       "color": "#10b981",
       "summary": "Added a 1-click GVSU Student (20ch) preset and a case-insensitive Forbidden Substrings exclusion field honoring GVSU\u2019s student password spec...",
+      "url": "projects.html#openpuff-tailnet-password-studio-title"
+    },
+    {
+      "id": "task-openpuff-tailnet-password-studio-title-2",
+      "name": "Random Mix Preset (November 29, 2026)",
+      "type": "task",
+      "parentProject": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
+      "parentId": "openpuff-tailnet-password-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Added a Random Mix option to the Preset dropdown in index.html: selecting it randomly assigns the per-category character counts for the curr...",
       "url": "projects.html#openpuff-tailnet-password-studio-title"
     },
     {
@@ -1769,7 +2144,7 @@
       "domainName": "Embedded Hardware & Mobile",
       "status": "completed",
       "statusLabel": "Completed \u00b7 Portable Working Prototype",
-      "date": "November 23, 2026",
+      "date": "November 29, 2026",
       "val": 24,
       "color": "#fbbf24",
       "summary": "I built WatchMouse to turn my Apple Watch into a remote trackpad for my iPhone: move a finger to position the pointer, tap to click, and rotate the Digital Crown to scroll. My goal was a compact setup I could take around campus without carrying a computer or depending on share...",
@@ -6438,6 +6813,186 @@
   ],
   "links": [
     {
+      "source": "domain-ai-agents",
+      "target": "realistic-vision-image-generator-2011-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "task-realistic-vision-image-generator-2011-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "task-realistic-vision-image-generator-2011-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "task-realistic-vision-image-generator-2011-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "task-realistic-vision-image-generator-2011-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "realistic-vision-image-generator-2011-title",
+      "target": "tech-gcp-cloud",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "windows-cua-master-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "task-windows-cua-master-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "task-windows-cua-master-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "task-windows-cua-master-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "task-windows-cua-master-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "windows-cua-master-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "sideloading-classic-ipas-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "domain-forensics-recovery",
+      "target": "thinkpad-w500-tkpd2009-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "task-thinkpad-w500-tkpd2009-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "task-thinkpad-w500-tkpd2009-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "task-thinkpad-w500-tkpd2009-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-forensics-recovery",
+      "target": "slax-usb-2011-macbook-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "slax-usb-2011-macbook-title",
+      "target": "task-slax-usb-2011-macbook-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "slax-usb-2011-macbook-title",
+      "target": "task-slax-usb-2011-macbook-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "slax-usb-2011-macbook-title",
+      "target": "task-slax-usb-2011-macbook-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "slax-usb-2011-macbook-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "slax-usb-2011-macbook-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-homelab-infra",
       "target": "alpine-hdd-migration-title",
       "type": "domain-project",
@@ -6463,7 +7018,19 @@
     },
     {
       "source": "alpine-hdd-migration-title",
+      "target": "task-alpine-hdd-migration-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "alpine-hdd-migration-title",
       "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
     },
@@ -6476,6 +7043,12 @@
     {
       "source": "alpine-hdd-migration-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "alpine-hdd-migration-title",
+      "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
     },
@@ -6500,6 +7073,12 @@
     {
       "source": "openpuff-tailnet-password-studio-title",
       "target": "task-openpuff-tailnet-password-studio-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "task-openpuff-tailnet-password-studio-title-2",
       "type": "project-task",
       "distance": 26
     },
