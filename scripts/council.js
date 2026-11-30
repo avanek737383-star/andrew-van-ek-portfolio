@@ -1,7 +1,7 @@
 (function () {
 "use strict";
 
-const API='https://nucwol2-0--hdd.taile72a68.ts.net:8443';
+const API='https://nucwol3-ssd.taile72a68.ts.net:8443';
 let token=sessionStorage.getItem('council-token')||'',revision=-1,messages=[],running=false,polling=false;
 const $=id=>document.getElementById(id);
 let challenge='';

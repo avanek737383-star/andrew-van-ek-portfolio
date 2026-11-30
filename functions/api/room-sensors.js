@@ -1,5 +1,5 @@
 // Same-origin, read-only Cloudflare Pages relay. No upload or board controls.
-const upstream = 'https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/room-sensors';
+const upstream = 'https://nucwol3-ssd.taile72a68.ts.net/website-chat/room-sensors';
 export async function onRequest({ request }) {
   const headers = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
   if (request.method !== 'GET') return new Response(JSON.stringify({ error: 'Read-only endpoint' }), { status: 405, headers: { ...headers, Allow: 'GET' } });

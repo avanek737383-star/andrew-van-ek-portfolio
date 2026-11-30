@@ -1489,7 +1489,7 @@
 			});
 
 			if (countBadge) {
-				countBadge.textContent = 'Showing ' + count + ' of ' + HOMELAB_QUOTES.length + ' proverbs';
+				countBadge.textContent = 'Showing ' + count + ' of ' + HOMELAB_QUOTES.length + ' quotes';
 			}
 
 			if (window.initTechAnalogies) {

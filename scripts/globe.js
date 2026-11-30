@@ -556,7 +556,7 @@
         drawerTechTags.innerHTML = "<span class='drawer-tech-tag tech-term' data-term='dwdm'>DWDM Optical</span><span class='drawer-tech-tag tech-term' data-term='subsea-fiber'>Subsea Fiber</span><span class='drawer-tech-tag tech-term' data-term='telegeography'>TeleGeography</span><span class='drawer-tech-tag tech-term' data-term='subsea-repeater'>Subsea Repeaters</span><span class='drawer-tech-tag tech-term' data-term='dark-fiber'>Dark Fiber</span>";
 
         drawerProjectLink.href = "projects.html#interactive-3d-planetary-backbone-title";
-        drawerProjectLink.textContent = "Read 3D Planetary Radar Project Writeup in Projects \u2192";
+        drawerProjectLink.textContent = "Read 3D Underwater Fiber Map Project Writeup in Projects \u2192";
 
         openDrawer();
     }
@@ -602,7 +602,7 @@
             drawerTechTags.innerHTML = "<span class='drawer-tech-tag tech-term' data-term='ixp'>Interconnection reference</span><span class='drawer-tech-tag tech-term' data-term='bgp-peering'>BGP Peering</span><span class='drawer-tech-tag tech-term' data-term='tier-1-carrier'>Transit network concept</span><span class='drawer-tech-tag tech-term' data-term='dwdm'>DWDM Optical</span><span class='drawer-tech-tag tech-term' data-term='tbps'>Tbps Throughput</span>";
 
             drawerProjectLink.href = "projects.html#interactive-3d-planetary-backbone-title";
-            drawerProjectLink.textContent = "Read 3D Planetary Radar Project Writeup in Projects \u2192";
+            drawerProjectLink.textContent = "Read 3D Underwater Fiber Map Project Writeup in Projects \u2192";
 
         } else {
             // Coastal Landing Station
@@ -629,7 +629,7 @@
             drawerTechTags.innerHTML = "<span class='drawer-tech-tag tech-term' data-term='cable-landing-station'>Cable Landing Station</span><span class='drawer-tech-tag tech-term' data-term='power-feed-equipment'>Power Feed Equipment</span><span class='drawer-tech-tag tech-term' data-term='beach-manhole'>Beach Manhole</span><span class='drawer-tech-tag tech-term' data-term='telegeography'>TeleGeography</span><span class='drawer-tech-tag tech-term' data-term='subsea-repeater'>Subsea Repeaters</span>";
 
             drawerProjectLink.href = "projects.html#interactive-3d-planetary-backbone-title";
-            drawerProjectLink.textContent = "Read 3D Planetary Radar Project Writeup in Projects \u2192";
+            drawerProjectLink.textContent = "Read 3D Underwater Fiber Map Project Writeup in Projects \u2192";
         }
 
         openDrawer();

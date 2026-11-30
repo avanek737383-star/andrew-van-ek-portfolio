@@ -41,9 +41,12 @@
   let mode=0,compiled=null,sun=null;
   material.map=dayTexture;material.color=(material.color||material.emissive.clone()).set('#ffffff');material.bumpMap=null;
   const state={mode:0,sun:null,labelCount:day.labels,featureCount:data.features.length};material.userData.politicalMap=state;
+  /* globe.gl rotates its sphere mesh -90 deg about Y (see bundle), so the shader normals
+   * are mesh-local while getCoords returns group-space vectors. Rotate the sun
+   * direction +90 deg about Y so the terminator lands on the right longitudes. */
   function updateSun(){
    sun=root.PortfolioSolar.sunPosition(new Date());const vector=world.getCoords(sun.lat,sun.lng,0),length=Math.hypot(vector.x,vector.y,vector.z);
-   state.sun=sun;state.direction={x:vector.x/length,y:vector.y/length,z:vector.z/length};
+   state.sun=sun;state.direction={x:vector.z/length,y:vector.y/length,z:-vector.x/length};
    if(compiled)compiled.uniforms.politicalSun.value=state.direction;
    const stamp=document.getElementById('globe-sun-time');if(stamp){stamp.dateTime=new Date().toISOString();stamp.textContent=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';}
   }
@@ -60,9 +63,9 @@
    shader.fragmentShader=shader.fragmentShader.replace(/#include <(opaque|output)_fragment>/,'outgoingLight=diffuseColor.rgb;\n$&');
   };
   material.customProgramCacheKey=()=> 'political-country-map-v1';updateSun();material.needsUpdate=true;world.globeMaterial(material);
-  world.polygonsData(data.features).polygonAltitude(.0003).polygonCapColor(()=> 'rgba(0,0,0,0)').polygonSideColor(()=> 'rgba(0,0,0,0)').polygonStrokeColor(()=> 'rgba(0,0,0,0)').polygonLabel(feature=>feature.properties.name);
+  world.polygonsData(data.features).polygonAltitude(.0003).polygonCapColor(()=> 'rgba(0,0,0,0)').polygonSideColor(()=> 'rgba(0,0,0,0)').polygonStrokeColor(()=> 'rgba(0,0,0,0)').polygonLabel(()=>"");
   const interval=setInterval(updateSun,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateSun();});window.addEventListener('pagehide',()=>clearInterval(interval),{once:true});
-  const status=document.getElementById('country-map-status');if(status)status.textContent='Country outlines and names are ready. Zoom in for labels or hover over a country for its name.';
+  const status=document.getElementById('country-map-status');if(status)status.textContent='Country outlines and names are ready. Zoom in for labels.';
   return {setMode(value){mode=value;state.mode=value;if(compiled)compiled.uniforms.politicalMode.value=value;updateSun();},getMode:()=>mode};
  }
  root.PortfolioCountryMap={install};

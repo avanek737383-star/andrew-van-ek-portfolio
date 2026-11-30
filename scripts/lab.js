@@ -1,8 +1,8 @@
 (function () {
 	"use strict";
 
-	var endpoint = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/stats";
-	var nucEndpoint = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/nuc-stats";
+	var endpoint = "https://nucwol3-ssd.taile72a68.ts.net/website-chat/stats";
+	var nucEndpoint = "https://nucwol3-ssd.taile72a68.ts.net/website-chat/nuc-stats";
 	var history = { gpu: [], cpu: [], vram: [] };
 	var maximumPoints = 24;
 	var ducoClientHistory = {};

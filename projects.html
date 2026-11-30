@@ -59,7 +59,7 @@
 						<li><a href="incident-sim.html">Homelab Incident Simulator</a></li>
 						<li><a href="fleet.html">Hardware Fleet &amp; 3D Setup</a></li>
 						<li><a href="map.html">3D Knowledge Map</a></li>
-						<li><a href="globe.html">3D Planetary Backbone</a></li>
+						<li><a href="globe.html">3D Underwater Fiber Map</a></li>
                     </ul>
                 </li>
                 <li class="nav-item-dropdown">
@@ -1918,7 +1918,7 @@
   </svg>
 </div>
 
-<p>Commercial marine navigation and fishing mobile applications like Fishbrain have succumbed to heavy monetization, locking basic depth contours, bathymetric maps, and navigational soundings behind recurring subscription paywalls ($70+/year) while cluttering the user interface with ad trackers and social feeds. To liberate waterbody exploration on my fishing trips across Michigan, I engineered <strong>FishDepth</strong>: an ad-free, subscription-free, low-latency mobile marine chartplotter hosted on my home Alpine Linux NUC and delivered securely across my private Tailscale network at <a href="https://nucwol2-0--hdd.taile72a68.ts.net:8446/" target="_blank" rel="noopener noreferrer"><code>https://nucwol2-0--hdd.taile72a68.ts.net:8446/</code></a>.</p>
+<p>Commercial marine navigation and fishing mobile applications like Fishbrain have succumbed to heavy monetization, locking basic depth contours, bathymetric maps, and navigational soundings behind recurring subscription paywalls ($70+/year) while cluttering the user interface with ad trackers and social feeds. To liberate waterbody exploration on my fishing trips across Michigan, I engineered <strong>FishDepth</strong>: an ad-free, subscription-free, low-latency mobile marine chartplotter hosted on my home Alpine Linux NUC and delivered securely across my private Tailscale network at <a href="https://nucwol3-ssd.taile72a68.ts.net:8446/" target="_blank" rel="noopener noreferrer"><code>https://nucwol3-ssd.taile72a68.ts.net:8446/</code></a>.</p>
 
 <p>FishDepth combines high-precision HTML5 Geolocation with continuous device orientation telemetry, projecting a live 3D dead-reckoning navigational cone directly onto marine cartography. As the boater moves and rotates their phone in real time, the chartplotter rotates an azimuth steering reticle pointing toward true heading, augmented by an on-screen cardinal compass and persistent manual calibration offset stored in <code>localStorage</code> to correct for local electromagnetic interference from outboard motors.</p>
 
@@ -1938,7 +1938,7 @@
 <p class="credit"><strong>AI collaboration credit:</strong> <strong>Andrew Van Ek</strong> directed the November 26, 2026 update; <strong>Muse</strong> relayed requirements and the handoff; <strong>Codex</strong> implemented and tested viewport survey loading, complete contour retrieval, solid line rendering, lake search, coverage reporting, and OpenRC deployment. The original chartplotter was built in partnership with <strong>Antigravity AI (Google DeepMind agentic assistant)</strong>. In the follow-up, <strong>Muse</strong> relayed Andrew’s clarification and <strong>Codex</strong> added and verified waterbody clipping. For round two, <strong>Andrew Van Ek</strong> tested the black contours and requested readable depth labels and a compact header; <strong>Muse</strong> provided the handoff context, and <strong>Codex</strong> implemented zoom-dependent repeated feet labels, collision checks, sparse-segment clipping, responsive header layout, regression tests, and service deployment.</p>
 
 <ul class="chips">
-  <li><a href="https://nucwol2-0--hdd.taile72a68.ts.net:8446/" target="_blank" rel="noopener noreferrer">FishDepth Live (Tailscale Port 8446)</a></li>
+  <li><a href="https://nucwol3-ssd.taile72a68.ts.net:8446/" target="_blank" rel="noopener noreferrer">FishDepth Live (Tailscale Port 8446)</a></li>
   <li>Marine Bathymetry</li>
   <li>Michigan DNR GIS</li>
   <li>OpenSeaMap</li>
@@ -2013,7 +2013,7 @@
   </svg>
 </div>
 
-<p>When operating mobile devices in remote or fringe coverage areas, understanding which physical cellular tower an antenna is connecting to is crucial for optimizing RF reception and deploying high-gain external antennas. I built <strong>CellRadar</strong>, a directional cellular RF hunting web application hosted on my Alpine Linux NUC at <a href="https://nucwol2-0--hdd.taile72a68.ts.net:8447/" target="_blank" rel="noopener noreferrer"><code>https://nucwol2-0--hdd.taile72a68.ts.net:8447/</code></a>, that turns any smartphone into an augmented-reality cellular antenna direction finder.</p>
+<p>When operating mobile devices in remote or fringe coverage areas, understanding which physical cellular tower an antenna is connecting to is crucial for optimizing RF reception and deploying high-gain external antennas. I built <strong>CellRadar</strong>, a directional cellular RF hunting web application hosted on my Alpine Linux NUC at <a href="https://nucwol3-ssd.taile72a68.ts.net:8447/" target="_blank" rel="noopener noreferrer"><code>https://nucwol3-ssd.taile72a68.ts.net:8447/</code></a>, that turns any smartphone into an augmented-reality cellular antenna direction finder.</p>
 
 <p>CellRadar pairs live device GPS location with dynamic gyroscopic orientation to calculate the exact great-circle forward azimuth to surrounding cellular base stations:</p>
 <ul>
@@ -2030,7 +2030,7 @@
 <p class="credit"><strong>AI collaboration credit:</strong> Designed and engineered by <strong>Andrew Van Ek</strong> in partnership with <strong>Muse</strong> and <strong>Antigravity AI (Google DeepMind agentic assistant)</strong>. Antigravity AI implemented the great-circle azimuth and FSPL attenuation math, created the dynamic Leaflet viewport bounding-box ingestion and zoom-clustered loading engine, eliminated DOM reflow shifting on mobile browsers, fixed the RELOAD button handler, iOS/mobile default compass activation, persistent anchored map tower stats overlays, directional map heading arrow, and viewport Overpass caching/backoff (with mobile field testing and requirements relayed by Muse), and deployed the OpenRC daemon service on the Alpine Linux NUC.</p>
 
 <ul class="chips">
-  <li><a href="https://nucwol2-0--hdd.taile72a68.ts.net:8447/" target="_blank" rel="noopener noreferrer">CellRadar Live (Tailscale Port 8447)</a></li>
+  <li><a href="https://nucwol3-ssd.taile72a68.ts.net:8447/" target="_blank" rel="noopener noreferrer">CellRadar Live (Tailscale Port 8447)</a></li>
   <li>Cellular RF Hunter</li>
   <li>Azimuth Steering</li>
   <li>FSPL Signal Modeling</li>
@@ -2105,7 +2105,7 @@
   </svg>
 </div>
 
-<p>Commercial flight tracking platforms such as Flightradar24 and FlightAware have become increasingly hostile to users, gating historical flight trails, 3D cockpits, and high-rate position feeds behind expensive monthly tiers while cluttering displays with animated banner advertisements. I developed <strong>SkyTrack</strong>, a high-performance, zero-subscription ADS-B airspace radar service hosted on my Alpine Linux NUC at <a href="https://nucwol2-0--hdd.taile72a68.ts.net:8448/" target="_blank" rel="noopener noreferrer"><code>https://nucwol2-0--hdd.taile72a68.ts.net:8448/</code></a>.</p>
+<p>Commercial flight tracking platforms such as Flightradar24 and FlightAware have become increasingly hostile to users, gating historical flight trails, 3D cockpits, and high-rate position feeds behind expensive monthly tiers while cluttering displays with animated banner advertisements. I developed <strong>SkyTrack</strong>, a high-performance, zero-subscription ADS-B airspace radar service hosted on my Alpine Linux NUC at <a href="https://nucwol3-ssd.taile72a68.ts.net:8448/" target="_blank" rel="noopener noreferrer"><code>https://nucwol3-ssd.taile72a68.ts.net:8448/</code></a>.</p>
 
 <p>SkyTrack polls real-time ADS-B transponder telemetry from the OpenSky Network community sensor grid, ingesting Mode-S and ADS-B state vectors across a dynamic geographical bounding box centered automatically on the client device's GPS coordinates:</p>
 <ul>
@@ -2124,7 +2124,7 @@
 <p class="credit"><strong>AI collaboration credit:</strong> Designed and engineered by <strong>Andrew Van Ek</strong> in partnership with <strong>Muse</strong> and <strong>Antigravity AI (Google DeepMind agentic assistant)</strong>. Antigravity AI built the OpenSky Network REST ingestion layer, engineered the client-side kinematic SVG flight rotation renderer, resolved mobile viewport touch obstructions, mobile header stacking overflow, and global viewport bounding-box aircraft loading with OpenSky rate-limit protections (with field testing relayed by Muse), and configured the OpenRC background service daemon on Alpine Linux. <strong>Muse</strong> relayed Andrew’s live-tracking screenshots and follow-up requirements; <strong>Codex</strong> implemented and tested the November 26 selected-aircraft refresh, GPS/device compass arrow, expanded vertical-rate units, and mobile header cleanup, then deployed the update and verified live endpoints.</p>
 
 <ul class="chips">
-  <li><a href="https://nucwol2-0--hdd.taile72a68.ts.net:8448/" target="_blank" rel="noopener noreferrer">SkyTrack Live (Tailscale Port 8448)</a></li>
+  <li><a href="https://nucwol3-ssd.taile72a68.ts.net:8448/" target="_blank" rel="noopener noreferrer">SkyTrack Live (Tailscale Port 8448)</a></li>
   <li>ADS-B Airspace Radar</li>
   <li>OpenSky Network</li>
   <li>Kinematic Velocity Vectors</li>
@@ -2198,7 +2198,7 @@
   </svg>
 </div>
 
-<p>Mainstream consumer weather applications like The Weather Channel and AccuWeather have transformed into adware-bloated ecosystems, forcing intrusive video advertisements, intrusive pop-ups, slow loading times, and paywalled radar loops onto users. I built <strong>ClearCast</strong>, an ultra-fast, zero-ad, privacy-respecting weather radar and meteorological intelligence station running locally on my Alpine Linux NUC at <a href="https://nucwol2-0--hdd.taile72a68.ts.net:8449/" target="_blank" rel="noopener noreferrer"><code>https://nucwol2-0--hdd.taile72a68.ts.net:8449/</code></a>.</p>
+<p>Mainstream consumer weather applications like The Weather Channel and AccuWeather have transformed into adware-bloated ecosystems, forcing intrusive video advertisements, intrusive pop-ups, slow loading times, and paywalled radar loops onto users. I built <strong>ClearCast</strong>, an ultra-fast, zero-ad, privacy-respecting weather radar and meteorological intelligence station running locally on my Alpine Linux NUC at <a href="https://nucwol3-ssd.taile72a68.ts.net:8449/" target="_blank" rel="noopener noreferrer"><code>https://nucwol3-ssd.taile72a68.ts.net:8449/</code></a>.</p>
 
 <p>ClearCast unifies real-time empirical radar observations with advanced atmospheric numerical models into a continuous, seamless 4-hour temporal slider:</p>
 <ul>
@@ -2212,7 +2212,7 @@
 <p class="credit"><strong>AI collaboration credit:</strong> Designed and engineered by <strong>Andrew Van Ek</strong> in partnership with <strong>Antigravity AI (Google DeepMind agentic assistant)</strong>. Antigravity AI diagnosed and fixed the IEM TMS tile URL schema (appending the required <code>-0</code> suffix to avoid upstream tile server errors), engineered the zero-flicker pre-rendered layer crossfading system, integrated the NOAA HRRR numerical forecast model, implemented persistent <code>localStorage</code> geolocation decision handling so browsers like Opera do not re-prompt on refresh, and deployed the OpenRC daemon service on the Alpine Linux NUC.</p>
 
 <ul class="chips">
-  <li><a href="https://nucwol2-0--hdd.taile72a68.ts.net:8449/" target="_blank" rel="noopener noreferrer">ClearCast Live (Tailscale Port 8449)</a></li>
+  <li><a href="https://nucwol3-ssd.taile72a68.ts.net:8449/" target="_blank" rel="noopener noreferrer">ClearCast Live (Tailscale Port 8449)</a></li>
   <li>NOAA NEXRAD Radar</li>
   <li>NOAA HRRR Model</li>
   <li>Meteorological Forecasting</li>
@@ -2288,7 +2288,7 @@
   </svg>
 </div>
 
-<p>Visualizing low Earth orbit (LEO), medium Earth orbit (MEO), and geostationary (GEO) satellites on conventional flat Mercator map projections introduces extreme spatial distortion near the poles and fails to convey the true geometry of orbital inclination planes. To track the International Space Station, Hubble Space Telescope, NOAA weather orbiters, and active satellite constellations in high fidelity, I built <strong>SatTrack 3D</strong>: a real-time, interactive WebGL 3D Earth globe satellite tracker hosted on my Alpine Linux NUC at <a href="https://nucwol2-0--hdd.taile72a68.ts.net:8450/" target="_blank" rel="noopener noreferrer"><code>https://nucwol2-0--hdd.taile72a68.ts.net:8450/</code></a>.</p>
+<p>Visualizing low Earth orbit (LEO), medium Earth orbit (MEO), and geostationary (GEO) satellites on conventional flat Mercator map projections introduces extreme spatial distortion near the poles and fails to convey the true geometry of orbital inclination planes. To track the International Space Station, Hubble Space Telescope, NOAA weather orbiters, and active satellite constellations in high fidelity, I built <strong>SatTrack 3D</strong>: a real-time, interactive WebGL 3D Earth globe satellite tracker hosted on my Alpine Linux NUC at <a href="https://nucwol3-ssd.taile72a68.ts.net:8450/" target="_blank" rel="noopener noreferrer"><code>https://nucwol3-ssd.taile72a68.ts.net:8450/</code></a>.</p>
 
 <p>SatTrack 3D implements the analytical Simplified General Perturbations (SGP4/SDP4) mathematical propagator to model satellite positions directly from live NORAD Two-Line Element (TLE) ephemeris sets ingested from CelesTrak:</p>
 <ul>
@@ -2301,7 +2301,7 @@
 <p class="credit"><strong>AI collaboration credit:</strong> Designed and engineered in partnership with <strong>Antigravity AI (Google DeepMind agentic assistant)</strong>. Antigravity AI built the SGP4 celestial-to-geodetic coordinate conversion pipeline, engineered the Three.js 3D WebGL sphere and ephemeris trajectory spline renderer, optimized billboard sprite sizes for mobile touchscreens, and deployed the OpenRC service daemon on the Alpine Linux NUC.</p>
 
 <ul class="chips">
-  <li><a href="https://nucwol2-0--hdd.taile72a68.ts.net:8450/" target="_blank" rel="noopener noreferrer">SatTrack 3D Live (Tailscale Port 8450)</a></li>
+  <li><a href="https://nucwol3-ssd.taile72a68.ts.net:8450/" target="_blank" rel="noopener noreferrer">SatTrack 3D Live (Tailscale Port 8450)</a></li>
   <li>WebGL 3D Globe</li>
   <li>Three.js</li>
   <li>SGP4 Orbital Propagator</li>
@@ -5776,6 +5776,6 @@
 			</footer>
 		</div>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
-		<script src="scripts/script.js?v=20261126-site-audit-446"></script>
+		<script src="scripts/script.js?v=20261130-hostfix-446"></script>
 	</body>
 </html>

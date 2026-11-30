@@ -3,8 +3,8 @@
 (function () {
 	"use strict";
 
-	var apiUrl = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat";
-	var statusUrl = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/stats";
+	var apiUrl = "https://nucwol3-ssd.taile72a68.ts.net/website-chat";
+	var statusUrl = "https://nucwol3-ssd.taile72a68.ts.net/website-chat/stats";
 	var waiting = false;
 
 	function createResponsiveNavigation() {
@@ -680,7 +680,7 @@
 			}
 
 			try {
-				var nucRes = await fetch("https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/nuc-stats", { cache: "no-store" });
+				var nucRes = await fetch("https://nucwol3-ssd.taile72a68.ts.net/website-chat/nuc-stats", { cache: "no-store" });
 				if (nucRes.ok) {
 					var nucData = await nucRes.json();
 					if (nucData.nuc && trafficEl && typeof nucData.nuc.uptime_seconds === "number") {
@@ -2027,7 +2027,7 @@
 
 		async function refreshGeo() {
 			try {
-				var geoUrl = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/traffic-geo";
+				var geoUrl = "https://nucwol3-ssd.taile72a68.ts.net/website-chat/traffic-geo";
 				var sessionReported = false;
 				try {
 					sessionReported = !!sessionStorage.getItem("portfolio_geo_reported");
@@ -2887,7 +2887,7 @@
 
 		function testMeshLatency() {
 			var start = performance.now();
-			var testUrl = "https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/stats?t=" + Date.now();
+			var testUrl = "https://nucwol3-ssd.taile72a68.ts.net/website-chat/stats?t=" + Date.now();
 
 			// Initial rev needle
 			if (needle) needle.style.transform = "rotate(-110deg)";
@@ -3511,7 +3511,7 @@
 		// Dynamically Sync Live Visitor Footprint from NUC Gateway
 		async function syncLiveVisitorStats() {
 			try {
-				var res = await fetch("https://nucwol2-0--hdd.taile72a68.ts.net/website-chat/traffic-geo", { cache: "no-store" });
+				var res = await fetch("https://nucwol3-ssd.taile72a68.ts.net/website-chat/traffic-geo", { cache: "no-store" });
 				if (!res.ok) return;
 				var json = await res.json();
 				if (!json || typeof json.total !== "number") return;

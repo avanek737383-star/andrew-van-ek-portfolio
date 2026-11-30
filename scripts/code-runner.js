@@ -5,8 +5,8 @@
 (function () {
 	"use strict";
 
-	var API_GATEWAY = "https://nucwol2-0--hdd.taile72a68.ts.net:8443";
-	var MODEL_API = "https://nucwol2-0--hdd.taile72a68.ts.net";
+	var API_GATEWAY = "https://nucwol3-ssd.taile72a68.ts.net:8443";
+	var MODEL_API = "https://nucwol3-ssd.taile72a68.ts.net";
 
 	// DOM Elements
 	var langSelect = document.getElementById("lang-select");
