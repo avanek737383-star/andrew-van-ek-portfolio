@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T22:17:11+00:00",
-  "sourceHead": "49ce0cd3a7d949a9f6b8388c4fcab967a115686f",
-  "count": 816,
+  "generatedAt": "2026-11-30T02:17:01+00:00",
+  "sourceHead": "ea162a57fcfefe9ea285419c5f1c266594c58be8",
+  "count": 824,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ea162a57fcfefe9ea285419c5f1c266594c58be8",
+      "date": "2026-11-29T21:11:22-05:00",
+      "subject": "Log Duino-Coin bridge LAN address restoration for all four NUC miner services",
+      "category": "Local AI"
+    },
+    {
+      "sha": "b2a03d200cdc13525cf5ab3ec9d157cdddb27258",
+      "date": "2026-11-29T21:06:36-05:00",
+      "subject": "Complete Alpine HDD-to-SSD migration entry; add 2011 MacBook Pro Slax USB project",
+      "category": "Feature"
+    },
+    {
+      "sha": "4ae974c3e15bfe18a3c0530f22dc3000a9dd6705",
+      "date": "2026-11-29T17:37:08-05:00",
+      "subject": "Update live Scam Defense telemetry: 547 calls, 343m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "78f54bd56e02d9cdbc31b82c859ce1bbca435bf6",
+      "date": "2026-11-29T17:19:49-05:00",
+      "subject": "fix: keep site version at v2.6.446 across pages",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8b1f871a6751e447bd215b5e864df3fca63a14b0",
+      "date": "2026-11-29T17:19:39-05:00",
+      "subject": "Merge Copilot Alpine HDD migration project entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "5e65f32fe79963931a47c51091a9ff7d2324dd08",
+      "date": "2026-11-29T17:17:11-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "62c2c6681a04b81e3f8169fc1ea3b2b23f51ff51",
+      "date": "2026-11-29T17:14:31-05:00",
+      "subject": "docs: index Alpine HDD migration project",
+      "category": "Feature"
+    },
+    {
+      "sha": "6b384d741cca84aec9130a2ad4ec81744f3a8213",
+      "date": "2026-11-29T17:13:42-05:00",
+      "subject": "docs: add Alpine HDD migration project",
+      "category": "Feature"
+    },
     {
       "sha": "49ce0cd3a7d949a9f6b8388c4fcab967a115686f",
       "date": "2026-11-29T17:07:13-05:00",
