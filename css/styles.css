@@ -9253,13 +9253,6 @@ body.valentines-theme .project-downloads-card h3 {
     flex-wrap: wrap;
     gap: 10px;
 }
-.karaoke-mobile-banner-text {
-    font-size: 0.85rem;
-    color: #93c5fd;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-}
 .karaoke-launch-btn {
     padding: 8px 16px;
     font-size: 0.85rem;
@@ -9794,9 +9787,6 @@ html.winter-theme {
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .karaoke-mobile-banner {
     background: var(--s-dark-banner) !important;
 }
-:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .karaoke-mobile-banner-text {
-    color: var(--s-accent-text-on-dark) !important;
-}
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .karaoke-launch-btn {
     background: var(--s-primary) !important;
     border: 1px solid var(--s-accent-bright) !important;
@@ -9913,6 +9903,11 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
 .karaoke-desktop-player { display: block; width: 100%; height: 680px; border: 0; background: #001226; }
 @media(min-width:1025px){.karaoke-experiment .karaoke-mobile-banner{display:none!important}}
 @media(max-width:1024px){.karaoke-desktop-player{display:none}.karaoke-experiment .karaoke-mobile-banner{display:flex}}
+@media (max-width: 1024px) {
+    .karaoke-experiment .karaoke-mobile-banner {
+        justify-content: center;
+    }
+}
 /* Keep larger menus reachable within the viewport. */
 @media(min-width:1025px){nav.tablet-desktop .nav-dropdown-menu{max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain}}
 .certification-list { grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); }
