@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T04:17:03+00:00",
-  "sourceHead": "cbd27374965fb5871f25a18f3c67200008e9a62b",
-  "count": 831,
+  "generatedAt": "2026-11-30T05:17:02+00:00",
+  "sourceHead": "36001802c868c7c006097f4afc8c4c2a9a7bffea",
+  "count": 837,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "36001802c868c7c006097f4afc8c4c2a9a7bffea",
+      "date": "2026-11-30T00:11:32-05:00",
+      "subject": "New In Progress project: Windows CUA Master - computer use for Antigravity, tailnet-wide",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3abaa3447ce5fb8a7a1e4e64dd16b5e23a7057f",
+      "date": "2026-11-30T00:01:03-05:00",
+      "subject": "New In Progress project: sideloading Flappy Bird + a certain classic onto iPhone 16e",
+      "category": "Feature"
+    },
+    {
+      "sha": "7acddc2ff1aaaf29e1d75bf0cdcaf5fa6eb1f6e4",
+      "date": "2026-11-29T23:55:41-05:00",
+      "subject": "WatchMouse renewal #2 logged with re-sign counter (2); project entry updated",
+      "category": "Feature"
+    },
+    {
+      "sha": "8de3ee5f36ccbd666c84af8db0861ad4f041b1b5",
+      "date": "2026-11-29T23:45:33-05:00",
+      "subject": "Log Mac Homebrew stale LuLu cask removal (GitHub Copilot)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ced20cca94fcbb2242e761b4f290c701b5af2227",
+      "date": "2026-11-29T23:17:15-05:00",
+      "subject": "Log 2011 MacBook Pro Docker clone-data reclaim (45 GB freed)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0da350489a4a81b428e293ff2b53bdb143af2b6e",
+      "date": "2026-11-29T23:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cbd27374965fb5871f25a18f3c67200008e9a62b",
       "date": "2026-11-29T23:13:57-05:00",
