@@ -1287,6 +1287,15 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
 .computing-refresh p { margin: 0; color: #526170; font-size: .85rem; }
 .computing-refresh button { font: inherit; font-size: .9rem; }
 .computing-refresh button:disabled { opacity: .6; cursor: wait; }
+.computing-status-line { display: contents; }
+.computing-status-badge { display: none; }
+@media (max-width: 600px) {
+    .computing-refresh { flex-direction: column; align-items: center; }
+    .computing-status-line { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-align: center; }
+    .computing-status-badge.is-ok, .computing-status-badge.is-fail { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; color: #ffffff; font-size: .8rem; font-weight: 700; line-height: 1; flex: 0 0 auto; }
+    .computing-status-badge.is-ok { background: #15803d; }
+    .computing-status-badge.is-fail { background: #dc2626; }
+}
 #banano-recovery, #computing-title { scroll-margin-top: 9rem; }
 .resume-document-heading { display: block; }
 .resume-actions { margin-bottom: 22px; }

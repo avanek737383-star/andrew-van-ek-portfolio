@@ -13,6 +13,13 @@
         document.getElementById(id).textContent = text;
     }
 
+    function setBadge(state) {
+        var badge = document.getElementById("computing-status-badge");
+        if (!badge) return;
+        badge.textContent = state === "ok" ? "\u2713" : state === "fail" ? "\u2717" : "";
+        badge.className = "computing-status-badge" + (state ? " is-" + state : "");
+    }
+
     async function request(url, options) {
         var controller = new AbortController();
         var timeout = setTimeout(function () { controller.abort(); }, 12000);
@@ -143,11 +150,14 @@
         var button = document.getElementById("computing-refresh");
         button.disabled = true;
         setText("computing-status", "Refreshing balances…");
+        setBadge("");
         await updatePrices();
         var results = await Promise.all([updateBan(), updateXmr()]);
-        setText("computing-status", results.every(Boolean)
+        var allOk = results.every(Boolean);
+        setText("computing-status", allOk
             ? "Live balances updated."
             : "Some live data is temporarily unavailable. Last known figures are labeled above.");
+        setBadge(allOk ? "ok" : "fail");
         button.disabled = false;
         busy = false;
     }
