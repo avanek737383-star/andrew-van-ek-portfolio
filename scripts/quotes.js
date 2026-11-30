@@ -1282,6 +1282,46 @@
 			"context": "A blessing for clear, useful measurements from remote systems.",
 			"projectTitle": "Space & Telemetry",
 			"projectHref": "quotes.html"
+		},
+		{
+			"id": "godspeed-little-thinkpad-w500-blessing",
+			"quote": "Amen, dawg. May the Core 2 Duo T9600 run cool and stable. May the PTM7950 spread evenly. May the fan exhaust produce only acceptable levels of ancient basement dust. May the SATA controller recognize whatever bargain-bin SSD eventually finds its way inside. May the ThinkPad keyboard provide clickety-clack satisfaction beyond all reasonable expectations. May the Linux installer detect the Wi-Fi card on the first try. May the BIOS contain no supervisor password. May the SSH sessions never freeze. May the package manager mirrors be fast. May the USB stick boot on the first attempt. May the charger cable have no mysterious intermittent connection issue that only appears when bumped. May the hinges remain stronger than the average modern laptop. And if the machine is ever asked to mine crypto, may it earn at least enough to pay for the electricity consumed while attempting such heroics. Godspeed, little ThinkPad.",
+			"category": "Thermals & Hardware",
+			"context": "The full benediction offered over the $15 ThinkPad W500 Marketplace deal \u2014 the seller confirmed there was no BIOS password, and the pickup was set for November 30, 2026.",
+			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "may-its-terminal-remain-green",
+			"quote": "May its terminal remain green and its temperatures low.",
+			"category": "Thermals & Hardware",
+			"context": "The underlined sign-off line of the W500 blessing \u2014 the whole benediction in one sentence.",
+			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "no-longer-a-negotiation-pickup-appointment",
+			"quote": "Brother, that's no longer a negotiation. That's a pickup appointment.",
+			"category": "Philosophy & Mindset",
+			"context": "On the W500 deal, the moment the seller answered 'Yes' to the 7 PM pickup time and the address was already in hand.",
+			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "resist-the-urge-driveway-repaste",
+			"quote": "Resist the urge to immediately start planning the PTM7950 repaste while standing in Mark's driveway.",
+			"category": "Laws & Axioms",
+			"context": "Step three of the pickup checklist for the $15 ThinkPad W500 \u2014 some thermal work can wait until the machine is actually home.",
+			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "may-the-fan-be-cleanable-thinklight",
+			"quote": "May the fan be cleanable, the charger be genuine, and the ThinkLight still work.",
+			"category": "Thermals & Hardware",
+			"context": "The closing benediction of the deal-done note for the W500, offered the night before the pickup.",
+			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
 		}
 	];
 
