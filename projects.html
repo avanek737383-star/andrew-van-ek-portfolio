@@ -1040,6 +1040,17 @@
 <li><strong>Remaining limitation:</strong> As with the earlier follow-up, visually verify each detected measurement on new photos; this fix covers the label-row layout and HEIC ingestion, not every possible photo.</li>
 </ul>
 <p class="credit"><strong>Muse collaboration credit:</strong> Andrew reported the continued failure, chose to have Muse finish the patch directly, and ran the on-Mac diagnostics; Muse (Meta) traced the failure through the Vision, parse, and decoder stages, built and sandbox-tested the label-row decoding mode and HEIC fallback, deployed the patch to the tracker project with prior versions preserved as backups, and verified the result on the live sample.</p>
+
+<h3 id="blood-pressure-verified-locked-form-20261130">OCR verified in real use &amp; the form locked to detected values &mdash; November 30, 2026</h3>
+<p>On November 30, 2026, Andrew logged a fresh reading from a new Omron photo and the pipeline delivered end to end: the OCR auto-filled <strong>138/81 mmHg</strong> with a pulse of <strong>65 bpm</strong>, and the timestamp was harvested from the photo&rsquo;s EXIF <code>DateTimeOriginal</code> &mdash; the first fully clean run in real use after the November 29 decoding repairs. With detection now trusted, Andrew directed <strong>Muse (Meta)</strong> to harden the Review &amp; Confirm form so a saved record can only ever contain what the photo actually showed:</p>
+<ul>
+<li><strong>Reading fields locked:</strong> Systolic, diastolic, and pulse are filled exclusively by the OCR pass. They no longer accept clicks or edits at all &mdash; the inputs are read-only and click-through, so a stray click can&rsquo;t place a caret or make the values look typeable.</li>
+<li><strong>Timestamp locked, centered &amp; copyable:</strong> The date/time picker is gone. The EXIF-detected timestamp displays as centered read-only text that can be click-drag highlighted and copied for reference, while the exact machine-readable value continues to flow to the saved record unchanged.</li>
+<li><strong>Comments are now mandatory:</strong> A reading can no longer be saved without a note. The requirement is enforced in the form, in the save script, and again on the server, which rejects a comment-less save before anything is written.</li>
+<li><strong>No-photo save guard:</strong> Saving is blocked outright until a photo has been analyzed, replacing the safety the previously editable required fields provided.</li>
+</ul>
+<p>The hardening changes are staged in the tracker&rsquo;s project files and take effect on its next launch.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek confirmed the OCR result in real use, directed the lock-down and the mandatory-comments rule, and tested the changes. <strong>Muse (Meta)</strong> implemented the locked fields, the centered copyable timestamp display, and the three-layer comments enforcement, building on its November 29 LCD decoding fix that this session verified end to end. This credit applies to the November 30 verification and form-hardening follow-up.</p>
 </section>
 
 
