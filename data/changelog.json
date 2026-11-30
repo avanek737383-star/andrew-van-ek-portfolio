@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T03:17:01+00:00",
-  "sourceHead": "00d41acb393e0c3f5eefc1f4020fb0ee933cf714",
-  "count": 827,
+  "generatedAt": "2026-11-30T04:17:03+00:00",
+  "sourceHead": "cbd27374965fb5871f25a18f3c67200008e9a62b",
+  "count": 831,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cbd27374965fb5871f25a18f3c67200008e9a62b",
+      "date": "2026-11-29T23:13:57-05:00",
+      "subject": "Password Studio: Random Mix preset by GitHub Copilot; log GLPI agent split + 2011 mining/Conky tuning",
+      "category": "Feature"
+    },
+    {
+      "sha": "5b2b7777388fea06ff2cf5acfbe57a3af8b371ba",
+      "date": "2026-11-29T22:35:16-05:00",
+      "subject": "ThinkPad W500 onboarding project (In Progress); Slax entry gains power-hold detail; log wallet fix + TKPD2009 rebrand",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3a3b36c54f3c8206a88cb5e6a566901bd05aadb6",
+      "date": "2026-11-29T22:22:54-05:00",
+      "subject": "Log 2011 Tailscale VNC endpoints, Monero mining setup, full updates, display blanking",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "b94d980504d1b5ec385014f60fb4f1fe47095750",
+      "date": "2026-11-29T22:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "00d41acb393e0c3f5eefc1f4020fb0ee933cf714",
       "date": "2026-11-29T22:12:35-05:00",
