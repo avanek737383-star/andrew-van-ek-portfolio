@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 259 Workbench Captures across 6 Curated Categories
+ * - 260 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,36 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "macbook-pro-2011-battery-recycling",
+        title: "Battery Recycling: 2011 MacBook Pro Pack, Terminals Taped",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-11-30/macbook-pro-2011-battery-recycling.jpg",
+        thumb: "images/gallery/additions-2026-11-30/macbook-pro-2011-battery-recycling-thumb.jpg",
+        downloadFilename: "807FBDB1-4181-4917-ADB4-19F4B96AC986.heic",
+        tags: [
+            "MacBook Pro 2011",
+            "Battery Recycling",
+            "Lithium Battery Safety",
+        ],
+        summary: "The 2011 MacBook Pro's removed battery rides in a bag pocket with its connector wrapped in clear tape \u2014 packed for safe transport to battery recycling on November 30, 2026.",
+        sandboxObservation: "The 2011 MacBook Pro's removed battery rides in a bag pocket with its connector wrapped in clear tape \u2014 packed for safe transport to battery recycling on November 30, 2026.",
+        technicalBreakdown: "Taping a removed lithium battery's terminals is the standard short-circuit precaution for transport, keeping the pack's contacts from bridging against cables or other metal in the bag. Andrew dropped the battery off the same day at the Ottawa County Environmental Sustainability Center in Coopersville; the 2011 MacBook Pro itself now runs battery-free as an Alpine Linux workstation.",
+        defensePlaybook: [
+            "Original file: 807FBDB1-4181-4917-ADB4-19F4B96AC986.heic",
+            "Original dimensions: 4284 \u00d7 5712 pixels.",
+            "Embedded capture date: 2026:11:30 13:05:54.",
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The battery's send-off portrait: removed, taped, and recycled \u2014 lithium packs stay out of household trash.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "glpi-inventory-dashboard",
         title: "GLPI: Fleet Inventory Dashboard",
