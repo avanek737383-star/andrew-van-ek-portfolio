@@ -14,7 +14,22 @@
   });
   const placed=[];let labels=0;ctx.textAlign='center';ctx.textBaseline='middle';
   features.slice().sort((a,b)=>a.properties.labelRank-b.properties.labelRank).forEach(feature=>{
-   const p=feature.properties,position=xy([p.labelLng,p.labelLat]);
+   const p=feature.properties;
+   /* Labels are drawn flat in equirectangular texture space, so on the sphere they
+    * are pinched horizontally by cos(latitude): at 65 degrees a name keeps only
+    * ~43% of its natural width and its letters look stretched tall. To read with
+    * natural proportions a label needs pre-stretching by 1/cos(latitude), but in
+    * crowded regions the wider lettering would crowd out neighbouring labels.
+    * So placement happens in two passes: first every label is placed exactly as
+    * it always was (no label is ever lost), then each placed label is widened
+    * toward its full compensation wherever the wider box still clears every
+    * other label. The stored Antarctica label point sits 10 degrees from the
+    * South Pole, where meridians converge so tightly that any horizontal label
+    * smears into a garbled streak; draw it at 70S instead, well inside the
+    * continent, where the lettering stays legible. */
+   const labelLat=p.name==="Antarctica"?-70:p.labelLat;
+   const position=xy([p.labelLng,labelLat]);
+   const fullStretch=Math.min(3,1/Math.max(0.34,Math.cos(labelLat*Math.PI/180)));
    const size=(p.labelRank<=2?32:p.labelRank<=4?24:18)*width/4096;
    ctx.font='600 '+size+'px Inter,system-ui,sans-serif';
    const shortened={'United States of America':'United States','Democratic Republic of the Congo':'DR Congo','Central African Republic':'Central African Rep.'};
@@ -22,11 +37,21 @@
    const words=name.split(' '),lines=[];let line='';
    words.forEach(word=>{const next=line?line+' '+word:word;if(line&&ctx.measureText(next).width>190*width/4096){lines.push(line);line=word;}else line=next;});if(line)lines.push(line);
    if(lines.length>3)return;
-   const textWidth=Math.max(...lines.map(t=>ctx.measureText(t).width)),textHeight=lines.length*size*1.15;
-   const box={left:position[0]-textWidth/2-3,right:position[0]+textWidth/2+3,top:position[1]-textHeight/2-2,bottom:position[1]+textHeight/2+2};
-   if(placed.some(b=>box.left<b.right&&box.right>b.left&&box.top<b.bottom&&box.bottom>b.top))return;
-   placed.push(box);ctx.fillStyle=night?'#dbe7f0':'#263746';lines.forEach((text,i)=>ctx.fillText(text,position[0],position[1]+(i-(lines.length-1)/2)*size*1.15));labels++;
+   const naturalWidth=Math.max(...lines.map(t=>ctx.measureText(t).width)),textHeight=lines.length*size*1.15;
+   const makeBox=s=>{const w=naturalWidth*s;return {left:position[0]-w/2-3,right:position[0]+w/2+3,top:position[1]-textHeight/2-2,bottom:position[1]+textHeight/2+2};};
+   const item={position:position,size:size,lines:lines,stretch:1,fullStretch:fullStretch,makeBox:makeBox,box:makeBox(1)};
+   if(placed.some(o=>item.box.left<o.box.right&&item.box.right>o.box.left&&item.box.top<o.box.bottom&&item.box.bottom>o.box.top))return;
+   placed.push(item);labels++;
   });
+  placed.forEach(item=>{
+   if(item.fullStretch<=1)return;
+   for(const s of [item.fullStretch,1+(item.fullStretch-1)/2]){
+    const cand=item.makeBox(s);
+    if(placed.every(o=>o===item||cand.left>=o.box.right||cand.right<=o.box.left||cand.top>=o.box.bottom||cand.bottom<=o.box.top)){item.stretch=s;item.box=cand;break;}
+   }
+  });
+  ctx.fillStyle=night?'#dbe7f0':'#263746';
+  placed.forEach(item=>{item.lines.forEach((text,i)=>{ctx.save();ctx.translate(item.position[0],item.position[1]+(i-(item.lines.length-1)/2)*item.size*1.15);ctx.scale(item.stretch,1);ctx.fillText(text,0,0);ctx.restore();});});
   return {canvas,labels};
  }
  async function install(world){
