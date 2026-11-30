@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T22:17:03+00:00",
-  "sourceHead": "65375a9d97fd3345bd568c7afc1d362b8179b048",
-  "count": 870,
+  "generatedAt": "2026-11-30T23:17:02+00:00",
+  "sourceHead": "967d40b7506320d0b68d175f8026ccc8b4bd6565",
+  "count": 872,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "967d40b7506320d0b68d175f8026ccc8b4bd6565",
+      "date": "2026-11-30T18:12:26-05:00",
+      "subject": "Projects: add Nov 30 follow-up to Sideloading Classic Games entry (Flappy Bird + Infinity Blade I deployed on iPhone 16e, three root-cause fixes, master renewal script, credit Muse)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "41ad022910888add9a7588fc279f5e794e5b649b",
+      "date": "2026-11-30T17:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "65375a9d97fd3345bd568c7afc1d362b8179b048",
       "date": "2026-11-30T16:31:03-05:00",
