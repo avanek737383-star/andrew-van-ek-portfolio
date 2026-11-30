@@ -3239,8 +3239,8 @@
 			"North America": [30, 20, 490, 210],
 			"Europe": [360, 25, 360, 165],
 			"Asia-Pacific": [480, 75, 480, 240],
-			"Latin America": [150, 170, 420, 230],
-			"Africa / Middle East": [380, 110, 360, 240],
+			"South America": [150, 170, 420, 230],
+			"Africa": [380, 110, 360, 240],
 			"Oceania": [680, 230, 300, 180]
 		};
 
@@ -3295,7 +3295,7 @@
 		if (radarOverlayResetBtn) radarOverlayResetBtn.addEventListener("click", resetRadarView);
 
 		var CONTINENTS_DATA = {
-            "World": {flag: "🌐", dl:0, ul:0, distKm:0, rtt:0},
+            "World": {flag: "🌐", subhead: "All continents combined", dl:0, ul:0, distKm:0, rtt:0},
 			"North America": {
 				flag: "🇺🇸 🇨🇦",
 				subhead: "UTC-4 to UTC-8 • 580M Population",
@@ -3335,9 +3335,9 @@
 				peak: "Early Morning Regional Traffic Rising",
 				color: "#f59e0b"
 			},
-			"Latin America": {
-				flag: "🇧🇷 🇨🇱 🇲🇽",
-				subhead: "UTC-3 to UTC-6 • 660M Population",
+			"South America": {
+				flag: "🇧🇷 🇨🇱",
+				subhead: "UTC-2 to UTC-5 • 440M Population",
 				dl: 84.2,
 				ul: 32.8,
 				rtt: 48.5,
@@ -3348,9 +3348,9 @@
 				peak: "Evening Peak Across Brasilia / Santiago",
 				color: "#8b5cf6"
 			},
-			"Africa / Middle East": {
-				flag: "🇿🇦 🇦🇪 🇳🇬",
-				subhead: "UTC+1 to UTC+4 • 1.8B Population",
+			"Africa": {
+				flag: "🇿🇦 🇳🇬",
+				subhead: "UTC-1 to UTC+4 • 1.5B Population",
 				dl: 46.5,
 				ul: 18.2,
 				rtt: 64.2,
@@ -3379,6 +3379,8 @@
 		var activeRegion = "World";
         var hoveredRegion = null, hoverEnter = null, hoverLeave = null;
 		var liveGeoData = null;
+		var liveRadarData = null;
+		var RADAR_CONTINENT_CODES = { "World": "world", "North America": "NA", "Europe": "EU", "Asia-Pacific": "AS", "South America": "SA", "Africa": "AF", "Oceania": "OC" };
 
 		var flagEl = document.getElementById("inspector-flag");
 		var titleEl = document.getElementById("inspector-title");
@@ -3406,19 +3408,21 @@
 			}
 			var data = CONTINENTS_DATA[reg] || CONTINENTS_DATA["World"];
 
+			var radarCode = RADAR_CONTINENT_CODES[reg] || "world";
+			var radarStats = (liveRadarData && liveRadarData.regions) ? liveRadarData.regions[radarCode] : null;
+
 			if (flagEl) flagEl.textContent = data.flag;
 			if (titleEl) titleEl.textContent = reg;
-			if (subheadEl) subheadEl.textContent = "Geographic reference · network statistics not measured";
+			if (subheadEl) subheadEl.textContent = radarStats ? (data.subhead ? data.subhead + " · " : "") + "Cloudflare Radar medians · trailing 90 days" : "Geographic reference · network statistics not measured";
 
-			if (dlValEl) dlValEl.textContent = "Not measured";
-			if (dlFillEl) dlFillEl.style.width = "0%";
+			if (dlValEl) dlValEl.textContent = radarStats ? radarStats.dl.toFixed(1) + " Mbps" : "Not measured";
+			if (dlFillEl) dlFillEl.style.width = radarStats ? Math.min(100, (radarStats.dl / 400) * 100) + "%" : "0%";
 
-			if (ulValEl) ulValEl.textContent = "Not measured";
-			if (ulFillEl) ulFillEl.style.width = "0%";
+			if (ulValEl) ulValEl.textContent = radarStats ? radarStats.ul.toFixed(1) + " Mbps" : "Not measured";
+			if (ulFillEl) ulFillEl.style.width = radarStats ? Math.min(100, (radarStats.ul / 200) * 100) + "%" : "0%";
 
-            if (rttValEl) rttValEl.textContent = "Not measured";
-			if (ipv6ValEl) ipv6ValEl.textContent = "Not measured";
-			if (peakValEl) peakValEl.textContent = "Not measured";
+			if (rttValEl) rttValEl.textContent = radarStats ? radarStats.rtt.toFixed(1) + " ms" : "Not measured";
+			if (ipv6ValEl) ipv6ValEl.textContent = radarStats ? radarStats.ipv6.toFixed(1) + "%" : "Not measured";
 
 			// Check portfolio visits for this region
             var visitsCount = null;
@@ -3426,7 +3430,8 @@
                 if (reg === "World") visitsCount = liveGeoData.total;
                 else if (Object.prototype.hasOwnProperty.call(liveGeoData.regions, reg)) visitsCount = liveGeoData.regions[reg];
             }
-            if (visitsValEl) visitsValEl.textContent = visitsCount === null ? "Not separately available" : visitsCount.toLocaleString() + " activity events";
+            if (visitsValEl) visitsValEl.textContent = (liveGeoData && typeof liveGeoData.total === "number") ? liveGeoData.total.toLocaleString() + " activity events" : "Not separately available";
+            if (peakValEl) peakValEl.textContent = visitsCount === null ? "Not separately available" : visitsCount.toLocaleString() + " activity events";
 
 			// Update tabs
 			var tabs = radarSection.querySelectorAll(".radar-tab-btn");
@@ -3508,6 +3513,18 @@
             finally {probeBtn.disabled=false;probeBtn.textContent='Time Edge Request';}
         });
 
+		// Fetch Cloudflare Radar continent medians via the same-origin relay
+		async function syncRadarStats() {
+			try {
+				var res = await fetch("/api/radar-stats", { cache: "no-store" });
+				if (!res.ok) return;
+				var json = await res.json();
+				if (!json || !json.regions) return;
+				liveRadarData = json;
+				renderRegion(hoveredRegion || activeRegion, false, Boolean(hoveredRegion));
+			} catch (e) {}
+		}
+
 		// Dynamically Sync Live Visitor Footprint from NUC Gateway
 		async function syncLiveVisitorStats() {
 			try {
@@ -3525,6 +3542,7 @@
 
 		renderRegion("World");
 		syncLiveVisitorStats();
+		syncRadarStats();
 		window.setInterval(syncLiveVisitorStats, 45000);
 	}
 
