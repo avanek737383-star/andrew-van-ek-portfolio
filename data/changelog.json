@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T14:17:02+00:00",
-  "sourceHead": "6fb78a12b2035b54fc61c62d42d982d45cf16e62",
-  "count": 844,
+  "generatedAt": "2026-11-30T15:17:01+00:00",
+  "sourceHead": "fd805bb2e93f803445f482eaedfcd6e463e1e613",
+  "count": 846,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fd805bb2e93f803445f482eaedfcd6e463e1e613",
+      "date": "2026-11-30T09:25:32-05:00",
+      "subject": "Remove Realistic Vision generator entry from maintenance log (covered by its Projects entry); counter 715 -> 714",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "701fa3513413d34989725db2634003f9ec19dd78",
+      "date": "2026-11-30T09:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "6fb78a12b2035b54fc61c62d42d982d45cf16e62",
       "date": "2026-11-30T09:01:12-05:00",
