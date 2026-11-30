@@ -32,7 +32,7 @@
         ],
         summary: "The 2011 MacBook Pro's removed battery rides in a bag pocket with its connector wrapped in clear tape \u2014 packed for safe transport to battery recycling on November 30, 2026.",
         sandboxObservation: "The 2011 MacBook Pro's removed battery rides in a bag pocket with its connector wrapped in clear tape \u2014 packed for safe transport to battery recycling on November 30, 2026.",
-        technicalBreakdown: "Taping a removed lithium battery's terminals is the standard short-circuit precaution for transport, keeping the pack's contacts from bridging against cables or other metal in the bag. Andrew dropped the battery off the same day at the Ottawa County Environmental Sustainability Center in Coopersville; the 2011 MacBook Pro itself now runs battery-free as an Alpine Linux workstation.",
+        technicalBreakdown: "Taping a removed lithium battery's terminals is the standard short-circuit precaution for transport, keeping the pack's contacts from bridging against cables or other metal in the bag. Andrew dropped the battery off the same day at the Ottawa County Environmental Sustainability Center; the 2011 MacBook Pro itself now runs battery-free as an Alpine Linux workstation.",
         defensePlaybook: [
             "Original file: 807FBDB1-4181-4917-ADB4-19F4B96AC986.heic",
             "Original dimensions: 4284 \u00d7 5712 pixels.",
