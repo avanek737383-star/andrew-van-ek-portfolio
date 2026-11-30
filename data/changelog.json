@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T19:17:02+00:00",
-  "sourceHead": "b7983c6a094ad3fcf50a7627689d780645522f3d",
-  "count": 851,
+  "generatedAt": "2026-11-30T20:17:03+00:00",
+  "sourceHead": "592733df4e7314950b0c0d385843836fa7e82c92",
+  "count": 857,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "592733df4e7314950b0c0d385843836fa7e82c92",
+      "date": "2026-11-30T15:14:09-05:00",
+      "subject": "Globe: latitude-compensated country labels and a legible Antarctica label",
+      "category": "Feature"
+    },
+    {
+      "sha": "d7a8d661d2c9240f6563ffeb1c127785253bf7f6",
+      "date": "2026-11-30T14:45:02-05:00",
+      "subject": "Projects: add Nov 30 follow-up to Blood Pressure Tracker entry (OCR verified in real use + locked form fields & mandatory comments, credit Muse)",
+      "category": "Feature"
+    },
+    {
+      "sha": "59e7720c3bf58791715870d637a0d648b743b495",
+      "date": "2026-11-30T14:43:43-05:00",
+      "subject": "Projects: add Nov 30 follow-up to Password Studio entry (fixed symbol sets + GVSU Set, credit Codex)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8f80eb83a73c9c30b3111da9d5723f588acc6412",
+      "date": "2026-11-30T14:28:51-05:00",
+      "subject": "Projects: add Nov 30 follow-up to Local Media Converter entry (port 8090 launch fix + u2net install, credit Codex)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ac2ccf76f0eb6bc0bc9455fe7ec0a7865a93e8d9",
+      "date": "2026-11-30T14:19:33-05:00",
+      "subject": "Quotes: remove leftover lightbulb emoji from Catalog Attribution & Origins badge",
+      "category": "Feature"
+    },
+    {
+      "sha": "f5022fe206231f1a5c605e5a122b77bf3ef16cfb",
+      "date": "2026-11-30T14:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "b7983c6a094ad3fcf50a7627689d780645522f3d",
       "date": "2026-11-30T14:15:22-05:00",
