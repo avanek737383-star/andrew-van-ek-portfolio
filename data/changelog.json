@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T05:17:02+00:00",
-  "sourceHead": "36001802c868c7c006097f4afc8c4c2a9a7bffea",
-  "count": 837,
+  "generatedAt": "2026-11-30T06:17:01+00:00",
+  "sourceHead": "bc88a1a45166801d55f2c176eec5cfb3de1153cf",
+  "count": 841,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bc88a1a45166801d55f2c176eec5cfb3de1153cf",
+      "date": "2026-11-30T00:42:36-05:00",
+      "subject": "Quotes +5 from Quotes_Verified_Confirmed (W500 blessing set; 165 total)",
+      "category": "Feature"
+    },
+    {
+      "sha": "62f18daafd894b05bb2dcfeb3bff1bb3071c59fa",
+      "date": "2026-11-30T00:42:22-05:00",
+      "subject": "Update gallery pagination test for 259 captures (homelab 103)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ff3ae54b368f5c69eae6a795b3c9fbd9cddbe999",
+      "date": "2026-11-30T00:41:43-05:00",
+      "subject": "Gallery +11 captures (259 total) from WebsiteAdditions staging; 2 email redactions",
+      "category": "Feature"
+    },
+    {
+      "sha": "7df7b1f96c88ae156631f53a2abd46158822ee5f",
+      "date": "2026-11-30T00:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "36001802c868c7c006097f4afc8c4c2a9a7bffea",
       "date": "2026-11-30T00:11:32-05:00",
