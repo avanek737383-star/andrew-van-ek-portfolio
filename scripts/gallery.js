@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 260 Workbench Captures across 6 Curated Categories
+ * - 261 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,37 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "football-card-lot-collage",
+        title: "Football Card Lot: All 33 Rescued Cards",
+        category: "media",
+        categoryLabel: "Collectibles & Local AI Scanning",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-01/football-card-lot-collage.jpg",
+        thumb: "images/gallery/additions-2026-12-01/football-card-lot-collage-thumb.jpg",
+        downloadFilename: "card-lot-collage-v1.png",
+        tags: [
+            "Football Trading Cards",
+            "Card Vault",
+            "PriceCharting Guide",
+            "Bulk Lot Sale"
+        ],
+        summary: "All 33 football cards rescued from a backpack cleanout, scanned front and back with the Card Vault app: a Vikings-rookie-heavy stack (Ty Chandler \u00d710, Lewis Cine \u00d77, Andrew Booth Jr. \u00d76, Brian Asamoah II \u00d74) with a combined guide value of $32.35 \u2014 headed for one $10 bulk listing.",
+        sandboxObservation: "All 33 football cards rescued from a backpack cleanout, scanned front and back with the Card Vault app: a Vikings-rookie-heavy stack (Ty Chandler \u00d710, Lewis Cine \u00d77, Andrew Booth Jr. \u00d76, Brian Asamoah II \u00d74) with a combined guide value of $32.35 \u2014 headed for one $10 bulk listing.",
+        technicalBreakdown: "Each card was photographed with an iPhone and identified on the Mac by Card Vault (a free-tier Gemini API key, with a local Ollama vision model as fallback); a pricing worker matched 31 of 33 cards to ungraded guide references \u2014 Midpoint\u2019s PriceCharting catalog first, then CardSquad checklists and CardGrader/Waxroom reported sales. The identifications are AI-generated and still awaiting Andrew\u2019s confirmation against the photos. <a href=\"projects.html#football-card-lot-rescue-title\">Read more about the Football Card Lot Rescue project &rarr;</a>",
+        defensePlaybook: [
+            "Original file: card-lot-collage-v1.png (composite of the 33 Card Vault front scans).",
+            "Original dimensions: 2590 \u00d7 1870 pixels.",
+            "Guide total across 31 priced cards: $32.35 (checked December 1, 2026)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Thirty-three cards that were headed for the trash, inventoried and priced instead \u2014 the whole lot goes up at $10.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Card scans by Andrew Van Ek via Card Vault (built with OpenAI Codex). Collage, captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "macbook-pro-2011-battery-recycling",
         title: "Battery Recycling: 2011 MacBook Pro Pack, Terminals Taped",
