@@ -23,7 +23,7 @@ const api = window.galleryTest;
 const grid = ids.get('gallery-grid'), pager = ids.get('gallery-pagination'), status = ids.get('gallery-page-status');
 const total = api.galleryItems.length;
 const pageCount = Math.ceil(total / api.state.pageSize);
-assert.equal(total, 260);
+assert.equal(total, 261);
 assert.equal(new Set(api.galleryItems.map(x => x.id)).size, total);
 api.renderGrid();
 assert.equal(grid.children.length, 24);
