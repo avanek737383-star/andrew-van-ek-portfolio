@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T04:17:04+00:00",
-  "sourceHead": "a25b0b4bf26f0c261627e05ded16bf381a8437d6",
-  "count": 875,
+  "generatedAt": "2026-12-01T17:17:02+00:00",
+  "sourceHead": "e9ad3e814f7af17d9e4dfed06cba11761d500cc0",
+  "count": 882,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e9ad3e814f7af17d9e4dfed06cba11761d500cc0",
+      "date": "2026-12-01T12:14:47-05:00",
+      "subject": "Scam Defense follow-up: local-only summaries, baseline-then-adaptive turns, quoted error relay (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "87117ff202ebdabbbfd2b210c25924215640c12b",
+      "date": "2026-12-01T11:45:10-05:00",
+      "subject": "Tests: gallery-pagination expected total 260 -> 261 for Football Card Lot collage",
+      "category": "Feature"
+    },
+    {
+      "sha": "e26ce9f2e67de36135e230bd7f5447ba125697f4",
+      "date": "2026-12-01T11:44:32-05:00",
+      "subject": "Gallery: Football Card Lot collage added as capture 261 (media 29->30), cross-linked both ways with projects entry; maintenance entry added (counter 730)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b4d592c0ebcbf78c22730b9b3846cd03713f20ca",
+      "date": "2026-12-01T11:39:49-05:00",
+      "subject": "Update live Scam Defense telemetry: 547 calls, 349m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "c1bbe8a680e2b7191712165b682f4ae33f6aee22",
+      "date": "2026-12-01T11:37:49-05:00",
+      "subject": "Projects: Football Card Lot Rescue follow-up \u2014 full 33-card inventory embedded (Card Vault data pulled from Mac, guide total $32.35, collapsible table with photos)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6078f06bc4751305fcef56d3359933e3b0ec90d9",
+      "date": "2026-12-01T11:30:11-05:00",
+      "subject": "Projects: add Football Card Lot Rescue entry (33 rescued football cards, app pricing pass with Codex pipeline, bulk lot plan at $10, In Progress)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9a89c6d1310d8b16a15136794e202b53a05de879",
+      "date": "2026-11-30T23:17:05-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "a25b0b4bf26f0c261627e05ded16bf381a8437d6",
       "date": "2026-11-30T22:50:50-05:00",
