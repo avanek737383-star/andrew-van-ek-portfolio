@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T22:17:02+00:00",
-  "sourceHead": "89b59ebdeb0cd212cad663f12b6048a4c398cfd5",
-  "count": 884,
+  "generatedAt": "2026-12-01T23:17:02+00:00",
+  "sourceHead": "66b84eb02a254b9ed303c30f8f44307bf5775c60",
+  "count": 889,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "66b84eb02a254b9ed303c30f8f44307bf5775c60",
+      "date": "2026-12-01T17:54:28-05:00",
+      "subject": "AI Tutor follow-up: companion wobble/pulse design note (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "58e22d1bcd3a5eede1e77b1f2cee1ded42769906",
+      "date": "2026-12-01T17:47:20-05:00",
+      "subject": "Roundtable follow-up: generator built on the Mac, first episode cut (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ea51d9fad6247ed93194bb89063eb7e63870426f",
+      "date": "2026-12-01T17:31:12-05:00",
+      "subject": "New In Progress projects: AI Roundtable Podcast and AI Tutor (Dec 1)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "44c7998808bcc7521f81de1c2586a1a30b4a7bce",
+      "date": "2026-12-01T17:18:24-05:00",
+      "subject": "Organizer follow-up: scoop tray open-bay defect + hosted 3-piece Fix & Closet Set STL (Dec 1)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "67d10d5d827261f655177969279793135bdfc1e0",
+      "date": "2026-12-01T17:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "89b59ebdeb0cd212cad663f12b6048a4c398cfd5",
       "date": "2026-12-01T16:28:25-05:00",
