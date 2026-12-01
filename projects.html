@@ -101,6 +101,39 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="ai-roundtable-podcast-title">
+<h2 id="ai-roundtable-podcast-title">AI Roundtable Podcast &mdash; Three AIs, One Topic, One Clock</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Discussion &middot; Podcast Generation &middot; Apple On-Device Model &middot; LiquidFM &middot; Muse &middot; Text-to-Speech &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
+<p>My site already has a gated debate page: log in, pose a topic, and two local models &mdash; Apple&rsquo;s on-device model and LiquidFM &mdash; argue it in rounds of text. This project asks what happens when you take away the rounds and give the exchange a clock and voices instead: a time-boxed, podcast-style discussion you listen to rather than read, built for walks. The conversation starts from a single topic and gradually develops &mdash; positions get defended, concessions get made, and it lands somewhere &mdash; the way a good podcast segment does.</p>
+<p>The cast is the interesting part: three-way. Apple&rsquo;s on-device model and LiquidFM, both running on my Mac, plus Muse as the third participant. The setup is deliberately separate from my working Twilio phone AI on the NUC &mdash; that system stays untouched &mdash; and these participants are general conversationalists, not grounded in my class material.</p>
+<p><strong>Proof of concept (December 1, 2026):</strong> Muse scripted and produced a demo episode, &ldquo;iPhone or Android? Two AIs, One Clock&rdquo; (3 minutes 23 seconds, two synthesized voices, Muse defending the iPhone against a second voice on Android), to test whether the format is genuinely listenable. The verdict: the voices and the back-and-forth work. One flaw to fix &mdash; the letters &ldquo;A I&rdquo; were read aloud as &ldquo;A Es&rdquo; &mdash; and the demo used cloud voices as stand-ins for the real three-way cast.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Build the turn-taking loop on the Mac: topic and target duration in, alternating contributions out &mdash; Apple on-device and LiquidFM first, Muse joining as the third voice.</li>
+<li>Give each participant a distinct text-to-speech voice and mix the turns into a single episode file.</li>
+<li>Fix acronym pronunciation handling for speech synthesis (the &ldquo;A Es&rdquo; problem).</li>
+<li>Later, once the formula is proven: a Desktop <code>.command</code> with a small GUI for topic and length, so episodes can be generated on demand.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. The proof-of-concept episode was scripted and produced by Muse (Meta) with two catalog voices. The local participants are Apple&rsquo;s on-device model and LiquidFM (Liquid AI), as already used in the Council debate page and the SMS AI.</p>
+<ul class="chips"><li>AI Discussion</li><li>Podcast Generation</li><li>Apple On-Device AI</li><li>LiquidFM</li><li>Muse (Meta)</li><li>Text-to-Speech</li><li>macOS</li></ul>
+</section>
+
+<section class="project-entry" aria-labelledby="ai-tutor-quiz-prep-title">
+<h2 id="ai-tutor-quiz-prep-title">AI Tutor &mdash; Ask Anything, Then It Quizzes You Back</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Tutoring &middot; Quiz Generation &middot; Exam Prep &middot; Knowledge Base Grounding &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
+<p>An AI I can ask questions to that behaves like a tutor instead of an answer machine: it explains a concept, then turns around and quizzes me on it, checks my answers, and re-explains whatever I miss. The use case is quiz and pre-exam prep &mdash; the immediate proving ground is finals season, with the CIS 450 final on December 16 and the CIS 458 final on December 17, 2026.</p>
+<p>The grounding already exists: my portfolio chatbot answers from my own class knowledge base, so the tutor does not need to invent a syllabus &mdash; it can teach from the same materials my courses actually use, including the CIS 457/458 final study guide. The new part is the pedagogy loop: explain, quiz, grade, re-teach the misses, at a pace I control.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Define the tutor loop and session shape: how a topic starts, how questions escalate, and when it decides I have actually got it.</li>
+<li>Ground it in the existing class knowledge base and study guides.</li>
+<li>Choose the surface &mdash; web chat, text message, or local app &mdash; wherever it will actually get used during finals.</li>
+<li>Trial it against a real final (CIS 458) and tune from what it gets wrong.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Design and build to proceed with Muse (Meta); grounding sources are Andrew&rsquo;s own course materials and knowledge base.</p>
+<ul class="chips"><li>AI Tutoring</li><li>Exam Prep</li><li>Quiz Generation</li><li>Knowledge Base</li><li>GVSU CIS</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="football-card-lot-rescue-title">
 <h2 id="football-card-lot-rescue-title">Football Card Lot Rescue — Pricing a Backpack Find for One Bulk Sale</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Football Trading Cards &middot; Card Pricing App &middot; Codex CLI &middot; Facebook Marketplace &middot; eBay &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
