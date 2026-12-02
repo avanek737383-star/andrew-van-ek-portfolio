@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T19:17:01+00:00",
-  "sourceHead": "596a7e361781ab3765db6e70d37b0463f0683bc2",
-  "count": 922,
+  "generatedAt": "2026-12-02T20:17:01+00:00",
+  "sourceHead": "5f6232f127e66282a0708286b263222aade71ff0",
+  "count": 927,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "5f6232f127e66282a0708286b263222aade71ff0",
+      "date": "2026-12-02T15:09:04-05:00",
+      "subject": "Maintenance log Dec 2: Random Byte release session + AI Video Tools consolidation (counter 733); AI Video Tools project marked completed",
+      "category": "Local AI"
+    },
+    {
+      "sha": "12fd47bfb69d00a92c9b36a76a24d51d0105c189",
+      "date": "2026-12-02T14:54:47-05:00",
+      "subject": "New project entry: AI Video Tools Library \u2014 canonical video-tooling consolidation (Dec 2)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "4e0bf77d5f07ee692820dd48f9cf7480ae0b8aed",
+      "date": "2026-12-02T14:27:57-05:00",
+      "subject": "Project follow-ups Dec 2: Instrumentify 31-second shutdown fix; converter favicon set",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b379c59db539ce9375bb6764f190f895a17e65ff",
+      "date": "2026-12-02T14:17:50-05:00",
+      "subject": "Project follow-ups Dec 2: launch-time stats sync for Converter, BP Tracker, AI Music, Instrumentify; converter port 8091 diagnosis; BP upside-down OCR fallback",
+      "category": "Local AI"
+    },
+    {
+      "sha": "71e668e07db0398a48ba09b6aece817b768ceb9a",
+      "date": "2026-12-02T14:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "596a7e361781ab3765db6e70d37b0463f0683bc2",
       "date": "2026-12-02T14:15:17-05:00",
