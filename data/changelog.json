@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T17:17:02+00:00",
-  "sourceHead": "74cd519132b369668a57786f8aa8e8f92021a943",
-  "count": 911,
+  "generatedAt": "2026-12-02T18:17:01+00:00",
+  "sourceHead": "fbe65ea6a141c622cf2846b2557d57287d79f1ce",
+  "count": 913,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fbe65ea6a141c622cf2846b2557d57287d79f1ce",
+      "date": "2026-12-02T12:54:25-05:00",
+      "subject": "Update live Scam Defense telemetry: 542 calls, 347m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "f723163662aef36dd1a69b48b7410325f2647003",
+      "date": "2026-12-02T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "74cd519132b369668a57786f8aa8e8f92021a943",
       "date": "2026-12-02T11:46:24-05:00",
