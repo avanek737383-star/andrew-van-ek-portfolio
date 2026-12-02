@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T02:17:03+00:00",
-  "sourceHead": "51ce6ddb3abb26b8bf0365584b1757edc35dea96",
-  "count": 902,
+  "generatedAt": "2026-12-02T03:17:02+00:00",
+  "sourceHead": "176e61857c8bcbc16b45adb0a5f135dc9b1d3348",
+  "count": 904,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "176e61857c8bcbc16b45adb0a5f135dc9b1d3348",
+      "date": "2026-12-01T21:46:49-05:00",
+      "subject": "Scam Defense + ACE-Step entries: Dec 1 evening edge-case batch and Mac generator follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "b0d68f8f29fc923951b0438f9a2571adb615e20d",
+      "date": "2026-12-01T21:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "51ce6ddb3abb26b8bf0365584b1757edc35dea96",
       "date": "2026-12-01T21:08:53-05:00",
