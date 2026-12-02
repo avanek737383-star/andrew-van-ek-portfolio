@@ -1234,6 +1234,18 @@
 </ul>
 <p>The hardening changes are staged in the tracker&rsquo;s project files and take effect on its next launch.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek confirmed the OCR result in real use, directed the lock-down and the mandatory-comments rule, and tested the changes. <strong>Muse (Meta)</strong> implemented the locked fields, the centered copyable timestamp display, and the three-layer comments enforcement, building on its November 29 LCD decoding fix that this session verified end to end. This credit applies to the November 30 verification and form-hardening follow-up.</p>
+
+<h3 id="blood-pressure-unlock-missed-fields-20261202">Unrecognized fields unlock for manual entry &mdash; December 2, 2026</h3>
+<p>The November 30 lock-down overshot in one case. Andrew reported that the SYS, DIA, and Pulse fields in the Review &amp; Confirm step could not be changed at all: locking values OCR actually read is by design, but when OCR failed to recognize a field there was no way to type the reading in by hand &mdash; the page even flagged the field for manual entry while leaving it impossible to click or type into. <strong>Antigravity CLI (AGY)</strong> diagnosed the cause and fixed it in <code>static/index.html</code>:</p>
+<ul>
+<li><strong>Root cause:</strong> All three inputs (<code>#input-sys</code>, <code>#input-dia</code>, <code>#input-pulse</code>) carried <code>readonly</code> hardcoded in the HTML and an unconditional <code>pointer-events: none</code> in the CSS, so even when <code>handleFile()</code> flagged an unrecognized field with <code>.needs-input</code> and prompted &ldquo;Fill highlighted field(s)&rdquo;, the field could not be clicked or typed into.</li>
+<li><strong>Lock scoped to locked fields:</strong> The CSS interaction lock now applies only to fields that actually carry <code>[readonly]</code>.</li>
+<li><strong>Missed fields unlock:</strong> <code>handleFile()</code> keeps the fields locked before and during analysis and whenever OCR populates a value, but clears <code>readOnly</code> on any field OCR missed so it can be filled in manually.</li>
+<li><strong>Save validation &amp; reset:</strong> If a photo has been uploaded and SYS or DIA is still empty, <code>saveCurrentRecord()</code> focuses the missing field and asks for it to be filled in; after a save, all three fields return to read-only and the highlight classes clear.</li>
+<li><strong>Verification:</strong> The tracker&rsquo;s Python unit tests passed (2 tests) and <code>node --check</code> on the page&rsquo;s inline script passed.</li>
+<li><strong>Known edge not covered:</strong> The same day, a sideways monitor photo made Apple Vision read upside-down digits as different values (66 read as 99, 76 as 96); because OCR had &ldquo;populated&rdquo; those fields, they stayed locked holding the wrong values. A sideways-guess guard or an explicit manual-override control was offered as a possible future step and has not been built yet.</li>
+</ul>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek reported and reproduced the locked-field problem. <strong>Antigravity CLI (AGY, Google DeepMind &mdash; Gemini 4 Hydrogen)</strong> diagnosed the unconditional <code>readonly</code> / <code>pointer-events</code> lock and implemented the scoped unlock, save validation, and reset in <code>static/index.html</code>. Muse (Meta) only published this entry. This credit applies to the December 2, 2026 follow-up.</p>
 </section>
 
 
