@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T00:17:02+00:00",
-  "sourceHead": "cfdad9dc1d686e2072538080dc4d8feae4f013d9",
-  "count": 892,
+  "generatedAt": "2026-12-02T01:17:02+00:00",
+  "sourceHead": "e3fb7afea33b713cb4d40d8facd3a1bf94bb58e7",
+  "count": 897,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e3fb7afea33b713cb4d40d8facd3a1bf94bb58e7",
+      "date": "2026-12-01T20:05:26-05:00",
+      "subject": "Update live Scam Defense telemetry: 567 calls, 360m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "345d3719f4e455d37c0ec7b25dceb370f43d33a0",
+      "date": "2026-12-01T20:05:08-05:00",
+      "subject": "Addenda: Twilio second fault (public_base + stale process) and lead-in breath refinement (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ec86addd953a627f1fde981a69fda8f9077bb4d4",
+      "date": "2026-12-01T19:32:14-05:00",
+      "subject": "Follow-up: Twilio webhook hostname fix after NUC rename (Dec 1)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fa0e22ab6d7f65c274228bef5b34a890f518f95c",
+      "date": "2026-12-01T19:28:09-05:00",
+      "subject": "Follow-ups: scam breath/barge-in/loudness + Roundtable dashboard launcher (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "31947bd917f73c1f1ab07e7afc59006c05132970",
+      "date": "2026-12-01T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cfdad9dc1d686e2072538080dc4d8feae4f013d9",
       "date": "2026-12-01T19:10:03-05:00",
