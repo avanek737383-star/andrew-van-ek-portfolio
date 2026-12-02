@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T05:17:05+00:00",
-  "sourceHead": "f2b0b2327547ccbbde80c6473d71ff77bd0f3dc0",
-  "count": 905,
+  "generatedAt": "2026-12-02T16:17:02+00:00",
+  "sourceHead": "05f92e98bbac54fdf65fea102931db3871dd0030",
+  "count": 909,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "05f92e98bbac54fdf65fea102931db3871dd0030",
+      "date": "2026-12-02T11:03:02-05:00",
+      "subject": "Project follow-up Dec 2 (batch 3): Texting entry \u2014 responsiveness gate refuses beside-the-point verified answers; dated supplementary search",
+      "category": "Feature"
+    },
+    {
+      "sha": "b729dbd95a59f3b43e97898877ec9aaab34b6174",
+      "date": "2026-12-02T10:48:25-05:00",
+      "subject": "Texting project follow-up Dec 2: contextual follow-ups, schedule date-anchoring, emoji variety",
+      "category": "Feature"
+    },
+    {
+      "sha": "dc079d29e78b8e89c76ca817cf0ed889a36b92fb",
+      "date": "2026-12-02T10:21:33-05:00",
+      "subject": "Project follow-ups Dec 2: printer-relay cert refresh after NUC rename; iPhone web miner keep-awake watchdog",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2a8174347f8342fa7af72ec535ec4aa7b646cd95",
+      "date": "2026-12-02T00:17:05-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "f2b0b2327547ccbbde80c6473d71ff77bd0f3dc0",
       "date": "2026-12-01T22:17:03-05:00",
