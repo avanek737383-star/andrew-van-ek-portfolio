@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T01:17:02+00:00",
-  "sourceHead": "e3fb7afea33b713cb4d40d8facd3a1bf94bb58e7",
-  "count": 897,
+  "generatedAt": "2026-12-02T02:17:03+00:00",
+  "sourceHead": "51ce6ddb3abb26b8bf0365584b1757edc35dea96",
+  "count": 902,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "51ce6ddb3abb26b8bf0365584b1757edc35dea96",
+      "date": "2026-12-01T21:08:53-05:00",
+      "subject": "Texting entry: qualitative answers + unconditional notices follow-up (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9b0af5b451aafacd54b071d8efc12be05d7eaf82",
+      "date": "2026-12-01T21:01:09-05:00",
+      "subject": "Update live Scam Defense telemetry: 575 calls, 363m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "cc8eb0a9a32596aa95134b1efe3e73cc0f3956be",
+      "date": "2026-12-01T20:41:19-05:00",
+      "subject": "Texting My Local AI follow-up: automatic search and summarized answers",
+      "category": "Local AI"
+    },
+    {
+      "sha": "f29c17dfdff302a1edb39590f1ad4a1a6dec34e8",
+      "date": "2026-12-01T20:27:09-05:00",
+      "subject": "Scam Defense follow-up: floor-holding personas, Whisper small model, phantom-turn guard, carousel and sound fixes",
+      "category": "Local AI"
+    },
+    {
+      "sha": "28a4d59baef8bcb7beae3eaf20da937f55310c5a",
+      "date": "2026-12-01T20:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "e3fb7afea33b713cb4d40d8facd3a1bf94bb58e7",
       "date": "2026-12-01T20:05:26-05:00",
