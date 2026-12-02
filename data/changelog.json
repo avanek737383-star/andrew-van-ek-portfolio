@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T23:17:02+00:00",
-  "sourceHead": "66b84eb02a254b9ed303c30f8f44307bf5775c60",
-  "count": 889,
+  "generatedAt": "2026-12-02T00:17:02+00:00",
+  "sourceHead": "cfdad9dc1d686e2072538080dc4d8feae4f013d9",
+  "count": 892,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cfdad9dc1d686e2072538080dc4d8feae4f013d9",
+      "date": "2026-12-01T19:10:03-05:00",
+      "subject": "Update live Scam Defense telemetry: 560 calls, 353m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "e9e7445757dfcd1ae5c6ed1170a34b0d171591c2",
+      "date": "2026-12-01T18:43:12-05:00",
+      "subject": "Roundtable follow-up: three chairs live via Bionic on the PC (Dec 1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1963e8c46c32a67753a28e5d957925c069a9de47",
+      "date": "2026-12-01T18:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "66b84eb02a254b9ed303c30f8f44307bf5775c60",
       "date": "2026-12-01T17:54:28-05:00",
