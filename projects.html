@@ -101,6 +101,38 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="ai-video-tools-title">
+<h2 id="ai-video-tools-title">AI Video Tools Library &mdash; Every Video Pipeline, One Folder</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Video Generation &middot; AI Tooling &middot; Python &middot; PyCairo &middot; ffmpeg &middot; MuseScore &middot; <time datetime="2026-12-02">Started December 2, 2026</time></span></p>
+<p>Until now, my video tooling had no home. Each video &mdash; a sheet-music score video, a scam-call video &mdash; got its tooling built inside whichever AI session happened to make it: Antigravity CLI (AGY) on one project, Codex on another, Muse on a third. The scripts lived and died inside those project folders, so the next session started from zero. The tell: when I went looking for &ldquo;the EDM pulsing-video pipeline,&rdquo; there wasn&rsquo;t one. It had never existed as a standing tool &mdash; just per-session improvisation, rebuilt every time.</p>
+<p>So I consolidated. <code>~/Documents/AI-Video-Tools/</code> is now the canonical library for all of it: one overarching folder of tools any AI can pick up, with a subfolder per pipeline. A README maps the library, and an <code>AGENTS.md</code> &mdash; written for the AIs, not for me &mdash; lays down the house rules: check here before building anything video-related, reuse and extend what&rsquo;s here, and land improvements back in the library instead of a session folder. Generated media stays out &mdash; outputs live in their own project folders; the library is scripts and notes only.</p>
+<pre><code>~/Documents/AI-Video-Tools/
+├── README.md — the map: both pipelines, the shared runtime, the conventions
+├── AGENTS.md — instructions for any AI agent: start here, reuse, land improvements back here
+├── score-renderer/
+│   ├── README.md
+│   ├── PIPELINE_NOTES.txt
+│   ├── YouTube_Upload_Kit.md
+│   ├── process_song_pipeline.py — separation → transcription → engraving → verification
+│   └── render_*.py, score_lyrics.py, batch runners, frame tests (25 files)
+└── edm-pulse-renderer/
+    ├── README.md — the spec: finished track + logo in, pulsing video out
+    └── reference/
+        ├── prepare_audio.py — levels, waveforms, Whisper word timestamps
+        └── render_videos.py — reactive PyCairo rendering, VideoToolbox encoding</code></pre>
+<p>The score renderer is fully seeded. Its toolkit was copied in from <code>~/Swingin_Sheet_Music_Videos</code>: <code>process_song_pipeline.py</code> runs the whole flow &mdash; Demucs stem separation, Basic Pitch transcription quantized to a sixteenth-note grid, MuseScore engraving, a timing verification pass (score playback against transcription MIDI: 99% of note starts within 80 ms), lyrics placed on the vocal staff from a local Whisper transcript &mdash; and the <code>render_*.py</code> set turns MuseScore page images plus audio into the finished video, alongside the pipeline&rsquo;s own notes and its YouTube upload kit. One honest caveat, documented in its README: the main script still points at the original project&rsquo;s folder and venv, so the original remains the working installation for now; the library holds the canonical script set.</p>
+<p>The EDM pulse renderer is, for now, a spec plus a reference implementation &mdash; deliberately honest about it. The pipeline is defined (a finished track and a logo/artwork image in; an audio-reactive pulsing video, logo integrated, out), and <code>reference/</code> holds the nearest working code: the scam-call video renderer AGY built for the Scam Defense videos (<code>prepare_audio.py</code> and <code>render_videos.py</code>), which already does the shared core &mdash; audio levels and waveforms, Whisper word timestamps, reactive PyCairo rendering, ffmpeg VideoToolbox encoding, fades. The EDM-specific layer &mdash; the pulse visual and the logo treatment &mdash; gets built on the first real EDM job, by adapting that reference, and the finished tooling lands back here.</p>
+<p>Shared runtime: a Python 3.14 venv at <code>~/.ncs_visualizer_env</code>, PyCairo for the reactive rendering, and ffmpeg with <code>h264_videotoolbox</code> hardware encoding; the score pipeline adds Demucs, Basic Pitch, and the MuseScore CLI from its own project venv.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Build the EDM pulse visual layer (pulse + logo) on the first real EDM track, adapting <code>reference/</code>, and land it in <code>edm-pulse-renderer/</code>.</li>
+<li>Point AGY and Codex at <code>AGENTS.md</code> for all future video work.</li>
+<li>If the score pipeline is ever re-homed into the library, update its paths (BASE_DIR / venv) and its README in the same change.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> The consolidation &mdash; one library, two pipelines, agents instructed to reuse it &mdash; was designed by Andrew Van Ek. Muse (Meta) built and seeded the library, copied the toolkits, and wrote the documentation. The seeded code is existing project work: the score toolkit from Andrew&rsquo;s Swingin&rsquo; Sheet Music Videos project, and the reference renderer built by Antigravity CLI (AGY) for the Scam Defense videos.</p>
+<ul class="chips"><li>Video Generation</li><li>AI Tooling</li><li>Python</li><li>PyCairo</li><li>ffmpeg</li><li>MuseScore</li><li>macOS</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="ai-roundtable-podcast-title">
 <h2 id="ai-roundtable-podcast-title">AI Roundtable Podcast &mdash; Three AIs, One Topic, One Clock</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Discussion &middot; Podcast Generation &middot; Apple On-Device Model &middot; LiquidFM &middot; Muse &middot; Text-to-Speech &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
