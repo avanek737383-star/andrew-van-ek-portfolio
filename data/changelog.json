@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T16:17:02+00:00",
-  "sourceHead": "05f92e98bbac54fdf65fea102931db3871dd0030",
-  "count": 909,
+  "generatedAt": "2026-12-02T17:17:02+00:00",
+  "sourceHead": "74cd519132b369668a57786f8aa8e8f92021a943",
+  "count": 911,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "74cd519132b369668a57786f8aa8e8f92021a943",
+      "date": "2026-12-02T11:46:24-05:00",
+      "subject": "Project follow-up Dec 2: Texting entry - fixture-proximity anchoring (SMS batch 4)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a493b22a5fc13d34513f32ba677fc6203d7ddfdb",
+      "date": "2026-12-02T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "05f92e98bbac54fdf65fea102931db3871dd0030",
       "date": "2026-12-02T11:03:02-05:00",
