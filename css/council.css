@@ -60,3 +60,18 @@
     .council-main .actions select { flex: 1 1 150px; min-width: 0; }
     .council-main .actions button { flex: 1 1 140px; }
 }
+
+/* Layout pass (Dec 3, 2026): on desktop the model pills sit in a column to the
+   left of the intro paragraph, which spreads across the remaining card width;
+   on mobile they stack back into a single column. The MFA entry card is
+   centered horizontally at every width. Layout only - colors are untouched,
+   so the seasonal theme chip treatments keep applying as before. */
+.council-main .council-intro-body { display: flex; align-items: flex-start; gap: 12px 28px; }
+.council-main .council-intro-body .models { flex: 0 0 auto; flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
+.council-main .council-intro-body p { flex: 1 1 auto; min-width: 0; max-width: none; margin: 0; }
+.council-main .login { margin-left: auto; margin-right: auto; }
+@media (max-width: 600px) {
+    .council-main .council-intro-body { flex-direction: column; }
+    .council-main .council-intro-body p { order: 1; }
+    .council-main .council-intro-body .models { order: 2; flex-direction: row; flex-wrap: wrap; }
+}
