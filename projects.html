@@ -243,6 +243,16 @@
 <p>The tutor should feel like a presence, not a form. The interface sketch: a small animated companion on screen that wobbles gently while it is listening to a question, then pulses in rhythm while it speaks &mdash; reading an explanation or a quiz question aloud. The animation is the state machine made visible: listening, thinking, speaking, and waiting for your answer each get their own motion, so a study session feels like a conversation with a character instead of a chat box. It pairs naturally with voice in and out, so pre-exam quizzing can run hands-free.</p>
 <p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Design and build to proceed with Muse (Meta); grounding sources are Andrew&rsquo;s own course materials and knowledge base.</p>
 <ul class="chips"><li>AI Tutoring</li><li>Exam Prep</li><li>Quiz Generation</li><li>Knowledge Base</li><li>GVSU CIS</li></ul>
+<h3 id="ai-tutor-slice-1-companion-speaks-20261203">Slice 1 Built: The Companion Speaks &mdash; December 3, 2026</h3>
+<p>The design note is real. Slice 1 of the AI Tutor is built and running on Andrew&rsquo;s Mac (<code>~/Documents/AI Projects/AI-Tutor/</code>, a local server on port 8470, launched from his MyApps picker): a single companion orb with the four motions the design called for &mdash; a gentle breathing while it waits, a wobble with a live mic-level ring while it listens, a slow pulse while it thinks, and a speaking pulse driven by the actual amplitude of its synthesized voice (a WebAudio analyser on the playback), so it pulses with the words rather than on a canned loop.</p>
+<ul>
+<li><strong>Voice in:</strong> push-to-talk speech recognition, with typed input always available.</li>
+<li><strong>Voice out:</strong> Edge neural text-to-speech (<code>en-US-AvaNeural</code>).</li>
+<li><strong>Brain:</strong> the local Liquid LFM2.5-1.2B in LM Studio, grounded by retrieval over two knowledge-base files &mdash; the CIS 457/458 final study guide and the CIS 450 leadership-quiz review sheet, 77 chunks indexed. Answers cite the source chunk they came from and are kept to spoken length.</li>
+<li><strong>Verified end to end:</strong> asked about stateful vs. stateless firewalls, the tutor retrieved the guide&rsquo;s firewall-types section and returned a correct, grounded answer.</li>
+</ul>
+<p><strong>Next (slice 2):</strong> the quiz-back loop &mdash; the tutor quizzes, grades, and re-teaches the misses.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Design and direction by Andrew Van Ek. <strong>Muse (Meta)</strong> implemented and verified slice 1. This credit applies to the December 3, 2026 follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="football-card-lot-rescue-title">
