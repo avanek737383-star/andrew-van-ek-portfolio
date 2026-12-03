@@ -554,3 +554,97 @@ body.map-page-body .map-navigation-guide { background: #fff; border: 1px solid #
 body.map-page-body .map-navigation-guide h3 { color: #18334d !important; font-size: 1.1rem; margin: 0 0 8px; }
 body.map-page-body > .container > header { position: relative; z-index: 2; isolation: isolate; background: #fff; border: 1px solid #d5e0eb; border-top: 3px solid var(--s-primary,#155b97); border-radius: 12px; padding: 24px 28px; margin: 24px 0 20px; box-shadow: 0 3px 14px #152f4910; }
 @media(max-width:600px){ body.map-page-body > .container > header { padding: 20px 16px; } }
+/* Map Theme Pass (Dec 3, 2026): the control shelf follows the active seasonal
+   theme like the rest of the page, and the telemetry drawer is shielded from
+   seasonal theme leaks (same approach as the globe drawer's Dec 2 shield). */
+
+/* --- Control shelf: one organized, theme-matched control bar ---
+   Same treatment as this page's header card: light themed surface, themed
+   top accent, --s-* seasonal tokens with the site's default-blue fallbacks,
+   one shared surface/border treatment for the stats pill, search, filter
+   chips, action buttons, and legend. */
+body.map-page-body .map-controls {
+    background: var(--s-tint, #ffffff);
+    border: 1px solid var(--s-border-light, #d5e0eb);
+    border-top: 3px solid var(--s-primary, #155b97);
+    box-shadow: 0 3px 14px var(--s-shadow, rgba(21, 47, 73, 0.08));
+    color: #334155;
+}
+.map-controls .hud-badge-group {
+    background: #ffffff;
+    border: 1px solid var(--s-border-light, #d5e0eb);
+    color: var(--s-heading, #18334d);
+}
+.map-controls .hud-search-input {
+    background: #ffffff;
+    border: 1px solid #c3d2e0;
+    color: #1e293b;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+.map-controls .hud-search-input::placeholder { color: #64748b; }
+.map-controls .hud-search-input:focus {
+    border-color: var(--s-primary, #155b97);
+    box-shadow: 0 0 0 3px var(--s-shadow, rgba(21, 91, 151, 0.18));
+}
+.map-controls .hud-search-icon { color: #64748b; }
+.map-controls .hud-search-results {
+    background: #ffffff;
+    border: 1px solid var(--s-border-light, #d5e0eb);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+.map-controls .hud-search-item { border-bottom: 1px solid #eef2f6; }
+.map-controls .hud-search-item:hover,
+.map-controls .hud-search-item.highlighted { background: var(--s-tint-2, #f1f5f9); }
+.map-controls .hud-search-title { color: var(--s-heading, #18334d); }
+.map-controls .hud-search-meta { color: #64748b; }
+.map-controls .filter-pill,
+.map-controls .hud-btn {
+    background: #ffffff;
+    border: 1px solid var(--s-border-light, #d5e0eb);
+    border-radius: 999px;
+    color: #475569;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+.map-controls .filter-pill:hover,
+.map-controls .hud-btn:hover {
+    background: var(--s-tint, #f8fafc);
+    border-color: var(--s-primary, #155b97);
+    color: var(--s-heading, #18334d);
+}
+.map-controls .filter-pill.active,
+.map-controls .hud-btn.active {
+    background: var(--s-primary, #155b97);
+    border-color: var(--s-primary-hover, #155b97);
+    color: #ffffff;
+    font-weight: 600;
+}
+.map-controls .hud-legend {
+    background: #ffffff;
+    border: 1px solid var(--s-border-light, #d5e0eb);
+    color: #475569;
+}
+
+/* --- Telemetry Drawer Theme Shield ---
+   The drawer floats over the dark starfield and stays a dark navy HUD panel
+   in every theme. Seasonal themes recolor headings and links for the site's
+   light pages with !important rules; without this shield they leak into the
+   drawer (dark-green title and section headings on navy, green link text on
+   the drawer's blue CTA bar). Pin the drawer's palette with ID-level
+   specificity so no seasonal theme can override it; the CTA button still
+   follows the active theme through --s-primary. */
+#telemetry-drawer .drawer-title { color: #f8fafc !important; }
+#telemetry-drawer .drawer-section-title { color: #cbd5e1 !important; }
+#telemetry-drawer .drawer-summary { color: #cbd5e1 !important; }
+#telemetry-drawer .drawer-type-badge { background: rgba(255, 255, 255, 0.1) !important; color: #e2e8f0 !important; }
+#telemetry-drawer .drawer-task-item { background: rgba(255, 255, 255, 0.04) !important; border-color: rgba(255, 255, 255, 0.08) !important; }
+#telemetry-drawer .drawer-task-title { color: #f1f5f9 !important; }
+#telemetry-drawer .drawer-task-desc { color: #94a3b8 !important; }
+#telemetry-drawer .drawer-tech-tag { background: rgba(255, 255, 255, 0.07) !important; border-color: rgba(255, 255, 255, 0.12) !important; color: #cbd5e1 !important; }
+#telemetry-drawer .drawer-close-btn { color: #94a3b8 !important; }
+#telemetry-drawer .drawer-close-btn:hover { color: #f8fafc !important; }
+#telemetry-drawer .drawer-project-link { background: var(--s-primary, #0369a1) !important; color: #ffffff !important; }
+#telemetry-drawer .drawer-project-link:hover { background: var(--s-primary-hover, #075985) !important; }
