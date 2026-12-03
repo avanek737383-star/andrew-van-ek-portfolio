@@ -346,6 +346,11 @@ body .repair-game h1 { border: 0; }
 body.thanksgiving-theme .repair-game { --bg:#2b1103;--panel:#431b05;--panel2:#3b1a06;--line:#875229;--ink:#fff6e8;--muted:#dfc6ab;--acid:#fbbf24;--amber:#fdba74;--paper:#fff1d6; }
 body.christmas-theme .repair-game { --bg:#042b20;--panel:#103c2a;--panel2:#164734;--line:#38644a;--ink:#f1f7ed;--muted:#bed7c7;--acid:#a7f3d0;--amber:#fcd34d;--paper:#f0f9ed; }
 body.valentines-theme .repair-game { --bg:#3b0413;--panel:#5e0820;--panel2:#6d1430;--line:#9d4b68;--ink:#fff1f5;--muted:#edbbce;--acid:#fda4af;--amber:#fcd34d;--paper:#fff1f2; }
+body.halloween-theme .repair-game { --bg:#130b20;--panel:#2b1740;--panel2:#3a2058;--line:#6d5499;--ink:#f7f2ff;--muted:#cfc0e8;--acid:#fbbf24;--amber:#fb923c;--paper:#fff7ed; }
+body.stpatricks-theme .repair-game { --bg:#043b2d;--panel:#0a6349;--panel2:#0d7051;--line:#3f7d63;--ink:#effcf4;--muted:#bfe6cf;--acid:#facc15;--amber:#fcd34d;--paper:#ecfdf5; }
+body.stpatricks-theme .repair-game .edition { color:#a8c3ae; }
+body.patriotic-theme .repair-game { --bg:#0b1733;--panel:#1c3577;--panel2:#24448f;--line:#4a5f8f;--ink:#eef4ff;--muted:#bccdee;--acid:#fca5a5;--amber:#fbbf24;--paper:#eff6ff; }
+body.winter-theme .repair-game { --bg:#0c1a2e;--panel:#1d3658;--panel2:#274a75;--line:#54708f;--ink:#f0f7ff;--muted:#bfd4ea;--acid:#bae6fd;--amber:#fcd34d;--paper:#f0f9ff; }
 @media(max-width:760px){body .repair-game { padding: 20px 14px 30px; }}
 body.repair-shop-body > .skip-link { position:fixed;top:-100px;left:16px;z-index:20000;padding:12px;background:#fff;color:#18334d; }
 body.repair-shop-body > .skip-link:focus { top:10px; }
