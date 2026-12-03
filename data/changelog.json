@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T03:17:01+00:00",
-  "sourceHead": "d9ad8a5a5251f52a1298d963def72d58e8734987",
-  "count": 931,
+  "generatedAt": "2026-12-03T04:17:01+00:00",
+  "sourceHead": "66ec1f8bcaff460d136062a9367e2d0a0e60f9a0",
+  "count": 935,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "66ec1f8bcaff460d136062a9367e2d0a0e60f9a0",
+      "date": "2026-12-02T23:16:32-05:00",
+      "subject": "Fix Nemo chat model label (Liquid LFM2.5-1.2B, not Nemotron) and silence seasonal theme announcement on page load; two maintenance entries (734, 735)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "2e3170056fcc52ba3c861f192145fff39e365ab9",
+      "date": "2026-12-02T22:46:49-05:00",
+      "subject": "Projects: ThinkPad W500 Dec 2 follow-up - battery pack confirmed dead via flashing-indicator codes; charge-and-sneak BIOS workaround closed off, battery-out plan on the genuine 135W adapter stands",
+      "category": "Feature"
+    },
+    {
+      "sha": "c7c2c2a8dc2c98f091efa5ff79bec624b0165fac",
+      "date": "2026-12-02T22:45:50-05:00",
+      "subject": "Projects: Football Card Lot follow-up - listed on Facebook Marketplace (Dec 2, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b04cf6ac46b3c90e455779a2e961722091ee745f",
+      "date": "2026-12-02T22:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "d9ad8a5a5251f52a1298d963def72d58e8734987",
       "date": "2026-12-02T21:35:55-05:00",
