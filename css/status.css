@@ -114,3 +114,10 @@
 	}
 }
 
+
+/* Desktop: center the Last checked line under the full-width rows. */
+@media (min-width: 900px) {
+	.status-checked {
+		text-align: center;
+	}
+}
