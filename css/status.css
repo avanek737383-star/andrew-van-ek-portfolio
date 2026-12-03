@@ -23,8 +23,8 @@
 }
 
 .status-banner-warn {
-	border-color: rgba(217, 119, 6, 0.55);
-	background: rgba(245, 158, 11, 0.14);
+	border-color: rgba(220, 38, 38, 0.55);
+	background: rgba(239, 68, 68, 0.14);
 }
 
 .status-banner-loading {
@@ -92,7 +92,7 @@
 }
 
 .status-pill-up .status-dot { background: #22c55e; }
-.status-pill-busy .status-dot { background: #f59e0b; }
+.status-pill-busy .status-dot { background: #ef4444; }
 .status-pill-down .status-dot { background: #ef4444; }
 .status-pill-idle .status-dot { background: #38bdf8; }
 .status-pill-unknown .status-dot { background: #9ca3af; }
@@ -107,5 +107,13 @@
 	.status-row {
 		flex-direction: column;
 		align-items: flex-start;
+	}
+}
+
+/* Large screens: banner and rows span the full container width, no blank right side. */
+@media (min-width: 900px) {
+	.status-banner,
+	.status-list {
+		max-width: none;
 	}
 }
