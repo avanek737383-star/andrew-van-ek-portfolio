@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 261 Workbench Captures across 6 Curated Categories
+ * - 274 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,408 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "thinkpad-w500-first-boot-pxe",
+        title: "ThinkPad W500 First Boot: It POSTs",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-first-boot-pxe.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-first-boot-pxe-thumb.jpg",
+        downloadFilename: "070362F5-8EB5-45A8-A06D-F8827A2D8D3E-photo-89BDD3FA-1979-437E-93EA-59449DDC8ABB.jpg",
+        tags: [
+            "ThinkPad W500",
+            "First Boot",
+            "PXE Boot Agent",
+            "Hardware Revival"
+        ],
+        summary: "The reassembled W500's first power-on, December 2, 2026: the screen lights up with the Intel Boot Agent — the $15 ThinkPad survived a full teardown and POSTs cleanly.",
+        sandboxObservation: "The reassembled W500's first power-on, December 2, 2026: the screen lights up with the Intel Boot Agent — the $15 ThinkPad survived a full teardown and POSTs cleanly.",
+        technicalBreakdown: "With no internal drive installed, the boot order falls through to the network boot agent, so the screen shows the Intel Boot Agent initializing and establishing a link instead of an operating system. That is the expected success state at this stage; the next step is booting the Slax USB stick (TKPD2009) from the F12 boot menu.",
+        defensePlaybook: [
+            "Original file: 070362F5-8EB5-45A8-A06D-F8827A2D8D3E-photo-89BDD3FA-1979-437E-93EA-59449DDC8ABB.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:33:19."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "A $15 ThinkPad, stripped to the frame and rebuilt in an evening, back from the dead on the first power-on.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-teardown-overview",
+        title: "W500 Stripped Down: Keyboard and Palm Rest Off",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-teardown-overview.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-teardown-overview-thumb.jpg",
+        downloadFilename: "B890611B-B488-4A65-9251-C1B1304FC927-photo-1F1E032C-B994-4248-8E67-B7A8E8B367E4.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Teardown",
+            "Roll Cage",
+            "Intel WiFi Link 5100"
+        ],
+        summary: "The W500 mid-teardown on December 2, 2026, keyboard and palm rest off: fan and copper heatsink, the Intel WiFi Link 5100, the yellow CMOS battery, and the magnesium roll cage all exposed.",
+        sandboxObservation: "The W500 mid-teardown on December 2, 2026, keyboard and palm rest off: fan and copper heatsink, the Intel WiFi Link 5100, the yellow CMOS battery, and the magnesium roll cage all exposed.",
+        technicalBreakdown: "This is the working state for most W500 service: once the palm rest and keyboard are off, the wireless card, fan assembly, speakers, and backup battery are all reachable. The antenna leads draped loose across the heatsink are the loose ends this session had to sort out, along with one stamped-steel bracket that did not explain itself.",
+        defensePlaybook: [
+            "Original file: B890611B-B488-4A65-9251-C1B1304FC927-photo-1F1E032C-B994-4248-8E67-B7A8E8B367E4.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 19:48:31."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Everything the evening's reassembly had to put back: cooling, wireless, speakers — and one mystery bracket.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-fan-speaker-closeup",
+        title: "Fan Assembly and Left Speaker Driver, Up Close",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-fan-speaker-closeup.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-fan-speaker-closeup-thumb.jpg",
+        downloadFilename: "39D005B4-4371-4658-96D0-B0A1B047821C-photo-E7E91F8D-568B-4538-846C-4ED7B8CCDBB2.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Fan Assembly",
+            "Speaker",
+            "Heatsink"
+        ],
+        summary: "Close-up of the W500's fan and copper heatsink, the round left speaker driver visible at the fan's upper-left and the white connector below the WiFi card confirmed seated.",
+        sandboxObservation: "Close-up of the W500's fan and copper heatsink, the round left speaker driver visible at the fan's upper-left and the white connector below the WiFi card confirmed seated.",
+        technicalBreakdown: "In the service manual's removal order the speaker assembly comes out before the fan assembly, so reassembly runs the other way: fan first, then speakers. The left speaker also carries a cable guide that one of the wireless antenna cables clips into, which is why the antenna leads route through this corner.",
+        defensePlaybook: [
+            "Original file: 39D005B4-4371-4658-96D0-B0A1B047821C-photo-E7E91F8D-568B-4538-846C-4ED7B8CCDBB2.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 19:52:35."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The left channel of the W500's stereo pair, parked in its rubber ring beside the fan it shares a wall with.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-speaker-housing",
+        title: "Speaker Housing Wrapped Around the Fan",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-speaker-housing.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-speaker-housing-thumb.jpg",
+        downloadFilename: "EB7E85E8-4757-43FA-AF12-DA7D70859C19-photo-6B9FD223-6CE7-43F7-AA4B-66F6109190D6.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Speaker Assembly",
+            "Cable Routing"
+        ],
+        summary: "The left speaker's black housing wraps around the fan housing, driver facing up toward the bezel grille, while the orange-and-blue speaker harness runs in the channel along its edge.",
+        sandboxObservation: "The left speaker's black housing wraps around the fan housing, driver facing up toward the bezel grille, while the orange-and-blue speaker harness runs in the channel along its edge.",
+        technicalBreakdown: "The W500's speakers are a single assembly: two drivers joined by one long harness that runs across the machine, secured with tape at the factory. Each driver is held by two small silver M2 × 3 mm screws, and the manual's one routing note is to make sure the speaker connector is attached firmly before the covers go on.",
+        defensePlaybook: [
+            "Original file: EB7E85E8-4757-43FA-AF12-DA7D70859C19-photo-6B9FD223-6CE7-43F7-AA4B-66F6109190D6.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:11:56."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "One harness, two drivers: on this machine the whole stereo system is a single part.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-mystery-bracket",
+        title: "The Mystery Bracket, Resting on the WiFi Card",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-mystery-bracket.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-mystery-bracket-thumb.jpg",
+        downloadFilename: "92456A30-3C48-4D25-900E-0831AE5BD3DF-photo-1FD25F83-3DE7-44DD-9A87-0B4992AD40CF.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Mystery Part",
+            "Teardown"
+        ],
+        summary: "A stamped-steel bracket turned up loose during the W500 teardown, photographed resting on the WiFi card — no obvious home, and not part of the speakers or the fan.",
+        sandboxObservation: "A stamped-steel bracket turned up loose during the W500 teardown, photographed resting on the WiFi card — no obvious home, and not part of the speakers or the fan.",
+        technicalBreakdown: "The bracket's center window clears the wireless card's antenna posts, which made it look like a card-bay cover at first. Identifying it took the part number stamped on its back (see the later capture in this set) and a Lenovo parts-list lookup.",
+        defensePlaybook: [
+            "Original file: 92456A30-3C48-4D25-900E-0831AE5BD3DF-photo-1FD25F83-3DE7-44DD-9A87-0B4992AD40CF.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 19:53:14."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Every teardown has one part that does not explain itself. This was the W500's.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-bracket-window",
+        title: "Bracket Close-Up: Antenna Post Through the Window",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-window.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-window-thumb.jpg",
+        downloadFilename: "6F5C87DE-29BE-4AAD-A07A-D729B34CA6F9-photo-B6069F7D-783C-47B7-9996-0CFDC51AFE13.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Intel WiFi Link 5100",
+            "Antenna",
+            "Bracket"
+        ],
+        summary: "The loose bracket laid over the WiFi Link 5100: a gold antenna connector pokes through its center window, and the card's MAIN and AUX labels show along its top edge.",
+        sandboxObservation: "The loose bracket laid over the WiFi Link 5100: a gold antenna connector pokes through its center window, and the card's MAIN and AUX labels show along its top edge.",
+        technicalBreakdown: "The Intel WiFi Link 5100 has two antenna jacks. The service manual's install note for a two-connector card: plug the gray cable into the jack labeled MAIN and the black cable into the jack labeled AUX. The white lead in the harness is a spare — this card has no third post for it.",
+        defensePlaybook: [
+            "Original file: 6F5C87DE-29BE-4AAD-A07A-D729B34CA6F9-photo-B6069F7D-783C-47B7-9996-0CFDC51AFE13.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 19:58:53."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The window fit the antenna post so well it earned a photo before the bracket's real identity surfaced.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-antenna-leads",
+        title: "Antenna Leads: Gray to MAIN, Black to AUX",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-antenna-leads.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-antenna-leads-thumb.jpg",
+        downloadFilename: "5D084A79-1A8D-4107-A256-0C8C05088A04-photo-DD498E42-036C-4700-AD1A-D1A8215F5EB2.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Antenna Leads",
+            "WiFi Repair",
+            "U.FL Connectors"
+        ],
+        summary: "The WiFi antenna leads mid-reconnection over the 5100 card — the gray lead's gold connector still dangling at the right of the frame, about to land on the MAIN post.",
+        sandboxObservation: "The WiFi antenna leads mid-reconnection over the 5100 card — the gray lead's gold connector still dangling at the right of the frame, about to land on the MAIN post.",
+        technicalBreakdown: "U.FL antenna connectors press straight down onto the card's posts until they click. Per the manual, gray goes to MAIN (jack 1) and black to AUX (jack 2) on this card; once seated, the leads dress back into their channels and guides so the keyboard bezel cannot pinch them.",
+        defensePlaybook: [
+            "Original file: 5D084A79-1A8D-4107-A256-0C8C05088A04-photo-DD498E42-036C-4700-AD1A-D1A8215F5EB2.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:03:17."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Two clicks and the W500 has its WiFi back — wired exactly the way the service manual calls for.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-kbd-bracket-in-hand",
+        title: "Keyboard Support Bracket, In Hand",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-kbd-bracket-in-hand.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-kbd-bracket-in-hand-thumb.jpg",
+        downloadFilename: "4F7C1D56-090A-4B15-91A8-64579EB4EE2D-photo-FF3AD0C2-EBB5-4669-9541-9112E10E885E.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Bracket",
+            "Parts Identification"
+        ],
+        summary: "The mystery bracket in hand: a wide stamped-steel plate with a waffle grid, a large center window, and screw ears — clearly a structural plate, not a cover for any connector.",
+        sandboxObservation: "The mystery bracket in hand: a wide stamped-steel plate with a waffle grid, a large center window, and screw ears — clearly a structural plate, not a cover for any connector.",
+        technicalBreakdown: "Its size and screw tabs pointed at the keyboard area rather than the card bay, and the number stamped on its reverse — 45N5368 — is what pinned it down in the parts list as a keyboard support bracket.",
+        defensePlaybook: [
+            "Original file: 4F7C1D56-090A-4B15-91A8-64579EB4EE2D-photo-FF3AD0C2-EBB5-4669-9541-9112E10E885E.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:11:49."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Too big to be a cable clamp, too perforated to be a shield — the part number ended the guessing.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-bracket-part-stamp",
+        title: "The Stamp That Solved It: 45N5368",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-part-stamp.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-part-stamp-thumb.jpg",
+        downloadFilename: "407A8F23-1EE7-4C93-B8EC-BD218C2ED71B-photo-6E68CD26-B22B-4007-95FF-01B11BE531CD.jpg",
+        tags: [
+            "ThinkPad W500",
+            "FRU 45N5368",
+            "Keyboard Support Bracket",
+            "Lenovo Parts"
+        ],
+        summary: "The bracket's reverse side, stamped 45N5368: Lenovo's keyboard support bracket for the discrete-graphics T500/W500 — a mid-production add-on against keyboard flex.",
+        sandboxObservation: "The bracket's reverse side, stamped 45N5368: Lenovo's keyboard support bracket for the discrete-graphics T500/W500 — a mid-production add-on against keyboard flex.",
+        technicalBreakdown: "These brackets were a running production change, which is why they never appear in the original service manual. They screw into existing tapped holes in the roll cage under the keyboard and support it from below — purely mechanical, nothing electrical, and plenty of machines shipped without one.",
+        defensePlaybook: [
+            "Original file: 407A8F23-1EE7-4C93-B8EC-BD218C2ED71B-photo-6E68CD26-B22B-4007-95FF-01B11BE531CD.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:12:33."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "One stamped number turned an unidentified plate into a documented part with a known job.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-rollcage-overview",
+        title: "Roll Cage Exposed: WWAN Bay, Bluetooth Card, CMOS Battery",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-rollcage-overview.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-rollcage-overview-thumb.jpg",
+        downloadFilename: "742C47F8-C0A5-4860-BB8A-470DDE98B23A-photo-1163EBCC-E60C-438C-AD2B-DB72F590B71A.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Roll Cage",
+            "WWAN",
+            "Bluetooth",
+            "CMOS Battery"
+        ],
+        summary: "The W500's magnesium roll cage from above: the empty WWAN mini-PCIe slot at center, the green Bluetooth daughter card at left with the WiFi card below it, and the yellow CMOS battery at right.",
+        sandboxObservation: "The W500's magnesium roll cage from above: the empty WWAN mini-PCIe slot at center, the green Bluetooth daughter card at left with the WiFi card below it, and the yellow CMOS battery at right.",
+        technicalBreakdown: "The WWAN slot shipped empty on this machine and stays that way. The yellow pack is the backup (CMOS) battery — present and wired; it just needs to sit tucked into its recess so the palm rest does not crush it when the covers go back on.",
+        defensePlaybook: [
+            "Original file: 742C47F8-C0A5-4860-BB8A-470DDE98B23A-photo-1163EBCC-E60C-438C-AD2B-DB72F590B71A.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:13:56."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The full map of the card bay before the covers went back on — including the slot that was never populated.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-bracket-trial-fit",
+        title: "Trial Fit: Bracket Over the Frame",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-trial-fit.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-trial-fit-thumb.jpg",
+        downloadFilename: "D59DDAAC-0174-49B9-958B-F72F8DE710B6-photo-048EEEA0-49C2-4949-9434-EB66AFF0A008.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Keyboard Support Bracket",
+            "Trial Fit",
+            "Roll Cage"
+        ],
+        summary: "The keyboard support bracket laid over the roll cage under the keyboard area, its window clearing the frame's center cutout while its screw tabs hunt for their tapped holes.",
+        sandboxObservation: "The keyboard support bracket laid over the roll cage under the keyboard area, its window clearing the frame's center cutout while its screw tabs hunt for their tapped holes.",
+        technicalBreakdown: "The fit test for this bracket is mechanical: every ear has to land on a tapped hole in the magnesium, and the keyboard has to sit completely flat on top of it afterward. This one fought back — one corner reached past the frame's edge over the exposed board.",
+        defensePlaybook: [
+            "Original file: D59DDAAC-0174-49B9-958B-F72F8DE710B6-photo-048EEEA0-49C2-4949-9434-EB66AFF0A008.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:16:03."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "A part can be identified and still refuse to go home. This is that fight, mid-round.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-bracket-skipped",
+        title: "Fought the Bracket, Skipped the Bracket",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-skipped.jpg",
+        thumb: "images/gallery/additions-2026-12-02/thinkpad-w500-bracket-skipped-thumb.jpg",
+        downloadFilename: "AD5C8D06-FBD7-49ED-B7A3-F8AD262AEFCA-photo-48300388-E311-4546-B3A7-838AC19EC485.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Optional Parts",
+            "Repair Judgment",
+            "Mining Rig"
+        ],
+        summary: "The support bracket sits unscrewed on the vent plate, mid-argument. Verdict: leave it out — this W500 is headed for headless mining duty over Tailscale and VNC, not typing.",
+        sandboxObservation: "The support bracket sits unscrewed on the vent plate, mid-argument. Verdict: leave it out — this W500 is headed for headless mining duty over Tailscale and VNC, not typing.",
+        technicalBreakdown: "The bracket only fights keyboard flex; the machine runs identically without it, and forcing a stamped plate into a fit it resists helps nothing. It was bagged and kept with the W500's spares instead. From here the reassembly order was bezel first, then keyboard, then palm rest.",
+        defensePlaybook: [
+            "Original file: AD5C8D06-FBD7-49ED-B7A3-F8AD262AEFCA-photo-48300388-E311-4546-B3A7-838AC19EC485.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 20:20:19."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Knowing a part is optional is a repair skill too. The bracket lost; the boot test won.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "officejet-wireless-new-lease",
+        title: "OfficeJet Back Online: A New DHCP Lease (Sanitized)",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-02/officejet-wireless-new-lease.jpg",
+        thumb: "images/gallery/additions-2026-12-02/officejet-wireless-new-lease-thumb.jpg",
+        downloadFilename: "A15B834A-BAF7-472E-BDDA-7EE65848D72F-photo-70FAD44D-3F3D-4F0D-B0CB-096412F666DD.jpg",
+        tags: [
+            "HP OfficeJet 5200",
+            "Printer Relay",
+            "DHCP",
+            "Homelab Networking"
+        ],
+        summary: "The HP OfficeJet 5200's wireless screen after it powered back up from the December 2 switch shuffle — alive, but holding a new DHCP lease, so its LAN address had changed. The network identifiers in this capture are blurred.",
+        sandboxObservation: "The HP OfficeJet 5200's wireless screen after it powered back up from the December 2 switch shuffle — alive, but holding a new DHCP lease, so its LAN address had changed. The network identifiers in this capture are blurred.",
+        technicalBreakdown: "The address change broke the NUC's printer-relay, which proxies the printer's web UI at a fixed LAN address. The relay was repointed at the new lease and a static ARP entry added on the NUC so the printer stays pinned at its new address. The published copy of this photo is sanitized: the IP address, network name, MAC address, and host name values are blurred, with the screen labels left readable, and all EXIF metadata stripped.",
+        defensePlaybook: [
+            "Original file: A15B834A-BAF7-472E-BDDA-7EE65848D72F-photo-70FAD44D-3F3D-4F0D-B0CB-096412F666DD.jpg.",
+            "Original dimensions: 1170 × 1560 pixels.",
+            "Embedded capture date: 2026:12:02 21:02:29.",
+            "Published copy sanitized and EXIF-stripped before upload."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The printer survived the shuffle; only its address did not. Repoint the relay, pin the ARP entry, printing restored.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "football-card-lot-collage",
         title: "Football Card Lot: All 33 Rescued Cards",
