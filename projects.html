@@ -226,50 +226,44 @@
 
 <section class="project-entry" aria-labelledby="pacescope-target-car-speed-title">
 <h2 id="pacescope-target-car-speed-title">PaceScope &mdash; Tap a Car, Read Its Speed</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Driving Tools &middot; Computer Vision &middot; GPS &middot; Camera Tracking &middot; Web App &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Driving Tools &middot; Computer Vision &middot; GPS &middot; Camera Tracking &middot; Web App &middot; <time datetime="2026-12-03">Started December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
 <p>Your own speed is the easiest number in the car &mdash; it is right there on the dashboard. The car next to you is another matter. PaceScope is my attempt at that second number: point the phone camera at the traffic, tap the car you are curious about, and get its estimated speed back in real time.</p>
 <p>The math combines two feeds. The phone&rsquo;s GPS reports my own speed continuously, smoothed so it does not jump around. A lightweight optical tracker locks onto the tapped car and watches how its apparent size and position in the frame change from moment to moment &mdash; growing means it is closing on me, shrinking means it is pulling away &mdash; and that relative pace, added to my GPS speed, is the target&rsquo;s speed. A manual pace-match fallback covers the conditions cameras hate, like night and glare, and an optional voice readout speaks the number so the driver never has to look down.</p>
 <p>The honest limitation, stated up front: a single phone camera is not a radar gun. Monocular speed estimation is an approximation, at its best with the target ahead in the frame or in the adjacent lane and the phone mounted steady &mdash; a car directly alongside the door leaves the frame too fast to measure. Treat the readout as a good estimate, not evidence.</p>
 <p>PaceScope runs as a persistent service on my NUC (nucwol3-ssd), served over Tailscale Serve HTTPS on its own tailnet-only port (8456). The secure origin is not optional: browsers only hand GPS and camera access to HTTPS pages, and tailnet-only means there is deliberately no public link. It is the first of three small in-car tools being built the same way &mdash; the speedometer and decibel meter below are its siblings.</p>
-<h3>Next steps</h3>
-<ul>
-<li>Finish the tap-to-track build with AGY and verify the service stays up as a persistent OpenRC service.</li>
-<li>Road-test the estimate against a pace car travelling at a known speed.</li>
-<li>Test the manual pace-match fallback after dark and in glare, where the camera tracker struggles.</li>
-</ul>
-<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and being built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
+<h3 id="pacescope-one-tap-refinement-20261203">One Tap Is the Whole Interface &mdash; December 3, 2026</h3>
+<p>The same-day refinement round stripped PaceScope down to the interaction I actually wanted: fire it up, tap one point on a vehicle, and let the calculations happen in the background. Color and edge boundary scanning now snaps the tracking box onto the tapped vehicle and classifies it automatically &mdash; Sedan, SUV / Pickup, Truck / Semi, or Motorcycle &mdash; so the vehicle-class presets no longer need picking by hand. GPS and the camera start on their own when the page loads, with permission state cached in sessionStorage so the browser prompts stop nagging on every visit.</p>
+<p>Gone entirely: the voice readout, the manual pace-match buttons, the 3-stripe timer, the demo simulator, and the manual class, FOV, and geometry controls described above &mdash; manual pace-match is effectively assumed to be 1:1 and hidden. Like its two siblings, PaceScope also lost its cross-service navigation links (each tool now stands alone, 1:1) and requests the screen wake lock automatically, re-acquiring it whenever the tab becomes visible again. AGY restarted the service and verified it live, with health checks returning 200. My own road-testing &mdash; the estimate against real traffic &mdash; is still to come.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Refinement designed and implemented by <strong>Antigravity CLI (AGY)</strong> at Andrew Van Ek&rsquo;s direction, and verified live by AGY after restart. Andrew&rsquo;s own road-testing is still pending. This credit applies to the December 3, 2026 follow-up.</p>
+<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
 <ul class="chips"><li>Computer Vision</li><li>GPS</li><li>Camera Tracking</li><li>Web App</li><li>Tailscale</li><li>Driving Tools</li></ul>
 </section>
 
 <section class="project-entry" aria-labelledby="ad-free-gps-speedometer-title">
 <h2 id="ad-free-gps-speedometer-title">Ad-Free GPS Speedometer &mdash; MPH at Home, KM/H for Canada, No Ads</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Driving Tools &middot; GPS &middot; Web App &middot; Tailscale &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Driving Tools &middot; GPS &middot; Web App &middot; Tailscale &middot; <time datetime="2026-12-03">Started December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
 <p>Phone speedometer apps work fine right up until the full-screen ad arrives, or the one clean app in the store turns out to be a subscription. This one is mine instead: a plain web page, no ads, no accounts, no tracking &mdash; just the number, big.</p>
 <p>It defaults to MPH, because home is Michigan, with a one-tap toggle to KM/H for Canada trips, and shows both at once: the big primary readout and a smaller secondary in the other unit. Around that core it keeps the genuinely useful extras and nothing else &mdash; a GPS accuracy badge so I know how much to trust the number, compass heading, trip distance, maximum and average speed, a windshield mirror HUD mode that flips the display for night-time dash reflection, and a screen wake lock so the phone does not sleep mid-drive.</p>
 <p>It runs as a persistent service on my NUC (nucwol3-ssd) behind Tailscale Serve HTTPS on its own tailnet-only port (8457): the GPS API needs a secure origin, and tailnet-only means no public link. Middle sibling of the three in-car tools on this page, between PaceScope above and the decibel meter below.</p>
-<h3>Next steps</h3>
-<ul>
-<li>Finish the build with AGY and verify the service persists across reboots.</li>
-<li>Compare the GPS readout against the car&rsquo;s own speedometer on a real drive.</li>
-<li>Test the mirror HUD mode at night and the KM/H toggle on the next Canada run.</li>
-</ul>
-<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and being built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
+<h3 id="gps-speedometer-phantom-dial-20261203">A Real Dial, Capped at 100 &mdash; December 3, 2026</h3>
+<p>The same-day refinement round gave the speedometer a phantom-style analog dial: white face, dark outer bezel, bold black ticks, a red needle and center hub, and the digital readout inset in a window. The dial tops out at 0&ndash;100 MPH &mdash; there is no need to go faster &mdash; and rescales to 0&ndash;160 when toggled to KM/H. GPS now starts automatically the moment the page loads, with permission state cached in sessionStorage, and the speed-alert presets are now OFF, 45, 55, 65, 75, 85, and 100. The Demo Sim is gone.</p>
+<p>Like its siblings, the speedometer lost its cross-service navigation links so the page stands completely alone, and it requests the screen wake lock automatically &mdash; on load, on interaction, and again whenever the tab becomes visible. AGY restarted the service and verified it live, with health checks returning 200. My own checks &mdash; the GPS readout against the car&rsquo;s speedometer on a real drive, the mirror HUD at night, the KM/H toggle on a Canada run &mdash; are still to come.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Refinement designed and implemented by <strong>Antigravity CLI (AGY)</strong> at Andrew Van Ek&rsquo;s direction, and verified live by AGY after restart. Andrew&rsquo;s own road-testing is still pending. This credit applies to the December 3, 2026 follow-up.</p>
+<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
 <ul class="chips"><li>GPS</li><li>Speedometer</li><li>HUD</li><li>Web App</li><li>Tailscale</li><li>Driving Tools</li></ul>
 </section>
 
 <section class="project-entry" aria-labelledby="ad-free-decibel-meter-title">
 <h2 id="ad-free-decibel-meter-title">Ad-Free Decibel Meter &mdash; A Sound Level Meter That Costs Nothing and Records Nothing</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Audio Tools &middot; Web Audio API &middot; Sound Measurement &middot; Web App &middot; Tailscale &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Audio Tools &middot; Web Audio API &middot; Sound Measurement &middot; Web App &middot; Tailscale &middot; <time datetime="2026-12-03">Started December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
 <p>Decibel meter apps are a small scandal: most are paid, subscription-locked, or stuffed with ads, for what is fundamentally the phone&rsquo;s microphone plus arithmetic. So this is mine &mdash; a browser page that does the arithmetic itself, free.</p>
 <p>It is built on the Web Audio API: the microphone stream is analyzed locally in the browser, and nothing is recorded or uploaded anywhere. The readout is an A-weighted decibel approximation &mdash; the weighting that tracks how ears actually perceive loudness &mdash; with live level, minimum / average / peak hold, a rolling time-history graph, frequency bars, and color-coded hearing-safety zones so a glance says whether a room, a concert, or a shop tool is in hearing-damage territory. A calibration offset, saved on the device, covers the honest catch: phone microphones vary in gain, so the number can be zeroed against a known reference instead of pretending every phone mic is a lab instrument.</p>
 <p>It runs as a persistent service on my NUC (nucwol3-ssd) behind Tailscale Serve HTTPS on its own tailnet-only port (8458) &mdash; microphone access requires a secure origin, and tailnet-only means no public link. Third of the three small tools AGY is building in this batch, after PaceScope and the GPS speedometer above.</p>
-<h3>Next steps</h3>
-<ul>
-<li>Finish the build with AGY and verify the service persists across reboots.</li>
-<li>Calibrate against a known reference and check the A-weighted readout against a second meter.</li>
-<li>Test the hearing-safety zones against real sources: conversation, traffic, power tools.</li>
-</ul>
-<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and being built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
+<h3 id="decibel-meter-simplification-20261203">Simpler Wins &mdash; December 3, 2026</h3>
+<p>The same-day refinement round gave the meter the same phantom-style dial treatment, scaled for actual decibels: 20&ndash;120 dB, major ticks every 20, red zone markings from 85 dB up, a red needle, and the digital dBA/dBC readout inset in a window. The microphone now starts automatically on page load, with permission state cached in sessionStorage. AGY also fixed a bug that left the readout stuck at 15.0 dBA: the analyser is now wired through a zero-gain sink so Safari and WebKit actually pull audio samples through the A-weighting filter chain, and readings only update once real audio frames arrive.</p>
+<p>The rest of the round was subtraction, at my direction: the response time-weighting is fixed to Medium and the toggle is gone; the calibration offset described above is removed &mdash; a good idea, but more complexity than I wanted; and CSV export and the Demo Sim are gone too. Like its siblings, the meter lost its cross-service navigation links and requests the screen wake lock automatically. AGY restarted the service and verified it live, with health checks returning 200. My own checks &mdash; the readout against a second meter and the hearing-safety zones against real sources &mdash; are still to come.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Refinement designed and implemented by <strong>Antigravity CLI (AGY)</strong> at Andrew Van Ek&rsquo;s direction, and verified live by AGY after restart. Andrew&rsquo;s own testing is still pending. This credit applies to the December 3, 2026 follow-up.</p>
+<p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. Designed and built by Antigravity CLI (AGY) on Andrew&rsquo;s NUC; this entry written by Muse (Meta).</p>
 <ul class="chips"><li>Web Audio API</li><li>Sound Meter</li><li>Web App</li><li>Tailscale</li><li>Audio Tools</li></ul>
 </section>
 
