@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 274 Workbench Captures across 6 Curated Categories
+ * - 279 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,161 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "myapps-web-browsing-flyout",
+        title: "Web Browsing Flyout: Firefox, Chrome, and Safari in One Panel",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-web-browsing-flyout.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-web-browsing-flyout-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_12.46.49\u202fPM.png",
+        tags: [
+            "MyApps Launchers",
+            "Web Browsing",
+            "Dock Flyout",
+            "macOS"
+        ],
+        summary: "The Web Browsing launcher\u2019s flyout open above the Dock on December 3, 2026: Firefox, Google Chrome, and Safari centered in a panel sized to fit them, its tail aimed at the sky-blue globe tile.",
+        sandboxObservation: "The Web Browsing launcher\u2019s flyout open above the Dock on December 3, 2026: Firefox, Google Chrome, and Safari centered in a panel sized to fit them, its tail aimed at the sky-blue globe tile.",
+        technicalBreakdown: "Web Browsing is one of nine Dock launchers generated from a single Swift/AppKit source: each app scans the folder that shares its name in ~/Applications and presents what it finds as a popover flyout anchored to its own Dock tile. This build sizes the panel to its grid, so three browsers get a three-column panel instead of the fixed-width bubble the first version used. The MyApps launcher system was directed by Andrew Van Ek and built by Muse.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_12.46.49\u202fPM.png.",
+            "Original dimensions: 1844 \u00d7 810 pixels.",
+            "Captured December 3, 2026, 12:46 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Every browser on the Mac, one click from the Dock \u2014 no Launchpad trip, no Spotlight typing.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "myapps-ai-social-flyout",
+        title: "AI & Social Flyout: ChatGPT, Gemini, Messages, Muse",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-ai-social-flyout.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-ai-social-flyout-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_12.46.39\u202fPM.png",
+        tags: [
+            "MyApps Launchers",
+            "AI & Social",
+            "Dock Flyout",
+            "macOS"
+        ],
+        summary: "The AI & Social flyout on December 3, 2026: ChatGPT, Gemini, Messages, and Muse in a single centered row, opened from the violet chat-bubble tile in the Dock below.",
+        sandboxObservation: "The AI & Social flyout on December 3, 2026: ChatGPT, Gemini, Messages, and Muse in a single centered row, opened from the violet chat-bubble tile in the Dock below.",
+        technicalBreakdown: "The four icons in the panel are symlinks in ~/Applications/AI & Social pointing at the real app bundles, so the originals never move. The picker re-reads the folder on every launch, which makes growing the group a one-step job: drop in another symlink and it appears in the flyout. The category exists because these are the chat front doors Andrew reaches for all day.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_12.46.39\u202fPM.png.",
+            "Original dimensions: 1378 \u00d7 510 pixels.",
+            "Captured December 3, 2026, 12:46 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Three AI assistants and the Messages app, grouped the way Andrew actually reaches for them.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "myapps-documents-flyout",
+        title: "Documents Flyout: macSVG, Notes, and ONLYOFFICE, Centered",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-documents-flyout.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-documents-flyout-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_12.46.18\u202fPM.png",
+        tags: [
+            "MyApps Launchers",
+            "Documents",
+            "Dock Flyout",
+            "macOS"
+        ],
+        summary: "The Documents launcher\u2019s flyout on December 3, 2026: macSVG, Notes, and ONLYOFFICE centered over the Dock, with the new category tiles \u2014 Codation\u2019s green angle brackets, the Bluestacks layers, Remote Access\u2019s teal monitor \u2014 lined up in the strip below.",
+        sandboxObservation: "The Documents launcher\u2019s flyout on December 3, 2026: macSVG, Notes, and ONLYOFFICE centered over the Dock, with the new category tiles \u2014 Codation\u2019s green angle brackets, the Bluestacks layers, Remote Access\u2019s teal monitor \u2014 lined up in the strip below.",
+        technicalBreakdown: "This capture shows the centered-grid build: short rows sit in the middle of the panel instead of hugging the left edge, the panel hugs its contents, and the \u2018Open in Finder\u2019 footer from the first version is gone. The tail is placed from the Dock\u2019s own geometry, read at launch, so the pointer lands on the tile that was clicked.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_12.46.18\u202fPM.png.",
+            "Original dimensions: 1298 \u00d7 512 pixels.",
+            "Captured December 3, 2026, 12:46 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Three document tools behind one gold tile \u2014 the centered, tightened flyout Andrew asked for.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "myapps-category-icons-closeup",
+        title: "Three New Tiles: Globe, Chat Bubbles, Play Button",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-category-icons-closeup.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-category-icons-closeup-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_12.38.14\u202fPM.png",
+        tags: [
+            "MyApps Launchers",
+            "Custom Icons",
+            "Dock",
+            "Icon Design"
+        ],
+        summary: "A close look at three of the new Dock tiles on December 3, 2026: a sky-blue globe for Web Browsing, violet chat bubbles with a spark for AI & Social, and an orange play button for Media.",
+        sandboxObservation: "A close look at three of the new Dock tiles on December 3, 2026: a sky-blue globe for Web Browsing, violet chat bubbles with a spark for AI & Social, and an orange play button for Media.",
+        technicalBreakdown: "The first category launchers all shipped wearing the same navy folder artwork, and side by side in the Dock they were hard to tell apart. The replacement set gives every category its own color and silhouette \u2014 rounded squares instead of folders, per Andrew\u2019s direction that the custom icons not be folders at all. Each design is applied to the launcher app and to the folder it scans.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_12.38.14\u202fPM.png.",
+            "Original dimensions: 274 \u00d7 142 pixels.",
+            "Captured December 3, 2026, 12:38 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Distinct at a glance: no two categories share a color, and none of them is a folder.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "myapps-navy-folder-dock",
+        title: "Before the Recolor: Five Navy Folders in a Row",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-navy-folder-dock.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-navy-folder-dock-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_12.29.57\u202fPM.png",
+        tags: [
+            "MyApps Launchers",
+            "Dock",
+            "Before and After",
+            "Icon Design"
+        ],
+        summary: "The Dock at 12:29 PM on December 3, 2026, before the icon pass: Bluestacks, Remote Access, Documents, Codation, and Monitoring & Recording all wearing near-identical navy folder icons.",
+        sandboxObservation: "The Dock at 12:29 PM on December 3, 2026, before the icon pass: Bluestacks, Remote Access, Documents, Codation, and Monitoring & Recording all wearing near-identical navy folder icons.",
+        technicalBreakdown: "Functionally the five launchers were already distinct \u2014 each opens its own flyout of grouped apps \u2014 but visually the uniform folders turned the Dock into a guessing game. This is the \u2018before\u2019 capture that prompted the redesign; within the hour every category had its own artwork, two more launchers had joined the strip, and the folders were gone.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_12.29.57\u202fPM.png.",
+            "Original dimensions: 506 \u00d7 156 pixels.",
+            "Captured December 3, 2026, 12:29 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The look that started the redesign: five folders, one color, no way to tell them apart at speed.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "thinkpad-w500-first-boot-pxe",
         title: "ThinkPad W500 First Boot: It POSTs",
