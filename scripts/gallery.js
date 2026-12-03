@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 283 Workbench Captures across 6 Curated Categories
+ * - 284 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "myapps-accessibility-profile-mdm-refusal",
+        title: "The Profile macOS Refused \u2014 Accessibility Grants Need an MDM Server",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/myapps-accessibility-profile-mdm-refusal.jpg",
+        thumb: "images/gallery/additions-2026-12-03/myapps-accessibility-profile-mdm-refusal-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_3.46.20_PM.png",
+        tags: [
+            "MyApps Launchers",
+            "macOS Tahoe",
+            "Accessibility",
+            "Configuration Profile",
+            "MDM"
+        ],
+        summary: "macOS Tahoe\u2019s Device Management pane \u2014 Settings \u2192 General \u2192 Device Management, where Tahoe moved configuration profiles \u2014 with the refusal dialog on top: \u201cProfile installation failed. The profile must originate from a user approved MDM server.\u201d Andrew captured it on December 3, 2026, at the moment the PPPC profile built for the ten MyApps Dock launchers was turned away: the profile meant to install their Accessibility grants once and make them permanent.",
+        sandboxObservation: "macOS Tahoe\u2019s Device Management pane \u2014 Settings \u2192 General \u2192 Device Management, where Tahoe moved configuration profiles \u2014 with the refusal dialog on top: \u201cProfile installation failed. The profile must originate from a user approved MDM server.\u201d Andrew captured it on December 3, 2026, at the moment the PPPC profile built for the ten MyApps Dock launchers was turned away: the profile meant to install their Accessibility grants once and make them permanent.",
+        technicalBreakdown: "The profile itself was sound \u2014 built for all ten launchers and verified against each app\u2019s re-signed identity (Andrew\u2019s own Apple Development certificate) before the install attempt. The refusal is a platform rule, not a defect in the file: macOS accepts an Accessibility-granting profile (a PPPC payload) only when it originates from a user-approved MDM server, and a personal, unmanaged Mac has no MDM to originate one. The durable fix is the signing work already done the same day: all ten launchers now carry one stable identity, so the Accessibility grants Andrew re-added manually persist across every future rebuild signed with that identity.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_3.46.20_PM.png.",
+            "Original dimensions: 764 \u00d7 822 pixels.",
+            "Captured December 3, 2026, 3:46 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The profile route ends at this dialog \u2014 the stable signing identity, not a profile, is what makes the launchers\u2019 Accessibility grants stick.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "freehpgamer-folding-at-home-project-15515",
         title: "Folding@Home Back on FREEHPGAMER \u2014 Project 15515 at 82%",
