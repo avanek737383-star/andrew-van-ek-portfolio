@@ -4926,6 +4926,65 @@
 
 		autoScheduleSeasonalTheme();
 
+		// Private palette QA cycler (desktop debugging aid; in-memory only, never stored anywhere)
+		(function initPaletteQaCycler() {
+			var qaDesktopQuery = window.matchMedia("(min-width: 1025px) and (hover: hover) and (pointer: fine)");
+			if (!qaDesktopQuery.matches) return;
+
+			var qaPaletteNames = ALL_SEASONAL_THEMES.map(function (t) { return t.slice(0, -6); }); // strip "-theme"
+			var qaTriggerWord = "theme";
+			var qaBuffer = "";
+
+			function qaCurrentStateIndex() {
+				for (var i = 0; i < ALL_SEASONAL_THEMES.length; i++) {
+					if (document.body.classList.contains(ALL_SEASONAL_THEMES[i])) return i + 1;
+				}
+				return 0; // 0 = standard palette (no seasonal class); 1..n = qaPaletteNames index + 1
+			}
+
+			function qaApplyPalette(name) {
+				suppressSeasonalToast = true;
+				clearAllSeasonalThemes();
+				if (name) {
+					document.body.classList.add(name + "-theme");
+					document.documentElement.classList.add(name + "-theme");
+					startSeasonalParticles(name);
+				}
+				suppressSeasonalToast = false;
+			}
+
+			function qaAdvancePalette() {
+				var stateCount = qaPaletteNames.length + 1;
+				var nextIndex = (qaCurrentStateIndex() + 1) % stateCount;
+				qaApplyPalette(nextIndex === 0 ? null : qaPaletteNames[nextIndex - 1]);
+			}
+
+			function qaIsEditableTarget(target) {
+				if (!target) return false;
+				var tag = target.tagName ? target.tagName.toLowerCase() : "";
+				if (tag === "input" || tag === "textarea" || tag === "select") return true;
+				if (target.isContentEditable) return true;
+				if (target.closest && target.closest("input, textarea, select, [contenteditable], form, .portfolio-chat, .portfolio-phone, .portfolio-chat-panel, .portfolio-phone-panel")) return true;
+				return false;
+			}
+
+			document.addEventListener("keydown", function (e) {
+				if (!qaDesktopQuery.matches) return;
+				if (qaIsEditableTarget(e.target)) { qaBuffer = ""; return; }
+				if (e.ctrlKey || e.altKey || e.metaKey) { qaBuffer = ""; return; }
+				if (e.key === "Shift" || e.key === "Control" || e.key === "Alt" || e.key === "Meta") return;
+				if (e.key && e.key.length === 1 && /[a-z]/i.test(e.key)) {
+					qaBuffer = (qaBuffer + e.key.toLowerCase()).slice(-qaTriggerWord.length);
+					if (qaBuffer === qaTriggerWord) {
+						qaBuffer = "";
+						qaAdvancePalette();
+					}
+				} else {
+					qaBuffer = "";
+				}
+			});
+		})();
+
 		// Mobile Device Shake Detection (Shake phone to toggle/turn off active theme!)
 		function initDeviceShakeToToggle() {
 			var lastX, lastY, lastZ;
