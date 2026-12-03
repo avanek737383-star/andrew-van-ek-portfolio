@@ -101,6 +101,31 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="bluestacks-zoom-workplace-title">
+<h2 id="bluestacks-zoom-workplace-title">Zoom Workplace in a BlueStacks Android VM</h2>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Windows &middot; BlueStacks &middot; Android 13 &middot; Zoom Workplace &middot; Virtualization &middot; <time datetime="2026-12-03">December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
+<p>The goal was simple to state: a BlueStacks Android VM on my Windows PC (FREEHPGAMER) that actually runs Zoom Workplace, so I can view the &ldquo;Available on Mobile&rdquo; presence status of the account that will be signed in there. Getting there took most of an afternoon, three Android instances, and one software update &mdash; because Zoom failed in a different way on almost every configuration thrown at it.</p>
+<h3>Three ways for Zoom to fail</h3>
+<ul>
+<li><strong>Android Pie (64-bit) instance:</strong> Zoom installed cleanly, showed its splash screen, and closed. Every time.</li>
+<li><strong>Fresh Android 13 instance:</strong> Zoom opened to its processor-compatibility notice and froze there &mdash; under the default Vulkan renderer, and again after switching to OpenGL-only graphics.</li>
+<li><strong>Android 13 with ARM 32-bit app libraries only:</strong> a documented workaround for hangs, tested in its own instance. Same freeze at the same notice. I confirmed this one myself, clicking &ldquo;Continue to use&rdquo; over and over: the app was hung, not the automation trying to drive it.</li>
+</ul>
+<h3>The fix was the update</h3>
+<p>What changed the outcome was not another settings permutation. Updating BlueStacks itself &mdash; from 5.22.166 to 5.22.296.1002 &mdash; turned the same standard Android 13 instance, with the same OpenGL-only graphics setting, into a working one: Zoom opened, responded, reached its welcome screen and meeting-join form, and survived a full restart of the VM. Because the working configuration was kept unchanged across the update, the update is the strongest explanation for the fix.</p>
+<h3>The working setup</h3>
+<ul>
+<li><strong>Instance:</strong> &ldquo;App Player 4&rdquo; &mdash; Android 13, OpenGL-only graphics, 4 CPU cores and 8 GB RAM, and now the only instance on the machine.</li>
+<li><strong>Zoom:</strong> the official Zoom Workplace APK, version 7.2.5.45052, downloaded from Zoom&rsquo;s own CDN (package <code>us.zoom.videomeetings</code>).</li>
+<li><strong>Shortcut:</strong> a &ldquo;Zoom Android&rdquo; desktop shortcut launches straight into App Player 4.</li>
+<li><strong>Cleanup:</strong> the two dead-end instances &mdash; App Player 3 (Pie) and App Player 5 (the ARM32 test) &mdash; were deleted once App Player 4 was verified, leaving a single working VM.</li>
+</ul>
+<h3>Not yet tested</h3>
+<p>Sign-in and an actual meeting &mdash; audio and video included &mdash; are still untested; I sign into the account myself. What is proven so far is that Zoom Workplace installs, launches, responds, and relaunches reliably in the VM, including across a full VM restart.</p>
+<p class="credit"><strong>Credit:</strong> Set up and debugged by ChatGPT Codex (OpenAI Codex), working at my direction on my Windows PC (FREEHPGAMER). I confirmed the compatibility-notice freeze manually mid-diagnosis and made the calls on the BlueStacks update and the instance cleanup. Entry written by Muse (Meta).</p>
+<ul class="chips"><li>Windows</li><li>BlueStacks</li><li>Android 13</li><li>Zoom Workplace</li><li>Virtualization</li><li>Troubleshooting</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="myapps-dock-launchers-title">
 <h2 id="myapps-dock-launchers-title">MyApps &mdash; A Custom Dock Launcher Suite for macOS</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>macOS &middot; Swift &middot; Dock Launchers &middot; Automation &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
