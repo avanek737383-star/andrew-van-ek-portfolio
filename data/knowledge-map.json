@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T17:00:04+00:00",
+  "generatedAt": "2026-12-03T20:00:04+00:00",
   "stats": {
-    "totalProjects": 119,
-    "totalNodes": 399,
-    "totalLinks": 814,
+    "totalProjects": 123,
+    "totalNodes": 411,
+    "totalLinks": 838,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,6 +415,154 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
+      "id": "mac-swap-storm-forensics-title",
+      "name": "The 37 GiB Swap Storm \u2014 Memory Forensics on a 16 GiB Mac",
+      "type": "project",
+      "domain": "forensics-recovery",
+      "domainName": "Digital Forensics & Recovery",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "December 3, 2026",
+      "val": 24,
+      "color": "#34d399",
+      "summary": "On the afternoon of December 3, 2026, my 16 GiB MacBook Air \u2014 my daily driver \u2014 ground to a halt. By the time anyone looked, the machine had 37,866 MiB of swap in use out of 38,912 MiB, load averages of 36.95 / 101.12 / 75.01, and swap traffic peaking around 588 MiB/s out and ...",
+      "tech": [
+        "Troubleshooting",
+        "Memory Forensics",
+        "Swap",
+        "Process Management"
+      ],
+      "tasks": [
+        {
+          "title": "ACE-Step (python3.12) \u2014 21G footprint, 8.9G of it compressed.",
+          "desc": "The ACE-Step 1.5 MLX music server on port 7860, up for about a day and seventeen hours. The largest single load on the machine, and it had s..."
+        },
+        {
+          "title": "BlueStacks \u2014 12G, essentially all of it compressed.",
+          "desc": "A Tiramisu64 Android instance under BlueAI, up about an hour and thirty-eight minutes."
+        },
+        {
+          "title": "A transformer benchmark (Python) \u2014 11G, almost none of it compressed, at 77% CPU.",
+          "desc": "/tmp/bench_transformer.py, launched over SSH about 38 minutes earlier and still actively training. This was the trigger: two mostly-idle gia..."
+        },
+        {
+          "title": "macOS TGOnDeviceInferenceProviderService \u2014 about 5G.",
+          "desc": "A system inference service, resident for nine days."
+        }
+      ],
+      "url": "projects.html#mac-swap-storm-forensics-title"
+    },
+    {
+      "id": "task-mac-swap-storm-forensics-title-0",
+      "name": "ACE-Step (python3.12) \u2014 21G footprint, 8.9G of it compressed.",
+      "type": "task",
+      "parentProject": "The 37 GiB Swap Storm \u2014 Memory Forensics on a 16 GiB Mac",
+      "parentId": "mac-swap-storm-forensics-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "The ACE-Step 1.5 MLX music server on port 7860, up for about a day and seventeen hours. The largest single load on the machine, and it had s...",
+      "url": "projects.html#mac-swap-storm-forensics-title"
+    },
+    {
+      "id": "task-mac-swap-storm-forensics-title-1",
+      "name": "BlueStacks \u2014 12G, essentially all of it compressed.",
+      "type": "task",
+      "parentProject": "The 37 GiB Swap Storm \u2014 Memory Forensics on a 16 GiB Mac",
+      "parentId": "mac-swap-storm-forensics-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "A Tiramisu64 Android instance under BlueAI, up about an hour and thirty-eight minutes.",
+      "url": "projects.html#mac-swap-storm-forensics-title"
+    },
+    {
+      "id": "task-mac-swap-storm-forensics-title-2",
+      "name": "A transformer benchmark (Python) \u2014 11G, almost none of it compressed, at 77% CPU.",
+      "type": "task",
+      "parentProject": "The 37 GiB Swap Storm \u2014 Memory Forensics on a 16 GiB Mac",
+      "parentId": "mac-swap-storm-forensics-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "/tmp/bench_transformer.py, launched over SSH about 38 minutes earlier and still actively training. This was the trigger: two mostly-idle gia...",
+      "url": "projects.html#mac-swap-storm-forensics-title"
+    },
+    {
+      "id": "task-mac-swap-storm-forensics-title-3",
+      "name": "macOS TGOnDeviceInferenceProviderService \u2014 about 5G.",
+      "type": "task",
+      "parentProject": "The 37 GiB Swap Storm \u2014 Memory Forensics on a 16 GiB Mac",
+      "parentId": "mac-swap-storm-forensics-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "A system inference service, resident for nine days.",
+      "url": "projects.html#mac-swap-storm-forensics-title"
+    },
+    {
+      "id": "pacescope-target-car-speed-title",
+      "name": "PaceScope \u2014 Tap a Car, Read Its Speed",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 3, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Your own speed is the easiest number in the car \u2014 it is right there on the dashboard. The car next to you is another matter. PaceScope is my attempt at that second number: point the phone camera at the traffic, tap the car you are curious about, and get its estimated speed bac...",
+      "tech": [
+        "Computer Vision",
+        "GPS",
+        "Camera Tracking",
+        "Web App"
+      ],
+      "tasks": [],
+      "url": "projects.html#pacescope-target-car-speed-title"
+    },
+    {
+      "id": "ad-free-gps-speedometer-title",
+      "name": "Ad-Free GPS Speedometer \u2014 MPH at Home, KM/H for Canada, No Ads",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 3, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Phone speedometer apps work fine right up until the full-screen ad arrives, or the one clean app in the store turns out to be a subscription. This one is mine instead: a plain web page, no ads, no accounts, no tracking \u2014 just the number, big.",
+      "tech": [
+        "GPS",
+        "Web App",
+        "Tailscale"
+      ],
+      "tasks": [],
+      "url": "projects.html#ad-free-gps-speedometer-title"
+    },
+    {
+      "id": "ad-free-decibel-meter-title",
+      "name": "Ad-Free Decibel Meter \u2014 A Sound Level Meter That Costs Nothing and Records Nothing",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 3, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Decibel meter apps are a small scandal: most are paid, subscription-locked, or stuffed with ads, for what is fundamentally the phone\u2019s microphone plus arithmetic. So this is mine \u2014 a browser page that does the arithmetic itself, free.",
+      "tech": [
+        "Web Audio API",
+        "Sound Measurement",
+        "Web App",
+        "Tailscale"
+      ],
+      "tasks": [],
+      "url": "projects.html#ad-free-decibel-meter-title"
+    },
+    {
       "id": "google-voice-code-forwarding-title",
       "name": "Two Voice Numbers, One Inbox \u2014 Consolidating Google Voice Into Gmail",
       "type": "project",
@@ -487,7 +635,7 @@
       "status": "in-progress",
       "statusLabel": "In Progress",
       "date": "Started December 1, 2026",
-      "val": 16,
+      "val": 24,
       "color": "#f59e0b",
       "summary": "An AI I can ask questions to that behaves like a tutor instead of an answer machine: it explains a concept, then turns around and quizzes me on it, checks my answers, and re-explains whatever I miss. The use case is quiz and pre-exam prep \u2014 the immediate proving ground is fina...",
       "tech": [
@@ -495,7 +643,72 @@
         "Exam Prep",
         "Knowledge Base Grounding"
       ],
-      "tasks": [],
+      "tasks": [
+        {
+          "title": "Voice in",
+          "desc": "push-to-talk speech recognition, with typed input always available."
+        },
+        {
+          "title": "Voice out",
+          "desc": "Edge neural text-to-speech (en-US-AvaNeural)."
+        },
+        {
+          "title": "Brain",
+          "desc": "the local Liquid LFM2.5-1.2B in LM Studio, grounded by retrieval over two knowledge-base files \u2014 the CIS 457/458 final study guide and the C..."
+        },
+        {
+          "title": "Verified end to end",
+          "desc": "asked about stateful vs. stateless firewalls, the tutor retrieved the guide\u2019s firewall-types section and returned a correct, grounded answer..."
+        }
+      ],
+      "url": "projects.html#ai-tutor-quiz-prep-title"
+    },
+    {
+      "id": "task-ai-tutor-quiz-prep-title-0",
+      "name": "Voice in",
+      "type": "task",
+      "parentProject": "AI Tutor \u2014 Ask Anything, Then It Quizzes You Back",
+      "parentId": "ai-tutor-quiz-prep-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "push-to-talk speech recognition, with typed input always available.",
+      "url": "projects.html#ai-tutor-quiz-prep-title"
+    },
+    {
+      "id": "task-ai-tutor-quiz-prep-title-1",
+      "name": "Voice out",
+      "type": "task",
+      "parentProject": "AI Tutor \u2014 Ask Anything, Then It Quizzes You Back",
+      "parentId": "ai-tutor-quiz-prep-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Edge neural text-to-speech (en-US-AvaNeural).",
+      "url": "projects.html#ai-tutor-quiz-prep-title"
+    },
+    {
+      "id": "task-ai-tutor-quiz-prep-title-2",
+      "name": "Brain",
+      "type": "task",
+      "parentProject": "AI Tutor \u2014 Ask Anything, Then It Quizzes You Back",
+      "parentId": "ai-tutor-quiz-prep-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the local Liquid LFM2.5-1.2B in LM Studio, grounded by retrieval over two knowledge-base files \u2014 the CIS 457/458 final study guide and the C...",
+      "url": "projects.html#ai-tutor-quiz-prep-title"
+    },
+    {
+      "id": "task-ai-tutor-quiz-prep-title-3",
+      "name": "Verified end to end",
+      "type": "task",
+      "parentProject": "AI Tutor \u2014 Ask Anything, Then It Quizzes You Back",
+      "parentId": "ai-tutor-quiz-prep-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "asked about stateful vs. stateless firewalls, the tutor retrieved the guide\u2019s firewall-types section and returned a correct, grounded answer...",
       "url": "projects.html#ai-tutor-quiz-prep-title"
     },
     {
@@ -3932,7 +4145,7 @@
       "date": "November 29, 2026",
       "val": 24,
       "color": "#c084fc",
-      "summary": "The AI Music Generator\u2019s launcher now performs the same launch-time stats check as the Scam Defense Dashboard. On every launch \u2014 including launches that find the studio already running \u2014 it counts the finalized tracks in the Google Drive archive folder 06. Music Auditing/AI Ge...",
+      "summary": "The AI Music Generator launcher\u2019s browser open now uses the tab-aware opener rolled out across Andrew\u2019s tool launchers on December 3: the page opens as a new tab in Chrome\u2019s existing front window instead of a new window, with the plain open kept as a fallback if the scripted r...",
       "tech": [
         "Apple Silicon Metal (MPS)",
         "Gradio Web Studio",
@@ -7064,6 +7277,126 @@
   ],
   "links": [
     {
+      "source": "domain-forensics-recovery",
+      "target": "mac-swap-storm-forensics-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "task-mac-swap-storm-forensics-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "task-mac-swap-storm-forensics-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "task-mac-swap-storm-forensics-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "task-mac-swap-storm-forensics-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-swap-storm-forensics-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "pacescope-target-car-speed-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "ad-free-gps-speedometer-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ad-free-gps-speedometer-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-gps-speedometer-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "ad-free-decibel-meter-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-ai-agents",
       "target": "google-voice-code-forwarding-title",
       "type": "domain-project",
@@ -7128,6 +7461,30 @@
       "target": "ai-tutor-quiz-prep-title",
       "type": "domain-project",
       "distance": 65
+    },
+    {
+      "source": "ai-tutor-quiz-prep-title",
+      "target": "task-ai-tutor-quiz-prep-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-tutor-quiz-prep-title",
+      "target": "task-ai-tutor-quiz-prep-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-tutor-quiz-prep-title",
+      "target": "task-ai-tutor-quiz-prep-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-tutor-quiz-prep-title",
+      "target": "task-ai-tutor-quiz-prep-title-3",
+      "type": "project-task",
+      "distance": 26
     },
     {
       "source": "ai-tutor-quiz-prep-title",
