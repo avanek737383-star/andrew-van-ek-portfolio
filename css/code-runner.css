@@ -967,3 +967,171 @@
 	.editor-pane .pane-header { flex-wrap: wrap; gap: 8px; }
 	.editor-tools { flex-wrap: wrap; }
 }
+
+/* ============================================================
+   Code Runner Theme Pass (Dec 3, 2026)
+   The runner's chrome now consumes the site's seasonal theme
+   tokens (--s-*) the same way the rest of the site does, with
+   the site's default palette as fallback when no seasonal
+   theme is active:
+   - Hero: stays a dark showcase card (styles.css already maps
+     it to --s-dark-grad under every seasonal theme); its inner
+     text and spec ribbon now follow the theme's on-dark accent
+     tokens instead of the hard-coded navy/sky palette.
+   - Toolbar and pane framing: light themed surfaces, same
+     treatment as the Knowledge Map control shelf (Dec 3).
+   - Editor and terminal panes themselves stay dark by design
+     (code surfaces read best dark); only their framing, tabs,
+     badges, and controls are themed. The SQL/ASM sub-views and
+     the Error Coach live inside the dark panes and keep their
+     dark styling; the MFA modal is a floating dark dialog and
+     is likewise unchanged.
+   ============================================================ */
+
+/* --- Hero contents under seasonal themes (dark showcase card) --- */
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .runner-subtitle {
+	color: var(--s-accent-text-on-dark);
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .runner-spec-ribbon {
+	background: var(--s-dark-banner);
+	border-color: var(--s-border-accent);
+	color: var(--s-accent-text-on-dark);
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .spec-highlight {
+	color: var(--s-accent-bright);
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .spec-sep {
+	color: var(--s-accent-bright);
+}
+
+/* --- Control toolbar: light themed surface --- */
+.runner-toolbar {
+	background: var(--s-tint, #ffffff);
+	border: 1px solid var(--s-border-light, #d5e0eb);
+	border-top: 3px solid var(--s-primary, #155b97);
+	box-shadow: 0 3px 14px var(--s-shadow, rgba(21, 47, 73, 0.08));
+	color: #334155;
+}
+
+.toolbar-label {
+	color: var(--s-heading, #18334d);
+}
+
+.runner-select {
+	background: #ffffff;
+	color: #1e293b;
+	border-color: #c3d2e0;
+}
+
+.runner-select:focus {
+	border-color: var(--s-primary, #155b97);
+	box-shadow: 0 0 0 3px var(--s-shadow, rgba(21, 91, 151, 0.18));
+}
+
+.mfa-badge {
+	background: rgba(16, 185, 129, 0.12);
+	color: #065f46;
+	border-color: rgba(16, 185, 129, 0.35);
+}
+
+.mfa-badge.locked {
+	background: rgba(245, 158, 11, 0.14);
+	color: #92400e;
+	border-color: rgba(245, 158, 11, 0.4);
+}
+
+.mfa-badge.verified {
+	background: rgba(168, 85, 247, 0.12);
+	color: #7c3aed;
+	border-color: rgba(168, 85, 247, 0.35);
+}
+
+.btn-reset {
+	background: #ffffff;
+	border: 1px solid var(--s-border-light, #d5e0eb);
+	color: #475569;
+}
+
+.btn-reset:hover {
+	background: var(--s-tint-2, #f1f5f9);
+	border-color: var(--s-primary, #155b97);
+	color: var(--s-heading, #18334d);
+}
+
+/* --- Pane framing: light themed headers over the dark panes --- */
+.editor-pane, .results-pane {
+	border: 1px solid var(--s-border-light, #d5e0eb);
+	box-shadow: 0 3px 14px var(--s-shadow, rgba(21, 47, 73, 0.08));
+}
+
+.pane-header {
+	background: var(--s-tint, #ffffff);
+	border-bottom: 1px solid var(--s-border-light, #d5e0eb);
+	color: #334155;
+}
+
+.pane-tab {
+	color: #475569;
+}
+
+.pane-tab:hover {
+	color: var(--s-heading, #18334d);
+}
+
+.pane-tab.active {
+	color: var(--s-heading, #18334d);
+	border-bottom-color: var(--s-primary, #155b97);
+}
+
+.btn-run {
+	background: var(--s-primary, #155b97);
+	box-shadow: 0 2px 10px var(--s-shadow, rgba(2, 132, 199, 0.3));
+}
+
+.btn-run:hover:not(:disabled) {
+	background: var(--s-primary-hover, #0369a1);
+}
+
+.btn-editor-action {
+	background: #ffffff;
+	border-color: #c3d2e0;
+	color: #475569;
+}
+
+.btn-editor-action:hover {
+	background: var(--s-tint-2, #f1f5f9);
+	border-color: var(--s-primary, #155b97);
+	color: var(--s-heading, #18334d);
+}
+
+.editor-syntax-status {
+	background: rgba(16, 185, 129, 0.12);
+	color: #065f46;
+	border-color: rgba(16, 185, 129, 0.35);
+}
+
+.editor-syntax-status.has-errors {
+	background: rgba(239, 68, 68, 0.1);
+	color: #b91c1c;
+	border-color: rgba(239, 68, 68, 0.35);
+}
+
+.meta-tag {
+	background: #ffffff;
+	color: #475569;
+	border-color: var(--s-border-light, #d5e0eb);
+}
+
+.meta-status {
+	color: #64748b;
+}
+
+.meta-status.success { color: #065f46; }
+.meta-status.error { color: #b91c1c; }
+.meta-status.running { color: var(--s-heading, #18334d); }
+
+.keyboard-hint kbd {
+	background: #f1f5f9;
+	border-color: #cbd5e1;
+	color: #334155;
+}

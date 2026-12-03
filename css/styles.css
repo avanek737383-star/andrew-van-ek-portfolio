@@ -9773,6 +9773,20 @@ html.winter-theme {
     color: #ffffff !important;
 }
 
+/* DUCO Total Card: its background becomes var(--s-primary) in the group above,
+   so every text element on it needs the light on-primary treatment — the generic
+   heading/accent colors are unreadable on that surface in every seasonal theme */
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-label,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-amount,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-usd {
+    color: #ffffff !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-update,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-note,
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .duco-total-card .computing-refresh p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
 /* Soft Tinted Pills, Badges & Light Cards */
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .commendations-meta-pill,
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .gallery-credit-pill,
