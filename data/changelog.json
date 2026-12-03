@@ -1,11 +1,65 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T19:17:02+00:00",
-  "sourceHead": "bda4328cdc6831f170d68c30c48ab8e7b15b6c1c",
-  "count": 959,
+  "generatedAt": "2026-12-03T20:17:02+00:00",
+  "sourceHead": "7836126980f8a9ae3922508b786767e28b901412",
+  "count": 968,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7836126980f8a9ae3922508b786767e28b901412",
+      "date": "2026-12-03T15:16:29-05:00",
+      "subject": "AI Tutor follow-up: live-test polish \u2014 smile and cowboy hat, self-starting brain, fixed listening with live transcript, synced captions, tailnet HTTPS \u2014 Dec 3, 2026",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b406d8d95b9ec0c1b2788ec67e58f06d715f7d41",
+      "date": "2026-12-03T15:11:41-05:00",
+      "subject": "Update live File Converter telemetry: 8 files converted, 992.3 KB output",
+      "category": "Feature"
+    },
+    {
+      "sha": "4ae93a7e077cb32256c463b9bb952ce5ff1f05d2",
+      "date": "2026-12-03T15:01:41-05:00",
+      "subject": "New project: MyApps \u2014 a custom Dock launcher suite for macOS (In Progress) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "a671be32483fecc0acc5237850e78a5a934ee29e",
+      "date": "2026-12-03T15:00:05-05:00",
+      "subject": "Auto-refresh search index & 3D knowledge map [skip ci]",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3d54f5091d218c820f1bd7bb22a1fa868a317927",
+      "date": "2026-12-03T14:34:52-05:00",
+      "subject": "Update live File Converter telemetry: 5 files converted, 823.5 KB output",
+      "category": "Feature"
+    },
+    {
+      "sha": "449174b36218818128ffb83cf35d410c55d78055",
+      "date": "2026-12-03T14:34:31-05:00",
+      "subject": "New project: The 37 GiB Swap Storm \u2014 memory forensics on a 16 GiB Mac (Completed) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "dbd71aa3311c44689708ba203d24c442663b5ca4",
+      "date": "2026-12-03T14:29:30-05:00",
+      "subject": "Project follow-up: Pure CD/DVD holder master plate & Dec 1 set renders (4 STL previews, AGY) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "8b4dbea5d422f7b934acf8e0be9da14e5005f4b4",
+      "date": "2026-12-03T14:24:29-05:00",
+      "subject": "Project follow-up: Local File Converter real progress, URL import & auto-save \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "23184045a2042254ef5b4963d841079aef9e2f58",
+      "date": "2026-12-03T14:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "bda4328cdc6831f170d68c30c48ab8e7b15b6c1c",
       "date": "2026-12-03T14:08:27-05:00",
