@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T04:17:01+00:00",
-  "sourceHead": "66ec1f8bcaff460d136062a9367e2d0a0e60f9a0",
-  "count": 935,
+  "generatedAt": "2026-12-03T05:17:01+00:00",
+  "sourceHead": "7642cb3fcee0612939d2c331b46522da469093c1",
+  "count": 940,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7642cb3fcee0612939d2c331b46522da469093c1",
+      "date": "2026-12-02T23:31:48-05:00",
+      "subject": "Reword Google Voice project entry: two numbers, one inbox framing",
+      "category": "Feature"
+    },
+    {
+      "sha": "ceffdfb30ad09d71fc970b61740820fc17ef0a6b",
+      "date": "2026-12-02T23:26:54-05:00",
+      "subject": "New project entry: Google Voice Code Forwarding \u2014 Toward Sign-Ins That Finish Themselves (In Progress)",
+      "category": "Feature"
+    },
+    {
+      "sha": "19aa0c42df4c92d35a600aadec6acb20537bccb7",
+      "date": "2026-12-02T23:25:13-05:00",
+      "subject": "Shield globe telemetry drawer from seasonal theme leaks + brighten drawer section headings; maintenance entries 737-738",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "77de57ee263e3471c172bf3f53105ea12006d8a8",
+      "date": "2026-12-02T23:19:28-05:00",
+      "subject": "Restore visible Christmas/Winter snowfall: deeper sky-blue flakes, stronger draw, snow-theme canvas opacity 0.55 (layering unchanged, behind content); maintenance entry 736",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "04e27b8acbadf124234f7c93900cc02a4e033d25",
+      "date": "2026-12-02T23:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "66ec1f8bcaff460d136062a9367e2d0a0e60f9a0",
       "date": "2026-12-02T23:16:32-05:00",
