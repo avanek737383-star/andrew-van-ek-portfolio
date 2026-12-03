@@ -6,7 +6,7 @@
      site's own /api/room-sensors relay as fallback): Circuit Playground Bluefruit.
    - Open-Meteo (same call the homepage weather widget makes, at its default
      Allendale, MI location): homepage weather.
-   Anything that cannot be read from the browser is shown honestly as "No data". */
+   Anything that cannot be read from the browser is shown honestly as "Unavailable". */
 (function () {
 	"use strict";
 
@@ -45,7 +45,7 @@
 		var pill = byId("pill-" + key);
 		if (pill) {
 			pill.className = "status-pill status-pill-" +
-				(kind === "up" ? "up" : kind === "busy" ? "busy" : kind === "down" ? "down" : kind === "idle" ? "idle" : "unknown");
+				(kind === "up" ? "up" : kind === "busy" ? "busy" : kind === "nodata" ? "busy" : kind === "down" ? "down" : kind === "idle" ? "idle" : "unknown");
 			pill.innerHTML = "";
 			var dot = document.createElement("span");
 			dot.className = "status-dot";
@@ -109,9 +109,9 @@
 
 		if (!sentences.length) {
 			banner.className = "status-banner status-banner-ok";
-			banner.textContent = "All essential services are up.";
+			banner.textContent = "All essential services are working.";
 		} else {
-			if (anyHealthy) sentences.push("Everything else is up.");
+			if (anyHealthy) sentences.push("Everything else is working.");
 			banner.className = "status-banner status-banner-warn";
 			banner.textContent = sentences.join(" ");
 		}
@@ -124,21 +124,21 @@
 			var modelName = data && data.model && data.model.name ? data.model.name : "the local model";
 
 			if (status === "online") {
-				setRow("chatbot", "up", "Up", "Ask Nemo is answering \u2014 " + modelName + " is loaded on the homelab PC.");
-				setRow("sms", "up", "Up", "Text +1 (912) 915-3851 and the AI answers.");
-				setRow("phone", "up", "Up", "Call +1 (912) 915-3851 and the voice AI answers.");
+				setRow("chatbot", "up", "Working", "Ask Nemo is answering \u2014 " + modelName + " is loaded on the homelab PC.");
+				setRow("sms", "up", "Working", "Text +1 (912) 915-3851 and the AI answers.");
+				setRow("phone", "up", "Working", "Call +1 (912) 915-3851 and the voice AI answers.");
 				setRow("training", "idle", "Not running", "No training run is active \u2014 the GPU is serving the AI services.");
 			} else if (status === "busy") {
-				setRow("chatbot", "busy", "Busy", "Paused \u2014 the PC is hard at work training right now. Please check back later!");
-				setRow("sms", "busy", "Busy", "Paused while training runs \u2014 the AI can\u2019t answer texts until it finishes.");
-				setRow("phone", "busy", "Busy", "Paused while training runs \u2014 the voice AI can\u2019t answer calls until it finishes.");
+				setRow("chatbot", "busy", "Unavailable", "Paused \u2014 the PC is hard at work training right now. Please check back later!");
+				setRow("sms", "busy", "Unavailable", "Paused while training runs \u2014 the AI can\u2019t answer texts until it finishes.");
+				setRow("phone", "busy", "Unavailable", "Paused while training runs \u2014 the voice AI can\u2019t answer calls until it finishes.");
 				setRow("training", "busy", "Training", "VanEk-100M is training on the PC\u2019s GPU \u2014 chat, texting, and the phone AI are paused until it finishes.");
 			} else {
 				backendStatus = "offline";
-				setRow("chatbot", "busy", "Busy", "Can\u2019t reach the AI PC right now.");
-				setRow("sms", "busy", "Busy", "Can\u2019t reach the AI PC right now.");
-				setRow("phone", "busy", "Busy", "Can\u2019t reach the AI PC right now.");
-				setRow("training", "nodata", "No data", "Couldn\u2019t tell \u2014 the AI PC isn\u2019t answering.");
+				setRow("chatbot", "busy", "Unavailable", "Can\u2019t reach the AI PC right now.");
+				setRow("sms", "busy", "Unavailable", "Can\u2019t reach the AI PC right now.");
+				setRow("phone", "busy", "Unavailable", "Can\u2019t reach the AI PC right now.");
+				setRow("training", "nodata", "Unavailable", "Couldn\u2019t tell \u2014 the AI PC isn\u2019t answering.");
 			}
 
 			var sys = data && data.system ? data.system : null;
@@ -146,17 +146,17 @@
 				var detail = "VRAM " + (sys.gpu_memory_used_mb / 1024).toFixed(1) + " / " + (sys.gpu_memory_total_mb / 1024).toFixed(1) + " GB";
 				if (typeof sys.gpu_temperature_c === "number") detail = "GPU " + Math.round(sys.gpu_temperature_c) + "\u00B0C \u00B7 " + detail;
 				if (typeof sys.gpu_percent === "number") detail += " \u00B7 GPU load " + Math.round(sys.gpu_percent) + "%";
-				setRow("gpu", "up", "Up", detail + ".");
+				setRow("gpu", "up", "Working", detail + ".");
 			} else {
-				setRow("gpu", "nodata", "No data", "The PC didn\u2019t send GPU telemetry with the last check.");
+				setRow("gpu", "nodata", "Unavailable", "The PC didn\u2019t send GPU telemetry with the last check.");
 			}
 		}).catch(function () {
 			backendStatus = "unknown";
-			setRow("chatbot", "nodata", "No data", "Couldn\u2019t check just now.");
-			setRow("sms", "nodata", "No data", "Couldn\u2019t check just now.");
-			setRow("phone", "nodata", "No data", "Couldn\u2019t check just now.");
-			setRow("training", "nodata", "No data", "Couldn\u2019t check just now.");
-			setRow("gpu", "nodata", "No data", "Couldn\u2019t check just now.");
+			setRow("chatbot", "nodata", "Unavailable", "Couldn\u2019t check just now.");
+			setRow("sms", "nodata", "Unavailable", "Couldn\u2019t check just now.");
+			setRow("phone", "nodata", "Unavailable", "Couldn\u2019t check just now.");
+			setRow("training", "nodata", "Unavailable", "Couldn\u2019t check just now.");
+			setRow("gpu", "nodata", "Unavailable", "Couldn\u2019t check just now.");
 		}).finally(function () {
 			settled.backend = true;
 			renderBanner();
@@ -165,7 +165,7 @@
 
 	function renderSensors(data) {
 		if (!data || typeof data.temperature_f !== "number") {
-			setRow("sensors", "nodata", "No data", "The sensor board isn\u2019t reporting right now.");
+			setRow("sensors", "nodata", "Unavailable", "The sensor board isn\u2019t reporting right now.");
 			return;
 		}
 		var detail = Math.round(data.temperature_f) + "\u00B0F";
@@ -174,13 +174,13 @@
 		if (typeof data.age_seconds === "number" && data.age_seconds > 90) {
 			detail += " \u00B7 reading " + Math.max(1, Math.round(data.age_seconds / 60)) + " min old";
 		}
-		setRow("sensors", "up", "Up", detail + " \u2014 the Circuit Playground Bluefruit is reporting.");
+		setRow("sensors", "up", "Working", detail + " \u2014 the Circuit Playground Bluefruit is reporting.");
 	}
 
 	function checkSensors() {
 		return fetchJson(SENSORS_URL).then(renderSensors).catch(function () {
 			return fetchJson(SENSORS_FALLBACK_URL).then(renderSensors).catch(function () {
-				setRow("sensors", "nodata", "No data", "Couldn\u2019t read the sensor feed just now.");
+				setRow("sensors", "nodata", "Unavailable", "Couldn\u2019t read the sensor feed just now.");
 			});
 		}).finally(function () {
 			settled.sensors = true;
@@ -202,10 +202,10 @@
 		return fetchJson(WEATHER_URL).then(function (data) {
 			if (!data || !data.current || typeof data.current.temperature_2m !== "number") throw new Error("No current weather");
 			var label = WEATHER_LABELS[data.current.weather_code] || "Conditions reported";
-			setRow("weather", "up", "Up",
+			setRow("weather", "up", "Working",
 				Math.round(data.current.temperature_2m) + "\u00B0F \u00B7 " + label + " in Allendale, MI \u2014 Open-Meteo is answering, so the homepage forecast is live.");
 		}).catch(function () {
-			setRow("weather", "nodata", "No data", "Open-Meteo didn\u2019t answer just now.");
+			setRow("weather", "nodata", "Unavailable", "Open-Meteo didn\u2019t answer just now.");
 		}).finally(function () {
 			settled.weather = true;
 			renderBanner();
