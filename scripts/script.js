@@ -251,6 +251,9 @@
 			'    </div>',
 			'  </header>',
 			'  <div class="portfolio-phone-body">',
+			'    <div class="phone-busy-banner" role="status" hidden>',
+			'      <p>⏳ The PC is hard at work training right now. Please check back later!</p>',
+			'    </div>',
 			'    <div class="phone-number-banner">',
 			'      <div class="phone-banner-digits">+1 (912) 915-3851</div>',
 			'      <div class="phone-banner-actions">',
@@ -301,6 +304,9 @@
 			'      <button class="portfolio-chat-close" type="button" aria-label="Close chat">&times;</button>',
 			'    </div>',
 			'  </header>',
+			'  <div class="portfolio-chat-busy" role="status" hidden>',
+			'    <p>⏳ The PC is hard at work training right now. Please check back later!</p>',
+			'  </div>',
 			'  <div class="portfolio-chat-messages" role="log" aria-live="polite"></div>',
 			'  <form class="portfolio-chat-form">',
 			'    <label class="sr-only" for="portfolio-chat-input">Message</label>',
@@ -324,6 +330,12 @@
 		var phonePanel = phoneWrapper.querySelector(".portfolio-phone-panel");
 		var phoneClose = phoneWrapper.querySelector(".portfolio-phone-close");
 		var phoneCopyBtn = phoneWrapper.querySelector("#phone-copy-btn");
+		var chatBusy = chatWrapper.querySelector(".portfolio-chat-busy");
+		var chatNote = chatWrapper.querySelector(".portfolio-chat-note");
+		var phoneBusy = phoneWrapper.querySelector(".phone-busy-banner");
+		var phoneBanner = phoneWrapper.querySelector(".phone-number-banner");
+		var phoneTutorial = phoneWrapper.querySelector(".phone-tutorial-section");
+		var assistantBusy = false;
 
 		var initialCheckDone = false;
 
@@ -348,7 +360,7 @@
 			if (open) {
 				setPhoneOpen(false);
 				messages.scrollTop = messages.scrollHeight;
-				if (shouldFocus) {
+				if (shouldFocus && !assistantBusy) {
 					setTimeout(function () {
 						try { input.focus({ preventScroll: true }); } catch (error) { input.focus(); }
 					}, 150);
@@ -414,35 +426,39 @@
 			setChatOpen(open, shouldFocus);
 		}
 
+		function renderAvailability() {
+			// The chat and hotline widgets stay visible at all times so
+			// the features stay advertised. While the host PC is busy
+			// (gateway status is not "online" -- e.g. its GPU is busy
+			// with AI training), opening either widget shows a busy
+			// message, like a busy signal, instead of the live assistant.
+			chatWrapper.hidden = false;
+			phoneWrapper.hidden = false;
+			if (chatBusy) chatBusy.hidden = !assistantBusy;
+			if (messages) messages.hidden = assistantBusy;
+			if (form) form.hidden = assistantBusy;
+			if (chatNote) chatNote.hidden = assistantBusy;
+			if (phoneBusy) phoneBusy.hidden = !assistantBusy;
+			if (phoneBanner) phoneBanner.hidden = assistantBusy;
+			if (phoneTutorial) phoneTutorial.hidden = assistantBusy;
+		}
+
 		async function checkAvailability() {
 			try {
 				var response = await fetch(statusUrl, { cache: "no-store" });
 				var data = await response.json();
-				var available = response.ok && data.status === "online";
-				chatWrapper.hidden = !available;
-				phoneWrapper.hidden = !available;
-				if (!available) {
-					chatPanel.hidden = true;
-					chatToggle.hidden = true;
-					phonePanel.hidden = true;
-					phoneToggle.hidden = true;
-				} else if (!initialCheckDone) {
-					phoneToggle.hidden = false;
-					chatToggle.hidden = false;
+				assistantBusy = !(response.ok && data.status === "online");
+			} catch (error) {
+				assistantBusy = true;
+			} finally {
+				renderAvailability();
+				if (!initialCheckDone && !assistantBusy) {
 					var wasOpen = false;
 					try {
 						wasOpen = localStorage.getItem(STORAGE_OPEN_KEY) === "true";
 					} catch (e) {}
 					if (wasOpen) setChatOpen(true, false);
 				}
-			} catch (error) {
-				chatWrapper.hidden = true;
-				phoneWrapper.hidden = true;
-				chatPanel.hidden = true;
-				chatToggle.hidden = true;
-				phonePanel.hidden = true;
-				phoneToggle.hidden = true;
-			} finally {
 				initialCheckDone = true;
 			}
 		}

@@ -6860,6 +6860,45 @@ body.search-modal-open {
     display: none !important;
 }
 
+/* Busy state: while the host PC is busy (e.g. AI training), the open chat
+   and hotline panels show a busy message instead of the live assistant. */
+.portfolio-chat-busy {
+    padding: 26px 18px;
+    background: #f5f8fb;
+    color: #33506e;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.portfolio-chat-busy p {
+    margin: 0;
+}
+
+.phone-busy-banner {
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    border: 1px solid #fdba74;
+    border-radius: 10px;
+    background: #fff7ed;
+    color: #7c2d12;
+    text-align: center;
+}
+
+.phone-busy-banner p {
+    margin: 0;
+}
+
+.portfolio-chat-busy[hidden],
+.portfolio-chat-messages[hidden],
+.portfolio-chat-form[hidden],
+.portfolio-chat-note[hidden],
+.phone-busy-banner[hidden],
+.phone-number-banner[hidden],
+.phone-tutorial-section[hidden] {
+    display: none !important;
+}
+
 /* Mobile Responsive Two-Corner Dock (< 600px) */
 @media (max-width: 600px) {
     /* Phone Hotline: Lower-Left */
