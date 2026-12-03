@@ -1336,6 +1336,15 @@
 <h3 id="blood-pressure-tab-opener-20261203">Tabs, Not Windows &mdash; December 3, 2026</h3>
 <p>The Blood Pressure Tracker launcher&rsquo;s browser open now uses the tab-aware opener rolled out across Andrew&rsquo;s tool launchers on December 3: the page opens as a new tab in Chrome&rsquo;s existing front window instead of a new window, with the plain <code>open</code> kept as a fallback if the scripted route ever fails. Verified live against Chrome &mdash; the tab landed in the front window and no new window was created.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> The tab-not-window change was directed by Andrew Van Ek. <strong>Muse (Meta)</strong> implemented and verified it. This credit applies to the December 3, 2026 follow-up.</p>
+<h3 id="blood-pressure-ocr-verified-print-20261203">OCR Verified &amp; Print Cleanup &mdash; December 3, 2026</h3>
+<p>This morning a rotated Omron photo read its diastolic as <strong>128</strong> &mdash; duplicating the systolic &mdash; because the 7-segment fallback&rsquo;s label-anchored crop clipped the right-aligned DIA digits, and nothing questioned a diastolic equal to the systolic. The false reading tripped a bogus <strong>Hypertensive Crisis</strong> flag and was never saved. The fix widened the fallback&rsquo;s crops and added a plausibility guard, and the live re-test closed it out:</p>
+<ul>
+<li><strong>Wider DIA crops:</strong> The 7-segment fallback now tries three crop widths for the label-anchored DIA region, so right-aligned digits are no longer clipped.</li>
+<li><strong>Plausibility guard:</strong> A sanitize step clears a diastolic value that can&rsquo;t be right, so an implausible read surfaces as a miss to re-check instead of a false crisis flag.</li>
+<li><strong>Verified on the real photo:</strong> Andrew relaunched the tracker and re-added the December 3 photo; it now reads <strong>128/76</strong>. The tracker holds <strong>13 logs</strong>, and no bad reading was ever saved.</li>
+</ul>
+<p>Printing got the same treatment. The page now carries a dedicated print stylesheet: a printout is just the <strong>History Log</strong> table &mdash; every record, rows never split across pages, the header repeated on each page, and the per-row action buttons hidden &mdash; with the <strong>Readings Trend</strong> graph on its own page after it. The summary cards and page branding don&rsquo;t print, and the browser&rsquo;s date and URL stamps are suppressed with the <code>@page</code> margin technique. A headless Chrome print-to-PDF verified the result: exactly <strong>2 pages</strong>, table first, graph second, no stamps. The on-screen page is unchanged.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek supplied the print requirements and performed the live OCR re-test against the December 3 photo. <strong>Muse (Meta)</strong> implemented the OCR crop and guard fixes and the print stylesheet, and verified both. This credit applies to the December 3, 2026 follow-up.</p>
 </section>
 
 
