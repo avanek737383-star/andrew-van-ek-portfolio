@@ -320,6 +320,17 @@
 </ul>
 <p><strong>Next (slice 2):</strong> the quiz-back loop &mdash; the tutor quizzes, grades, and re-teaches the misses.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Design and direction by Andrew Van Ek. <strong>Muse (Meta)</strong> implemented and verified slice 1. This credit applies to the December 3, 2026 follow-up.</p>
+<h3 id="ai-tutor-live-test-polish-20261203">Live-Test Polish: A Smile, a Cowboy Hat, and Studying on the Go &mdash; December 3, 2026</h3>
+<p>Andrew took slice 1 for a live test the same afternoon, and his feedback drove a same-day round of fixes and character work: the companion has a face with some personality now, the tutor starts its own brain, and listening went from flaky to visible enough to debug.</p>
+<ul>
+<li><strong>A face with character:</strong> the flat line mouth is now a smile in every state. While speaking, the mouth opens from the smile in time with the actual amplitude of the voice, but the orb itself no longer throbs while it talks &mdash; it holds a steady glow (Andrew&rsquo;s call). It also wears a brown cowboy hat that rides along with the breathing, wobble, and pulse animations.</li>
+<li><strong>A self-starting brain:</strong> the tutor no longer reports &ldquo;brain offline&rdquo; and waits to be rescued. If LM Studio is not running, it starts it in the background itself (through the <code>lms</code> CLI) and loads its model &mdash; at launch, and as a one-time retry if the brain drops mid-session. The status line reads &ldquo;Brain is warming up&hellip;&rdquo; while that happens.</li>
+<li><strong>Listening, fixed and made visible:</strong> the live test surfaced three real bugs. Speech recognition was non-continuous and fell back to &ldquo;Waiting&rdquo; at the first pause; each mid-sentence fragment it did catch (&ldquo;Can&rdquo;, &ldquo;Yes&rdquo;) was submitted as its own question; and the mic-level ring never moved, because its CSS variable was being set on the wrong element. Listening is now continuous, final results accumulate and send once, and a live transcript bubble fills in as Andrew speaks &mdash; dimmed while the words are still provisional &mdash; so he can watch exactly what the recognizer hears.</li>
+<li><strong>Captions in sync:</strong> spoken answers now light up word by word in step with the actual text-to-speech playback clock, the same captioning pattern the Scam Defense Dashboard uses.</li>
+<li><strong>Voice/typed lockout:</strong> while voice input is active, the typed-question box and the Ask button disable, so the two input paths cannot talk over each other.</li>
+<li><strong>Studying on the go:</strong> the tutor is served at a tailnet-only HTTPS address (Tailscale Serve on port 10001, no public funnel), so it works from Andrew&rsquo;s phone. The mobile UI keeps the screen awake with the Screen Wake Lock API &mdash; on by default, with a toggle to turn it off.</li>
+</ul>
+<p class="credit"><strong>Credit for this follow-up:</strong> Direction and live-test feedback by Andrew Van Ek. Built by <strong>Muse (Meta)</strong>. This credit applies to the December 3, 2026 follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="football-card-lot-rescue-title">
