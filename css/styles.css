@@ -3954,6 +3954,29 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     height: 8px;
 }
 
+/* Desktop hover bridge on the parent li: the menu ::before strip above is
+   clipped away by the menu's own overflow-y:auto (the tall-menu rule at
+   min-width:1025px), so on desktop the 4px gap between the toggle pill and
+   the menu (top: calc(100% + 4px)) lost hover mid-transit and the menu
+   closed under a slow mouse. This strip hangs from the li itself — no
+   scroll container clips it — and covers the gap plus a small overlap
+   into the menu's top edge, so moving from the title down into the list
+   at any speed never leaves the li's hover region, while leaving the
+   whole dropdown region still closes the menu normally. It spans only
+   the li's own width and stays within the nav bar's own height (the li
+   sits 8px above the bar's bottom edge), so it neither extends the
+   toggle's box nor reaches page content below the bar. */
+@media (min-width: 1025px) {
+    .nav-item-dropdown::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        height: 8px;
+    }
+}
+
 .nav-item-dropdown:hover > .nav-dropdown-menu,
 .nav-item-dropdown:focus-within > .nav-dropdown-menu,
 .nav-item-dropdown.dropdown-open > .nav-dropdown-menu {
@@ -7511,6 +7534,7 @@ body.search-modal-open {
 /* ==========================================================================
    Global Interactive Cursor Pointer Guarantees (Navigation, Search, Actions)
    ========================================================================== */
+/* Text selection stays suppressed across the nav / search chrome... */
 nav.tablet-desktop,
 nav.tablet-desktop *,
 nav.mobile-nav,
@@ -7528,12 +7552,7 @@ ul#site-navigation *,
 .nav-search-link,
 .nav-search-link *,
 #nav-search-trigger,
-#nav-search-trigger * {
-    cursor: pointer !important;
-    user-select: none;
-    -webkit-user-select: none;
-}
-
+#nav-search-trigger *,
 .search-modal-close,
 .search-modal-close *,
 .search-filter-chip,
@@ -7544,9 +7563,40 @@ ul#site-navigation *,
 .search-modal-item a *,
 .search-modal-view-all,
 .search-modal-view-all * {
-    cursor: pointer !important;
     user-select: none;
     -webkit-user-select: none;
+}
+
+/* ...but the pointer cursor applies ONLY to the actual controls (links and
+   buttons, plus their contents, which are part of the control). The nav
+   containers themselves (the bar, the list, the list items) are not
+   clickable, so they keep the default cursor: the pointer and the click
+   area now match the visible pill exactly instead of spilling into the
+   padding around it. (.search-modal-item stays in the list because its
+   link fills the item's box exactly, so its area IS the link's area.) */
+nav.tablet-desktop a,
+nav.tablet-desktop a *,
+nav.tablet-desktop button,
+nav.tablet-desktop button *,
+nav.mobile-nav a,
+nav.mobile-nav a *,
+nav.mobile-nav button,
+nav.mobile-nav button *,
+.nav-dropdown-menu a,
+.nav-dropdown-menu a *,
+.nav-search-link,
+.nav-search-link *,
+#nav-search-trigger,
+#nav-search-trigger *,
+.search-modal-close,
+.search-modal-close *,
+.search-filter-chip,
+.search-filter-chip *,
+.search-modal-item,
+.search-modal-item *,
+.search-modal-view-all,
+.search-modal-view-all * {
+    cursor: pointer !important;
 }
 
 
