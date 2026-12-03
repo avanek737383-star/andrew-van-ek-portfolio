@@ -4682,17 +4682,17 @@
 						color: colors[Math.floor(Math.random() * colors.length)]
 					});
 				} else {
-					// Christmas: Lightly Light-Blue Snowfall
+					// Christmas & Winter: Light-Blue Snowfall (deep enough blue to read against the light page background)
 					particles.push({
 						x: Math.random() * width,
 						y: Math.random() * height,
-						radius: 1.4 + Math.random() * 2.8,
+						radius: 2.0 + Math.random() * 3.4,
 						speedY: 0.6 + Math.random() * 1.6,
 						speedX: (Math.random() - 0.5) * 0.6,
 						wobble: Math.random() * Math.PI * 2,
 						wobbleSpeed: 0.015 + Math.random() * 0.02,
-						opacity: 0.55 + Math.random() * 0.4,
-						color: (Math.random() > 0.4) ? "224, 242, 254" : "186, 230, 253"
+						opacity: 0.7 + Math.random() * 0.3,
+						color: (Math.random() > 0.4) ? "125, 211, 252" : "56, 189, 248"
 					});
 				}
 			}

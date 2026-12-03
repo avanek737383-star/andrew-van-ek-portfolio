@@ -7760,6 +7760,14 @@ body.valentines-theme .portfolio-phone-toggle {
     overflow: hidden;
 }
 
+/* Snow themes (Christmas & Winter): pale flakes need more presence than the saturated autumn leaves
+   to be visible against the light page background. Layering is unchanged: the canvas still sits
+   behind all content and below the navigation bar. */
+body.christmas-theme #seasonal-particle-canvas,
+body.winter-theme #seasonal-particle-canvas {
+    opacity: 0.55;
+}
+
 /* Content cards and containers stay on top of the particle canvas */
 main,
 .home-hero,
