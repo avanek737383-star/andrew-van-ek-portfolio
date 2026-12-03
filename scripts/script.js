@@ -4702,12 +4702,12 @@
 					particles.push({
 						x: Math.random() * width,
 						y: Math.random() * height,
-						radius: 2.0 + Math.random() * 3.4,
+						radius: 3.5 + Math.random() * 6.0,
 						speedY: 0.6 + Math.random() * 1.6,
 						speedX: (Math.random() - 0.5) * 0.6,
 						wobble: Math.random() * Math.PI * 2,
 						wobbleSpeed: 0.015 + Math.random() * 0.02,
-						opacity: 0.7 + Math.random() * 0.3,
+						opacity: 0.85 + Math.random() * 0.15,
 						color: (Math.random() > 0.4) ? "125, 211, 252" : "56, 189, 248"
 					});
 				}
@@ -4797,14 +4797,18 @@
 						p.y += p.speedY;
 						p.x += p.speedX + Math.sin(p.wobble) * 0.7;
 
-						if (p.y > height + 10) { p.y = -10; p.x = Math.random() * width; }
-						if (p.x > width + 10) p.x = -10;
-						if (p.x < -10) p.x = width + 10;
+						if (p.y > height + 14) { p.y = -14; p.x = Math.random() * width; }
+						if (p.x > width + 14) p.x = -14;
+						if (p.x < -14) p.x = width + 14;
 
 						ctx.fillStyle = "rgba(" + p.color + ", " + p.opacity.toFixed(2) + ")";
 						ctx.beginPath();
 						ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
 						ctx.fill();
+						// Faint deeper-blue rim: keeps the light-blue flakes readable against bright backgrounds
+						ctx.strokeStyle = "rgba(2, 132, 199, " + (p.opacity * 0.38).toFixed(2) + ")";
+						ctx.lineWidth = 1;
+						ctx.stroke();
 					}
 				});
 
