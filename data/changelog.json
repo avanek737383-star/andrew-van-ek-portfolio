@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T02:17:01+00:00",
-  "sourceHead": "db92fbe03b601695b6a4cf2e114b2fbedb9a795d",
-  "count": 929,
+  "generatedAt": "2026-12-03T03:17:01+00:00",
+  "sourceHead": "d9ad8a5a5251f52a1298d963def72d58e8734987",
+  "count": 931,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d9ad8a5a5251f52a1298d963def72d58e8734987",
+      "date": "2026-12-02T21:35:55-05:00",
+      "subject": "Projects: ThinkPad W500 Dec 2 follow-up - reassembly complete, healthy POST, 90W adapter diagnosed as the Discrete boot blocker; genuine 135W test pending",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c279f9303e91fd930bcd442fd9548f6e860d852",
+      "date": "2026-12-02T21:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "db92fbe03b601695b6a4cf2e114b2fbedb9a795d",
       "date": "2026-12-02T21:09:27-05:00",
