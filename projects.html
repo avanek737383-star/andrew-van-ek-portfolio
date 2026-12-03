@@ -68,6 +68,7 @@
 					</button>
 					<ul class="nav-dropdown-menu">
 						<li><a href="stats.html">Stats for Nerds</a></li>
+						<li><a href="status.html">Essential Services Status</a></li>
 						<li><a href="maintenance.html">Maintenance Log</a></li>
 						<li><a href="changelog.html">Changelog &amp; Releases</a></li>
 						<li><a href="clock.html">Homelab Desk Clock</a></li>
@@ -100,6 +101,31 @@
 		</nav>
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
+
+<section class="project-entry" aria-labelledby="essential-services-status-title">
+<h2 id="essential-services-status-title">Essential Services Status &mdash; A Plain-Language Health Page for the Homelab</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Website &middot; JavaScript &middot; Monitoring &middot; Homelab &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p>The <a href="stats.html">Stats for Nerds</a> page already tracks this homelab in depth &mdash; GPU thermals, VRAM pressure, mining hashrates, request timings. What it never answered at a glance was the only question most visitors actually have: <em>is the stuff I use working right now?</em> The <a href="status.html">Essential Services Status</a> page, built December 3, 2026, is that answer &mdash; one column of big, readable rows, each in plain words: Up, Busy, Down, or No data.</p>
+<h3>What it watches</h3>
+<ul>
+<li><strong>Website Chatbot, SMS AI, and the AI Phone Hotline</strong> &mdash; the three faces of the local model on the homelab PC, all read from the same gateway status feed the chat widget itself polls.</li>
+<li><strong>Model Training (VanEk-100M)</strong> &mdash; when the PC&rsquo;s GPU is busy training, this row says so, and the three AI services read Busy instead of pretending to be broken.</li>
+<li><strong>GPU &amp; VRAM</strong> &mdash; a one-line summary (temperature, memory in use, load) lifted from the same telemetry the Stats page charts.</li>
+<li><strong>Room Sensors</strong> &mdash; the Adafruit Circuit Playground Bluefruit&rsquo;s latest temperature, light, and sound reading.</li>
+<li><strong>Homepage Weather</strong> &mdash; the same Open-Meteo call the homepage makes, checked independently so a dead forecast shows up here too.</li>
+</ul>
+<h3>The TL;DR banner</h3>
+<p>The top of the page is a single banner computed from the rows. When everything is up it says exactly that. When something is not, it names <em>only</em> what is affected &mdash; &ldquo;Model training in progress &mdash; website chat, texting, and the phone AI are paused. Everything else is up.&rdquo; &mdash; instead of dumping the whole board. Healthy services are never listed; at most they are covered by the collective &ldquo;everything else.&rdquo;</p>
+<h3>Honest by construction</h3>
+<p>Every row is read live from the browser each minute &mdash; the page auto-refreshes every 60 seconds &mdash; and a feed that cannot be read says <strong>No data</strong> rather than guessing. The training row, for now, infers its state from the gateway&rsquo;s busy signal; a richer feed with progress and an ETA is the planned next step.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Wire in a real training feed (progress, throughput, ETA) once the VanEk-100M training pipeline reports one.</li>
+<li>Add more household services to the board as they become essential enough to deserve a row.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> Directed by Andrew Van Ek, who asked for the simpler page and set the rule that the banner names only what is affected. The page, its status script and styles, and this entry were built by Muse (Meta).</p>
+<ul class="chips"><li>Website</li><li>JavaScript</li><li>Monitoring</li><li>Homelab</li><li>Status Page</li></ul>
+</section>
 
 <section class="project-entry" aria-labelledby="bluestacks-zoom-workplace-title">
 <h2 id="bluestacks-zoom-workplace-title">Zoom Workplace in a BlueStacks Android VM</h2>
