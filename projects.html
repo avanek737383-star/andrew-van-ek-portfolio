@@ -5163,6 +5163,7 @@
 
 <p class="credit"><strong>AI collaboration credit:</strong> Conceived and built with Muse, Meta&rsquo;s AI assistant, as a pair-programming and infrastructure partner across October 2026. On November 14, 2026, Muse and Andrew executed a major rescue and architectural rebuild: resolving the Google Cloud billing lock, authoring the multi-threaded <code>kb-sync-drive</code> Google Drive pipeline, debugging thread concurrency and library drift, repairing Cloud Scheduler OAuth automation, and safely cutting over to <code>classes-v2</code>.</p>
 <p id="chat-page-header-layout-20261126"><strong>November 26, 2026 page-layout update:</strong> Andrew requested a simpler header and consistent page width. <strong>OpenAI Codex</strong> removed the redundant Fullscreen App link, retained the Project Story link, made the header description use the available width and replaced the eyebrow's fixed blue with the active seasonal accent. The shared portfolio frame now controls the page's outer width; the embedded chat remains a separate app. Browser checks cover header layout and theme colors without submitting messages.</p>
+<p id="chat-landscape-theme-20261203"><strong>December 3, 2026 landscape &amp; theme update:</strong> Andrew flagged that the embedded chat sat in a narrow portrait column on desktop landscape screens and that its bright Google-blue header clashed with the site&rsquo;s seasonal theme. Muse traced the portrait lock-in to two caps &mdash; the portfolio page held the embed to 600 px, and the app itself was built as a 560 px phone column &mdash; and fixed both layers. The app was redeployed on Cloud Run (revision <code>personal-chat-00029-7vr</code>) with a responsive layout: at desktop widths it now expands to a wide landscape presentation (up to 1080 px, wider message bubbles and composer), while phones keep the original portrait column. Its chrome moved to this site&rsquo;s own palette &mdash; navy <code>#002d5a</code> header, primary-blue <code>#0056b3</code> accents &mdash; and the chat page now gives the embed the full standard page width inside a frame that follows the seasonal theme tokens. The backend, both knowledge stores, and the nightly sync were untouched; a live regression question after the deploy confirmed the Classes brain still answers with sources.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="gvsu-chatbot-testing-title">
@@ -6434,6 +6435,6 @@
 			</footer>
 		</div>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
-		<script src="scripts/script.js?v=20261203-snow"></script>
+		<script src="scripts/script.js?v=20261203-palette-qa"></script>
 	</body>
 </html>
