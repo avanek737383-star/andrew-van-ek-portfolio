@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T20:17:01+00:00",
-  "sourceHead": "5f6232f127e66282a0708286b263222aade71ff0",
-  "count": 927,
+  "generatedAt": "2026-12-03T02:17:01+00:00",
+  "sourceHead": "db92fbe03b601695b6a4cf2e114b2fbedb9a795d",
+  "count": 929,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "db92fbe03b601695b6a4cf2e114b2fbedb9a795d",
+      "date": "2026-12-02T21:09:27-05:00",
+      "subject": "Gallery: ThinkPad W500 reassembly series (12 captures) + sanitized OfficeJet new-lease capture added as captures 262-274 (hardware 51->63, homelab 103->104)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dd4448f4b58deb69c3c113cfe21d9ac8eda1ff4c",
+      "date": "2026-12-02T15:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "5f6232f127e66282a0708286b263222aade71ff0",
       "date": "2026-12-02T15:09:04-05:00",
