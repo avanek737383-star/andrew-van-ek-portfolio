@@ -3923,11 +3923,13 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     margin: 0;
     padding: 6px 0;
     position: absolute;
-    top: calc(100% + 4px);
+    top: 100%;
     left: 0;
     min-width: 235px;
     background: #001f3f;
     border: 1px solid rgba(255, 255, 255, 0.16);
+    border-top: 5px solid transparent;
+    background-clip: padding-box;
     border-radius: 8px;
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.2);
     z-index: 10001;
@@ -3936,6 +3938,7 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     pointer-events: none;
     transform: translateY(6px);
     transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+    transition-delay: 0.25s;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -3954,28 +3957,22 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     height: 8px;
 }
 
-/* Desktop hover bridge on the parent li: the menu ::before strip above is
-   clipped away by the menu's own overflow-y:auto (the tall-menu rule at
-   min-width:1025px), so on desktop the 4px gap between the toggle pill and
-   the menu (top: calc(100% + 4px)) lost hover mid-transit and the menu
-   closed under a slow mouse. This strip hangs from the li itself — no
-   scroll container clips it — and covers the gap plus a small overlap
-   into the menu's top edge, so moving from the title down into the list
-   at any speed never leaves the li's hover region, while leaving the
-   whole dropdown region still closes the menu normally. It spans only
-   the li's own width and stays within the nav bar's own height (the li
-   sits 8px above the bar's bottom edge), so it neither extends the
-   toggle's box nor reaches page content below the bar. */
-@media (min-width: 1025px) {
-    .nav-item-dropdown::after {
-        content: "";
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 100%;
-        height: 8px;
-    }
-}
+/* Round-2 hover geometry (supersedes the round-1 li::after bridge that
+   used to sit here): that bridge spanned only the li's own width, but the
+   menus render 235px wide against ~96-151px toggle pills, so it covered
+   just the left portion of the gap band - any diagonal, off-center, or
+   corner approach crossed dead band outside the li's column and the menu
+   closed before the cursor reached it. The gap is now closed
+   structurally instead: the menu's border box starts exactly at the li's
+   bottom edge (top: 100% in the base rule above) and the old visual
+   offset is a 5px transparent top border on the menu itself, with the
+   background clipped to the padding box - so the band above the painted
+   menu is the menu's own box across its FULL width, and every downward
+   path from the pill (straight, diagonal, either top corner) stays
+   inside the li-or-menu hover union. The base rule's 0.25s transition
+   delay (0s in the open-state rule below) adds hover-intent grace for
+   overshoot arcs and for the menu's 6px opening translate; leaving the
+   whole dropdown region still closes the menu normally. */
 
 .nav-item-dropdown:hover > .nav-dropdown-menu,
 .nav-item-dropdown:focus-within > .nav-dropdown-menu,
@@ -3984,6 +3981,7 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     visibility: visible;
     pointer-events: auto;
     transform: translateY(0);
+    transition-delay: 0s;
 }
 
 .nav-dropdown-menu li {
