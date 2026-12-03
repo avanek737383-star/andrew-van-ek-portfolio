@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 282 Workbench Captures across 6 Curated Categories
+ * - 283 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "freehpgamer-folding-at-home-project-15515",
+        title: "Folding@Home Back on FREEHPGAMER \u2014 Project 15515 at 82%",
+        category: "homelab",
+        categoryLabel: "Distributed Compute",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/freehpgamer-folding-at-home-project-15515.jpg",
+        thumb: "images/gallery/additions-2026-12-03/freehpgamer-folding-at-home-project-15515-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_3.36.12_PM.png",
+        tags: [
+            "Folding@Home",
+            "FREEHPGAMER",
+            "RTX A2000 Laptop GPU",
+            "Chrome Remote Desktop",
+            "Distributed Computing"
+        ],
+        summary: "The Folding@Home v8 web client (running the Banano team skin at www.banano.cc) open over Chrome Remote Desktop on December 3, 2026, minutes after Andrew\u2019s Windows PC FREEHPGAMER came back online from its restart: client v8.5.6 is folding GPU Project 15515 on the NVIDIA RTX A2000 Laptop GPU, with the work unit at 82.0% progress and an estimated 18,452,115 points per day. Andrew screenshotted the session from his Mac while finishing the PC\u2019s updates.",
+        sandboxObservation: "The Folding@Home v8 web client (running the Banano team skin at www.banano.cc) open over Chrome Remote Desktop on December 3, 2026, minutes after Andrew\u2019s Windows PC FREEHPGAMER came back online from its restart: client v8.5.6 is folding GPU Project 15515 on the NVIDIA RTX A2000 Laptop GPU, with the work unit at 82.0% progress and an estimated 18,452,115 points per day. Andrew screenshotted the session from his Mac while finishing the PC\u2019s updates.",
+        technicalBreakdown: "FREEHPGAMER had just been set up for direct remote work \u2014 Andrew enabled OpenSSH Server on it earlier on December 3 so Muse can log in over Tailscale \u2014 and he restarted Folding@Home himself once the PC was back. The 82% work unit matters beyond the points: it is the job that has to finish before the same RTX A2000 GPU can be handed over to the VanEk-100M training benchmark, so this capture is effectively the starting-gun photo for that run. The same client view lists his Mac as disconnected with no resources assigned \u2014 only the Windows PC was folding at the time.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_3.36.12_PM.png.",
+            "Original dimensions: 1879 \u00d7 1080 pixels.",
+            "Captured December 3, 2026, 3:36 PM EST (screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "FREEHPGAMER back online and folding \u2014 Project 15515 at 82%, the last work unit standing between this GPU and its first training run.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "codex-bluestacks-zoom-update-fix",
         title: "Codex BlueStacks Session \u2014 The Update Was the Turning Point",
