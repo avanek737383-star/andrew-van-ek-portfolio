@@ -19,6 +19,7 @@
 .fleet-badge-group {
 	display: flex;
 	flex-wrap: wrap;
+	justify-content: center;
 	gap: 0.5rem;
 	margin-bottom: 1rem;
 }
@@ -870,10 +871,18 @@
 }
 
 /* 3D Digital Twin Viewport & Camera Toolbar */
-.view-mode-toggle-bar {
+/* Combined control bar: view-mode toggle + camera controls share .fleet-3d-toolbar */
+.fleet-toolbar-left {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	flex-wrap: wrap;
+}
+
+.view-mode-group {
 	display: flex;
 	gap: 10px;
-	margin-bottom: 14px;
+	flex-wrap: wrap;
 }
 
 .view-toggle-pill {
@@ -1006,6 +1015,13 @@
 @media (max-width: 768px) {
 	.fleet-main {
 		padding: 1.25rem 1rem !important;
+	}
+	.fleet-badge-group {
+		flex-direction: column;
+		align-items: center;
+	}
+	.fleet-toolbar-left {
+		width: 100%;
 	}
 	.fleet-3d-wrapper {
 		height: 320px;
@@ -1406,6 +1422,6 @@ body .fleet-header { position: relative; z-index: 2; background: #fff; border: 1
 body .fleet-header .subtitle { max-width: none; color: #475569; line-height: 1.65; }
 .fleet-overview { margin: 24px 0; }
 body .fleet-overview > h2 { color: var(--s-primary,#155b97); margin: 0 0 16px; }
-.fleet-overview .fleet-badge-group { justify-content: flex-start; }
+.fleet-overview .fleet-badge-group { justify-content: center; }
 @media(max-width:600px){body .fleet-header{padding:20px 16px}}
 .fleet-viewport-container { grid-template-columns: minmax(0,1fr); align-items: start; }

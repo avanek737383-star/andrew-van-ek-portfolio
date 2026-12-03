@@ -9,7 +9,7 @@
 	<link rel="icon" href="favicon.svg" type="image/svg+xml">
 	<link rel="apple-touch-icon" href="apple-touch-icon.png">
 	<link rel="stylesheet" href="css/styles.css?v=20261203-navhit2">
-	<link rel="stylesheet" href="css/fleet.css?v=20261126-header-overview-2">
+	<link rel="stylesheet" href="css/fleet.css?v=20261203-fleet-bar">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
@@ -135,14 +135,13 @@
 					<p>An exact interactive 3D digital-twin diagram of Andrew's physical homelab rack. Click and drag to orbit, scroll to zoom, or click any hardware node below to inspect its live run-state, thermal profile, and GLPI asset records in the side panel.</p>
 				</div>
 
-				<!-- View Mode Switcher: 3D Rotatable Digital Twin vs 2D Schematic Elevation -->
-				<div class="view-mode-toggle-bar">
-					<button type="button" class="view-toggle-pill active" id="toggle-view-3d">&#129482; 3D Interactive Digital Twin</button>
-					<button type="button" class="view-toggle-pill" id="toggle-view-2d">&#128208; 2D Schematic Elevation</button>
-				</div>
-
-				<!-- 3D Camera Focus Toolbar -->
-								<div class="fleet-3d-toolbar" id="fleet-3d-toolbar">
+				<!-- Combined control bar: View Mode Switcher (3D Rotatable Digital Twin vs 2D Schematic Elevation) + 3D Camera Focus Toolbar -->
+				<div class="fleet-3d-toolbar" id="fleet-3d-toolbar">
+					<div class="fleet-toolbar-left">
+						<div class="view-mode-group" role="group" aria-label="Viewport display mode">
+							<button type="button" class="view-toggle-pill active" id="toggle-view-3d">&#129482; 3D Interactive Digital Twin</button>
+							<button type="button" class="view-toggle-pill" id="toggle-view-2d">&#128208; 2D Schematic Elevation</button>
+						</div>
 					<div class="camera-dropdown-group">
 						<label for="camera-angle-select" class="toolbar-label">Camera Angle:</label>
 						<select id="camera-angle-select" class="camera-preset-select" aria-label="Choose 3D camera angle preset">
@@ -155,6 +154,7 @@
 							<option value="wall">📱 Built-in Wall Ledge (Propped Mobile Miners)</option>
 						</select>
 						<button type="button" class="camera-reset-pill" id="reset-3d-camera-btn" title="Reset Camera View">&#x21bb; Reset</button>
+					</div>
 					</div>
 					<div class="toolbar-actions">
 						<span class="controls-hint">Drag: Orbit &middot; Scroll: Zoom &middot; Click: Inspect Hardware</span>
