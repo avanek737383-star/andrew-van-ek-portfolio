@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 279 Workbench Captures across 6 Curated Categories
+ * - 280 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,37 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "local-file-converter-30-percent-stall",
+        title: "Local File Converter \u2014 The 30% Stall",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/local-file-converter-30-percent-stall.jpg",
+        thumb: "images/gallery/additions-2026-12-03/local-file-converter-30-percent-stall-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_2.06.04_PM.png",
+        tags: [
+            "Local File Converter",
+            "Progress Reporting",
+            "Background Removal",
+            "WebP to PNG"
+        ],
+        summary: "The Local File Converter mid-job on December 3, 2026: a Shutterstock illustration that arrived as a WebP converting to PNG with Transparent BG and Crop to Content applied, its progress bar parked at 30% in the \u201cAI Cutout\u201d stage \u2014 with a finished PNG-to-JPG conversion sitting at 100% below it.",
+        sandboxObservation: "The Local File Converter mid-job on December 3, 2026: a Shutterstock illustration that arrived as a WebP converting to PNG with Transparent BG and Crop to Content applied, its progress bar parked at 30% in the \u201cAI Cutout\u201d stage \u2014 with a finished PNG-to-JPG conversion sitting at 100% below it.",
+        technicalBreakdown: "The bar was not hung \u2014 it only advanced at stage boundaries, and AI background removal is one long blocking call with nothing to report until it finishes, so the display sat at 30% and then leapt straight to 100%. Andrew caught it in the act with this screenshot and flagged it the same afternoon; the fix wires real progress through instead \u2014 ffmpeg\u2019s own encode position for media jobs and step-level reporting for image jobs \u2014 so the percentage climbs as the work actually proceeds. The Local File Converter is Andrew\u2019s tool, built and maintained with Muse.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_2.06.04_PM.png.",
+            "Original dimensions: 1152 \u00d7 1025 pixels.",
+            "Captured December 3, 2026, 2:06 PM EST (macOS screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The bug, caught in the wild: a progress bar that waits, then jumps \u2014 and the screenshot that got it fixed the same day.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "myapps-web-browsing-flyout",
         title: "Web Browsing Flyout: Firefox, Chrome, and Safari in One Panel",
