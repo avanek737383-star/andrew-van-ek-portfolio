@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 280 Workbench Captures across 6 Curated Categories
+ * - 282 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,70 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-bluestacks-zoom-update-fix",
+        title: "Codex BlueStacks Session \u2014 The Update Was the Turning Point",
+        category: "vms",
+        categoryLabel: "Android Virtualization",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/codex-bluestacks-zoom-update-fix.jpg",
+        thumb: "images/gallery/additions-2026-12-03/codex-bluestacks-zoom-update-fix-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_3.16.57_PM.png",
+        tags: [
+            "BlueStacks",
+            "Zoom Workplace",
+            "ChatGPT Codex",
+            "Android 13",
+            "Windows PC"
+        ],
+        summary: "ChatGPT Codex reporting back on December 3, 2026, at the end of a long BlueStacks debugging session on Andrew\u2019s Windows PC: Zoom Workplace froze on BlueStacks 5.22.166, but after updating to 5.22.296.1002 it opened, responded, and survived a full VM restart \u2014 the working setup is Android 13 with OpenGL-only graphics in App Player 4. Andrew\u2019s reply at the top asks the obvious question, and his follow-up underneath kicks off the instance cleanup.",
+        sandboxObservation: "ChatGPT Codex reporting back on December 3, 2026, at the end of a long BlueStacks debugging session on Andrew\u2019s Windows PC: Zoom Workplace froze on BlueStacks 5.22.166, but after updating to 5.22.296.1002 it opened, responded, and survived a full VM restart \u2014 the working setup is Android 13 with OpenGL-only graphics in App Player 4. Andrew\u2019s reply at the top asks the obvious question, and his follow-up underneath kicks off the instance cleanup.",
+        technicalBreakdown: "The session worked through the failure methodically before landing here: Zoom crashed right after its splash screen on the Pie 64-bit instance, then hung at its processor-compatibility notice on Android 13 under Vulkan, under OpenGL-only graphics, and in a separate ARM 32-bit-only test instance \u2014 Andrew confirmed that freeze himself, clicking \u201cContinue to use\u201d repeatedly to rule out an automation problem. The working configuration was then held completely constant while BlueStacks itself was updated from 5.22.166 to 5.22.296.1002, which is why the update is the strongest explanation for the fix. One word in Andrew\u2019s own chat line at the top of this capture is blurred in the published image, at his request.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_3.16.57_PM.png.",
+            "Original dimensions: 2862 \u00d7 1800 pixels.",
+            "Captured December 3, 2026, 3:16 PM EST (screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The turning point of the whole setup: the fix was updating BlueStacks, not another settings permutation.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "codex-bluestacks-zoom-instance-cleanup",
+        title: "Codex BlueStacks Session \u2014 Two Dead-End Instances Deleted",
+        category: "vms",
+        categoryLabel: "Android Virtualization",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/codex-bluestacks-zoom-instance-cleanup.jpg",
+        thumb: "images/gallery/additions-2026-12-03/codex-bluestacks-zoom-instance-cleanup-thumb.jpg",
+        downloadFilename: "Screenshot_2026-12-03_at_3.16.31_PM.png",
+        tags: [
+            "BlueStacks",
+            "Instance Cleanup",
+            "ChatGPT Codex",
+            "Android 13",
+            "Windows PC"
+        ],
+        summary: "The cleanup at the end of the December 3, 2026 BlueStacks session on Andrew\u2019s Windows PC: ChatGPT Codex removes the old Pie instance and the unused ARM32 test instance, verifies the deletions in the BlueStacks configuration, and confirms that only the working App Player 4 remains \u2014 still running, with the Zoom Android desktop shortcut pointing at it.",
+        sandboxObservation: "The cleanup at the end of the December 3, 2026 BlueStacks session on Andrew\u2019s Windows PC: ChatGPT Codex removes the old Pie instance and the unused ARM32 test instance, verifies the deletions in the BlueStacks configuration, and confirms that only the working App Player 4 remains \u2014 still running, with the Zoom Android desktop shortcut pointing at it.",
+        technicalBreakdown: "Both removed instances were diagnostic dead ends from the Zoom troubleshooting: the Pie 64-bit instance (App Player 3) crashed Zoom immediately after its splash screen, and the Android 13 instance restricted to ARM 32-bit app libraries (App Player 5) froze at the same processor-compatibility notice as the standard instance. Deleting them leaves a single maintained VM on the PC \u2014 App Player 4, Android 13 with OpenGL-only graphics on BlueStacks 5.22.296.1002 \u2014 instead of a multi-instance manager full of broken experiments.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-03_at_3.16.31_PM.png.",
+            "Original dimensions: 1492 \u00d7 900 pixels.",
+            "Captured December 3, 2026, 3:16 PM EST (screenshot filename timestamp)."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "After the fix: two broken instances deleted, one working Zoom VM left standing.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "local-file-converter-30-percent-stall",
         title: "Local File Converter \u2014 The 30% Stall",
