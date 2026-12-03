@@ -234,7 +234,10 @@
 		var phoneWrapper = document.createElement("aside");
 		phoneWrapper.className = "portfolio-phone";
 		phoneWrapper.id = "portfolio-phone";
-		phoneWrapper.hidden = true;
+		// Both widgets render immediately with the page, like ordinary
+		// page furniture. Availability is no longer a gate on their
+		// appearance; checkAvailability() below only drives the busy
+		// state shown inside the panels once opened.
 		phoneWrapper.innerHTML = [
 			'<button class="portfolio-phone-toggle" type="button" aria-expanded="false" aria-controls="portfolio-phone-panel" title="Call AI Telephone Hotline (+1 912-915-3851)" aria-label="Call Nemo AI Voice Hotline (+1 912-915-3851)">',
 			'  <span class="phone-toggle-icon" aria-hidden="true">📞</span>',
@@ -288,7 +291,6 @@
 		var chatWrapper = document.createElement("aside");
 		chatWrapper.className = "portfolio-chat";
 		chatWrapper.id = "portfolio-chat";
-		chatWrapper.hidden = true;
 		chatWrapper.innerHTML = [
 			'<div class="chat-toggle-container">',
 			'  <button class="portfolio-chat-toggle" type="button" aria-expanded="false" aria-controls="portfolio-chat-panel" title="Chat with Nemo AI" aria-label="Chat with Nemo, Andrew\'s Local AI">',
