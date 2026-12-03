@@ -295,7 +295,7 @@
 			'</div>',
 			'<section id="portfolio-chat-panel" class="portfolio-chat-panel" aria-label="Portfolio AI assistant" hidden>',
 			'  <header class="portfolio-chat-header">',
-			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>NVIDIA Nemotron 3 Nano 4B · privately hosted</span></div>',
+			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>Liquid LFM2.5-1.2B · privately hosted</span></div>',
 			'    <div class="portfolio-chat-controls">',
 			'      <button class="portfolio-chat-clear" type="button" aria-label="Clear chat" title="Clear chat history">Clear</button>',
 			'      <button class="portfolio-chat-close" type="button" aria-label="Close chat">&times;</button>',
@@ -4557,6 +4557,7 @@
 		var seasonalParticleAnimId = null;
 		var seasonalCanvas = null;
 		var seasonalToastTimer = null;
+		var suppressSeasonalToast = false; // True while the page-load auto-scheduler applies a theme: arrival is never announced
 
 		var ALL_SEASONAL_THEMES = ["christmas-theme", "thanksgiving-theme", "valentines-theme", "halloween-theme", "stpatricks-theme", "patriotic-theme", "winter-theme"];
 
@@ -4569,6 +4570,7 @@
 		}
 
 		function showSeasonalToast(msg) {
+			if (suppressSeasonalToast) return;
 			if (document.documentElement.classList.contains("karaoke-standalone")) return;
 			var toast = document.getElementById("seasonal-theme-toast");
 			if (!toast) {
@@ -4856,11 +4858,13 @@
 
 		// Calendar Auto-Scheduler (Detects time of year automatically!)
 		function autoScheduleSeasonalTheme() {
+			suppressSeasonalToast = true;
 			try {
 				var savedTheme = sessionStorage.getItem("portfolio_seasonal_theme");
-				if (savedTheme === "none") return; // Explicitly dismissed by visitor
+				if (savedTheme === "none") { suppressSeasonalToast = false; return; } // Explicitly dismissed by visitor
 				if (savedTheme && ALL_SEASONAL_THEMES.indexOf(savedTheme + "-theme") !== -1) {
 					setSeasonalTheme(savedTheme, true);
+					suppressSeasonalToast = false;
 					return;
 				}
 			} catch (e) {}
@@ -4897,6 +4901,7 @@
 			else if (month === 6 && day >= 1 && day <= 7) {
 				setSeasonalTheme("patriotic", true);
 			}
+			suppressSeasonalToast = false;
 		}
 
 		autoScheduleSeasonalTheme();
