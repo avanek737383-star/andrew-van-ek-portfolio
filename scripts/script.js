@@ -2816,27 +2816,54 @@
 		var odoGroup = document.getElementById("odometer-drum-group");
 		if (!odoGroup) return;
 
-		// Total corpus count: 1,673 documents (649 GVSU KB + 1024 OneDrive class files)
-		var targetCount = 1673;
-		var str = String(targetCount).padStart(6, "0"); // "001673"
+		// Corpus counts are served live by the gateway at /website-chat/corpus
+		// (refreshed nightly after the 3:00 AM Drive sync from the actual
+		// Vertex AI Search datastore counts). The constants below are the
+		// last-known values (verified Dec 3, 2026) used only if the fetch
+		// fails, so the card never renders blank or stale-frozen again.
+		var FALLBACK_COUNTS = { classes: 1707, knowledge_base: 712, total: 2419 };
 
-		// Animate rolling up each digit with mechanical delay
-		var digitIds = ["odo-d5", "odo-d4", "odo-d3", "odo-d2", "odo-d1", "odo-d0"];
-		digitIds.forEach(function (id, idx) {
-			var el = document.getElementById(id);
-			if (el) {
-				var finalDigit = str[idx];
-				// Start at 0, then roll into target digit
-				el.textContent = "0";
-				setTimeout(function () {
-					el.style.transform = "translateY(-6px)";
+		function applyCorpusCounts(counts) {
+			var tripA = document.getElementById("trip-a-number");
+			var tripB = document.getElementById("trip-b-number");
+			if (tripA) tripA.textContent = Number(counts.classes).toLocaleString("en-US");
+			if (tripB) tripB.textContent = Number(counts.knowledge_base).toLocaleString("en-US");
+
+			var str = String(counts.total).padStart(6, "0");
+
+			// Animate rolling up each digit with mechanical delay
+			var digitIds = ["odo-d5", "odo-d4", "odo-d3", "odo-d2", "odo-d1", "odo-d0"];
+			digitIds.forEach(function (id, idx) {
+				var el = document.getElementById(id);
+				if (el) {
+					var finalDigit = str[idx];
+					// Start at 0, then roll into target digit
+					el.textContent = "0";
 					setTimeout(function () {
-						el.textContent = finalDigit;
-						el.style.transform = "translateY(0)";
-					}, 180 + (idx * 60));
-				}, 200 + (idx * 80));
-			}
-		});
+						el.style.transform = "translateY(-6px)";
+						setTimeout(function () {
+							el.textContent = finalDigit;
+							el.style.transform = "translateY(0)";
+						}, 180 + (idx * 60));
+					}, 200 + (idx * 80));
+				}
+			});
+		}
+
+		fetch("https://nucwol3-ssd.taile72a68.ts.net/website-chat/corpus", { cache: "no-store" })
+			.then(function (res) {
+				if (!res.ok) throw new Error("corpus counts unavailable");
+				return res.json();
+			})
+			.then(function (data) {
+				if (typeof data.total !== "number" || typeof data.classes !== "number" || typeof data.knowledge_base !== "number") {
+					throw new Error("corpus counts malformed");
+				}
+				applyCorpusCounts(data);
+			})
+			.catch(function () {
+				applyCorpusCounts(FALLBACK_COUNTS);
+			});
 	}
 
 	function initTailscaleSpeedometer() {
