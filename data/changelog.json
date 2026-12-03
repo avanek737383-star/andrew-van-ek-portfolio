@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T06:17:03+00:00",
-  "sourceHead": "ee1ff6d000066f8f5bacd33201ede7beab54d495",
-  "count": 941,
+  "generatedAt": "2026-12-03T17:17:02+00:00",
+  "sourceHead": "cbc8546ee37afd778b83bfab72b13829835dcf34",
+  "count": 945,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cbc8546ee37afd778b83bfab72b13829835dcf34",
+      "date": "2026-12-03T12:08:39-05:00",
+      "subject": "Maintenance: Google Voice forwarding diagnosis (740) and two-account thread cleanup (741); GV project follow-up",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "dc3024c4a76b62477380f28a2c46b16a298e02a0",
+      "date": "2026-12-03T12:00:04-05:00",
+      "subject": "Auto-refresh search index & 3D knowledge map [skip ci]",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "859df5c8d86f8618dc71487c6875da1799c054be",
+      "date": "2026-12-03T11:17:43-05:00",
+      "subject": "Maintenance: Device Hub campus Wi-Fi Bonjour diagnosis entry (739)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cb60cc5a4e2614191625bdf2276965840678b12c",
+      "date": "2026-12-03T01:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "ee1ff6d000066f8f5bacd33201ede7beab54d495",
       "date": "2026-12-03T00:17:01-05:00",
