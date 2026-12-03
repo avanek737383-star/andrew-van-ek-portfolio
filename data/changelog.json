@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T17:17:02+00:00",
-  "sourceHead": "cbc8546ee37afd778b83bfab72b13829835dcf34",
-  "count": 945,
+  "generatedAt": "2026-12-03T18:17:02+00:00",
+  "sourceHead": "bd53279b7ad4d479746cf6e45524c0a4b66db060",
+  "count": 953,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bd53279b7ad4d479746cf6e45524c0a4b66db060",
+      "date": "2026-12-03T13:16:01-05:00",
+      "subject": "Project follow-up: Local File Converter same-format image-edit exception \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "fe65b0bad594105d77087b9fd3133df5647d5db1",
+      "date": "2026-12-03T13:13:10-05:00",
+      "subject": "Project follow-up: Local File Converter no same-format conversions \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "cbefdef00aefc575b163f79ebf6687eb27eb5837",
+      "date": "2026-12-03T13:08:02-05:00",
+      "subject": "Project follow-up: BP Tracker OCR verified & print cleanup \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "22796f06d3e28b169e275652ea4279987e92ef05",
+      "date": "2026-12-03T13:05:36-05:00",
+      "subject": "Gallery: MyApps launcher flyouts, category icon redesign, and before-recolor Dock captures (5 captures) added as captures 275-279 (media 30->35)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7ee95ef85efe5c744f605fe08b1c967805f08d9d",
+      "date": "2026-12-03T12:59:34-05:00",
+      "subject": "Update live Blood Pressure telemetry: 12 records, 19 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "640fda48d4b621e875dd851a325cdd9d52c0df75",
+      "date": "2026-12-03T12:56:50-05:00",
+      "subject": "Project follow-ups: tab-aware launcher opener (converter, BP tracker, music generator, Instrumentify, scam defense) and converter image defaults \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "b51a21bfed94e6a41cda9693c852f1f82ebd7093",
+      "date": "2026-12-03T12:47:17-05:00",
+      "subject": "Maintenance: Mac Documents reorganization (742)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9beac56a73401ced751c4458067ed4f24422347c",
+      "date": "2026-12-03T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cbc8546ee37afd778b83bfab72b13829835dcf34",
       "date": "2026-12-03T12:08:39-05:00",
