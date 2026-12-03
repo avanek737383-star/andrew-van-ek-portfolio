@@ -208,6 +208,20 @@
     border-bottom-style: solid;
     color: #ffffff;
 }
+/* Telemetry Drawer Theme Shield: the drawer is a dark navy HUD panel in every theme.
+   Seasonal themes recolor headings, links and tech terms for the site's light pages with
+   !important rules; without this shield they leak into the drawer (dark-green title on navy,
+   green link text on the drawer's blue footer bar, green tech terms). Pin the drawer's own
+   palette with ID-level specificity so no seasonal theme can override it. */
+#telemetry-drawer .drawer-title { color: #f8fafc !important; }
+#telemetry-drawer .drawer-section-title { color: #cbd5e1 !important; }
+#telemetry-drawer .tech-term { color: #38bdf8 !important; background: rgba(56, 189, 248, 0.12) !important; border-bottom: 2px dotted #38bdf8 !important; }
+#telemetry-drawer .tech-term:hover, #telemetry-drawer .tech-term:focus-visible { background: rgba(56, 189, 248, 0.28) !important; color: #f0f9ff !important; border-bottom-style: solid !important; }
+#telemetry-drawer .drawer-tech-tag.tech-term { color: #bae6fd !important; background: rgba(56, 189, 248, 0.12) !important; border-color: rgba(56, 189, 248, 0.35) !important; border-bottom: 2px dotted #38bdf8 !important; }
+#telemetry-drawer .drawer-project-link { color: #ffffff !important; }
+body.christmas-theme #telemetry-drawer .drawer-project-link { background: #15803d !important; }
+body.christmas-theme #telemetry-drawer .drawer-project-link:hover { background: #166534 !important; }
+
 .globe-controls .hud-filter-bar { flex-direction: row; max-width: 100%; }
 .globe-map-caption { color: #dbe5ef; font-size: .8rem; line-height: 1.7; margin: 0; }
 body .globe-map-caption a { color: #bae6fd!important; text-decoration: underline; }
