@@ -101,6 +101,21 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="google-voice-code-forwarding-title">
+<h2 id="google-voice-code-forwarding-title">Google Voice Code Forwarding &mdash; Toward Sign-Ins That Finish Themselves</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Identity &amp; Access &middot; Automation &middot; Google Voice &middot; Gmail &middot; MFA &middot; <time datetime="2026-12-02">Started December 2, 2026</time></span></p>
+<p>Every GVSU sign-in asks for a second factor. One of the options is a code texted to my Google Voice number, (616) 710-1489 &mdash; and Google Voice is supposed to be able to forward texts like that into email. If those codes reliably landed in my Gmail, my assistant could fetch the code and finish the sign-in on its own: no push notification for me to approve, no code for me to read aloud. That is the difference between an assistant that helps me sign in and one that simply signs in.</p>
+<p>The first live test failed quietly. On December 2, 2026, during my Workday Student onboarding sign-in, the verification code was sent to the Voice number at my direction. It arrived in the Google Voice app &mdash; but it never appeared in either of my Gmail inboxes, even though forwarding is exactly what was supposed to happen. I ended up reading the code aloud by hand, and the first one expired mid-relay, which is its own lesson: hand-relayed codes have a shelf life. The forwarding that would make this autonomous is silently not happening, and finding out why is the project.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Go through the Google Voice settings (web and app) for message forwarding and email notifications, and find what changed: a setting off, a feature moved, or a feature retired.</li>
+<li>Re-enable forwarding, or find the supported equivalent that gets Voice texts into an inbox my assistant can read.</li>
+<li>Verify end to end with a live GVSU sign-in where the assistant completes the code step alone.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> Concept, direction, and the live sign-in test by Andrew Van Ek. Muse (Meta) searched both Gmail inboxes for the missing code, ran the sign-in session, and documented the failure.</p>
+<ul class="chips"><li>Google Voice</li><li>Gmail</li><li>MFA</li><li>Okta</li><li>Automation</li><li>Identity &amp; Access</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="ai-video-tools-title">
 <h2 id="ai-video-tools-title">AI Video Tools Library &mdash; Every Video Pipeline, One Folder</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Video Generation &middot; AI Tooling &middot; Python &middot; PyCairo &middot; ffmpeg &middot; MuseScore &middot; <time datetime="2026-12-02">December 2, 2026</time> &middot; Completed December 2, 2026</span></p>
