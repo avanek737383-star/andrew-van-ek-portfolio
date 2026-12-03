@@ -53,6 +53,17 @@
 			pill.appendChild(dot);
 			pill.appendChild(document.createTextNode(pillLabel));
 		}
+		var rowEl = pill && pill.closest ? pill.closest(".status-row") : null;
+		if (rowEl) {
+			// Unavailable rows invert the Working row colors (see .status-row-down
+			// in status.css). "Training" (busy on the training row itself) and
+			// "Not running" (idle) are active/expected states, not failures, so
+			// they keep the normal treatment; the training row inverts only when
+			// its own state is Unavailable (nodata/down).
+			var notWorking = kind === "nodata" || kind === "down" ||
+				(kind === "busy" && key !== "training");
+			rowEl.classList.toggle("status-row-down", notWorking);
+		}
 		if (typeof detail === "string") {
 			var detailEl = byId("detail-" + key);
 			if (detailEl) detailEl.textContent = detail;

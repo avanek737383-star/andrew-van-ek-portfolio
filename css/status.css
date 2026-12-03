@@ -18,6 +18,7 @@
 	font-size: 1.18rem;
 	font-weight: 700;
 	line-height: 1.45;
+	text-align: center;
 	border: 1px solid var(--s-border-accent, rgba(120, 120, 120, 0.4));
 	background: var(--s-tint, rgba(127, 127, 127, 0.08));
 }
@@ -53,6 +54,15 @@
 	border-radius: 12px;
 	border: 1px solid var(--s-border-accent, rgba(120, 120, 120, 0.35));
 	background: var(--s-tint, rgba(127, 127, 127, 0.06));
+}
+
+/* Unavailable rows invert the Working treatment: the green family moves to
+   the border and the red family becomes the background tint — the same
+   semantic shades as the banner pair above (green border from
+   .status-banner-ok, red tint from .status-banner-warn). */
+.status-row-down {
+	border-color: rgba(21, 128, 61, 0.55);
+	background: rgba(239, 68, 68, 0.14);
 }
 
 .status-row-main {
