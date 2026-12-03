@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T18:17:02+00:00",
-  "sourceHead": "bd53279b7ad4d479746cf6e45524c0a4b66db060",
-  "count": 953,
+  "generatedAt": "2026-12-03T19:17:02+00:00",
+  "sourceHead": "bda4328cdc6831f170d68c30c48ab8e7b15b6c1c",
+  "count": 959,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bda4328cdc6831f170d68c30c48ab8e7b15b6c1c",
+      "date": "2026-12-03T14:08:27-05:00",
+      "subject": "Gallery: Local File Converter 30% stall capture added as capture 280 (media 35->36)",
+      "category": "Feature"
+    },
+    {
+      "sha": "999b946167ae4d23569a5b86c2baebc6751d90f8",
+      "date": "2026-12-03T13:49:32-05:00",
+      "subject": "Update live Blood Pressure telemetry: 13 records, 20 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "9fb355d597bcdaad977b01cd921cea74bd21546c",
+      "date": "2026-12-03T13:44:32-05:00",
+      "subject": "Update live File Converter telemetry: 3 files converted, 704.4 KB output",
+      "category": "Feature"
+    },
+    {
+      "sha": "5b3230570e95417c32f0383e778cfc6294b3869d",
+      "date": "2026-12-03T13:25:06-05:00",
+      "subject": "Project follow-up: AI Tutor slice 1 built, the companion speaks \u2014 Dec 3, 2026",
+      "category": "Local AI"
+    },
+    {
+      "sha": "b3e3cedbac027faac09907c1cded91e4e93bfd7c",
+      "date": "2026-12-03T13:17:12-05:00",
+      "subject": "New projects: PaceScope, Ad-Free GPS Speedometer, Ad-Free Decibel Meter (AGY builds, In Progress) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "7bf894d97f26b09aec47d1410ee82a0aa9b37022",
+      "date": "2026-12-03T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "bd53279b7ad4d479746cf6e45524c0a4b66db060",
       "date": "2026-12-03T13:16:01-05:00",
