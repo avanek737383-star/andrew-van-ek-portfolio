@@ -101,6 +101,42 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="myapps-dock-launchers-title">
+<h2 id="myapps-dock-launchers-title">MyApps &mdash; A Custom Dock Launcher Suite for macOS</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>macOS &middot; Swift &middot; Dock Launchers &middot; Automation &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p>By December 2026 my Mac&rsquo;s Dock had become a junk drawer: a dozen local services I run every day, remote-access tools, media apps, and loose folder shortcuts all competing for the same strip of icons. MyApps is the replacement, built on December 3, 2026 &mdash; a suite of ten small native Swift apps that sit in the Dock as category launchers. Click one and a flyout menu lists everything in its category; click an item in the flyout and it launches. Each launcher simply reads the contents of its own folder under <code>~/Applications/MyApps Folders/</code>, so adding a tool to a flyout is as undramatic as dropping a file into a folder.</p>
+<h3>The ten launchers</h3>
+<ul>
+<li><strong>MyApps &mdash; 12 items.</strong> My local services and tools: the Local File Converter, Blood Pressure Tracker, AI Music Generator, ACE-Step, Instrumentify, Password Generator, Start Slide Remote, the AI Tutor, and the launcher that renews my sideloaded iPhone apps, among others.</li>
+<li><strong>Bluestacks &mdash; 3 items.</strong> The Android emulator instances and their helpers.</li>
+<li><strong>Remote Access &mdash; 3 items.</strong> The tools I reach my other machines with.</li>
+<li><strong>Documents &mdash; 3 items.</strong> Document apps and folders.</li>
+<li><strong>Codation &mdash; 2 items.</strong> Coding tools.</li>
+<li><strong>Monitoring &amp; Recording &mdash; 4 items.</strong> System monitors and capture tools.</li>
+<li><strong>AI &amp; Social &mdash; 4 items.</strong> AI apps and social clients.</li>
+<li><strong>Media &mdash; 3 items.</strong> Media players and libraries.</li>
+<li><strong>Web Browsing &mdash; 3 items.</strong> Browsers and web tools.</li>
+<li><strong>Folder Shortcuts &mdash; 4 items.</strong> The odd one out: its flyout holds folder aliases instead of apps &mdash; 03. WebsiteAdditions, Mac Music, mining et. al cmds, and Screenshot Collection. Building it cleared the last two loose aliases off my Desktop.</li>
+</ul>
+<h3>Built to be lived with</h3>
+<ul>
+<li><strong>Every launcher has its own custom icon.</strong> That is a standing preference, not a garnish: ten identical folder icons in a Dock would defeat the point of categories you can read at a glance.</li>
+<li><strong>The content folders were consolidated on December 3</strong> from scattered per-launcher folders into the single <code>MyApps Folders</code> tree. The .app bundles themselves never moved, so every Dock tile kept working through the reorganization.</li>
+<li><strong>Backup copies of all ten bundles live in <code>~/Documents/Dock Launchers/</code>,</strong> so if a tile ever comes off the Dock it is one drag to put back.</li>
+<li><strong>The flyout anchors to the launcher&rsquo;s Dock tile</strong> using the Accessibility API, so the menu opens from the tile instead of wherever the pointer happens to be. That engages once I add the apps under System Settings &rarr; Privacy &amp; Security &rarr; Device Control and Data Access &mdash; my step, still pending.</li>
+<li><strong>Service launchers open their pages as tabs</strong> in my existing Chrome window rather than spawning a new window per tool.</li>
+</ul>
+<h3>The <em>reo</em> trick</h3>
+<p>The service launchers run their servers in Terminal tabs and open the tool&rsquo;s page in Chrome. The recurring failure was mine: I would close or bury the Chrome tab among my other windows, and getting the page back meant restarting the tool or hunting through tabs. The fix, added December 3, 2026: type <strong>r-e-o</strong> &mdash; any case, no Enter key &mdash; into the service&rsquo;s Terminal tab, and the launcher instantly re-runs its tab-opener for the same page. The service never restarts; only the tab comes back. It works in every service launcher in the suite.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Add the ten launchers under Device Control and Data Access so the flyout anchoring engages.</li>
+<li>Keep folding new tools into the MyApps flyout as they are built &mdash; the suite is in daily use and still growing.</li>
+</ul>
+<p class="credit"><strong>Credit:</strong> Designed and directed by Andrew Van Ek. The launcher suite was built by Muse (Meta); this entry written by Muse as well.</p>
+<ul class="chips"><li>macOS</li><li>Swift</li><li>Dock</li><li>Launcher</li><li>Automation</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="mac-swap-storm-forensics-title">
 <h2 id="mac-swap-storm-forensics-title">The 37 GiB Swap Storm &mdash; Memory Forensics on a 16 GiB Mac</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>macOS &middot; Troubleshooting &middot; Memory Forensics &middot; Swap &middot; Process Management &middot; <time datetime="2026-12-03">December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
