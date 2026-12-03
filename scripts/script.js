@@ -3832,8 +3832,12 @@
 			var centerX = window.innerWidth / 2;
 			var centerY = window.innerHeight / 2;
 
+			// Blast tiles use the SVG icon link, whose href syncThemedFavicon()
+			// keeps pointed at the active palette's logo variant, so the
+			// explosion rains the themed logo rather than the unthemed one.
+			var svgIconLink = document.querySelector("link[rel='icon'][type='image/svg+xml']");
 			var iconLink = document.querySelector("link[rel*='icon']");
-			var iconSrc = (iconLink && iconLink.getAttribute("href")) || "favicon.ico";
+			var iconSrc = (svgIconLink && svgIconLink.getAttribute("href")) || (iconLink && iconLink.getAttribute("href")) || "favicon.ico";
 
 			var container = document.createElement("div");
 			container.className = "andrew-favicon-blast";
@@ -4614,6 +4618,36 @@
 			stopSeasonalParticles();
 		}
 
+		// Themed favicon: the tab icon follows whichever palette is on display.
+		// Every seasonal theme ships a matching favicon-<name>.svg,
+		// favicon-<name>.ico and apple-touch-icon-<name>.png recolored from
+		// that theme's own palette; the standard palette uses the original
+		// unthemed assets. Called from every theme-apply path (scheduler,
+		// setSeasonalTheme, shake-off, palette QA cycler) and kept current
+		// by the class observer installed next to the scheduler call below.
+		function syncThemedFavicon() {
+			if (!document.body) return;
+			var activeTheme = null;
+			for (var fi = 0; fi < ALL_SEASONAL_THEMES.length; fi++) {
+				if (document.body.classList.contains(ALL_SEASONAL_THEMES[fi])) {
+					activeTheme = ALL_SEASONAL_THEMES[fi].slice(0, -6); // strip "-theme"
+					break;
+				}
+			}
+			var suffix = activeTheme ? "-" + activeTheme : "";
+			var iconTargets = [
+				{ selector: "link[rel=\"icon\"][type=\"image/svg+xml\"]", href: "favicon" + suffix + ".svg" },
+				{ selector: "link[rel=\"icon\"][sizes=\"any\"]", href: "favicon" + suffix + ".ico" },
+				{ selector: "link[rel=\"apple-touch-icon\"]", href: "apple-touch-icon" + suffix + ".png" }
+			];
+			iconTargets.forEach(function (target) {
+				var link = document.querySelector(target.selector);
+				if (link && link.getAttribute("href") !== target.href) {
+					link.setAttribute("href", target.href);
+				}
+			});
+		}
+
 		function showSeasonalToast(msg) {
 			if (suppressSeasonalToast) return;
 			if (document.documentElement.classList.contains("karaoke-standalone")) return;
@@ -4869,6 +4903,7 @@
 					sessionStorage.setItem("portfolio_seasonal_theme", "none");
 				} catch (e) {}
 				showSeasonalToast("✨ Seasonal theme turned off. Standard portfolio palette restored.");
+				syncThemedFavicon();
 				return false;
 			}
 
@@ -4902,6 +4937,7 @@
 				startSeasonalParticles("christmas");
 				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & light-blue snow. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			}
+			syncThemedFavicon();
 			return true;
 		}
 
@@ -4955,6 +4991,16 @@
 
 		autoScheduleSeasonalTheme();
 
+		// Point the favicon at the palette the scheduler just applied, then
+		// keep it following the displayed theme: any class change on <html>
+		// or <body> re-syncs the icon, whichever path applied the theme.
+		syncThemedFavicon();
+		if (window.MutationObserver) {
+			var faviconThemeObserver = new MutationObserver(function () { syncThemedFavicon(); });
+			faviconThemeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+			if (document.body) faviconThemeObserver.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+		}
+
 		// Private palette QA cycler (desktop debugging aid; in-memory only, never stored anywhere)
 		(function initPaletteQaCycler() {
 			var qaDesktopQuery = window.matchMedia("(min-width: 1025px) and (hover: hover) and (pointer: fine)");
@@ -4979,6 +5025,7 @@
 					document.documentElement.classList.add(name + "-theme");
 					startSeasonalParticles(name);
 				}
+				syncThemedFavicon();
 				suppressSeasonalToast = false;
 			}
 
@@ -5046,6 +5093,7 @@
 								try {
 									sessionStorage.setItem("portfolio_seasonal_theme", "none");
 								} catch (err) {}
+								syncThemedFavicon();
 								showSeasonalToast("📱 <strong>Shook Phone!</strong> Seasonal theme deactivated.");
 							}
 						}
