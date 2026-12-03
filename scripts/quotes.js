@@ -1322,6 +1322,70 @@
 			"context": "The closing benediction of the deal-done note for the W500, offered the night before the pickup.",
 			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
 			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "may-your-document-landscape-successfully",
+			"quote": "May your document landscape successfully. May your page breaks behave. May your embedded objects remain aligned. And may ONLYOFFICE refrain from hiding important buttons behind random menus for at least the next 24 hours.",
+			"category": "Philosophy & Mindset",
+			"context": "The closing blessing from a Microsoft 365 Copilot chat, after Landscape orientation was finally found in ONLYOFFICE and a portrait-squeezed Gantt chart could stretch out sideways.",
+			"projectTitle": "Coursework Documents & Project Plans",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "secret-menu-item-hidden-by-the-onlyoffice-goblins",
+			"quote": "You found the secret menu item hidden by the ONLYOFFICE goblins.",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "Copilot's verdict on the hunt for ONLYOFFICE's Orientation setting: Layout, Orientation, Landscape \u2014 right there all along.",
+			"projectTitle": "Coursework Documents & Project Plans",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "before-inventing-a-nuclear-powered-solution",
+			"quote": "Before inventing a nuclear-powered solution, check whether the software authors already thought of the problem.",
+			"category": "Laws & Axioms",
+			"context": "Distilled from a Copilot chat about spending 45 minutes engineering a custom script, three regexes, and a shell pipeline \u2014 and then finding the checkbox.",
+			"projectTitle": "Systems Administration & CLI Automation",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "but-what-if-we-made-it-interesting",
+			"quote": "But what if we made it interesting?",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "The inner engineer's response to a perfectly good 30-second fix, as named in a Copilot chat about over-engineered solutions.",
+			"projectTitle": "Homelab Systems Maintenance",
+			"projectHref": "maintenance.html"
+		},
+		{
+			"id": "it-always-starts-with-you-know-whatd-be-cool",
+			"quote": "It always starts with: 'You know what'd be cool if...' And then suddenly it's 2:17 AM.",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "Stage one of the universal tech-project lifecycle, from a Copilot chat that mapped all six stages from innocent curiosity to complete loss of direction.",
+			"projectTitle": "Homelab Weekend Engineering",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "voluntarily-disappear-into-the-rabbit-hole",
+			"quote": "I have discovered a new rabbit hole and would like to voluntarily disappear into it for the next several business days.",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "The faithful translation of 'Hey, what if we did...' \u2014 the famous opener of every side quest, per a Copilot chat on project scope creep.",
+			"projectTitle": "Homelab Weekend Engineering",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "the-original-15-dollar-laptop-isnt-the-main-character",
+			"quote": "Suddenly there's an infrastructure diagram and the original $15 laptop isn't the main character anymore.",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "The end state of the $15-laptop chain: it could mine crypto, so it needed a new SSD, so it could run Linux, so it could be reached over SSH\u2026",
+			"projectTitle": "Homelab Hardware & Reliability",
+			"projectHref": "fleet.html"
+		},
+		{
+			"id": "the-dangerous-words-are-i-wonder-if",
+			"quote": "The dangerous words are never: 'This is difficult.' The dangerous words are: 'I wonder if...' because that statement has launched more side quests than the entirety of Skyrim.",
+			"category": "Laws & Axioms",
+			"context": "The closing law of a Copilot chat on how side projects really start: curiosity, not difficulty, is the hazard.",
+			"projectTitle": "Andrew Van Ek \u2014 Systems Philosophy",
+			"projectHref": "index.html"
 		}
 	];
 

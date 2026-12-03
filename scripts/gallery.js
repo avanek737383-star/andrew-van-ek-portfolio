@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 284 Workbench Captures across 6 Curated Categories
+ * - 290 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,201 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "nvidia-rtx-driver-620-remote-desktop",
+        title: "Driver Maintenance over Chrome Remote Desktop \u2014 NVIDIA RTX Driver Release 620 for FREEHPGAMER",
+        category: "hardware",
+        categoryLabel: "Hardware Maintenance & Firmware Updates",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/nvidia-rtx-driver-620-remote-desktop.jpg",
+        thumb: "images/gallery/additions-2026-12-03/nvidia-rtx-driver-620-remote-desktop-thumb.jpg",
+        downloadFilename: "DriverMaintenance-TryingLatest&Greatest&ChromeRemoteDesktop.png",
+        tags: [
+            "FREEHPGAMER",
+            "NVIDIA RTX A2000",
+            "Chrome Remote Desktop",
+            "Driver Maintenance",
+            "Windows 11"
+        ],
+        summary: "A Chrome Remote Desktop session from the MacBook Air into FREEHPGAMER, with Firefox open on NVIDIA\u2019s download page for the RTX Enterprise Production Branch Driver Release 620 \u2014 Windows 11, English (US), an 815.4 MB package \u2014 during the December 3, 2026 maintenance session on the PC. The Chrome Remote Desktop session identifier in the outer browser\u2019s address bar is pixelated.",
+        sandboxObservation: "A Chrome Remote Desktop session from the MacBook Air into FREEHPGAMER, with Firefox open on NVIDIA\u2019s download page for the RTX Enterprise Production Branch Driver Release 620 \u2014 Windows 11, English (US), an 815.4 MB package \u2014 during the December 3, 2026 maintenance session on the PC. The Chrome Remote Desktop session identifier in the outer browser\u2019s address bar is pixelated.",
+        technicalBreakdown: "FREEHPGAMER\u2019s RTX A2000 Laptop GPU is the 4 GB card behind the Bionic model server and the VanEk-100M training runs, so its driver branch matters: the RTX Enterprise Production Branch is NVIDIA\u2019s stability-first line for professional cards, as opposed to the faster-moving Game Ready branch. The page was reached the way most work on this machine happens \u2014 remotely, with the Mac driving a Chrome Remote Desktop session into the PC.",
+        defensePlaybook: [
+            "Original file: DriverMaintenance-TryingLatest&Greatest&ChromeRemoteDesktop.png.",
+            "Original dimensions: 1916 \u00d7 1080 pixels.",
+            "The Chrome Remote Desktop session ID in the browser address bar was pixelated before publication; no other content was altered.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The session identifier in the address bar is pixelated \u2014 the capture documents the driver page, not a reusable session link.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "mac-swap-thrash-recovery-activity-monitor",
+        title: "Anatomy of a Swap Storm \u2014 Activity Monitor During the December 3 Recovery",
+        category: "homelab",
+        categoryLabel: "macOS Diagnostics & Optimization",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/mac-swap-thrash-recovery-activity-monitor.jpg",
+        thumb: "images/gallery/additions-2026-12-03/mac-swap-thrash-recovery-activity-monitor-thumb.jpg",
+        downloadFilename: "Troubleshooting Swap Thrashing 1.png",
+        tags: [
+            "MacBook Air",
+            "Activity Monitor",
+            "Swap",
+            "Memory Pressure",
+            "Troubleshooting"
+        ],
+        summary: "Activity Monitor\u2019s Memory tab on the MacBook Air during the December 3, 2026 swap-thrash recovery, with an AGY terminal session in front reporting the cleanup: the runaway transformer benchmark (/tmp/bench_transformer.py) and the wedged Muse processes stopped and verified exited, swap down to 9,139.38 MiB used of 10,240.00 MiB \u2014 roughly 28.7 GiB freed from the original 37,866 MiB \u2014 with zero swapouts per second and the load averages falling to 9.53 / 51.67 / 59.43.",
+        sandboxObservation: "Activity Monitor\u2019s Memory tab on the MacBook Air during the December 3, 2026 swap-thrash recovery, with an AGY terminal session in front reporting the cleanup: the runaway transformer benchmark (/tmp/bench_transformer.py) and the wedged Muse processes stopped and verified exited, swap down to 9,139.38 MiB used of 10,240.00 MiB \u2014 roughly 28.7 GiB freed from the original 37,866 MiB \u2014 with zero swapouts per second and the load averages falling to 9.53 / 51.67 / 59.43.",
+        technicalBreakdown: "The process list shows the storm\u2019s shape: dozens of Chrome and editor helper processes at 150\u2013280 MB each are normal citizens \u2014 the damage came from a detached benchmark process that relaunched itself after being killed and kept allocating until the 16 GB machine sat roughly 37.9 GB deep in swap. The standing lesson, now in the house rules: test harnesses on the Air must be single-shot, tracked, and verifiably dead when their run ends, and heavy runs belong on the Windows PC.",
+        defensePlaybook: [
+            "Original file: Troubleshooting Swap Thrashing 1.png.",
+            "Original dimensions: 1709 \u00d7 1079 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "No addresses or credentials appear in this capture \u2014 only process names, memory figures, and the recovery log.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "codex-usage-stats-lifetime-tokens",
+        title: "Codex by the Numbers \u2014 3.2 Billion Lifetime Tokens",
+        category: "media",
+        categoryLabel: "Everyday AI Exploration",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/codex-usage-stats-lifetime-tokens.jpg",
+        thumb: "images/gallery/additions-2026-12-03/codex-usage-stats-lifetime-tokens-thumb.jpg",
+        downloadFilename: "Cool Codex Stats.png",
+        tags: [
+            "Codex",
+            "ChatGPT Plus",
+            "Usage Statistics",
+            "AI Agents",
+            "FREEHPGAMER"
+        ],
+        summary: "The Codex usage dashboard open inside a Windows App (RDP) session to FREEHPGAMER: 3.2B lifetime tokens, a 207.3M peak-token day, a longest chat of 6h 4m, and a 29-day current streak on Andrew\u2019s Plus account. Around it sit the day\u2019s other tabs \u2014 an XMRig 6.26.0 console and a Codex session fixing the BlueStacks Zoom setup \u2014 plus a second session diagnosing an OpenPuff unhiding failure for coursework.",
+        sandboxObservation: "The Codex usage dashboard open inside a Windows App (RDP) session to FREEHPGAMER: 3.2B lifetime tokens, a 207.3M peak-token day, a longest chat of 6h 4m, and a 29-day current streak on Andrew\u2019s Plus account. Around it sit the day\u2019s other tabs \u2014 an XMRig 6.26.0 console and a Codex session fixing the BlueStacks Zoom setup \u2014 plus a second session diagnosing an OpenPuff unhiding failure for coursework.",
+        technicalBreakdown: "The numbers are the receipt for how the fleet actually gets built: multi-hour agent sessions \u2014 the longest over six hours \u2014 driving the NUC, the PC, and the Mac over SSH and RDP. The dashboard\u2019s own tabs tell the story (Usage, Messages, Plugins, Skills, Chats): an agent CLI used less like a chatbot and more like a junior sysadmin with a very long attention span.",
+        defensePlaybook: [
+            "Original file: Cool Codex Stats.png.",
+            "Original dimensions: 2159 \u00d7 1800 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The account shown is Andrew\u2019s own student account on his own dashboard \u2014 the same address his public coursework and site accounts already use.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "alpine-2011-wifi-success",
+        title: "The 2011 Gets on Wi-Fi \u2014 SUCCESS, and Tailscale Never Blinks",
+        category: "homelab",
+        categoryLabel: "Retro Mac Linux & Local AI",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/alpine-2011-wifi-success.jpg",
+        thumb: "images/gallery/additions-2026-12-03/alpine-2011-wifi-success-thumb.jpg",
+        downloadFilename: "_Troubleshooting_Wifi_(Wellanattempt)extornot_2011_Alpine_mac.png",
+        tags: [
+            "2011 MacBook Pro",
+            "Alpine Linux",
+            "Wi-Fi",
+            "Tailscale",
+            "LXTerminal"
+        ],
+        summary: "The payoff screen on the 2011 MacBook Pro\u2019s Alpine Linux desktop: \u201cSUCCESS \u2014 the 2011 is on Wi-Fi (3 Wheeled Harley)\u201d, a Wi-Fi address of 192.168.0.134/24, a clean 1.1.1.1 ping test (2 of 2 packets back, about 19 ms round-trip), and the all-clear to unplug the Ethernet cable \u2014 the machine\u2019s Tailscale address (pixelated in this capture) stays the same, so SSH and VNC keep working after the cable comes out.",
+        sandboxObservation: "The payoff screen on the 2011 MacBook Pro\u2019s Alpine Linux desktop: \u201cSUCCESS \u2014 the 2011 is on Wi-Fi (3 Wheeled Harley)\u201d, a Wi-Fi address of 192.168.0.134/24, a clean 1.1.1.1 ping test (2 of 2 packets back, about 19 ms round-trip), and the all-clear to unplug the Ethernet cable \u2014 the machine\u2019s Tailscale address (pixelated in this capture) stays the same, so SSH and VNC keep working after the cable comes out.",
+        technicalBreakdown: "The 2011 normally lives on Ethernet only. This experiment brought its wireless up through wpa_supplicant on the extender network instead \u2014 and the real win is not the Wi-Fi itself: the Tailscale overlay address is interface-independent, so every existing SSH and VNC route to the machine survives the switch from wire to wireless completely untouched.",
+        defensePlaybook: [
+            "Original file: _Troubleshooting_Wifi_(Wellanattempt)extornot_2011_Alpine_mac.png.",
+            "Original dimensions: 1582 \u00d7 1670 pixels.",
+            "The machine\u2019s Tailscale address in the terminal output was pixelated before publication; the LAN address remains visible, matching the gallery\u2019s standing practice.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The Tailscale address is pixelated; what remains visible is a LAN address and a ping result.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "alpine-2011-wifi-setup-extender",
+        title: "Step 2 of 4 \u2014 Saving the Wi-Fi Config on the 2011",
+        category: "homelab",
+        categoryLabel: "Retro Mac Linux & Local AI",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/alpine-2011-wifi-setup-extender.jpg",
+        thumb: "images/gallery/additions-2026-12-03/alpine-2011-wifi-setup-extender-thumb.jpg",
+        downloadFilename: "Testing EXT Actually - verified.png",
+        tags: [
+            "2011 MacBook Pro",
+            "Alpine Linux",
+            "wpa_supplicant",
+            "Wi-Fi",
+            "TigerVNC"
+        ],
+        summary: "Mid-setup on the 2011\u2019s Alpine desktop, seen over TigerVNC: the Wi-Fi helper script has taken the (hidden) password for the \u201c3 Wheeled Harley_EXT\u201d extender network, saved the configuration to /etc/wpa_supplicant/wpa_supplicant.conf in Step 2 of 4, and moved on to Step 3 \u2014 connecting wlan0, with udhcpc broadcasting its DHCP discovers.",
+        sandboxObservation: "Mid-setup on the 2011\u2019s Alpine desktop, seen over TigerVNC: the Wi-Fi helper script has taken the (hidden) password for the \u201c3 Wheeled Harley_EXT\u201d extender network, saved the configuration to /etc/wpa_supplicant/wpa_supplicant.conf in Step 2 of 4, and moved on to Step 3 \u2014 connecting wlan0, with udhcpc broadcasting its DHCP discovers.",
+        technicalBreakdown: "The script follows the standard Alpine wireless path: collect the passphrase without echoing it, write the wpa_supplicant network block, then bring the interface up and let BusyBox udhcpc negotiate a lease. The \u201c_EXT\u201d suffix marks a range-extender network rather than the main router \u2014 the pragmatic target for a 2011-era radio.",
+        defensePlaybook: [
+            "Original file: Testing EXT Actually - verified.png.",
+            "Original dimensions: 1650 \u00d7 1800 pixels.",
+            "The Wi-Fi password was typed with echo disabled, exactly as the terminal states, and appears nowhere in the capture.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Only the network name is visible \u2014 the passphrase was entered hidden and is not in the capture.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "teams-github-agent-exploration",
+        title: "Asking the GitHub Agent How It Works \u2014 Inside Microsoft Teams",
+        category: "media",
+        categoryLabel: "Everyday AI Exploration",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-03/teams-github-agent-exploration.jpg",
+        thumb: "images/gallery/additions-2026-12-03/teams-github-agent-exploration-thumb.jpg",
+        downloadFilename: "continuing to use github in the Teams for exploration.png",
+        tags: [
+            "Microsoft Teams",
+            "GitHub Agent",
+            "Copilot",
+            "Coursework",
+            "AI Assistants"
+        ],
+        summary: "A Microsoft Teams chat with the GitHub AI agent: after a Saturday-evening answer explaining how Python backends and npm frontends fit together (requirements.txt / pyproject.toml on one side, package.json on the other), Andrew follows up \u2014 \u201cInteresting - sometimes one comes before the other\u201d \u2014 gets the workflow-order explanation, and then asks the meta question: how do usage and usage limits work here, and can the agent also create or modify repos?",
+        sandboxObservation: "A Microsoft Teams chat with the GitHub AI agent: after a Saturday-evening answer explaining how Python backends and npm frontends fit together (requirements.txt / pyproject.toml on one side, package.json on the other), Andrew follows up \u2014 \u201cInteresting - sometimes one comes before the other\u201d \u2014 gets the workflow-order explanation, and then asks the meta question: how do usage and usage limits work here, and can the agent also create or modify repos?",
+        technicalBreakdown: "This is field research behind the Teams Chatbot project: the same Teams surface that hosts Andrew\u2019s own Class &amp; Service Desk bot also hosts Microsoft\u2019s GitHub agent, and probing a commercial agent\u2019s session model (\u201cOpen session on GitHub \u00b7 auto\u201d) and its limits is a useful reference for what his own bot should feel like.",
+        defensePlaybook: [
+            "Original file: continuing to use github in the Teams for exploration.png.",
+            "Original dimensions: 2880 \u00d7 1800 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 3, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "A product Q&amp;A with a public AI agent \u2014 nothing in the frame beyond Andrew\u2019s own name in his Teams sidebar.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "myapps-accessibility-profile-mdm-refusal",
         title: "The Profile macOS Refused \u2014 Accessibility Grants Need an MDM Server",
