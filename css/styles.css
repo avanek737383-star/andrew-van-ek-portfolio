@@ -966,7 +966,6 @@ footer {
 }
 
 .contact-card-primary {
-    grid-column: 1 / -1;
     background: #f2f7fc;
     text-align: center;
 }
