@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T15:57:49+00:00",
+  "generatedAt": "2026-12-03T17:00:04+00:00",
   "stats": {
-    "totalProjects": 114,
-    "totalNodes": 385,
-    "totalLinks": 786,
+    "totalProjects": 119,
+    "totalNodes": 399,
+    "totalLinks": 814,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,6 +415,176 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
+      "id": "google-voice-code-forwarding-title",
+      "name": "Two Voice Numbers, One Inbox \u2014 Consolidating Google Voice Into Gmail",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 2, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "I run two Google Voice numbers: my long-time number, (616) 710-1489, and the screening number, (313) 279-8146, that my Scam Defense Dashboard uses. Google Voice is supposed to be able to forward texts into email, which would give both numbers one condensed inbox in Gmail inste...",
+      "tech": [
+        "Automation",
+        "Google Voice",
+        "Gmail"
+      ],
+      "tasks": [],
+      "url": "projects.html#google-voice-code-forwarding-title"
+    },
+    {
+      "id": "ai-video-tools-title",
+      "name": "AI Video Tools Library \u2014 Every Video Pipeline, One Folder",
+      "type": "project",
+      "domain": "media-creative",
+      "domainName": "Audio, Video & Creative",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "December 2, 2026",
+      "val": 16,
+      "color": "#2dd4bf",
+      "summary": "Until now, my video tooling had no home. Each video \u2014 a sheet-music score video, a scam-call video \u2014 got its tooling built inside whichever AI session happened to make it: Antigravity CLI (AGY) on one project, Codex on another, Muse on a third. The scripts lived and died insid...",
+      "tech": [
+        "AI Tooling",
+        "Python",
+        "PyCairo",
+        "ffmpeg",
+        "MuseScore"
+      ],
+      "tasks": [],
+      "url": "projects.html#ai-video-tools-title"
+    },
+    {
+      "id": "ai-roundtable-podcast-title",
+      "name": "AI Roundtable Podcast \u2014 Three AIs, One Topic, One Clock",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 1, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "My site already has a gated debate page: log in, pose a topic, and two local models \u2014 Apple\u2019s on-device model and LiquidFM \u2014 argue it in rounds of text. This project asks what happens when you take away the rounds and give the exchange a clock and voices instead: a time-boxed,...",
+      "tech": [
+        "Podcast Generation",
+        "Apple On-Device Model",
+        "LiquidFM",
+        "Muse",
+        "Text-to-Speech"
+      ],
+      "tasks": [],
+      "url": "projects.html#ai-roundtable-podcast-title"
+    },
+    {
+      "id": "ai-tutor-quiz-prep-title",
+      "name": "AI Tutor \u2014 Ask Anything, Then It Quizzes You Back",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 1, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "An AI I can ask questions to that behaves like a tutor instead of an answer machine: it explains a concept, then turns around and quizzes me on it, checks my answers, and re-explains whatever I miss. The use case is quiz and pre-exam prep \u2014 the immediate proving ground is fina...",
+      "tech": [
+        "Quiz Generation",
+        "Exam Prep",
+        "Knowledge Base Grounding"
+      ],
+      "tasks": [],
+      "url": "projects.html#ai-tutor-quiz-prep-title"
+    },
+    {
+      "id": "football-card-lot-rescue-title",
+      "name": "Football Card Lot Rescue \u2014 Pricing a Backpack Find for One Bulk Sale",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 1, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Thirty-three football trading cards turned up in Andrew\u2019s brother\u2019s backpack, on their way to being thrown away. Andrew rescued the stack instead. Total cost of the inventory: $0 \u2014 which changes the selling math completely. The project is turning a pile of would-be trash into ...",
+      "tech": [
+        "Card Pricing App",
+        "Codex CLI",
+        "Facebook Marketplace",
+        "eBay"
+      ],
+      "tasks": [
+        {
+          "title": "Identified and priced",
+          "desc": "each card was run through a card-scanning pricing app for identification and a per-card guide value. With Codex\u2019s help, Andrew set up a smal..."
+        },
+        {
+          "title": "Still to review",
+          "desc": "some identifications and variants are tentative. Before anything is listed, any card carrying a serial number, an autograph, an unusual foil..."
+        },
+        {
+          "title": "Guide prices are not a payout",
+          "desc": "the app\u2019s per-card prices are guide references and tentative estimates. Added together they flatter the lot; a bulk buyer will pay substanti..."
+        },
+        {
+          "title": "Shipping kills singles",
+          "desc": "postage and packaging can cost several times a ten-cent card\u2019s value. A cheap card only makes sense inside a bundle \u2014 thirty-three individua..."
+        }
+      ],
+      "url": "projects.html#football-card-lot-rescue-title"
+    },
+    {
+      "id": "task-football-card-lot-rescue-title-0",
+      "name": "Identified and priced",
+      "type": "task",
+      "parentProject": "Football Card Lot Rescue \u2014 Pricing a Backpack Find for One Bulk Sale",
+      "parentId": "football-card-lot-rescue-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "each card was run through a card-scanning pricing app for identification and a per-card guide value. With Codex\u2019s help, Andrew set up a smal...",
+      "url": "projects.html#football-card-lot-rescue-title"
+    },
+    {
+      "id": "task-football-card-lot-rescue-title-1",
+      "name": "Still to review",
+      "type": "task",
+      "parentProject": "Football Card Lot Rescue \u2014 Pricing a Backpack Find for One Bulk Sale",
+      "parentId": "football-card-lot-rescue-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "some identifications and variants are tentative. Before anything is listed, any card carrying a serial number, an autograph, an unusual foil...",
+      "url": "projects.html#football-card-lot-rescue-title"
+    },
+    {
+      "id": "task-football-card-lot-rescue-title-2",
+      "name": "Guide prices are not a payout",
+      "type": "task",
+      "parentProject": "Football Card Lot Rescue \u2014 Pricing a Backpack Find for One Bulk Sale",
+      "parentId": "football-card-lot-rescue-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the app\u2019s per-card prices are guide references and tentative estimates. Added together they flatter the lot; a bulk buyer will pay substanti...",
+      "url": "projects.html#football-card-lot-rescue-title"
+    },
+    {
+      "id": "task-football-card-lot-rescue-title-3",
+      "name": "Shipping kills singles",
+      "type": "task",
+      "parentProject": "Football Card Lot Rescue \u2014 Pricing a Backpack Find for One Bulk Sale",
+      "parentId": "football-card-lot-rescue-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "postage and packaging can cost several times a ten-cent card\u2019s value. A cheap card only makes sense inside a bundle \u2014 thirty-three individua...",
+      "url": "projects.html#football-card-lot-rescue-title"
+    },
+    {
       "id": "realistic-vision-image-generator-2011-title",
       "name": "Realistic Vision Image Generator \u2014 2011 MacBook Pro",
       "type": "project",
@@ -599,7 +769,7 @@
       "status": "in-progress",
       "statusLabel": "In Progress",
       "date": "Started November 29, 2026",
-      "val": 16,
+      "val": 22,
       "color": "#f59e0b",
       "summary": "Apps that are not on the App Store can still be installed on my own iPhone by re-signing the .ipa with my free Apple Personal Team identity \u2014 the same seven-day provisioning machinery the WatchMouse apps already live on, so anything sideloaded simply joins the weekly renewal r...",
       "tech": [
@@ -609,7 +779,56 @@
         "codesign",
         "devicectl"
       ],
-      "tasks": [],
+      "tasks": [
+        {
+          "title": "Signing has to run in my own Terminal session",
+          "desc": "code-signing tools driven over SSH cannot reach the login keychain, so the deploy scripts are designed to run in a Terminal session on the M..."
+        },
+        {
+          "title": "Other developers\u2019 bundle IDs cannot be re-registered",
+          "desc": "neither org.brandonplank.flappybird nor com.chairentertainment.birthright can be registered to a Personal Team, so both games were re-signed..."
+        },
+        {
+          "title": "A stub-app naming clash",
+          "desc": "the throwaway stub apps used to mint the profiles placed their @main entry point in a file named main.swift, which Swift rejects; the stubs ..."
+        }
+      ],
+      "url": "projects.html#sideloading-classic-ipas-title"
+    },
+    {
+      "id": "task-sideloading-classic-ipas-title-0",
+      "name": "Signing has to run in my own Terminal session",
+      "type": "task",
+      "parentProject": "Sideloading Classic Games onto the iPhone 16e: Flappy Bird, and a Certain Sword-Swinging Legend",
+      "parentId": "sideloading-classic-ipas-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "code-signing tools driven over SSH cannot reach the login keychain, so the deploy scripts are designed to run in a Terminal session on the M...",
+      "url": "projects.html#sideloading-classic-ipas-title"
+    },
+    {
+      "id": "task-sideloading-classic-ipas-title-1",
+      "name": "Other developers\u2019 bundle IDs cannot be re-registered",
+      "type": "task",
+      "parentProject": "Sideloading Classic Games onto the iPhone 16e: Flappy Bird, and a Certain Sword-Swinging Legend",
+      "parentId": "sideloading-classic-ipas-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "neither org.brandonplank.flappybird nor com.chairentertainment.birthright can be registered to a Personal Team, so both games were re-signed...",
+      "url": "projects.html#sideloading-classic-ipas-title"
+    },
+    {
+      "id": "task-sideloading-classic-ipas-title-2",
+      "name": "A stub-app naming clash",
+      "type": "task",
+      "parentProject": "Sideloading Classic Games onto the iPhone 16e: Flappy Bird, and a Certain Sword-Swinging Legend",
+      "parentId": "sideloading-classic-ipas-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the throwaway stub apps used to mint the profiles placed their @main entry point in a file named main.swift, which Swift rejects; the stubs ...",
       "url": "projects.html#sideloading-classic-ipas-title"
     },
     {
@@ -621,7 +840,7 @@
       "status": "in-progress",
       "statusLabel": "In Progress",
       "date": "Started November 29, 2026",
-      "val": 22,
+      "val": 24,
       "color": "#f59e0b",
       "summary": "A 2009-vintage Lenovo ThinkPad W500, bought for  on Facebook Marketplace (pickup scheduled for the evening of Monday, November 30, 2026), is being onboarded the zero-install way: it will boot the custom Slax live USB originally built for the 2011 MacBook Pro \u2014 the stick that m...",
       "tech": [
@@ -644,6 +863,10 @@
         {
           "title": "Still to do",
           "desc": "first boot on the W500, the one-time Tailscale authorization so it joins the tailnet under its own identity, and a mining sanity run \u2014 the d..."
+        },
+        {
+          "title": "Picked up",
+          "desc": "the W500 came home from Grand Rapids on the evening of November 30 \u2014 $15 cash, charger included, no storage drive, exactly as listed. Its fi..."
         }
       ],
       "url": "projects.html#thinkpad-w500-tkpd2009-title"
@@ -682,6 +905,18 @@
       "val": 5,
       "color": "#facc15",
       "summary": "first boot on the W500, the one-time Tailscale authorization so it joins the tailnet under its own identity, and a mining sanity run \u2014 the d...",
+      "url": "projects.html#thinkpad-w500-tkpd2009-title"
+    },
+    {
+      "id": "task-thinkpad-w500-tkpd2009-title-3",
+      "name": "Picked up",
+      "type": "task",
+      "parentProject": "ThinkPad W500 Onboarding \u2014 TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life",
+      "parentId": "thinkpad-w500-tkpd2009-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the W500 came home from Grand Rapids on the evening of November 30 \u2014 $15 cash, charger included, no storage drive, exactly as listed. Its fi...",
       "url": "projects.html#thinkpad-w500-tkpd2009-title"
     },
     {
@@ -853,7 +1088,7 @@
       "status": "completed",
       "statusLabel": "Completed Project",
       "date": "November 28, 2026",
-      "val": 22,
+      "val": 24,
       "color": "#c084fc",
       "summary": "Built a double-clickable macOS Desktop password generator (Password Generator.command) backed by a zero-dependency Python 3 web server and offline single-page UI tailored for OpenPuff steganography triple-password workflows, strict institutional password policies, and private ...",
       "tech": [
@@ -874,6 +1109,10 @@
         {
           "title": "Random Mix Preset (November 29, 2026)",
           "desc": "Added a Random Mix option to the Preset dropdown in index.html: selecting it randomly assigns the per-category character counts for the curr..."
+        },
+        {
+          "title": "Named Symbol Sets Are Now Fixed Reference Sets",
+          "desc": "Every named set under Symbol Set is locked to its defined characters, which now display as plain information with no comma separators, and t..."
         }
       ],
       "url": "projects.html#openpuff-tailnet-password-studio-title"
@@ -912,6 +1151,18 @@
       "val": 5,
       "color": "#10b981",
       "summary": "Added a Random Mix option to the Preset dropdown in index.html: selecting it randomly assigns the per-category character counts for the curr...",
+      "url": "projects.html#openpuff-tailnet-password-studio-title"
+    },
+    {
+      "id": "task-openpuff-tailnet-password-studio-title-3",
+      "name": "Named Symbol Sets Are Now Fixed Reference Sets",
+      "type": "task",
+      "parentProject": "OpenPuff & Custom Password Studio for macOS & Tailscale \u2014 Zero-Dependency CSPRNG Web App, Exact Character-Pool Constraints, GVSU Policy Preset, Cyber Pufferfish Finder Icon & Local mkcert HTTPS",
+      "parentId": "openpuff-tailnet-password-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Every named set under Symbol Set is locked to its defined characters, which now display as plain information with no comma separators, and t...",
       "url": "projects.html#openpuff-tailnet-password-studio-title"
     },
     {
@@ -3681,7 +3932,7 @@
       "date": "November 29, 2026",
       "val": 24,
       "color": "#c084fc",
-      "summary": "Andrew reported macOS exhausting available application memory while Stable Audio Open was running from AI Music Generator.command on his 16 GiB Apple Silicon Mac, and requested explicit limits. OpenAI Codex traced the shortcut to the application, found full-precision model loa...",
+      "summary": "The AI Music Generator\u2019s launcher now performs the same launch-time stats check as the Scam Defense Dashboard. On every launch \u2014 including launches that find the studio already running \u2014 it counts the finalized tracks in the Google Drive archive folder 06. Music Auditing/AI Ge...",
       "tech": [
         "Apple Silicon Metal (MPS)",
         "Gradio Web Studio",
@@ -6814,6 +7065,114 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "google-voice-code-forwarding-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "google-voice-code-forwarding-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-media-creative",
+      "target": "ai-video-tools-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ai-video-tools-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-video-tools-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-video-tools-title",
+      "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-video-tools-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "ai-roundtable-podcast-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ai-roundtable-podcast-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-roundtable-podcast-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "ai-tutor-quiz-prep-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ai-tutor-quiz-prep-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "football-card-lot-rescue-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "football-card-lot-rescue-title",
+      "target": "task-football-card-lot-rescue-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "football-card-lot-rescue-title",
+      "target": "task-football-card-lot-rescue-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "football-card-lot-rescue-title",
+      "target": "task-football-card-lot-rescue-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "football-card-lot-rescue-title",
+      "target": "task-football-card-lot-rescue-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "football-card-lot-rescue-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "realistic-vision-image-generator-2011-title",
       "type": "domain-project",
       "distance": 65
@@ -6921,6 +7280,36 @@
       "distance": 65
     },
     {
+      "source": "sideloading-classic-ipas-title",
+      "target": "task-sideloading-classic-ipas-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "sideloading-classic-ipas-title",
+      "target": "task-sideloading-classic-ipas-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "sideloading-classic-ipas-title",
+      "target": "task-sideloading-classic-ipas-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "sideloading-classic-ipas-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sideloading-classic-ipas-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-forensics-recovery",
       "target": "thinkpad-w500-tkpd2009-title",
       "type": "domain-project",
@@ -6946,6 +7335,12 @@
     },
     {
       "source": "thinkpad-w500-tkpd2009-title",
+      "target": "task-thinkpad-w500-tkpd2009-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
       "target": "tech-alpine",
       "type": "project-tech",
       "distance": 85
@@ -6953,6 +7348,18 @@
     {
       "source": "thinkpad-w500-tkpd2009-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "thinkpad-w500-tkpd2009-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -7079,6 +7486,12 @@
     {
       "source": "openpuff-tailnet-password-studio-title",
       "target": "task-openpuff-tailnet-password-studio-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "task-openpuff-tailnet-password-studio-title-3",
       "type": "project-task",
       "distance": 26
     },
@@ -7235,6 +7648,12 @@
     {
       "source": "sms-local-ai-digests-title",
       "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sms-local-ai-digests-title",
+      "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
     },
