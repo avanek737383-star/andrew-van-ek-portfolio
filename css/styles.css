@@ -5379,9 +5379,16 @@ nav.tablet-desktop > ul#site-navigation {
     transition: background-color 0.4s ease, color 0.4s ease;
 }
 .clock-page-container {
-    max-width: 900px;
+    max-width: 1100px; /* Same content width as the standard .container used site-wide */
 }
 .clock-main {
+    /* The generic main rule paints its own white card, but the desk clock already
+       lives in .desk-clock-card — keep this wrapper transparent so the page has
+       exactly one holder instead of a card inside a card. */
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    margin-bottom: 0;
     padding: 20px 0 40px;
 }
 .desk-clock-card {
