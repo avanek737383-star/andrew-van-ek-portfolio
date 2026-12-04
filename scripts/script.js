@@ -349,6 +349,7 @@
 			if (open) {
 				setChatOpen(false, false);
 			}
+			if (chatToggle) chatToggle.hidden = open || !chatPanel.hidden;
 		}
 
 		function setChatOpen(open, shouldFocus) {
@@ -368,6 +369,7 @@
 					}, 150);
 				}
 			}
+			if (phoneToggle) phoneToggle.hidden = open || !phonePanel.hidden;
 		}
 
 		phoneToggle.addEventListener("click", function () {
