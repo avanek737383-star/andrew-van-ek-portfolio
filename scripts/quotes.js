@@ -1386,6 +1386,22 @@
 			"context": "The closing law of a Copilot chat on how side projects really start: curiosity, not difficulty, is the hazard.",
 			"projectTitle": "Andrew Van Ek \u2014 Systems Philosophy",
 			"projectHref": "index.html"
+		},
+		{
+			"id": "i-dont-understand-yet",
+			"quote": "I don't understand\u2026 yet.",
+			"category": "Philosophy & Mindset",
+			"context": "Andrew's learning motto, coined December 4, 2026 \u2014 the whole point is the last word: not understanding something is a temporary state, not a verdict.",
+			"projectTitle": "Andrew Van Ek \u2014 Learning Philosophy",
+			"projectHref": "index.html"
+		},
+		{
+			"id": "i-dont-know-yet",
+			"quote": "I don't know\u2026 yet.",
+			"category": "Philosophy & Mindset",
+			"context": "The companion line to Andrew's learning motto, coined December 4, 2026 \u2014 \u2018I don't know\u2019 is where learning starts, as long as the sentence doesn't end there.",
+			"projectTitle": "Andrew Van Ek \u2014 Learning Philosophy",
+			"projectHref": "index.html"
 		}
 	];
 
