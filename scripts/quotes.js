@@ -1599,7 +1599,7 @@
 
 		if (!sloganEl) return;
 
-		var currentHeroIndex = 0; // Starts on "If it isn't broke, do fix it."
+		var currentHeroIndex = 174; // Starts on "I don't know… yet."
 
 		function rotateHeroQuote(idx) {
 			currentHeroIndex = idx;
@@ -1612,7 +1612,7 @@
 				sloganEl.classList.remove('hero-quote-compact');
 			}
 			if (authorEl) {
-				if (item.id === 'if-it-isnt-broke') {
+				if (item.id === 'if-it-isnt-broke' || item.id === 'i-dont-know-yet' || item.id === 'i-dont-understand-yet') {
 					authorEl.innerHTML = '&ndash; <a href="about.html" style="color: inherit; text-decoration: underline;" title="About Andrew Van Ek">Andrew Van Ek</a>';
 				} else {
 					authorEl.innerHTML = '&ndash; <a href="' + item.projectHref + '" style="color: inherit; text-decoration: underline;" title="' + item.projectTitle + '">' + item.category + '</a>';
