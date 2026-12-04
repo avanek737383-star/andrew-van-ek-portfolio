@@ -102,7 +102,7 @@
 
 <section class="project-entry" aria-labelledby="vanek-1-5b-title">
 <h2 id="vanek-1-5b-title">VanEk-1.5B &mdash; Training My Own Language Models</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Machine Learning &middot; PyTorch &middot; Language Models &middot; Custom Training &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Machine Learning &middot; PyTorch &middot; Language Models &middot; Custom Training &middot; <time datetime="2026-12-03">December 3, 2026</time> &middot; Completed December 3, 2026</span></p>
 <p>Most of the AI on this site runs on models other people trained. This project is the deliberate opposite: design and train my own language models, on my own hardware, and put the end result to work. The destination is <strong>VanEk-1.5B</strong> &mdash; a model fine-tuned on my own material that will power this website&rsquo;s chatbot. Getting there is a two-step climb, because the honest way to learn how training works is to do all of it once, small, before doing any of it big.</p>
 <h3>The two steps</h3>
 <ul>
@@ -116,8 +116,32 @@
 <p>All of this runs on FREEHPGAMER, my Windows PC, whose NVIDIA RTX A2000 Laptop GPU has 4 GB of VRAM &mdash; a hard ceiling the benchmark round on December 3 mapped out precisely. Flash attention is not compiled into this Windows PyTorch build, so the trainer uses PyTorch&rsquo;s memory-efficient SDPA attention backend instead. At batch 16&times;512 the run peaked at 5.25 GB and failed, spilling into WDDM paging; at batch 8&times;512 it peaked at 3.52 GB and passed. Batch 8 is therefore the law for everything that trains on this card.</p>
 <h3>Data prep &mdash; December 3, 2026</h3>
 <p>TinyStories was downloaded and tokenized with a custom byte-pair-encoding tokenizer trained for this project &mdash; a vocabulary of exactly 16,000 tokens, learned from the data itself. The prepared corpus: 230.09 million training tokens and 5.39 million validation tokens, packed and ready.</p>
-<h3>Run 1 &mdash; in progress</h3>
-<p>The first full training run launched on December 3, 2026 at 5:06 PM ET: VanEk-100M against a 200-million-token budget, sustaining roughly 14,170 tokens per second &mdash; about ten times the early benchmark pace, because the benchmark&rsquo;s per-step overhead, not the GPU, was the bottleneck. Completion is expected around 9:02 PM ET the same evening. Final losses, generated samples, and the loss curve will be added here when the run lands.</p>
+<h3>Run 1 &mdash; complete &mdash; December 3, 2026</h3>
+<p>The first full training run is done. VanEk-100M launched on December 3, 2026 at 5:06 PM ET and finished at 9:11 PM ET the same evening: <strong>48,829 steps, 200 million tokens, 4 hours 5 minutes</strong> on the laptop RTX A2000. Final <strong>train loss 1.2824</strong>, final <strong>validation loss 1.2871</strong> on the held-out TinyStories validation set (5.39 million tokens) &mdash; down from 3.2364 at the first evaluation, 2 million tokens in. The run was monitored over SSH the whole way and needed no intervention; the final checkpoint was saved at step 48,829 and the trainer exited cleanly.</p>
+<p>One correction to the benchmark story above: the batch-16 numbers from the first round (including the 5.25 GB peak) were discarded as contaminated &mdash; two benchmark executions had been running concurrently and sharing the GPU. The verified solo gate is batch 8&times;512 at <strong>3.52 GB peak and 1,392 tokens per second</strong> on the bench, against <strong>~14,170 tokens per second</strong> sustained in the real training run &mdash; about ten times the bench pace, because the benchmark&rsquo;s per-step overhead, not the GPU, was the bottleneck all along.</p>
+<ul>
+<li><strong>Throughput:</strong> ~14,170 tokens/sec sustained (average ~13,880 across the run, including evaluation pauses)</li>
+<li><strong>Peak VRAM:</strong> 3.659 GB allocated, 3.79 GB whole-device &mdash; inside the 4 GB card with room to spare</li>
+<li><strong>GPU:</strong> 98&ndash;100% utilization, 63&ndash;66 &deg;C throughout</li>
+<li><strong>Wall clock:</strong> 4:04:49 for 200M tokens, after ~90 seconds of data preparation</li>
+<li><strong>Checkpoints:</strong> every 1,000 steps, plus milestones every 5,000; final checkpoint 1.32 GB (weights + optimizer state)</li>
+</ul>
+<figure style="margin: 20px 0; background: #0d1117; padding: 16px; border-radius: 12px; border: 1px solid #30363d; text-align: center;">
+<img src="images/vanek-100m/loss_curve.png" alt="VanEk-100M training loss curve: train loss falls from 8.5 to 1.28 over 200 million tokens, with validation loss tracking it closely to a final 1.2871" style="max-width: 100%; height: auto; border-radius: 6px;">
+<figcaption style="margin-top: 10px; color: #8b949e; font-size: 0.9rem;"><strong>Figure 1:</strong> Training and validation loss over 200 million tokens. The steep early drop is the model learning the shape of a story; the long tail is the slow grind from 2.0 to 1.29.</figcaption>
+</figure>
+<figure style="margin: 20px 0; background: #0d1117; padding: 16px; border-radius: 12px; border: 1px solid #30363d; text-align: center;">
+<img src="images/vanek-100m/throughput_hw.png" alt="VanEk-100M throughput and hardware: steady ~14,170 tokens per second, peak VRAM 3.659 GB, GPU temperature 63 to 66 degrees Celsius" style="max-width: 100%; height: auto; border-radius: 6px;">
+<figcaption style="margin-top: 10px; color: #8b949e; font-size: 0.9rem;"><strong>Figure 2:</strong> Throughput and hardware across the run &mdash; a flat ~14,170 tokens/sec, peak VRAM pinned at 3.659 GB, GPU temperature between 63 and 66 &deg;C.</figcaption>
+</figure>
+<h3>What it writes</h3>
+<p>Prompted with &ldquo;Once upon a time&rdquo; at temperature 0.8, the finished model writes this (unedited, first 150 tokens):</p>
+<blockquote><p>Once upon a time, there was a little girl named Lily. Lily was a good girl who always tried her best. One day, Lily wanted to do something new. She wanted to measure the sky.</p><p>Lily went to her room and found a measure box. She used the measure box to measure the sky. She was very happy to measure the sky. &ldquo;Look, Mommy! I measured the sky!&rdquo; Lily said. Her mommy smiled and said, &ldquo;Good job, Lily! You are a big girl now.&rdquo;</p></blockquote>
+<p>Honest quality notes, from sampling the finished checkpoint at several temperatures: at 0.7 the stories stay on track and finish their own sentences; at 0.8 they are coherent with occasional invented turns (a saw that makes saws, a ball that makes its owner small); at 1.0 they wander and restart mid-story. The model tells grammatical TinyStories-style stories and nothing else &mdash; it cannot answer questions or chat, which is exactly what a 100M model trained on one narrow corpus should do. More samples are in the release package below.</p>
+<h3>Download &mdash; VanEk-100M on Hugging Face</h3>
+<p>VanEk-100M is public: <a href="https://huggingface.co/avanek737383/VanEk-100M">https://huggingface.co/avanek737383/VanEk-100M</a>. The release holds the final checkpoint, the 16,000-token BPE tokenizer, the exact training configuration, the trainer code that loads and samples it, generated samples, and both graphs above. It also includes a Q8_0 GGUF (~113 MB) for llama.cpp / LM Studio, verified against the PyTorch checkpoint on identical prompts (greedy sampling identical for 150 tokens on &ldquo;Once upon a time&rdquo;), and a Hugging Face-format export (<code>model.safetensors</code> + config) loadable as a GPT2LMHeadModel.</p>
+<h3>What&rsquo;s next &mdash; step 2: VanEk-1.5B</h3>
+<p>Step 1 did its job: the pipeline is proven, the numbers are real, and the model is published. Step 2 is the QLoRA fine-tune of an open ~1.5B-parameter base model on my own project material and writing, destined for this website&rsquo;s chatbot &mdash; the same data discipline, tokenizer intuition, and logging habit, applied to a model that can actually hold a conversation.</p>
 <p class="credit"><strong>Credit:</strong> Project designed and directed by Andrew Van Ek, who set the two-step plan and the hardware rules. The benchmark, data preparation, and training launch were carried out by Muse (Meta), with the run launched and monitored over SSH to the PC; this entry written by Muse (Meta).</p>
 <ul class="chips"><li>PyTorch</li><li>CUDA</li><li>BPE Tokenizer</li><li>QLoRA</li><li>TinyStories</li></ul>
 </section>
