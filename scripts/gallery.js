@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 295 Workbench Captures across 6 Curated Categories
+ * - 296 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,39 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "barbara-inbox-first-leads-blurred",
+        title: "The new decoy\u2019s inbox: eleven forwarded scam leads already waiting (addresses blurred) \u2014 December 4, 2026",
+        category: "security",
+        categoryLabel: "Scam-Bait Decoy Operations",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/barbara-inbox-first-leads-blurred.jpg",
+        thumb: "images/gallery/additions-2026-12-04/barbara-inbox-first-leads-blurred-thumb.jpg",
+        downloadFilename: "barbara-inbox-first-leads-blurred-2026-12-04.png",
+        tags: [
+            "Gmail",
+            "Scam Baiting",
+            "Decoy Mailbox",
+            "Phishing",
+            "Lead Stock"
+        ],
+        summary: "The new decoy mailbox\u2019s Gmail inbox on its first afternoon, December 4, 2026: 11 messages, every one a forwarded scam lead \u2014 fake CVS and Walmart rewards, a \u201cFinal notice\u201d file-deletion threat, an \u201cACCOUNT SUSPENDED\u201d lure, a free YETI bundle, a DeWalt tool set, a payout verification \u2014 forwarded in from Andrew\u2019s own spam trap and the retired Outlook decoy\u2019s last forwards. The bait stock the pipeline will work from, already waiting. Both decoy addresses in the capture \u2014 the Gmail address in the browser tab title and the old Outlook decoy\u2019s in a message snippet \u2014 were pixelated before publication.",
+        sandboxObservation: "The new decoy mailbox\u2019s Gmail inbox on its first afternoon, December 4, 2026: 11 messages, every one a forwarded scam lead \u2014 fake CVS and Walmart rewards, a \u201cFinal notice\u201d file-deletion threat, an \u201cACCOUNT SUSPENDED\u201d lure, a free YETI bundle, a DeWalt tool set, a payout verification \u2014 forwarded in from Andrew\u2019s own spam trap and the retired Outlook decoy\u2019s last forwards. The bait stock the pipeline will work from, already waiting. Both decoy addresses in the capture \u2014 the Gmail address in the browser tab title and the old Outlook decoy\u2019s in a message snippet \u2014 were pixelated before publication.",
+        technicalBreakdown: "The forwards are the seed stock for the pipeline\u2019s first phase, read-only triage: each one carries an original scam message inside it. Hand-forwarding is the manual stopgap the automation replaces \u2014 once the Gmail API poller is live, new leads arrive through the spam feeder\u2019s classification instead of Andrew\u2019s forward button. The two rows at the bottom, forwarded under the old decoy\u2019s name, are that account\u2019s final contribution before Microsoft\u2019s block retired it.",
+        defensePlaybook: [
+            "Original file: barbara-inbox-first-leads-blurred-2026-12-04.png (pixelated before staging).",
+            "Original dimensions: 1919 \u00d7 1080 pixels.",
+            "The decoy email addresses (browser tab title and message snippet) were pixelated before publication; no other content was altered.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Both decoy addresses \u2014 the Gmail address in the browser tab and the Outlook address in a message snippet \u2014 are pixelated and illegible in this published version; the unblurred original was never published.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "codex-entra-world-tour",
         title: "Codex reads Microsoft\u2019s tenant-management documentation the long way \u2014 December 4, 2026",
