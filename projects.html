@@ -6132,6 +6132,11 @@
     GmailApp.moveThreadToTrash(threads[i]);
   }
 }</code></pre>
+<h3 id="gmail-spam-reauthorization-20261204">Follow-up: The Authorization That Quietly Expired (December 4, 2026)</h3>
+<p>On December 2, 2026 at 10:43 PM, Google revoked the script&rsquo;s authorization. Nothing about the script or its trigger had changed &mdash; the time-driven trigger kept firing every 30 minutes, and every run was refused with <em>&ldquo;Authorization is required to perform that action.&rdquo;</em> The script had not stopped; it was being turned away at the door. Spam quietly piled up to roughly 199 messages over the next two days, and the only clue was Google&rsquo;s own emailed failure summaries &mdash; which, fittingly, landed in the spam folder themselves. The tally reached 48 failed runs.</p>
+<p>Andrew found one of those failure summaries on December 4, 2026 and traced the full spam folder back to the dead authorization. The fix the same day was a manual re-run: he completed Google&rsquo;s 2-Step Verification on his phone and approved the &ldquo;unverified app&rdquo; consent &mdash; a screen that asks whether he trusts the developer, who is Andrew himself. The waiting run then executed cleanly, starting at 12:33 PM and completing at 12:35 PM with no errors, and moved the entire backlog to Trash in about 86 seconds. The single 30-minute trigger was verified intact and unchanged, so the scheduled runs resume on their own.</p>
+<p>The script is also slated for a second job: acting as the lead feeder for <a href="#harold-bennet-decoy-title">the Harold Bennet decoy</a>, forwarding genuine scam mail to Harold while notification mail continues to be emptied exactly as before.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek found the failure summary, traced the backlog to the revoked authorization, and completed the 2-Step Verification and consent. <strong>Muse</strong> drove the re-authorization in the Apps Script editor, re-ran <code>emptySpamFolder</code>, and verified the clean run and the intact trigger. This credit applies to the December 4, 2026 follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="fishbeck-copilot-title">
