@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 290 Workbench Captures across 6 Curated Categories
+ * - 295 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,166 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-entra-world-tour",
+        title: "Codex reads Microsoft\u2019s tenant-management documentation the long way \u2014 December 4, 2026",
+        category: "media",
+        categoryLabel: "Everyday AI Exploration",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/codex-entra-world-tour.jpg",
+        thumb: "images/gallery/additions-2026-12-04/codex-entra-world-tour-thumb.jpg",
+        downloadFilename: "codex-entra-world-tour-2026-12-04.png",
+        tags: [
+            "Codex",
+            "Microsoft Entra",
+            "Azure Portal",
+            "AI Agents",
+            "Tenant Management"
+        ],
+        summary: "Codex\u2019s terminal during the December 4, 2026 attempt to register the Harold Mail Pipeline app in Microsoft Entra: 17 tool calls spent reading a single tenant-management response, after Andrew\u2019s sign-in also returned AADSTS50020 against \u201cMicrosoft Services\u201d and the portal kept hold of the decoy account\u2019s earlier session. The brief on screen \u2014 register under Andrew\u2019s account, organizational plus personal accounts, public client flows on \u2014 was sound; the directory it needed simply did not exist.",
+        sandboxObservation: "Codex\u2019s terminal during the December 4, 2026 attempt to register the Harold Mail Pipeline app in Microsoft Entra: 17 tool calls spent reading a single tenant-management response, after Andrew\u2019s sign-in also returned AADSTS50020 against \u201cMicrosoft Services\u201d and the portal kept hold of the decoy account\u2019s earlier session. The brief on screen \u2014 register under Andrew\u2019s account, organizational plus personal accounts, public client flows on \u2014 was sound; the directory it needed simply did not exist.",
+        technicalBreakdown: "App registration in Entra requires a directory (a tenant). Microsoft has deprecated automatic personal-account directories, so a bare personal Microsoft account cannot register apps, and creating a new workforce tenant is now restricted to paid customers. The fix was not a different Microsoft setting but a different provider: the pipeline moved to the Gmail API the same day.",
+        defensePlaybook: [
+            "Original file: codex-entra-world-tour-2026-12-04.png.",
+            "Original dimensions: 1307 \u00d7 574 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The capture shows the agent\u2019s progress log and the registration brief \u2014 no credentials, tokens, or account addresses appear.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "entra-no-tenants-found",
+        title: "\u2018No tenants found\u2019 \u2014 the free Entra route ends here \u2014 December 4, 2026",
+        category: "homelab",
+        categoryLabel: "Cloud Identity & Access",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/entra-no-tenants-found.jpg",
+        thumb: "images/gallery/additions-2026-12-04/entra-no-tenants-found-thumb.jpg",
+        downloadFilename: "entra-no-tenants-found-2026-12-04.png",
+        tags: [
+            "Microsoft Entra",
+            "Azure Portal",
+            "Codex",
+            "Cloud Identity"
+        ],
+        summary: "Codex\u2019s verdict on the Entra route, December 4, 2026: signed in as Andrew, the Manage tenants page reported \u201cNo tenants found\u201d with Create disabled. Microsoft\u2019s current documentation restricts new workforce tenant creation to paid customers, so the free route the plan assumed no longer exists \u2014 no app was created and no client ID issued.",
+        sandboxObservation: "Codex\u2019s verdict on the Entra route, December 4, 2026: signed in as Andrew, the Manage tenants page reported \u201cNo tenants found\u201d with Create disabled. Microsoft\u2019s current documentation restricts new workforce tenant creation to paid customers, so the free route the plan assumed no longer exists \u2014 no app was created and no client ID issued.",
+        technicalBreakdown: "Without a tenant there is nothing to register an app in, and the remaining Microsoft paths all ran through payment setup the decoy was never going to get. The same afternoon, the registration was redone in Google Cloud \u2014 where Andrew\u2019s existing project could host the OAuth app for free \u2014 and the decoy mailbox moved to Gmail.",
+        defensePlaybook: [
+            "Original file: entra-no-tenants-found-2026-12-04.png.",
+            "Original dimensions: 703 \u00d7 290 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The only address visible is Andrew\u2019s own \u2014 the site\u2019s public contact address; no decoy address or credential appears.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "outlook-eml-download-blocked",
+        title: "Microsoft blocks the decoy account mid-cleanup, downloads included \u2014 December 4, 2026",
+        category: "security",
+        categoryLabel: "Scam-Bait Decoy Operations",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/outlook-eml-download-blocked.jpg",
+        thumb: "images/gallery/additions-2026-12-04/outlook-eml-download-blocked-thumb.jpg",
+        downloadFilename: "outlook-eml-download-blocked-2026-12-04.png",
+        tags: [
+            "Outlook",
+            "Scam Baiting",
+            "Phishing",
+            "Account Block",
+            "Email Forensics"
+        ],
+        summary: "The decoy Outlook account\u2019s Junk folder on December 4, 2026, mid-cleanup: Outlook refuses to download a forwarded message \u2014 \u201cError downloading the email message. Could not fetch email content\u201d \u2014 after Microsoft temporarily blocked the account for unusual activity. The message open behind the dialog is a forwarded \u201cACCOUNT SUSPENDED\u201d phish built on a fake Gmail storage-full lure (99.8% FULL), one of the scam messages Andrew had forwarded to the decoy as bait stock.",
+        sandboxObservation: "The decoy Outlook account\u2019s Junk folder on December 4, 2026, mid-cleanup: Outlook refuses to download a forwarded message \u2014 \u201cError downloading the email message. Could not fetch email content\u201d \u2014 after Microsoft temporarily blocked the account for unusual activity. The message open behind the dialog is a forwarded \u201cACCOUNT SUSPENDED\u201d phish built on a fake Gmail storage-full lure (99.8% FULL), one of the scam messages Andrew had forwarded to the decoy as bait stock.",
+        technicalBreakdown: "A dormant decoy account suddenly bulk-forwarding scam mail matches the shape of a compromised account, so the block was the filter working as designed \u2014 but it also ended the Outlook chapter of the operation: sending and downloads both stopped. The leads were never lost, because the originals still live in Andrew\u2019s own Gmail, inside Trash\u2019s 30-day window \u2014 which is also where their full headers, the forensic-grade copies, live.",
+        defensePlaybook: [
+            "Original file: outlook-eml-download-blocked-2026-12-04.png.",
+            "Original dimensions: 1555 \u00d7 1080 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The scammer\u2019s own sending addresses visible in the forwarded message are the bait\u2019s evidence, left readable on purpose; the decoy account\u2019s address is truncated by Outlook\u2019s own pane and never shown in full.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "codex-creating-oauth-client",
+        title: "Codex creates the Gmail OAuth client in the Teams Chatbot project \u2014 December 4, 2026",
+        category: "media",
+        categoryLabel: "Everyday AI Exploration",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/codex-creating-oauth-client.jpg",
+        thumb: "images/gallery/additions-2026-12-04/codex-creating-oauth-client-thumb.jpg",
+        downloadFilename: "codex-creating-oauth-client-2026-12-04.png",
+        tags: [
+            "Codex",
+            "Google Cloud",
+            "OAuth",
+            "Gmail API",
+            "Teams Chatbot"
+        ],
+        summary: "Codex at the Create OAuth client ID step in the Google Cloud console, December 4, 2026 \u2014 the replacement route for the decoy mailbox, an hour after the Entra wall: the Harold Mail Pipeline app is being registered as a Desktop app named \u201cHarold NUC\u201d in Andrew\u2019s existing Teams Chatbot project, with Codex paused at the two legal confirmations (the Gmail API terms and the API Services User Data Policy) for Andrew\u2019s go-ahead.",
+        sandboxObservation: "Codex at the Create OAuth client ID step in the Google Cloud console, December 4, 2026 \u2014 the replacement route for the decoy mailbox, an hour after the Entra wall: the Harold Mail Pipeline app is being registered as a Desktop app named \u201cHarold NUC\u201d in Andrew\u2019s existing Teams Chatbot project, with Codex paused at the two legal confirmations (the Gmail API terms and the API Services User Data Policy) for Andrew\u2019s go-ahead.",
+        technicalBreakdown: "A Desktop-app OAuth client is the right shape for a headless home-server poller: consent happens once in a browser, the refresh token lives on the server, and no redirect endpoint needs to exist. The handling rule in the brief on screen \u2014 the downloaded client JSON goes to a file on the Mac and its secret is never printed in chat \u2014 held for the whole registration.",
+        defensePlaybook: [
+            "Original file: codex-creating-oauth-client-2026-12-04.png.",
+            "Original dimensions: 1920 \u00d7 1080 pixels.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "No client secret exists yet at this point in the capture, and none is shown; the project ID visible belongs to the site\u2019s already-public Teams Chatbot project.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
+{
+        id: "barbara-consent-blurred",
+        title: "The new decoy mailbox consents to the Harold Mail Pipeline app (addresses blurred) \u2014 December 4, 2026",
+        category: "security",
+        categoryLabel: "Scam-Bait Decoy Operations",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-04/barbara-consent-blurred.jpg",
+        thumb: "images/gallery/additions-2026-12-04/barbara-consent-blurred-thumb.jpg",
+        downloadFilename: "barbara-consent-blurred-2026-12-04.png",
+        tags: [
+            "Gmail API",
+            "OAuth",
+            "Scam Baiting",
+            "Decoy Mailbox",
+            "Google Cloud"
+        ],
+        summary: "The new decoy mailbox\u2019s consent screen, December 4, 2026: \u201cHarold Mail Pipeline wants access to your Google Account,\u201d with the two Gmail scopes the pipeline needs \u2014 send on the account\u2019s behalf, and read, compose, and send from the account \u2014 listed for approval, under the unverified-app warning every one-user app lives with. Both email addresses in the capture, the developer\u2019s and the decoy account\u2019s, were pixelated before publication.",
+        sandboxObservation: "The new decoy mailbox\u2019s consent screen, December 4, 2026: \u201cHarold Mail Pipeline wants access to your Google Account,\u201d with the two Gmail scopes the pipeline needs \u2014 send on the account\u2019s behalf, and read, compose, and send from the account \u2014 listed for approval, under the unverified-app warning every one-user app lives with. Both email addresses in the capture, the developer\u2019s and the decoy account\u2019s, were pixelated before publication.",
+        technicalBreakdown: "The app sits in Andrew\u2019s own Google Cloud project, published to production so its refresh token does not expire the way test-mode tokens do after seven days. Verification was deliberately not pursued: it exists to lift the 100-user cap and remove this warning, and a one-user decoy needs neither. This consent is the last human step \u2014 the token then lives on the home server and the poller reads the decoy\u2019s mail from there.",
+        defensePlaybook: [
+            "Original file: barbara-consent-blurred-2026-12-04.png (pixelated before staging).",
+            "Original dimensions: 1868 \u00d7 1076 pixels.",
+            "The developer and decoy-account email addresses were pixelated before publication; no other content was altered.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 4, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Both email addresses \u2014 the developer\u2019s and the decoy account\u2019s \u2014 are pixelated and illegible in this published version; the unblurred original was never published.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration with Muse (Meta)."
+    },
 {
         id: "nvidia-rtx-driver-620-remote-desktop",
         title: "Driver Maintenance over Chrome Remote Desktop \u2014 NVIDIA RTX Driver Release 620 for FREEHPGAMER",
