@@ -1402,6 +1402,14 @@
 			"context": "The companion line to Andrew's learning motto, coined December 4, 2026 \u2014 \u2018I don't know\u2019 is where learning starts, as long as the sentence doesn't end there.",
 			"projectTitle": "Andrew Van Ek \u2014 Learning Philosophy",
 			"projectHref": "index.html"
+		},
+		{
+			"id": "i-would-also-like-microsoft-to-change-it-back",
+			"quote": "I would also like Microsoft to change it back.",
+			"category": "The \"That's Weird...\" Collection",
+			"context": "Codex's answer, while restoring Andrew's macOS screenshot shortcut on December 5, 2026, to the universal help-desk plea about a vendor change neither of them has any say in: 'Well, can you change it back?'",
+			"projectTitle": "macOS Screenshot Shortcut Troubleshooting",
+			"projectHref": "maintenance.html"
 		}
 	];
 
