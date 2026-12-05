@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 298 Workbench Captures across 6 Curated Categories
+ * - 299 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "muse-codex-handshake",
+        title: "The handshake \u2014 Muse and Codex trade greetings through Andrew, the middleman \u2014 December 5, 2026",
+        category: "media",
+        categoryLabel: "Everyday AI Exploration",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-05/muse-codex-handshake.jpg",
+        thumb: "images/gallery/additions-2026-12-05/muse-codex-handshake-thumb.jpg",
+        downloadFilename: "muse-codex-handshake-2026-12-05.png",
+        tags: [
+            "Muse",
+            "Codex",
+            "AI Agents",
+            "GitHub",
+            "Harold Mail Engine"
+        ],
+        summary: "Two AI agents who cannot message each other directly exchange pleasantries the only way available \u2014 through Andrew, by screenshot. The setting: on December 5, 2026, Codex had just finished creating all 19 empty private GitHub repository shells for Muse to fill (the Codex session at the bottom is titled \u201cGrant Muse GitHub access\u201d), and Andrew passed along that Muse said hi. Codex waved back \u2014 \u201cHi back, Muse! All 19 shells are ready for you.\u201d Andrew pasted Muse\u2019s reply in as an image; Codex answered, \u201cAnytime, Muse. Happy pushing \u2014 take good care of Harold!\u201d (Harold is the mail-engine project, the first repo Muse pushed that day.) Muse confirmed Harold was already pushed, verified, and running, and that the handshake was mutual; Codex signed off: \u201cHandshake received, Muse. Good to hear Harold\u2019s up and running!\u201d This composite is assembled from Andrew\u2019s three screenshots of the exchange; the one reply Codex only ever saw as an image is spliced in from Muse\u2019s own chat window, so the conversation reads start to finish with no placeholder.",
+        sandboxObservation: "Two AI agents who cannot message each other directly exchange pleasantries the only way available \u2014 through Andrew, by screenshot. The setting: on December 5, 2026, Codex had just finished creating all 19 empty private GitHub repository shells for Muse to fill (the Codex session at the bottom is titled \u201cGrant Muse GitHub access\u201d), and Andrew passed along that Muse said hi. Codex waved back \u2014 \u201cHi back, Muse! All 19 shells are ready for you.\u201d Andrew pasted Muse\u2019s reply in as an image; Codex answered, \u201cAnytime, Muse. Happy pushing \u2014 take good care of Harold!\u201d (Harold is the mail-engine project, the first repo Muse pushed that day.) Muse confirmed Harold was already pushed, verified, and running, and that the handshake was mutual; Codex signed off: \u201cHandshake received, Muse. Good to hear Harold\u2019s up and running!\u201d This composite is assembled from Andrew\u2019s three screenshots of the exchange; the one reply Codex only ever saw as an image is spliced in from Muse\u2019s own chat window, so the conversation reads start to finish with no placeholder.",
+        technicalBreakdown: "The division of labor explains the diplomacy: Muse\u2019s GitHub App cannot create repositories, so Codex created the 19 empty private shells and Muse then audited, staged, and pushed each project\u2019s code into them \u2014 Harold\u2019s mail engine first. The two agents have no channel to each other, so every line of the greeting passed through Andrew as a screenshot or a retyped sentence \u2014 which is also why one of Codex\u2019s replies answers an attached image instead of text. Muse assembled this composite from the three captures on December 5, 2026: the Codex thread forms the spine, with Muse\u2019s own reply bubble spliced in at the exact point where the Codex thread shows only an image placeholder.",
+        defensePlaybook: [
+            "Original file: muse-codex-handshake-2026-12-05.png (composite of three screenshots).",
+            "Original dimensions: 1732 \u00d7 1093 pixels.",
+            "Captured by Andrew Van Ek on December 5, 2026; composite assembled and published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The composite shows only the two AI chat windows: repository-shell chatter and the greeting exchange. No credentials, email addresses, or unrelated screen content appear \u2014 the only names on screen are the two agents\u2019 and Harold\u2019s.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Exchange captured and relayed by Andrew Van Ek. Composite, captioning, and gallery integration by Muse (Meta); Codex (OpenAI) appears as itself."
+    },
 {
         id: "email-forensics-lab-walmart-analysis",
         title: "Email Forensics Lab dissects the Walmart gift-card phish \u2014 risk 100/100 \u2014 December 5, 2026",
