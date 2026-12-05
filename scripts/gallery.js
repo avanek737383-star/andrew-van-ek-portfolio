@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 296 Workbench Captures across 6 Curated Categories
+ * - 298 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,69 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "email-forensics-lab-walmart-analysis",
+        title: "Email Forensics Lab dissects the Walmart gift-card phish \u2014 risk 100/100 \u2014 December 5, 2026",
+        category: "security",
+        categoryLabel: "Email Security & Threat Analysis",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-05/email-forensics-lab-walmart-analysis.jpg",
+        thumb: "images/gallery/additions-2026-12-05/email-forensics-lab-walmart-analysis-thumb.jpg",
+        downloadFilename: "email-forensics-lab-walmart-analysis-2026-12-05.png",
+        tags: [
+            "Email Forensics",
+            "Phishing",
+            "SPF / DKIM / DMARC",
+            "Threat Intel",
+            "Header Analysis"
+        ],
+        summary: "The Email Forensics Lab \u2014 built the same morning, December 5, 2026 \u2014 with the first of Andrew\u2019s three sample phishing emails open: the \u201cCongrats Avanek, Your $500 Walmart Gift Card Awaits\u201d lure from the Z5 evidence folder. The verdict banner reads HIGH RISK / LIKELY PHISHING at 100 of 100, and the findings column shows why: the From domain does not match the Return-Path, the DKIM signing domain is unaligned with the From, the message impersonates Walmart from an unrelated domain, the second routing hop\u2019s HELO name disagrees with its reverse DNS, and one unencrypted HTTP URL was extracted. Beside the findings sit the identity and domain alignment table, the SPF and DKIM authentication results, and the custom tracking headers \u2014 with the three-sample evidence queue in the left rail and live intel enrichment (2 IPs, 4 domains) already run.",
+        sandboxObservation: "The Email Forensics Lab \u2014 built the same morning, December 5, 2026 \u2014 with the first of Andrew\u2019s three sample phishing emails open: the \u201cCongrats Avanek, Your $500 Walmart Gift Card Awaits\u201d lure from the Z5 evidence folder. The verdict banner reads HIGH RISK / LIKELY PHISHING at 100 of 100, and the findings column shows why: the From domain does not match the Return-Path, the DKIM signing domain is unaligned with the From, the message impersonates Walmart from an unrelated domain, the second routing hop\u2019s HELO name disagrees with its reverse DNS, and one unencrypted HTTP URL was extracted. Beside the findings sit the identity and domain alignment table, the SPF and DKIM authentication results, and the custom tracking headers \u2014 with the three-sample evidence queue in the left rail and live intel enrichment (2 IPs, 4 domains) already run.",
+        technicalBreakdown: "The lab is a local web app (127.0.0.1:8450) Andrew launches from his MyApps hub. Selecting an .eml parses the RFC 5322 headers, checks SPF/DKIM/DMARC alignment, flags Unicode homoglyph evasion, and walks the Received hops; enrichment then runs automatically \u2014 IP geolocation and ASN, reverse DNS, RDAP/WHOIS, DNS blocklists, and TLS certificate lookups \u2014 and the case can be exported as Markdown or JSON. It exists because the raw alternative is reading a 150 KB .eml in a text editor: the evidence is all in there, just buried. Andrew briefed the tool for his digital forensics coursework; AGY (Antigravity CLI) built this first version \u2014 parser, enrichment, and interface \u2014 on December 5, 2026.",
+        defensePlaybook: [
+            "Original file: email-forensics-lab-walmart-analysis-2026-12-05.png.",
+            "Original dimensions: 1680 \u00d7 1050 pixels.",
+            "Rendered from the running local app on December 5, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The capture is the app\u2019s own analysis window and nothing else. The only personal address visible is the lure\u2019s own Delivered-To header \u2014 the address the phish was sent to, which is the evidence under analysis; the sender addresses and domains shown are the scammer\u2019s own infrastructure. No credentials or unrelated screen content appear.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "The Email Forensics Lab was built by AGY (Antigravity CLI) from Andrew Van Ek\u2019s brief. Capture, captioning, and gallery integration with Muse (Meta)."
+    },
+{
+        id: "email-forensics-lab-icon",
+        title: "The Email Forensics Lab launcher icon \u2014 an envelope under the magnifying glass \u2014 December 5, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-05/email-forensics-lab-icon.jpg",
+        thumb: "images/gallery/additions-2026-12-05/email-forensics-lab-icon-thumb.jpg",
+        downloadFilename: "email-forensics-lab-icon-2026-12-05.png",
+        tags: [
+            "App Icon",
+            "MyApps Launcher",
+            "Email Forensics Lab",
+            "Design Asset"
+        ],
+        summary: "The custom icon for the Email Forensics Lab\u2019s MyApps launcher, designed by AGY on December 5, 2026: a metallic envelope under a cyan-ringed magnifying glass, circuit traces glowing behind it on deep navy \u2014 the same dark palette as the app\u2019s own interface. At 1024 \u00d7 1024 it is the tile Andrew taps in the MyApps hub to start the lab; the hub enumerates its launcher folder directly, so the new .command appeared with no rebuild of the hub app.",
+        sandboxObservation: "The custom icon for the Email Forensics Lab\u2019s MyApps launcher, designed by AGY on December 5, 2026: a metallic envelope under a cyan-ringed magnifying glass, circuit traces glowing behind it on deep navy \u2014 the same dark palette as the app\u2019s own interface. At 1024 \u00d7 1024 it is the tile Andrew taps in the MyApps hub to start the lab; the hub enumerates its launcher folder directly, so the new .command appeared with no rebuild of the hub app.",
+        technicalBreakdown: "The icon follows the house pattern for Andrew\u2019s tool launchers: one distinct, non-folder icon per service, recognizable at tile size. The envelope-plus-lens mark states the tool\u2019s whole job \u2014 open a message up and inspect what is really inside it \u2014 and the circuit traces tie it to the header and routing evidence the lab surfaces.",
+        defensePlaybook: [
+            "Original file: email-forensics-lab-icon-2026-12-05.png (the project\u2019s icon.png).",
+            "Original dimensions: 1024 \u00d7 1024 pixels.",
+            "Created by AGY (Antigravity CLI) on December 5, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "A generated design asset \u2014 no personal data, addresses, or screen content.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Icon created by AGY (Antigravity CLI) for Andrew Van Ek\u2019s Email Forensics Lab. Gallery integration with Muse (Meta)."
+    },
 {
         id: "barbara-inbox-first-leads-blurred",
         title: "The new decoy\u2019s inbox: eleven forwarded scam leads already waiting (addresses blurred) \u2014 December 4, 2026",
