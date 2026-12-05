@@ -101,6 +101,26 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="forensic-email-analysis-investigator-title">
+<h2 id="forensic-email-analysis-investigator-title">Forensic Email Analysis Investigator</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Digital Forensics &middot; Email Security &middot; Phishing Analysis &middot; Python &middot; Automation &middot; <time datetime="2026-12-05">Started December 5, 2026</time></span></p>
+<p>A phishing email is two things at once: a lie told to whoever receives it, and &mdash; buried in its plumbing &mdash; a trail of evidence about who actually sent it. I keep the interesting ones. Three samples sit in a folder on my Mac (<code>~/Documents/Z5. Email Analysis Just For Fun</code>), downloaded as raw <code>.eml</code> files for exactly this kind of analysis: a fake $500 Walmart gift card, a membership-renewal lure, and a fake health alert warning that a free gift is about to expire.</p>
+<h3>The problem &mdash; the evidence is in there, somewhere</h3>
+<p>An <code>.eml</code> file is just one long text file: headers, MIME parts, and encoded bodies all mashed together. Open one raw in an editor and the evidence drowns. Who really sent it, which servers relayed it, whether it passed SPF, DKIM, and DMARC, which IP addresses it touched, and where its links actually point &mdash; all of that is in the file, scattered across thousands of lines of plumbing. Digging it out by hand is slow, and it is very easy to miss the one line that matters. I am taking a digital forensics class this term, and this is precisely the kind of evidence the class teaches us to pull apart &mdash; by hand, the slow way.</p>
+<h3>The idea &mdash; an investigator that does the digging</h3>
+<p>So: automate the digging. The plan is a one-click local tool, launched from my <a href="#myapps-dock-launchers-title">MyApps</a> launcher hub like my other services, that takes an <code>.eml</code> and lays out the forensic picture in a readable web display instead of raw text:</p>
+<ul>
+<li><strong>Headers, decoded</strong> &mdash; the sender, recipient, and subject up top, plus the full Received chain, hop by hop, so the message&rsquo;s real route is visible at a glance.</li>
+<li><strong>Authentication verdicts</strong> &mdash; SPF, DKIM, and DMARC results in plain words: did this message pass the checks its sender claims it did?</li>
+<li><strong>Sender IPs, researched</strong> &mdash; every relay address in the chain, with the lookups an analyst would run next &mdash; reputation, ownership, context &mdash; done automatically and folded into the same display.</li>
+<li><strong>URLs and indicators</strong> &mdash; every link in the body with its real destination (not the friendly display text), attachment names, and the indicator-of-compromise list an analyst would hand off.</li>
+</ul>
+<h3>Where it stands</h3>
+<p>This entry was written on day one &mdash; December 5, 2026 &mdash; and it describes a starting line, not a finished tool. The first build is under way today: the parser and enrichment backend first, then the interactive web interface, then the MyApps <code>.command</code> launcher with a custom icon, the same way my other local services launch. What exists so far is the sample set, the brief, and a build in progress. Follow-ups will land here as it takes shape.</p>
+<p class="credit"><strong>Credit:</strong> The idea, the sample set of real phishing emails, and the direction are Andrew Van Ek&rsquo;s. The first build is by <strong>AGY</strong> (Google&rsquo;s Antigravity CLI), working from Andrew&rsquo;s brief. This entry written by Muse (Meta).</p>
+<ul class="chips"><li>Digital Forensics</li><li>Email Security</li><li>Phishing Analysis</li><li>Python</li><li>Automation</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="gemini-song-video-pipeline-title">
 <h2 id="gemini-song-video-pipeline-title">Gemini Songs, Finished Videos &mdash; The Song-to-Video Pipeline</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Video Generation &middot; Automation &middot; AI Music &middot; Python &middot; Gemini &middot; MuseScore &middot; <time datetime="2026-12-04">December 4, 2026</time> &middot; Completed December 4, 2026</span></p>
