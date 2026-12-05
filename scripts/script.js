@@ -300,7 +300,7 @@
 			'</div>',
 			'<section id="portfolio-chat-panel" class="portfolio-chat-panel" aria-label="Portfolio AI assistant" hidden>',
 			'  <header class="portfolio-chat-header">',
-			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>Liquid LFM2.5-1.2B · privately hosted</span></div>',
+			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>VanEk-1.5B · privately hosted</span></div>',
 			'    <div class="portfolio-chat-controls">',
 			'      <button class="portfolio-chat-clear" type="button" aria-label="Clear chat" title="Clear chat history">Clear</button>',
 			'      <button class="portfolio-chat-close" type="button" aria-label="Close chat">&times;</button>',
