@@ -6700,6 +6700,21 @@
 <p>I investigated an FTK Imager crash that happened repeatedly when I selected a small FAT32 USB drive. Windows could browse the drive normally, and its disk check reported no filesystem problems.</p>
 <p>Reinstalling FTK and resetting its settings did not fix the crash. I compared another USB device and then reformatted the test drive as exFAT, another drive format. FTK worked with exFAT. That gave me a practical workaround and pointed to a compatibility issue with this particular FAT32 drive, though it did not prove the exact cause.</p>
 </section>
+
+<section class="project-entry" aria-labelledby="spotlight-search-title">
+<h2 id="spotlight-search-title">Spotlight Search</h2>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>macOS &middot; Swift &middot; Automation &middot; Utilities &middot; <time datetime="2026-07-10">July 10, 2026</time> &middot; Completed July 10, 2026</span></p>
+<p>Spotlight is the Mac&rsquo;s front door: press Command+Space, type a few letters, and whatever you were looking for is just there. What it doesn&rsquo;t have is a doorbell &mdash; a proper app icon you can park in the Dock and click like everything else. The usual workaround, an Applications-folder shortcut, was annoying and never quite cut it. So the job was tiny and specific: make Spotlight itself an app.</p>
+<h3>The first attempts &mdash; scripting a keystroke</h3>
+<p>The first attempts, as I remember them, went the scripting route: an <code>osascript</code> that would send the Command+Space keystroke for me, dressed up as an app. It kept running into trouble &mdash; permission pop-ups interrupting the flow, and synthesized keystrokes that wouldn&rsquo;t reliably land. Every run was a small negotiation with the system over whether the click was allowed to happen at all.</p>
+<h3>The fix &mdash; build the tiny app instead</h3>
+<p>The answer was to stop scripting another program and build a real one: a small native Swift app whose entire job is to invoke Spotlight and get out of the way. No simulated keystrokes, no permissions dance &mdash; the app asks macOS for Spotlight directly, the way a program is supposed to. It lives at <code>~/Applications/Spotlight Search.app</code>, a compiled arm64 binary, and it has been there since July 10, 2026.</p>
+<h3>The proof &mdash; it disappeared</h3>
+<p>The proof of a good utility is that it disappears. Spotlight Search keeps a run log, and as of this write-up it holds 964 lines of the same sentence &mdash; &ldquo;Spotlight Search app executed successfully&rdquo; &mdash; still being appended to this morning. That is the whole review: clicked constantly, thought about never. It became invisible infrastructure, which is the highest honor a one-job tool can earn.</p>
+<p><strong>Try it:</strong> <a href="downloads/spotlight-search/SpotlightSearch.zip" download="SpotlightSearch.zip">Download Spotlight Search (zip)</a> &mdash; the finished app, packaged straight from my Applications folder. One honest note: it is an unsigned personal build, so macOS Gatekeeper will ask for a right-click &rarr; Open the first time you run it.</p>
+<p class="credit"><strong>Credit:</strong> The itch, the direction, and the testing are Andrew Van Ek&rsquo;s. <strong>AGY</strong> (Google&rsquo;s Antigravity CLI) was the build partner through the <code>osascript</code> dead end and the Swift build that replaced it. This entry written by Muse (Meta), December 5, 2026, from the app bundle and Andrew&rsquo;s account of the build.</p>
+<ul class="chips"><li>macOS</li><li>Swift</li><li>Automation</li><li>Utilities</li></ul>
+</section>
 			</main>
 			<footer>
 				<p class="footer-pill">&copy; 2026 Andrew Van Ek. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="mailto:avanek737383@gmail.com">avanek737383@gmail.com</a></p>
