@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 300 Workbench Captures across 6 Curated Categories
+ * - 301 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,39 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-11-vm-vmware",
+        title: "Windows 11 VM booting in VMware Workstation Pro \u2014 December 6, 2026",
+        category: "vms",
+        categoryLabel: "Windows Virtualization",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-06/windows-11-vm-vmware.jpg",
+        thumb: "images/gallery/additions-2026-12-06/windows-11-vm-vmware-thumb.jpg",
+        downloadFilename: "windows-11-vm-vmware-2026-12-06.jpg",
+        tags: [
+            "VMware Workstation",
+            "Windows 11",
+            "Virtualization",
+            "Windows PC",
+            "RAM Management"
+        ],
+        summary: "VMware Workstation Pro on Andrew\u2019s Windows PC on the evening of December 6, 2026: the Windows 11 x64 virtual machine caught at its boot logo, the blue Windows mark alone on a black screen, mid-startup. The tabs across the top tell the rest of the story \u2014 Home, the macOS 26 VM, and this Windows 11 guest. Andrew had just powered the macOS VM off entirely and was trimming this guest\u2019s memory allotment from 16 GB down to 8, handing the host\u2019s RAM back to the Christmas movie render queue grinding on the same machine.",
+        sandboxObservation: "VMware Workstation Pro on Andrew\u2019s Windows PC on the evening of December 6, 2026: the Windows 11 x64 virtual machine caught at its boot logo, the blue Windows mark alone on a black screen, mid-startup. The tabs across the top tell the rest of the story \u2014 Home, the macOS 26 VM, and this Windows 11 guest. Andrew had just powered the macOS VM off entirely and was trimming this guest\u2019s memory allotment from 16 GB down to 8, handing the host\u2019s RAM back to the Christmas movie render queue grinding on the same machine.",
+        technicalBreakdown: "The host is Andrew\u2019s Windows PC \u2014 48 GB of RAM behind an NVIDIA RTX A2000 \u2014 which doubles as the render box for the AI Christmas movie. Its Wan 2.2 hero shots spill past the GPU\u2019s 4 GB of VRAM into system memory, so every idle gigabyte is render time, and two guest VMs were holding memory the queue could use. Powering the macOS 26 VM off and cutting the Windows 11 VM from 16 GB to 8 GB returned that headroom to the host; the guests keep their place in VMware and wait their turn while the film renders.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-06_at_5.19.04_PM.png.",
+            "Original dimensions: 1920 \u00D7 1079 pixels.",
+            "Captured December 6, 2026, 5:19 PM EST (screenshot filename timestamp).",
+            "Captured by Andrew Van Ek on December 6, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The host side of the movie-render setup: both guest VMs parked in their VMware tabs while the Windows PC\u2019s memory goes to the work that needs it.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "first-callback-hit",
         title: "First callback hit \u2014 a prize scammer takes the voicemail bait and texts the callback line \u2014 December 6, 2026",
