@@ -255,7 +255,7 @@
 			'  </header>',
 			'  <div class="portfolio-phone-body">',
 			'    <div class="phone-busy-banner" role="status" hidden>',
-			'      <p>⏳ The PC is hard at work training right now. Please check back later!</p>',
+			'      <p class="availability-message">⏳ Checking whether Nemo is available right now...</p>',
 			'    </div>',
 			'    <div class="phone-number-banner">',
 			'      <div class="phone-banner-digits">+1 (912) 915-3851</div>',
@@ -278,7 +278,7 @@
 			'          <li>5-minute session limit per call</li>',
 			'          <li>1 call per 15 minutes per caller ID</li>',
 			'          <li>30-minute GPU memory idle-unload timer</li>',
-			'          <li>Automatic friendly deferral if host GPU is saturated by training</li>',
+			'          <li>Automatic friendly deferral while the host PC is busy with other work</li>',
 			'        </ul>',
 			'      </div>',
 			'    </div>',
@@ -307,7 +307,7 @@
 			'    </div>',
 			'  </header>',
 			'  <div class="portfolio-chat-busy" role="status" hidden>',
-			'    <p>⏳ The PC is hard at work training right now. Please check back later!</p>',
+			'    <p class="availability-message">⏳ Checking whether Nemo is available right now...</p>',
 			'  </div>',
 			'  <div class="portfolio-chat-messages" role="log" aria-live="polite"></div>',
 			'  <form class="portfolio-chat-form">',
@@ -337,16 +337,33 @@
 		var phoneBusy = phoneWrapper.querySelector(".phone-busy-banner");
 		var phoneBanner = phoneWrapper.querySelector(".phone-number-banner");
 		var phoneTutorial = phoneWrapper.querySelector(".phone-tutorial-section");
-		var assistantBusy = false;
+		// Availability is a single state, rendered by renderAvailability()
+		// from the gateway's own report. It starts at "checking": until
+		// the first check answers, the panels show a neutral checking
+		// notice rather than guessing. (Previously the panels rendered
+		// in the available layout first and flipped to the busy banner
+		// when the first check landed, so a single page view could show
+		// the hotline number and then contradict itself with a busy
+		// notice until the next refresh.)
+		var availability = "checking";
+		var availabilityEstimate = null;
+		var assistantBusy = true;
 
 		var initialCheckDone = false;
+
+		// The two floating panels only exclude each other on small
+		// screens: at or below the site's 600px widget breakpoint (where
+		// the panels go full-width), opening one closes the other, as
+		// before. On wider screens they coexist -- opening the hotline
+		// never hides the chatbot, and vice versa.
+		var narrowViewport = window.matchMedia("(max-width: 600px)");
 
 		function setPhoneOpen(open) {
 			if (!phonePanel) return;
 			phonePanel.hidden = !open;
 			phoneToggle.hidden = open;
 			phoneToggle.setAttribute("aria-expanded", String(open));
-			if (open) {
+			if (open && narrowViewport.matches) {
 				setChatOpen(false, false);
 			}
 			if (chatToggle) chatToggle.hidden = open || !chatPanel.hidden;
@@ -361,7 +378,9 @@
 				localStorage.setItem(STORAGE_OPEN_KEY, String(open));
 			} catch (e) {}
 			if (open) {
-				setPhoneOpen(false);
+				if (narrowViewport.matches) {
+					setPhoneOpen(false);
+				}
 				messages.scrollTop = messages.scrollHeight;
 				if (shouldFocus && !assistantBusy) {
 					setTimeout(function () {
@@ -430,14 +449,40 @@
 			setChatOpen(open, shouldFocus);
 		}
 
+		function availabilityMessage() {
+			if (availability === "checking") {
+				return "⏳ Checking whether Nemo is available right now...";
+			}
+			if (availability === "training") {
+				var text = "⏳ The PC is hard at work training a new model right now. Please check back later!";
+				if (availabilityEstimate) {
+					text += " Service is expected to resume around " + availabilityEstimate + ".";
+				}
+				return text;
+			}
+			if (availability === "offline") {
+				return "⏳ The PC that hosts Nemo is offline right now. Please check back later!";
+			}
+			return "⏳ The PC is busy with other work right now, so Nemo can't answer. Please check back later!";
+		}
+
 		function renderAvailability() {
 			// The chat and hotline widgets stay visible at all times so
-			// the features stay advertised. While the host PC is busy
-			// (gateway status is not "online" -- e.g. its GPU is busy
-			// with AI training), opening either widget shows a busy
-			// message, like a busy signal, instead of the live assistant.
+			// the features stay advertised. While the host PC cannot
+			// serve, opening either widget shows the notice for the
+			// actual situation (see availabilityMessage()), like a busy
+			// signal, instead of the live assistant. The wording follows
+			// the gateway's reported reason -- the widget never claims
+			// "training" unless the gateway reports training.
 			chatWrapper.hidden = false;
 			phoneWrapper.hidden = false;
+			assistantBusy = availability !== "online";
+			var message = availabilityMessage();
+			[chatBusy, phoneBusy].forEach(function (banner) {
+				if (!banner) return;
+				var line = banner.querySelector(".availability-message");
+				if (line) line.textContent = message;
+			});
 			if (chatBusy) chatBusy.hidden = !assistantBusy;
 			if (messages) messages.hidden = assistantBusy;
 			if (form) form.hidden = assistantBusy;
@@ -450,10 +495,20 @@
 		async function checkAvailability() {
 			try {
 				var response = await fetch(statusUrl, { cache: "no-store" });
-				var data = await response.json();
-				assistantBusy = !(response.ok && data.status === "online");
+				var data = (await response.json()) || {};
+				if (response.ok && data.status === "online") {
+					availability = "online";
+				} else if (data.status === "busy" && data.reason === "training") {
+					availability = "training";
+				} else if (data.status === "busy") {
+					availability = "busy";
+				} else {
+					availability = "offline";
+				}
+				availabilityEstimate = typeof data.resume_estimate === "string" ? data.resume_estimate : null;
 			} catch (error) {
-				assistantBusy = true;
+				availability = "offline";
+				availabilityEstimate = null;
 			} finally {
 				renderAvailability();
 				if (!initialCheckDone && !assistantBusy) {
@@ -626,6 +681,7 @@
 
 		renderHistory();
 		checkPendingPrompt();
+		renderAvailability();
 		checkAvailability();
 		window.setInterval(checkAvailability, 30000);
 	}
