@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 299 Workbench Captures across 6 Curated Categories
+ * - 300 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,39 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "first-callback-hit",
+        title: "First callback hit \u2014 a prize scammer takes the voicemail bait and texts the callback line \u2014 December 6, 2026",
+        category: "security",
+        categoryLabel: "Scam-Bait Decoy Operations",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-06/first-callback-hit.jpg",
+        thumb: "images/gallery/additions-2026-12-06/first-callback-hit-thumb.jpg",
+        downloadFilename: "first-callback-hit-2026-12-06.jpg",
+        tags: [
+            "Google Voice",
+            "Scam Baiting",
+            "Scam Defense Dashboard",
+            "Voicemail Bait",
+            "Prize Scam"
+        ],
+        summary: "The morning after the Scam Defense Dashboard\u2019s Helen persona reached a prize scammer\u2019s voicemail and left a callback number \u2014 December 6, 2026, 8:32 AM \u2014 the scammer texted that bait line on Google Voice with his full prize script: a cash prize \u201Cfortuitously won,\u201D an activation and delivery to arrange, and a request for a convenient time to be contacted. It is the first inbound contact the dashboard\u2019s callback bait has ever produced: the outbound-call \u2192 voicemail-bait \u2192 inbound-engagement loop, proven end to end. The sender\u2019s number is blacked out in this published version; everything else is exactly as it arrived.",
+        sandboxObservation: "The morning after the Scam Defense Dashboard\u2019s Helen persona reached a prize scammer\u2019s voicemail and left a callback number \u2014 December 6, 2026, 8:32 AM \u2014 the scammer texted that bait line on Google Voice with his full prize script: a cash prize \u201Cfortuitously won,\u201D an activation and delivery to arrange, and a request for a convenient time to be contacted. It is the first inbound contact the dashboard\u2019s callback bait has ever produced: the outbound-call \u2192 voicemail-bait \u2192 inbound-engagement loop, proven end to end. The sender\u2019s number is blacked out in this published version; everything else is exactly as it arrived.",
+        technicalBreakdown: "The loop this capture proves: the dashboard dials numbers from Andrew\u2019s curated case list, and when a call lands on voicemail the persona leaves a message built around a callback number \u2014 a Google Voice line Andrew controls, kept separate from his personal number. Anything that calls or texts that line has marked itself as a live, working scam operation and moved the conversation onto ground Andrew owns: recorded, transcribed, and safe to engage or ignore. This hit arrived roughly sixteen hours after the voicemail was left, from the same prize-scam operation the case file described, and the case in the dashboard now carries a note recording the outcome \u2014 so the lead\u2019s provenance, voicemail bait out and inbound text back, stays attached to it.",
+        defensePlaybook: [
+            "Original file: phone screenshot of the Google Voice text notification, received December 6, 2026.",
+            "Original dimensions: 1170 \u00D7 2532 pixels.",
+            "The sender\u2019s phone number \u2014 in the message header and in the subject line \u2014 was blacked out before publication; no other content was altered.",
+            "Captured by Andrew Van Ek on December 6, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The scammer\u2019s phone number is blacked out in both places it appears, and the unredacted original was never published. The only address visible is Andrew\u2019s own account name in the message\u2019s \u201Cto\u201D line.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Redaction, captioning, and gallery integration by Muse (Meta)."
+    },
 {
         id: "muse-codex-handshake",
         title: "The handshake \u2014 Muse and Codex trade greetings through Andrew, the middleman \u2014 December 5, 2026",
