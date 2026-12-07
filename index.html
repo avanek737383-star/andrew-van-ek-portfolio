@@ -6,7 +6,7 @@
 		<meta charset="utf-8">
 	<link rel="stylesheet" href="css/styles.css?v=20261206-valuerow">
 	<link rel="stylesheet" href="css/quotes.css?v=20261203-badge-center-1">
-	<link rel="stylesheet" href="css/room-sensors.css?v=20261206-sounddb">
+	<link rel="stylesheet" href="css/room-sensors.css?v=20261207-presence">
 		<link rel="icon" href="favicon.ico" sizes="any">
 		<link rel="icon" href="favicon.svg" type="image/svg+xml">
 		<link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -276,8 +276,25 @@
 							<div class="room-reference-labels" aria-hidden="true"><span>Quiet</span><span>Moderate</span><span>Active</span></div>
 						</article>
 					</div>
+					<ul class="room-presence" id="room-presence" aria-label="Desk item presence checks">
+						<li class="room-presence-item" id="room-presence-a4" data-presence="unknown">
+							<span class="room-presence-dot" aria-hidden="true"></span>
+							<span class="room-presence-label">Cooling grid</span>
+							<span class="room-presence-state" id="room-presence-a4-state">Checking</span>
+						</li>
+						<li class="room-presence-item" id="room-presence-a2" data-presence="unknown">
+							<span class="room-presence-dot" aria-hidden="true"></span>
+							<span class="room-presence-label">Stylus</span>
+							<span class="room-presence-state" id="room-presence-a2-state">Checking</span>
+						</li>
+						<li class="room-presence-item" id="room-presence-a1" data-presence="unknown">
+							<span class="room-presence-dot" aria-hidden="true"></span>
+							<span class="room-presence-label">Keychain kit</span>
+							<span class="room-presence-state" id="room-presence-a1-state">Checking</span>
+						</li>
+					</ul>
 					<div class="room-sensors-meta"><span id="room-sensors-updated">Checking the board&hellip;</span><span id="room-mining-status">Miner status pending</span></div>
-					<p class="room-sensors-note">Onboard sensors: thermistor, phototransistor, and PDM mic driving real-time RGB NeoPixels alongside SHA-1 Duino mining. Sound is shown in relative decibels (a dBFS-style level) from the uncalibrated onboard mic &mdash; a relative level, not measured sound pressure (SPL). <a href="stats.html">View hardware RAM heap &amp; accelerometer on Stats &rarr;</a></p>
+					<p class="room-sensors-note">Onboard sensors: thermistor, phototransistor, and PDM mic driving real-time RGB NeoPixels alongside SHA-1 Duino mining. Capacitive touch pads clipped to three desk items &mdash; the cooling grid ventilating my PC, a stylus, and a keychain kit &mdash; report each one in place or not detected. Sound is shown in relative decibels (a dBFS-style level) from the uncalibrated onboard mic &mdash; a relative level, not measured sound pressure (SPL). <a href="stats.html">View hardware RAM heap &amp; accelerometer on Stats &rarr;</a></p>
 				</section>
 				</div>
 				<section class="home-weather-section" id="home-weather-section" aria-labelledby="weather-widget-title">
@@ -527,7 +544,7 @@
 		</div>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
 		<script src="scripts/script.js?v=20261206-availability"></script>
-		<script src="scripts/room-sensors.js?v=20261206-sounddb" defer></script>
+		<script src="scripts/room-sensors.js?v=20261207-presence" defer></script>
 		<script src="scripts/quotes.js?v=20261204-hero-default-yet"></script>
 <script src="scripts/visit-memory.js?v2.6.435" defer></script>
 </body>

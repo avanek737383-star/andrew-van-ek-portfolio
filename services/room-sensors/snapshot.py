@@ -4,7 +4,9 @@ from datetime import datetime, timezone
 
 ALLOWED = {'schema_version', 'observed_at', 'source_connected', 'temperature_c',
            'light_level', 'board_uptime_s', 'mining',
-           'sound_level', 'accel_g', 'neopixel_pct', 'ram_used_bytes', 'ram_total_bytes'}
+           'sound_level', 'accel_g', 'neopixel_pct', 'ram_used_bytes', 'ram_total_bytes',
+           'touch'}
+TOUCH_PADS = {'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'tx'}
 MINING_STATES = {'connected', 'mining', 'retrying', 'board-unavailable'}
 
 
@@ -51,6 +53,22 @@ def validate(data, now=None):
     if 'ram_total_bytes' in data and data['ram_total_bytes'] is not None:
         clean['ram_total_bytes'] = number(data['ram_total_bytes'], 1, 10000000)
 
+    if 'touch' in data and data['touch'] is not None:
+        touch = data['touch']
+        if not isinstance(touch, dict) or not touch or set(touch) - TOUCH_PADS:
+            raise ValueError('Invalid touch pads')
+        clean_touch = {}
+        for pad, reading in touch.items():
+            if not isinstance(reading, dict) or set(reading) != {'raw', 'touched'}:
+                raise ValueError('Invalid touch reading')
+            if type(reading['touched']) is not bool:
+                raise ValueError('Invalid touch state')
+            raw = number(reading['raw'], 0, 1000000)
+            if int(raw) != raw:
+                raise ValueError('Touch raw value must be an integer')
+            clean_touch[pad] = {'raw': int(raw), 'touched': reading['touched']}
+        clean['touch'] = clean_touch
+
     mining = data.get('mining')
     if mining is not None:
         if not isinstance(mining, dict) or set(mining) != {'status','updated_at','hashrate_hs','accepted_shares'}:
@@ -89,6 +107,32 @@ def sound_db(rms):
     return round(_sound_db_exact(rms), 1)
 
 
+# Presence interpretation: three touch pads carry alligator clips attached to
+# desk items (Andrew's mapping: a1 = keychain kit, a2 = stylus, a4 = cooling
+# grid). The clips were attached when TouchIn calibrated, so the `touched`
+# flag never trips; presence is read from the raw capacitance instead. Bare
+# pads idle at roughly 80-120 counts, while attached baselines measured
+# a1 ~336-436, a4 ~241-254, and a2 ~169-209 (its low end was a poorly seated
+# clip, re-attached December 7, 2026). Each threshold sits between the bare
+# cluster and that pad's weakest attached reading, with margin on both sides.
+PRESENCE_THRESHOLDS = {'a1': 200, 'a2': 150, 'a4': 180}
+
+
+def presence_view(touch):
+    """Per-pad presence booleans from raw touch counts (None when unknown)."""
+    if not isinstance(touch, dict):
+        return None
+    result = {}
+    for pad, threshold in PRESENCE_THRESHOLDS.items():
+        reading = touch.get(pad)
+        raw = reading.get('raw') if isinstance(reading, dict) else None
+        if isinstance(raw, bool) or not isinstance(raw, (int, float)):
+            result[pad] = None
+        else:
+            result[pad] = raw >= threshold
+    return result
+
+
 def public_view(data, now=None):
     now = now or datetime.now(timezone.utc)
     age = max(0, (now-timestamp(data['observed_at'])).total_seconds())
@@ -110,6 +154,9 @@ def public_view(data, now=None):
     view['sound_db_bands'] = [round(_sound_db_exact(band), 2) for band in SOUND_BAND_RMS]
     view['accel_g'] = round(data['accel_g'], 2) if 'accel_g' in data and data['accel_g'] is not None else None
     view['neopixel_pct'] = round(data['neopixel_pct'], 1) if 'neopixel_pct' in data and data['neopixel_pct'] is not None else None
+    view['touch'] = data.get('touch')
+    view['presence'] = presence_view(data.get('touch'))
+    view['presence_thresholds'] = dict(PRESENCE_THRESHOLDS)
 
     if ('ram_used_bytes' in data and 'ram_total_bytes' in data and
             data['ram_used_bytes'] is not None and data['ram_total_bytes'] is not None):

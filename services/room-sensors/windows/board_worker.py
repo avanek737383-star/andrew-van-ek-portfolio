@@ -14,6 +14,23 @@ try:
 except Exception:
     pass
 
+# Capacitive touch pads (A1-A6, TX), sampled alongside the onboard sensors.
+# Sampling is best-effort: a pad that cannot be created or read reports raw 0
+# and must never stop hashing.
+touch_pads = []
+try:
+    import board
+    import touchio
+    for _pin in (board.A1, board.A2, board.A3, board.A4, board.A5, board.A6, board.TX):
+        try:
+            touch_pads.append(touchio.TouchIn(_pin))
+        except Exception:
+            touch_pads.append(None)
+except Exception:
+    touch_pads = []
+while len(touch_pads) < 7:
+    touch_pads.append(None)
+
 port = usb_cdc.console
 port.timeout = 0.1
 try:
@@ -122,9 +139,21 @@ def emit_sensors():
         ram_used = gc.mem_alloc()
         ram_total = ram_used + gc.mem_free()
 
+        touch_fields = []
+        for pad in touch_pads:
+            if pad is None:
+                touch_fields.append('0,0')
+            else:
+                try:
+                    touch_fields.append('{:d},{:d}'.format(
+                        int(pad.raw_value), 1 if pad.value else 0))
+                except Exception:
+                    touch_fields.append('0,0')
+
         if -40 <= cached_celsius <= 125 and 0 <= cached_level <= 330:
-            line = 'SENSOR,{:.3f},{},{:.1f},{:.1f},{:.2f},{:.1f},{},{}\n'.format(
-                cached_celsius, cached_level, now, sound, accel_g, pixel_pct, ram_used, ram_total
+            line = 'SENSOR,{:.3f},{},{:.1f},{:.1f},{:.2f},{:.1f},{},{},{}\n'.format(
+                cached_celsius, cached_level, now, sound, accel_g, pixel_pct, ram_used, ram_total,
+                ','.join(touch_fields)
             )
             port.write(line.encode())
     except (OSError, RuntimeError, ValueError):

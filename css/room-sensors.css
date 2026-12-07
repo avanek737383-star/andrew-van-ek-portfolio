@@ -24,6 +24,15 @@
 .room-reference-marker { position: absolute; left: var(--position, 0%); top: -3px; height: 10px; width: 3px; border: 1px solid #fff; border-radius: 2px; background: #173f5e; box-shadow: 0 1px 3px #002d5a40; transform: translateX(-50%); transition: left .5s ease; opacity: 0; }
 .room-sensors[data-has-reading="true"] .room-reference-marker { opacity: 1; }
 .room-reference-labels { display: flex; justify-content: space-between; margin-top: 5px; color: #8092a2; font-size: .60rem; line-height: 1.2; }
+.room-presence { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 10px 0 0; padding: 0; list-style: none; }
+.room-presence-item { display: flex; align-items: center; gap: 7px; min-width: 0; padding: 8px 13px; border: 1px solid #d4e0ea; border-radius: 12px; background: linear-gradient(145deg, #fff, #f3f7fb); }
+.room-presence-dot { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: #94a3b8; }
+.room-presence-item[data-presence="present"] .room-presence-dot { background: #22a06b; box-shadow: 0 0 0 3px #22a06b15; }
+.room-presence-item[data-presence="absent"] .room-presence-dot { background: #d1603d; box-shadow: 0 0 0 3px #d1603d14; }
+.room-presence-label { font-size: .76rem; font-weight: 600; color: #4b647b; white-space: nowrap; }
+.room-presence-state { margin-left: auto; font-size: .70rem; font-weight: 600; color: #71869a; white-space: nowrap; }
+.room-presence-item[data-presence="present"] .room-presence-state { color: #14714c; }
+.room-presence-item[data-presence="absent"] .room-presence-state { color: #b3502e; }
 .room-sensors-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px 12px; margin-top: 8px; font-size: .67rem; color: #71869a; }
 .room-sensors .room-sensors-note { margin: 6px 0 0; max-width: none; font-size: .65rem; line-height: 1.5; color: #7b8e9f; }
 .room-sensors-note a { color: #53758e; text-underline-offset: 2px; }
@@ -32,6 +41,7 @@
 .room-sensors[data-state="offline"] .room-sensor-value { color: #778b9b; }
 @media (max-width: 768px) {
   .room-sensor-cards { grid-template-columns: 1fr; gap: 8px; }
+  .room-presence { grid-template-columns: 1fr; gap: 8px; }
   .room-sensors .room-sensor-card { padding: 12px 14px 10px; }
   .room-sensors .room-sensor-value { font-size: 2.1rem; }
 }

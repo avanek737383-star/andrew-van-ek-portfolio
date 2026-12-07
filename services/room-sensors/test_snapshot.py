@@ -30,6 +30,8 @@ class SnapshotTests(unittest.TestCase):
         self.assertIsNone(result['accel_g'])
         self.assertIsNone(result['neopixel_pct'])
         self.assertIsNone(result['ram_percent'])
+        self.assertIsNone(result['touch'])
+        self.assertIsNone(result['presence'])
 
     def test_extended_sensors(self):
         result = public_view(validate(self.full_sample, self.now), self.now)
@@ -49,6 +51,58 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['sound_db_floor'], -90.31)
         self.assertEqual(result['sound_db_meter_max'], -48.73)
         self.assertEqual(result['sound_db_bands'], [-62.35, -56.33, -50.31])
+
+    def test_touch_pads(self):
+        data = copy.deepcopy(self.full_sample)
+        data['touch'] = {'a1': {'raw': 2100, 'touched': False},
+                         'a4': {'raw': 3400, 'touched': False},
+                         'tx': {'raw': 900, 'touched': True}}
+        result = public_view(validate(data, self.now), self.now)
+        self.assertEqual(result['touch']['a1']['raw'], 2100)
+        self.assertEqual(result['touch']['a4']['touched'], False)
+        self.assertEqual(result['touch']['tx']['touched'], True)
+
+    def test_presence_detection(self):
+        data = copy.deepcopy(self.full_sample)
+        # Live-shaped readings: all three mapped items attached.
+        data['touch'] = {'a1': {'raw': 391, 'touched': False},
+                         'a2': {'raw': 206, 'touched': False},
+                         'a4': {'raw': 260, 'touched': False},
+                         'a3': {'raw': 80, 'touched': False}}
+        result = public_view(validate(data, self.now), self.now)
+        self.assertEqual(result['presence'], {'a1': True, 'a2': True, 'a4': True})
+        self.assertEqual(result['presence_thresholds'], {'a1': 200, 'a2': 150, 'a4': 180})
+        # Bare-pad readings: every mapped item reads absent.
+        data['touch'] = {'a1': {'raw': 119, 'touched': False},
+                         'a2': {'raw': 92, 'touched': False},
+                         'a4': {'raw': 110, 'touched': False}}
+        result = public_view(validate(data, self.now), self.now)
+        self.assertEqual(result['presence'], {'a1': False, 'a2': False, 'a4': False})
+
+    def test_presence_partial_and_threshold_edges(self):
+        data = copy.deepcopy(self.full_sample)
+        # Only a2 reported, exactly at its threshold: present, others unknown.
+        data['touch'] = {'a2': {'raw': 150, 'touched': False}}
+        result = public_view(validate(data, self.now), self.now)
+        self.assertEqual(result['presence'], {'a1': None, 'a2': True, 'a4': None})
+        # One count below each threshold: absent.
+        data['touch'] = {'a1': {'raw': 199, 'touched': False},
+                         'a2': {'raw': 149, 'touched': False},
+                         'a4': {'raw': 179, 'touched': False}}
+        result = public_view(validate(data, self.now), self.now)
+        self.assertEqual(result['presence'], {'a1': False, 'a2': False, 'a4': False})
+
+    def test_reject_bad_touch(self):
+        for bad in [{'a9': {'raw': 1, 'touched': False}},
+                    {'a1': {'raw': 1, 'touched': 'yes'}},
+                    {'a1': {'raw': -1, 'touched': False}},
+                    {'a1': {'raw': 1.5, 'touched': False}},
+                    {'a1': {'raw': 1}},
+                    {'a1': {'raw': 1, 'touched': False, 'extra': 2}},
+                    {}]:
+            data = copy.deepcopy(self.full_sample)
+            data['touch'] = bad
+            with self.assertRaises(ValueError): validate(data, self.now)
 
     def test_stale_and_disconnected_do_not_claim_live(self):
         result = public_view(validate(self.sample, self.now), self.now+timedelta(seconds=61))

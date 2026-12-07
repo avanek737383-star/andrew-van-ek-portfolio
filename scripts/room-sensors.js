@@ -12,6 +12,8 @@
     'room-sound-value', 'room-sound-description', 'room-sound-meter',
     'room-accel-value', 'room-accel-description', 'room-accel-meter',
     'room-ram-value', 'room-ram-description', 'room-ram-meter', 'room-ram-badge',
+    'room-presence-a4', 'room-presence-a4-state', 'room-presence-a2', 'room-presence-a2-state',
+    'room-presence-a1', 'room-presence-a1-state',
     'room-sensors-updated', 'room-mining-status', 'stat-edge-hashrate'
   ].map(id => [id, document.getElementById(id)]));
 
@@ -45,6 +47,10 @@
       text('room-neopixel-badge', 'RGB LEDs: —');
       text('room-sensors-status', 'Offline');
       text('room-sensors-updated', 'Waiting for the board');
+      for (const pad of ['a4', 'a2', 'a1']) {
+        if (ids['room-presence-' + pad]) ids['room-presence-' + pad].dataset.presence = 'unknown';
+        text('room-presence-' + pad + '-state', 'Unavailable');
+      }
       text('room-mining-status', 'Miner status unavailable');
       return;
     }
@@ -144,6 +150,15 @@
       accelEl.textContent = g.toFixed(2);
       if (accelDetailEl) accelDetailEl.textContent = accelLabel(g);
       if (accelBarEl) accelBarEl.style.width = `${clamp((g / 2.0) * 100)}%`;
+    }
+
+    // 6. Desk item presence (touch pads interpreted in the API as present/absent)
+    const presence = latest.presence;
+    for (const pad of ['a4', 'a2', 'a1']) {
+      const item = ids['room-presence-' + pad];
+      const present = presence && typeof presence === 'object' ? presence[pad] : null;
+      if (item) item.dataset.presence = present === true ? 'present' : present === false ? 'absent' : 'unknown';
+      text('room-presence-' + pad + '-state', present === true ? 'In place' : present === false ? 'Not detected' : 'Checking');
     }
 
     // Updated and Mining

@@ -183,6 +183,16 @@
 		if (typeof data.light_percent === "number") detail += " \u00B7 Light " + Math.round(data.light_percent) + "%";
 		if (typeof data.sound_db === "number") detail += " \u00B7 Sound " + Math.round(data.sound_db) + " dB";
 		else if (typeof data.sound_level === "number") detail += " \u00B7 Sound " + Math.round(data.sound_level);
+		if (data.presence && typeof data.presence === "object") {
+			var deskItems = [["a4", "cooling grid"], ["a2", "stylus"], ["a1", "keychain kit"]];
+			var inPlace = [], notDetected = [];
+			for (var i = 0; i < deskItems.length; i++) {
+				if (data.presence[deskItems[i][0]] === true) inPlace.push(deskItems[i][1]);
+				else if (data.presence[deskItems[i][0]] === false) notDetected.push(deskItems[i][1]);
+			}
+			if (inPlace.length) detail += " \u00B7 In place: " + inPlace.join(", ");
+			if (notDetected.length) detail += " \u00B7 Not detected: " + notDetected.join(", ");
+		}
 		if (typeof data.age_seconds === "number" && data.age_seconds > 90) {
 			detail += " \u00B7 reading " + Math.max(1, Math.round(data.age_seconds / 60)) + " min old";
 		}

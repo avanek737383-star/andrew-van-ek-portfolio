@@ -43,7 +43,7 @@ function Read-Board {
     while (($newline=$script:serialBuffer.IndexOf("`n")) -ge 0) {
         $line = $script:serialBuffer.Substring(0,$newline).Trim()
         $script:serialBuffer = $script:serialBuffer.Substring($newline+1)
-        if ($line -match '^SENSOR,(-?\d+(?:\.\d+)?),(\d+),(\d+(?:\.\d+)?)(?:,(\d+(?:\.\d+)?),(\d+(?:\.\d+)?),(\d+(?:\.\d+)?),(\d+),(\d+))?$') {
+        if ($line -match '^SENSOR,(-?\d+(?:\.\d+)?),(\d+),(\d+(?:\.\d+)?)(?:,(\d+(?:\.\d+)?),(\d+(?:\.\d+)?),(\d+(?:\.\d+)?),(\d+),(\d+))?(?:,(\d+),([01]),(\d+),([01]),(\d+),([01]),(\d+),([01]),(\d+),([01]),(\d+),([01]),(\d+),([01]))?$') {
             $c = [double]::Parse($Matches[1],[Globalization.CultureInfo]::InvariantCulture)
             $light = [int]$Matches[2]
             $uptime = [double]::Parse($Matches[3],[Globalization.CultureInfo]::InvariantCulture)
@@ -58,6 +58,17 @@ function Read-Board {
                     $sample['neopixel_pct'] = [double]::Parse($Matches[6],[Globalization.CultureInfo]::InvariantCulture)
                     $sample['ram_used_bytes'] = [long]::Parse($Matches[7],[Globalization.CultureInfo]::InvariantCulture)
                     $sample['ram_total_bytes'] = [long]::Parse($Matches[8],[Globalization.CultureInfo]::InvariantCulture)
+                }
+                if ($Matches[9]) {
+                    $touch = [ordered]@{}
+                    $padNames = @('a1','a2','a3','a4','a5','a6','tx')
+                    for ($i=0; $i -lt 7; $i++) {
+                        $touch[$padNames[$i]] = [ordered]@{
+                            raw=[int]::Parse($Matches[9+2*$i],[Globalization.CultureInfo]::InvariantCulture);
+                            touched=($Matches[10+2*$i] -eq '1')
+                        }
+                    }
+                    $sample['touch'] = $touch
                 }
                 $script:lastSample = $sample
                 Write-JsonAtomic (Join-Path $stateDir 'room-sensors.json') $script:lastSample
