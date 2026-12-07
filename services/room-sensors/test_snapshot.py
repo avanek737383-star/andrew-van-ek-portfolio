@@ -26,6 +26,7 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['light_percent'], 10)
         self.assertEqual(result['status'], 'live')
         self.assertIsNone(result['sound_level'])
+        self.assertIsNone(result['sound_db'])
         self.assertIsNone(result['accel_g'])
         self.assertIsNone(result['neopixel_pct'])
         self.assertIsNone(result['ram_percent'])
@@ -40,6 +41,14 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['ram_percent'], 30.0)
         self.assertEqual(result['cpu_percent'], 100.0)
         self.assertEqual(result['cpu_info'], '100% · Duino SHA-1 Mining')
+
+    def test_sound_db_conversion(self):
+        result = public_view(validate(self.full_sample, self.now), self.now)
+        # 42.5 raw RMS counts against the 2**15 full-scale reference.
+        self.assertEqual(result['sound_db'], -57.7)
+        self.assertEqual(result['sound_db_floor'], -90.31)
+        self.assertEqual(result['sound_db_meter_max'], -48.73)
+        self.assertEqual(result['sound_db_bands'], [-62.35, -56.33, -50.31])
 
     def test_stale_and_disconnected_do_not_claim_live(self):
         result = public_view(validate(self.sample, self.now), self.now+timedelta(seconds=61))

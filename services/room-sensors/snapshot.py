@@ -69,6 +69,26 @@ def validate(data, now=None):
     return clean
 
 
+# Sound conversion: Adafruit's _normalized_rms() (used by cp.sound_level) is the
+# RMS of mean-removed unsigned 16-bit PDM samples with no scaling applied, so raw
+# counts convert to a dBFS-style relative level against the 2**15 full scale.
+SOUND_FULL_SCALE = 32768
+SOUND_FLOOR_RMS = 1.0
+SOUND_METER_MAX_RMS = 120.0
+SOUND_BAND_RMS = (25.0, 50.0, 100.0)
+
+
+def _sound_db_exact(rms):
+    return 20 * math.log10(max(rms, SOUND_FLOOR_RMS) / SOUND_FULL_SCALE)
+
+
+def sound_db(rms):
+    """Relative decibels for a raw sound_level RMS count (None passes through)."""
+    if rms is None:
+        return None
+    return round(_sound_db_exact(rms), 1)
+
+
 def public_view(data, now=None):
     now = now or datetime.now(timezone.utc)
     age = max(0, (now-timestamp(data['observed_at'])).total_seconds())
@@ -84,6 +104,10 @@ def public_view(data, now=None):
             'mining': data.get('mining')}
 
     view['sound_level'] = round(data['sound_level'], 1) if 'sound_level' in data and data['sound_level'] is not None else None
+    view['sound_db'] = sound_db(data['sound_level']) if 'sound_level' in data and data['sound_level'] is not None else None
+    view['sound_db_floor'] = round(_sound_db_exact(SOUND_FLOOR_RMS), 2)
+    view['sound_db_meter_max'] = round(_sound_db_exact(SOUND_METER_MAX_RMS), 2)
+    view['sound_db_bands'] = [round(_sound_db_exact(band), 2) for band in SOUND_BAND_RMS]
     view['accel_g'] = round(data['accel_g'], 2) if 'accel_g' in data and data['accel_g'] is not None else None
     view['neopixel_pct'] = round(data['neopixel_pct'], 1) if 'neopixel_pct' in data and data['neopixel_pct'] is not None else None
 

@@ -6,7 +6,7 @@
 		<meta charset="utf-8">
 	<link rel="stylesheet" href="css/styles.css?v=20261206-valuerow">
 	<link rel="stylesheet" href="css/quotes.css?v=20261203-badge-center-1">
-	<link rel="stylesheet" href="css/room-sensors.css?v=20261206-valuerow">
+	<link rel="stylesheet" href="css/room-sensors.css?v=20261206-sounddb">
 		<link rel="icon" href="favicon.ico" sizes="any">
 		<link rel="icon" href="favicon.svg" type="image/svg+xml">
 		<link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -267,17 +267,17 @@
 						<article class="room-sensor-card" aria-labelledby="room-sound-title">
 							<div class="room-sensor-head">
 								<h4 id="room-sound-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>Room acoustics</h4>
-								<p class="room-sensor-value"><output id="room-sound-value">&mdash;</output><span>rel</span></p>
+								<p class="room-sensor-value"><output id="room-sound-value">&mdash;</output><span>dB</span></p>
 							</div>
 							<p class="room-sensor-description" id="room-sound-description">Waiting for a reading</p>
-							<div class="room-reference room-reference-sound" id="room-sound-meter" role="img" aria-label="Relative sound level reference; waiting for a reading">
+							<div class="room-reference room-reference-sound" id="room-sound-meter" role="img" aria-label="Sound level reference in relative decibels; waiting for a reading">
 								<span class="room-reference-marker" aria-hidden="true"></span>
 							</div>
 							<div class="room-reference-labels" aria-hidden="true"><span>Quiet</span><span>Moderate</span><span>Active</span></div>
 						</article>
 					</div>
 					<div class="room-sensors-meta"><span id="room-sensors-updated">Checking the board&hellip;</span><span id="room-mining-status">Miner status pending</span></div>
-					<p class="room-sensors-note">Onboard sensors: thermistor, phototransistor, and PDM mic driving real-time RGB NeoPixels alongside SHA-1 Duino mining. <a href="stats.html">View hardware RAM heap &amp; accelerometer on Stats &rarr;</a></p>
+					<p class="room-sensors-note">Onboard sensors: thermistor, phototransistor, and PDM mic driving real-time RGB NeoPixels alongside SHA-1 Duino mining. Sound is shown in relative decibels (a dBFS-style level) from the uncalibrated onboard mic &mdash; a relative level, not measured sound pressure (SPL). <a href="stats.html">View hardware RAM heap &amp; accelerometer on Stats &rarr;</a></p>
 				</section>
 				</div>
 				<section class="home-weather-section" id="home-weather-section" aria-labelledby="weather-widget-title">
@@ -527,7 +527,7 @@
 		</div>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
 		<script src="scripts/script.js?v=20261206-availability"></script>
-		<script src="scripts/room-sensors.js?v=20261126-accuracy-436" defer></script>
+		<script src="scripts/room-sensors.js?v=20261206-sounddb" defer></script>
 		<script src="scripts/quotes.js?v=20261204-hero-default-yet"></script>
 <script src="scripts/visit-memory.js?v2.6.435" defer></script>
 </body>

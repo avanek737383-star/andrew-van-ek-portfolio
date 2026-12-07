@@ -20,7 +20,7 @@
 .room-reference { position: relative; height: 4px; border-radius: 4px; margin: 0 2px; }
 .room-reference-temperature { background: linear-gradient(90deg, #b7d9f1 0 33%, #bee4cf 33% 62%, #f5dfaa 62% 80%, #ecc4b7 80% 100%); }
 .room-reference-light { background: linear-gradient(90deg, #adc0d3, #c9d8e3 20%, #e8dcb5 60%, #f1c873); }
-.room-reference-sound { background: linear-gradient(90deg, #bee4cf 0 40%, #f5dfaa 40% 75%, #f5b7b1 75% 100%); }
+.room-reference-sound { background: linear-gradient(90deg, #bee4cf 0 80.9%, #f5dfaa 80.9% 94%, #f5b7b1 94% 100%); }
 .room-reference-marker { position: absolute; left: var(--position, 0%); top: -3px; height: 10px; width: 3px; border: 1px solid #fff; border-radius: 2px; background: #173f5e; box-shadow: 0 1px 3px #002d5a40; transform: translateX(-50%); transition: left .5s ease; opacity: 0; }
 .room-sensors[data-has-reading="true"] .room-reference-marker { opacity: 1; }
 .room-reference-labels { display: flex; justify-content: space-between; margin-top: 5px; color: #8092a2; font-size: .60rem; line-height: 1.2; }

@@ -22,6 +22,8 @@
   const temperatureLabel = f => f < 65 ? 'Cool' : f < 78 ? 'Mild' : f < 86 ? 'Warm' : 'Hot';
   const lightLabel = percent => percent < 1 ? 'Dark' : percent < 12 ? 'Dim' : percent < 40 ? 'Moderate' : percent < 80 ? 'Bright' : 'Very bright';
   const soundLabel = s => s < 25 ? 'Quiet workspace' : s < 50 ? 'Mild ambient' : s < 100 ? 'Active sound' : 'Loud noise';
+  const soundDbOf = rms => 20 * Math.log10(Math.max(rms, 1) / 32768);
+  const soundDbLabel = (db, bands) => db < bands[0] ? 'Quiet workspace' : db < bands[1] ? 'Mild ambient' : db < bands[2] ? 'Active sound' : 'Loud noise';
   const accelLabel = g => (g >= 0.96 && g <= 1.04) ? 'Desk resting · Stable' : g > 1.15 ? 'Vibration / Movement' : g < 0.85 ? 'Freefall / Lift' : 'Tilted';
 
   function render() {
@@ -78,13 +80,16 @@
       ids['room-light-meter'].style.setProperty('--position', clamp(light) + '%');
     }
 
-    // 3. Sound / Acoustics
+    // 3. Sound / Acoustics (displayed in relative decibels; raw RMS stays in sound_level)
     if (latest.sound_level !== null && latest.sound_level !== undefined) {
       const snd = latest.sound_level;
-      text('room-sound-value', snd.toFixed(1));
-      text('room-sound-description', soundLabel(snd));
+      const db = typeof latest.sound_db === 'number' ? latest.sound_db : Math.round(soundDbOf(snd) * 10) / 10;
+      text('room-sound-value', db.toFixed(1));
+      text('room-sound-description', Array.isArray(latest.sound_db_bands) ? soundDbLabel(db, latest.sound_db_bands) : soundLabel(snd));
       if (ids['room-sound-meter']) {
-        ids['room-sound-meter'].style.setProperty('--position', clamp(snd / 120 * 100) + '%');
+        const floor = typeof latest.sound_db_floor === 'number' ? latest.sound_db_floor : soundDbOf(1);
+        const max = typeof latest.sound_db_meter_max === 'number' ? latest.sound_db_meter_max : soundDbOf(120);
+        ids['room-sound-meter'].style.setProperty('--position', clamp((db - floor) / (max - floor) * 100) + '%');
       }
     } else {
       text('room-sound-value', '—');
