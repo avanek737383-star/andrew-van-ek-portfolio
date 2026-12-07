@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 301 Workbench Captures across 6 Curated Categories
+ * - 303 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,72 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "nielsen-network-extension-setup",
+        title: "Nielsen Panel setup \u2014 enabling the network extension in Login Items & Extensions \u2014 December 7, 2026",
+        category: "security",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-07/nielsen-network-extension-setup.jpg",
+        thumb: "images/gallery/additions-2026-12-07/nielsen-network-extension-setup-thumb.jpg",
+        downloadFilename: "nielsen-network-extension-setup-2026-12-07.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "Network Extension",
+            "System Settings",
+            "Passive Panels Audit"
+        ],
+        summary: "Step 2 of 3 in the Nielsen Panel setup on Andrew\u2019s Mac, December 7, 2026: macOS is preventing the Nielsen software from loading until its network extension is switched on by hand in Login Items & Extensions \u2014 By Category, Network Extensions, toggle, administrator password. This is the exact screen the passive data-panel audit turned on. A macOS network extension can passively monitor traffic alongside a VPN, so Nielsen and Tailscale coexist on the Mac; on the iPhone the same panel would have to take the single VPN configuration slot for itself, which is why the phone leg was rejected and only the computer leg was installed.",
+        sandboxObservation: "The Nielsen Panel Set Up Instructions window over a System Settings window on Andrew\u2019s Mac: four numbered steps for enabling the Nielsen Network Extension, with two inset screenshots of the Login Items & Extensions screens and the orange Open Preferences button at lower right. Behind the dialog, a Google Drive window and the Settings sidebar are partly visible; nothing readable or private appears \u2014 generic document icons, a small account thumbnail, and settings categories only.",
+        technicalBreakdown: "The architectural distinction at the heart of the audit: on macOS, network extensions are additive \u2014 a monitoring extension watches traffic next to whatever VPN is running, and enabling one is a deliberate, password-gated act in System Settings. On iOS, a metering panel\u2019s only route is a VPN configuration, and iOS holds exactly one of those at a time \u2014 Andrew\u2019s is permanently occupied by Tailscale. Same panel, same company: adopted on the Mac, disqualified on the iPhone. The full evaluation is written up in the projects entry \u201CAuditing Passive Data Panels Against My Own Network.\u201D",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-07_at_3.52.20_PM.png.",
+            "Original dimensions: 960 \u00D7 930 pixels.",
+            "Captured December 7, 2026, 3:52 PM EST (screenshot filename timestamp).",
+            "Captured by Andrew Van Ek on December 7, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The windows behind the setup dialog show only generic interface elements \u2014 a Drive window with document icons and a small account thumbnail, and System Settings categories. No document titles, addresses, or private content are readable.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "nielsen-data-access-blocked",
+        title: "Data Access Blocked \u2014 macOS stops the Nielsen installer at the privacy gate \u2014 December 7, 2026",
+        category: "security",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-07/nielsen-data-access-blocked.jpg",
+        thumb: "images/gallery/additions-2026-12-07/nielsen-data-access-blocked-thumb.jpg",
+        downloadFilename: "nielsen-data-access-blocked-2026-12-07.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "TCC",
+            "Privacy",
+            "Passive Panels Audit"
+        ],
+        summary: "Mid-install of the Nielsen meter on Andrew\u2019s Mac, December 7, 2026, macOS fires its privacy notice: \u201CData Access Blocked \u2014 \u2018Nielsen KBM\u2019 tried to access your data from other apps and was blocked.\u201D This is the permission gauntlet from the passive data-panel audit, caught as it happened: the installer had already asked for Accessibility and its extensions, and at this step the system\u2019s privacy layer (TCC) blocked first and explained second \u2014 working exactly as designed. Andrew stopped at this prompt, asked whether it was bad, and only proceeded once he understood what the meter needed and why.",
+        sandboxObservation: "A macOS notification banner in close-up: the System Settings gear icon, the heading \u201CData Access Blocked,\u201D and the text \u201C\u2018Nielsen KBM\u2019 tried to access your data from other apps and was blocked. You can manage this at any time in Files & Folders settings.\u201D The menu bar above shows standard status icons and an 80% battery indicator. Nothing personal appears anywhere in the frame.",
+        technicalBreakdown: "TCC \u2014 Transparency, Consent, and Control \u2014 is the macOS subsystem that gates one app\u2019s access to another app\u2019s data. Its default posture is deny: the access attempt is blocked, the user is notified, and the grant, if it comes, is a separate deliberate act in Files & Folders settings. A usage meter is precisely the kind of software this gate exists for, which is why the audit treated the prompt as a checkpoint rather than an obstacle: each permission the Nielsen installer requested was granted on understanding, not on momentum. The full evaluation is written up in the projects entry \u201CAuditing Passive Data Panels Against My Own Network.\u201D",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-07_at_3.52.03_PM.png.",
+            "Original dimensions: 693 \u00D7 296 pixels.",
+            "Captured December 7, 2026, 3:52 PM EST (screenshot filename timestamp).",
+            "Captured by Andrew Van Ek on December 7, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The capture is a tight crop of the system notification itself; no documents, addresses, account names, or other content appear in it.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "windows-11-vm-vmware",
         title: "Windows 11 VM booting in VMware Workstation Pro \u2014 December 6, 2026",
