@@ -2668,8 +2668,11 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     border-radius: 8px;
     padding: 12px 14px;
     display: flex;
-    flex-direction: column;
-    gap: 3px;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3px 10px;
     transition: background 0.2s ease, border-color 0.2s ease;
 }
 

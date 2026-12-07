@@ -9,9 +9,11 @@
 .room-sensors .room-sensor-card { margin: 0; padding: 11px 13px 9px; min-width: 0; border: 1px solid #d4e0ea; border-radius: 12px; background: linear-gradient(145deg, #fff, #f3f7fb); box-shadow: 0 3px 12px #002d5a05; display: flex; flex-direction: column; justify-content: space-between; }
 .room-sensor-card h4 { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: .76rem; font-weight: 600; color: #4b647b; }
 .room-sensor-card h4 svg { width: 15px; height: 15px; flex: 0 0 15px; fill: none; stroke: #5b809c; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.room-sensor-split-value { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.room-sensor-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 8px; }
+.room-sensor-card .room-sensor-head h4 { margin: 0; }
+.room-sensor-head .room-sensor-value { flex: 0 0 auto; }
 .room-sensors .room-sensor-value { display: flex; align-items: baseline; gap: 4px; margin: 0; padding: 0; line-height: 1.1; font-size: clamp(1.45rem, 1.9vw, 1.95rem); font-weight: 600; letter-spacing: -.045em; color: #123955; font-variant-numeric: tabular-nums; }
-.room-sensor-value span { font-size: .85rem; font-weight: 500; color: #71869a; letter-spacing: 0; }
+.room-sensor-value span { font-size: 1em; font-weight: 500; color: #71869a; letter-spacing: 0; }
 .room-neopixel-indicator { display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px; border-radius: 999px; background: #e8f0f8; font-size: .65rem; font-weight: 600; color: #2c5270; }
 .neopixel-color-ring { width: 8px; height: 8px; border-radius: 50%; background: conic-gradient(#ff3b30, #ff9500, #ffcc00, #34c759, #00c7be, #30b0c7, #007aff, #5856d6, #af52de, #ff2d55, #ff3b30); box-shadow: 0 0 6px rgba(0,180,216,0.5); }
 .room-sensors .room-sensor-description { margin: 4px 0 10px; font-size: .73rem; line-height: 1.25; color: #587287; }
