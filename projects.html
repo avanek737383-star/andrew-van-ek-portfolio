@@ -5212,6 +5212,17 @@
 	<li><strong>Fast Navigation Ergonomics:</strong> Features single-thumb touch navigation, modal drawer book selection across both the Old and New Testaments, chapter number grids, and interactive verse tapping that copies formatted citations directly to the system clipboard with an animated toast notification.</li>
 </ul>
 
+<h3 id="tailscale-wake-lock-study-reader-ui-overhaul-20261207">Follow-up: The Reader Gets Out of the Way &mdash; a Five-Part Interface Overhaul (December 7, 2026)</h3>
+<p>On December 7, 2026, Andrew reviewed the Study Reader on his phone and directed a five-part overhaul of its interface, all of it aimed at the controls getting out of the passage&rsquo;s way:</p>
+<ul>
+<li><strong>One selector row, three taller controls.</strong> The translation selector&rsquo;s full-width bar is gone. Book (left), chapter (middle), and translation (right) now share a single row, and every control in it grew vertically &mdash; taller, with more padding &mdash; for comfortable thumb taps. The translation control also narrowed: it shows just the short name (NKJV) instead of the full title, while the passage header still names the translation in full.</li>
+<li><strong>Serif, settled.</strong> The reading text is locked to the serif typeface, and the Serif/Sans toggle was removed.</li>
+<li><strong>Text size, centered and bigger.</strong> The A&minus; / A+ controls moved to the center of the header and roughly doubled in size.</li>
+<li><strong>Appearance follows the device.</strong> The three manual palette dots (dark, sepia, and light) were removed. The reader now follows the system appearance automatically through <code>prefers-color-scheme</code> &mdash; the dark palette in dark mode, the light palette in light mode, the way a tablet reading app behaves &mdash; with no selector to manage.</li>
+<li><strong>Justified text with dynamic hyphenation.</strong> Passage text is justified instead of left-aligned, with automatic hyphenation (<code>text-align: justify</code> and <code>hyphens: auto</code>, applied against the document&rsquo;s English language tag), so a word may split across lines and each line fills as evenly as the text allows. Because justification and hyphenation are layout properties rather than baked-in formatting, the passage re-flows on its own at every text size.</li>
+</ul>
+<p>The Screen Awake toggle, the jump-to-passage search, and chapter navigation were deliberately left exactly as they were.</p>
+<p class="credit"><strong>Credit:</strong> For this follow-up: Andrew Van Ek supplied the design direction &mdash; all five changes are his specification, made from a screenshot review of the reader on his phone. Muse implemented the markup, stylesheet, and script changes, restarted the service, and verified the new interface live.</p>
 <p class="credit"><strong>AI collaboration credit:</strong> Developed in pair programming with Google DeepMind's Antigravity AI to architect the Screen Wake Lock state machine, implement visibility change re-acquisition listeners, configure OpenRC init supervision on Alpine Linux, and provision private Tailscale HTTPS termination.</p>
 <ul class="chips"><li>Tailscale Serve</li><li>Screen Wake Lock API</li><li>OpenRC</li><li>Python 3</li><li>Alpine Linux</li><li>Mobile UX</li><li>SQLite</li><li>Completed</li></ul>
 </section>
