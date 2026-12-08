@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 309 Workbench Captures across 6 Curated Categories
+ * - 310 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "finder-sync-extension-crash-report",
+        title: "Finder Wouldn\u2019t Come Back \u2014 a Google Drive Finder extension crash report in Console \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "Workstations & Troubleshooting",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/finder-sync-extension-crash-report.jpg",
+        thumb: "images/gallery/additions-2026-12-08/finder-sync-extension-crash-report-thumb.jpg",
+        downloadFilename: "finder-sync-extension-crash-report-2026-12-08.jpg",
+        tags: [
+            "Finder",
+            "Google Drive",
+            "macOS",
+            "Crash Report",
+            "Troubleshooting"
+        ],
+        summary: "The December 8 network afternoon had a second act. Finder hung, and when Andrew tried to restart it \u2014 killall Finder, the standard kick \u2014 it had trouble coming back. This is the evidence on the table that evening: Console open on Crash Reports, with the day\u2019s 5:15 PM report for FinderSyncExtension selected \u2014 the Finder helper that ships inside Google Drive (com.google.drivefs.finderhelper.findersync, version 133.0). Andrew is working the \u2018why did Finder get stuck in its exit process\u2019 question with Codex; this capture is the exhibit, not the verdict, and there is more to come on it.",
+        sandboxObservation: "A Console window in dark mode: the sidebar on Crash Reports, the report list showing Spotlight (6:32 PM) above the selected FinderSyncExtension report (12/8/26, 5:15 PM), then Pages and textunderstandingd. The translated report below names the process, its path inside /Applications/Google Drive.app, the identifier, code type ARM-64, and the machine \u2014 MacBookAir10,1 on macOS 27.2.1. The report\u2019s own identifiers are blacked out in the published image.",
+        technicalBreakdown: "FinderSync extensions are how apps like Google Drive put badges and menus into Finder windows, and they live and die with Finder itself: kill Finder and the extension goes through the same exit and relaunch. An extension that faults during that churn can turn a routine restart into a hang. Finder was already having a day \u2014 hours earlier its window on the ONEFIVE share sat on a stale SMB mount (capture #309) \u2014 so the restart trouble landed on a Finder that was not healthy to begin with. Which piece actually wedged the exit is the open question under investigation.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-08_at_6.37.17_PM.png, 1004 \u00D7 669 pixels.",
+            "Captured December 8, 2026, 6:37 PM EST on Andrew\u2019s Mac; the crash report shown is dated 5:15 PM the same day.",
+            "Captured by Andrew Van Ek; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The Crash Reporter Key, Incident Identifier, and Sleep/Wake UUID in the report text were blacked out before publication. The rest of the frame is Console\u2019s own interface and a list of public process names and dates.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning, redactions, and gallery integration by Muse (Meta). The Finder exit-hang troubleshooting is Andrew\u2019s, with Codex (OpenAI)."
+    },
 {
         id: "wireless-diagnostics-library-report",
         title: "Wireless Diagnostics at Work \u2014 generating a report in the GVSU library while the network falls apart \u2014 December 8, 2026",
