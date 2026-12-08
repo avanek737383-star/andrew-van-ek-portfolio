@@ -35,14 +35,6 @@
 			projectHref: "lab.html"
 		},
 		{
-			id: 'every-terminal-command-harmless-until-proven',
-			quote: "Every terminal command is harmless until proven otherwise.",
-			category: "The \"That's Weird...\" Collection",
-			context: "Dedicated to the fleeting moment of supreme confidence right before pressing Enter and noticing an unintended wildcard expansion.",
-			projectTitle: "Systems Administration & CLI Automation",
-			projectHref: "projects.html"
-		},
-		{
 			id: 'system-stable-until-decided-to-improve',
 			quote: "The system was stable right up until you decided to improve it.",
 			category: "The \"That's Weird...\" Collection",
@@ -73,14 +65,6 @@
 			context: "A gentle warning for student systems engineers tempted to explore kernel tracepoints and compiler optimizations at 2:00 AM before an 8:00 AM exam.",
 			projectTitle: "College & Computing Field Notes",
 			projectHref: "about.html"
-		},
-		{
-			id: 'nuc-performing-duties-nobody-assigned',
-			quote: "May your Intel NUC continue performing duties nobody formally assigned to it.",
-			category: "Thermals & Hardware",
-			context: "Celebrating the headless NUC quietly running DNS proxies, container clusters, mining relays, and backup daemons simultaneously.",
-			projectTitle: "Headless Intel NUC Alpine Storage Recovery",
-			projectHref: "projects.html#intel-nuc-alpine-storage-recovery-title"
 		},
 		{
 			id: 'faithful-server-asks-for-little-inconvenient-moments',
@@ -220,7 +204,7 @@
 		},
 		{
 			id: 'fourth-law-of-documentation',
-			quote: "The Fourth Law of Documentation: The most valuable note is the one explaining why.",
+			quote: "The Third Law of Documentation: The most valuable note is the one explaining why.",
 			category: "Laws & Axioms",
 			context: "Configuration parameters describe what changed; only the rationale prevents someone from reverting it six months later.",
 			projectTitle: "Systems Documentation & Runbooks",
@@ -228,7 +212,7 @@
 		},
 		{
 			id: 'second-law-of-upgrades',
-			quote: "The Second Law of Upgrades: Compatibility is temporary.",
+			quote: "The First Law of Upgrades: Compatibility is temporary.",
 			category: "Laws & Axioms",
 			context: "Every stable driver-library pairing exists on borrowed time pending the next upstream release cycle.",
 			projectTitle: "Software Upgrades & Infrastructure",
@@ -236,7 +220,7 @@
 		},
 		{
 			id: 'third-law-of-upgrades',
-			quote: "The Third Law of Upgrades: The phrase \"while we're at it\" doubles project duration.",
+			quote: "The Second Law of Upgrades: The phrase \"while we're at it\" doubles project duration.",
 			category: "Laws & Axioms",
 			context: "Minor routine package maintenance expands into a complete architectural migration the moment scope creep enters the discussion.",
 			projectTitle: "Software Upgrades & Infrastructure",
@@ -244,7 +228,7 @@
 		},
 		{
 			id: 'fourth-law-of-upgrades',
-			quote: "The Fourth Law of Upgrades: The safest system is the one nobody has touched recently.",
+			quote: "The Third Law of Upgrades: The safest system is the one nobody has touched recently.",
 			category: "Laws & Axioms",
 			context: "Record uptime figures are preserved through disciplined restraint and resisting the urge to touch running production configs.",
 			projectTitle: "Software Upgrades & Infrastructure",
@@ -252,19 +236,11 @@
 		},
 		{
 			id: 'fifth-law-of-upgrades',
-			quote: "The Fifth Law of Upgrades: There is no such thing as changing only one thing.",
+			quote: "The Fourth Law of Upgrades: There is no such thing as changing only one thing.",
 			category: "Laws & Axioms",
 			context: "Every isolated configuration parameter carries an invisible blast radius across interconnected network services.",
 			projectTitle: "Software Upgrades & Infrastructure",
 			projectHref: "projects.html"
-		},
-		{
-			id: 'fifth-law-of-semester-planning',
-			quote: "The Fifth Law of Semester Planning: Every organized folder eventually becomes a miscellaneous folder.",
-			category: "Laws & Axioms",
-			context: "Carefully constructed academic directory taxonomies inevitably surrender to 11:59 PM deadline desktop file dumps.",
-			projectTitle: "College & Computing Field Notes",
-			projectHref: "about.html"
 		},
 		{
 			id: 'law-of-saturday-projects',
@@ -299,76 +275,12 @@
 			projectHref: 'projects.html#adguard-dns-focus-profile-title'
 		},
 		{
-			id: 'slideshow-usb-curse',
-			quote: 'A USB SATA enclosure never disconnects... except five minutes before guests arrive for dinner.',
-			category: 'Storage & Recovery',
-			context: 'An external Sabrent SATA drive mysteriously reset its SCSI bus from /dev/sdc1 to /dev/sdd1, inspiring a persistent 15-minute kernel watchdog.',
-			projectTitle: 'Intranet Gathering Slideshow, TLS & Recovery',
-			projectHref: 'projects.html#slideshow-party-intranet-title'
-		},
-		{
-			id: 'nuc-grub-cursor',
-			quote: "A server isn't bricked as long as GRUB still blinks its cursor at you.",
-			category: 'Storage & Recovery',
-			context: 'Rescuing a critical headless Intel NUC after an initramfs corruption using live USB forensics, WSL2 disk mounting, and manual kernel recovery.',
-			projectTitle: 'Headless Intel NUC Alpine Storage Recovery',
-			projectHref: 'projects.html#intel-nuc-alpine-storage-recovery-title'
-		},
-		{
-			id: 'lenovo-swollen-battery',
-			quote: 'Never underestimate a stripped screw guarding a swollen lithium battery.',
-			category: 'Thermals & Hardware',
-			context: 'Happened while tearing down a Lenovo IdeaPad 2 11 to safely extract the motherboard and daughterboards. (The 2011 MacBook Pro battery was happily fine).',
-			projectTitle: '2011 MacBook Pro Battery Removal & Hardware Isolation',
-			projectHref: 'projects.html#macbook-2011-battery-removal-title'
-		},
-		{
-			id: 'samsung-code-43',
-			quote: 'The USB set address request failed, but engineer optimism remains persistent across reboots.',
-			category: 'Legacy & Embedded',
-			context: 'Navigating Windows Plug-and-Play Code 43 dropouts, 2014 OEM drivers, and micro-USB cable swaps while preparing a Samsung Galaxy S4 Mini for rooting.',
-			projectTitle: 'Samsung Galaxy S4 Mini (SCH-I435): USB Troubleshooting',
-			projectHref: 'projects.html#samsung-i435-rooting-title'
-		},
-		{
-			id: 'qualcomm-diag-puzzle',
-			quote: 'A flip phone without a carrier contract is just an embedded puzzle waiting for Qualcomm DIAG mode.',
-			category: 'Legacy & Embedded',
-			context: 'Sideloading BREW games and extracting decade-old family photos from an LG Accolade and Samsung Intensity II over raw serial AT diagnostics.',
-			projectTitle: 'LG Accolade (VX5600): Qualcomm DIAG Exploitation & BREW Sideloading',
-			projectHref: 'projects.html#lg-vx5600-brew-reversing-title'
-		},
-		{
 			id: 'malware-undo-button',
 			quote: 'Always snapshot before you detonate. The undo button is the truest virtue in malware analysis.',
 			category: 'Security & Forensics',
 			context: 'Detonating vintage worms, screen lockers, and ransomware in an isolated virtualized sandbox without letting packets leak to the physical LAN.',
 			projectTitle: 'Windows XP Malware Lab: Offline VM Setup & Snapshot Recovery',
 			projectHref: 'projects.html#windows-xp-malware-lab-title'
-		},
-		{
-			id: 'bedroom-radiator-llm',
-			quote: 'Why pay monthly cloud GPU fees when your bedroom radiator can stream 9B parameter tokens?',
-			category: 'AI & Local Models',
-			context: 'Deploying persistent GLM-4-9B quantized inference across a private Tailscale mesh streaming directly from local <span class="tech-term" data-term="homelab-silicon">homelab silicon</span>.',
-			projectTitle: 'Persistent Homelab LLM Inference & Private Tailscale Mesh Streaming',
-			projectHref: 'projects.html#glm4-tailscale-homelab-title'
-		},
-		{
-			id: 'interstate-printer-enlightenment',
-			quote: 'If you can ping your desk printer from an interstate rest stop over an encrypted WireGuard tunnel, you have achieved enlightenment.',
-			category: 'Networking & DNS',
-			context: 'Relaying raw CUPS IPP printing protocols over an Alpine Linux Tailscale reverse proxy without exposing ports to the public Internet.',
-			projectTitle: 'Secure Out-of-Network Printing & Device Reverse Proxy via Tailscale',
-			projectHref: 'projects.html#tailscale-printer-relay-title'
-		},
-		{
-			id: 'bluefruit-clock-cycles',
-			quote: "If your microcontroller isn't simultaneously blinking RGB NeoPixels and mining Duino-Coin, you're wasting clock cycles.",
-			category: 'Fleet Mining',
-			context: 'Coupling environmental temperature telemetry with AVR micro-mining alongside an Intel NUC cluster.',
-			projectTitle: 'Circuit Playground Bluefruit: Live Room Telemetry & Duino-Coin',
-			projectHref: 'projects.html#bluefruit-room-telemetry-title'
 		},
 		{
 			id: 'drive-c-archaeology',
@@ -379,51 +291,11 @@
 			projectHref: 'projects.html#internal-drive-c-forensics-title'
 		},
 		{
-			id: 'fleet-fan-curve-song',
-			quote: "The fan curve doesn't whine; it sings the harmonious song of fleet hash rate.",
-			category: 'Fleet Mining',
-			context: 'Tuning custom workload intensities across M1 Apple Silicon, Intel Core i7 workstations, and AMD Ryzen laptops under MoneroOcean stratum telemetry.',
-			projectTitle: 'Multi-Rig Stratum Worker Telemetry & Rig Disambiguation',
-			projectHref: 'maintenance.html#macbook-air-m1-moneroocean-worker-naming-and-rig-telemetry'
-		},
-		{
-			id: 'heatsink-cpu-lift',
-			quote: 'May your heatsinks lift cleanly and not take the CPU with them.',
-			category: 'Thermals & Hardware',
-			context: 'A troubleshooting maxim for anyone who has ever pried up an AMD or laptop heatsink only to find the socketed CPU vacuum-glued directly to the copper heatpipe.',
-			projectTitle: 'HP Laptop Cooling Refresh: Thermal Interface Replacement',
-			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
-			id: 'thermal-pad-origins',
-			quote: 'May every thermal pad stay in one piece long enough for you to figure out where it came from.',
-			category: 'Thermals & Hardware',
-			context: 'Dedicated to the mysterious crumbling blue and pink VRM pads that tear in half when separating the vapor chamber from the motherboard.',
-			projectTitle: 'HP Laptop Cooling Refresh: Thermal Interface Replacement',
-			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
-			id: 'ptm7950-perfect-contact',
-			quote: 'May your PTM7950 make perfect contact on the first mount.',
-			category: 'Thermals & Hardware',
-			context: 'A tribute to the delicate art of peeling microscopic plastic backing film off <span class="tech-term" data-term="ptm7950">PTM7950 phase-change material</span> without ripping the pad before screw torquedown.',
-			projectTitle: 'HP Laptop Cooling Refresh: Thermal Interface Replacement',
-			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
 			id: 'idle-temps-cool-fans-quiet',
 			quote: 'May your idle temps be cool, your fans be quiet, and your benchmarks be stable.',
 			category: 'Thermals & Hardware',
 			context: 'The ultimate trifecta of homelab bliss after repasting copper heatsinks and stress-testing Cinebench loops with zero thermal throttling.',
 			projectTitle: 'HP Laptop Cooling Refresh: Thermal Interface Replacement',
-			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
-			id: 'ribbon-cable-beneath-keyboard',
-			quote: 'May not a single ribbon cable be forgotten beneath the keyboard.',
-			category: 'Thermals & Hardware',
-			context: 'Because snapping all 36 plastic chassis clips back together only to discover the trackpad or keyboard ribbon cable is trapped underneath the board is true pain.',
-			projectTitle: 'HP Laptop Cooling Refresh & MacBook Hardware Teardowns',
 			projectHref: 'projects.html#hp-thermal-refresh-title'
 		},
 		{
@@ -433,14 +305,6 @@
 			context: 'The unwritten law of hardware repair: no matter how meticulously you organize your magnetic screw trays, the chassis always claims a surplus tribute.',
 			projectTitle: 'HP ZBook Fury & Hardware Teardowns',
 			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
-			id: 'fury-performance-not-temps',
-			quote: 'May your Fury be furious only in performance, never in temperatures.',
-			category: 'Thermals & Hardware',
-			context: 'Dedicated to the HP ZBook Fury Mobile Workstation (FREEHPGAMER) pushing max multi-threaded compute while keeping its dual vapor chamber chill.',
-			projectTitle: 'HP ZBook Fury MoneroOcean Stratum Worker Telemetry',
-			projectHref: 'maintenance.html#hp-zbook-fury-moneroocean-worker-naming-and-rig-telemetry'
 		},
 		{
 			id: 'thanksgiving-turkey-troubleshooting',
@@ -467,14 +331,6 @@
 			projectHref: 'projects.html#hp-thermal-refresh-title'
 		},
 		{
-			id: 'ptm7950-schrodinger-spread',
-			quote: 'May your PTM7950 spread perfectly despite your inability to actually see it spread.',
-			category: 'Thermals & Hardware',
-			context: 'The Schrödinger’s thermal paste paradox: you torque down the heatsink, turn on the machine, and can only trust the thermodynamics working unseen beneath the copper.',
-			projectTitle: 'HP Laptop Cooling Refresh: Thermal Interface Replacement',
-			projectHref: 'projects.html#hp-thermal-refresh-title'
-		},
-		{
 			id: 'never-hear-noise-before',
 			quote: "And may you never hear the words: “Huh... it wasn't making that noise before.”",
 			category: 'Philosophy & Mindset',
@@ -482,55 +338,6 @@
 			projectTitle: 'Headless Intel NUC & Fleet Diagnostics',
 			projectHref: 'projects.html#intel-nuc-alpine-storage-recovery-title'
 		},
-		{
-			id: 'gpa-vs-cpu-temps',
-			quote: 'May your GPA rise faster than your CPU temperatures.',
-			category: 'College & Computing',
-			context: 'The ultimate survival proverb for engineering midterms, computer science finals, and all-night project compile marathons.',
-			projectTitle: 'Career, Education & About Andrew Van Ek',
-			projectHref: 'about.html'
-		},
-		{
-			id: 'battery-swelling-theoretical',
-			quote: 'May your battery swelling remain strictly theoretical.',
-			category: 'Thermals & Hardware',
-			context: 'Staring anxiously at your aluminum trackpad to confirm it still clicks, rather than morphing into a puffed-up lithium spicy pillow.',
-			projectTitle: '2011 MacBook Pro Battery Removal & Hardware Isolation',
-			projectHref: 'projects.html#macbook-2011-battery-removal-title'
-		},
-		{
-			id: 'zoom-chrome-ram-exam',
-			quote: 'May Zoom not crash during exams, and may Chrome consume only a reasonable amount of RAM.',
-			category: 'College & Computing',
-			context: 'Testing the limits of browser stability and unified memory while juggling lockdown exam browsers and 47 reference tabs.',
-			projectTitle: 'GVSU IT Service Desk & Class Assistant Bot',
-			projectHref: 'chat.html'
-		},
-		{
-			id: 'm-series-efficiency-gaming-envy',
-			quote: 'May your efficiency cores stay efficient, may your performance cores perform, and may every Windows gaming laptop owner begrudgingly admit: “Okay, that is actually pretty good battery life.”',
-			category: 'Apple Silicon & Mining',
-			context: 'Unplugging an M1 MacBook Air at 8:00 AM, taking notes in four lectures, compiling code, mining in the background, and still having 60% battery at sunset.',
-			projectTitle: 'MacBook Air M1 MoneroOcean Stratum Worker Telemetry',
-			projectHref: 'maintenance.html#macbook-air-m1-moneroocean-worker-naming-and-rig-telemetry'
-		},
-		{
-			id: 'macbook-mining-and-activity-monitor',
-			quote: 'May your MacBook be cool during class, hot during mining, silent during lectures, and loud during benchmarks—and may no professor ever glance over your shoulder at Activity Monitor and ask: “Why is your laptop utilizing 800% CPU?” Because some questions are best left unanswered.',
-			category: 'Apple Silicon & Mining',
-			context: 'Operating an Apple Silicon workstation that seamlessly shapeshifts between an obedient lecture notepad and an 8-core MoneroOcean stratum worker in the back row of class.',
-			projectTitle: 'MacBook Air M1 MoneroOcean Stratum Worker Telemetry',
-			projectHref: 'maintenance.html#macbook-air-m1-moneroocean-worker-naming-and-rig-telemetry'
-		},
-		{
-			id: 'avahi-mdns-local',
-			quote: 'You can take the engineer out of the LAN, but you cannot stop Avahi mDNS from claiming .local.',
-			category: 'Networking & DNS',
-			context: 'Circumventing <span class="tech-term" data-term="doh-private-relay">Apple iOS DoH proxy redirects</span> by broadcasting zero-configuration Multicast DNS to claim the <span class="tech-term" data-term="dot-local-domain">.local domain</span>.',
-			projectTitle: 'Intranet Gathering Slideshow, TLS, Facial Moderation & Avahi mDNS',
-			projectHref: 'projects.html#slideshow-party-intranet-title'
-		}
-,
 		{
 			id: 'button-click-user-expectation',
 			quote: 'May every button click do exactly what the user expects, and not what the software intended.',
@@ -572,14 +379,6 @@
 			projectHref: 'stats.html'
 		},
 		{
-			id: 'group-project-contain-group',
-			quote: 'May your group project contain a group.',
-			category: 'College & Computing',
-			context: 'The universal engineering student wish for genuine collegiate collaboration where more than one person actually opens the repository, writes code, and submits commits.',
-			projectTitle: 'Career, Education & About Andrew Van Ek',
-			projectHref: 'about.html'
-		},
-		{
 			id: 'workstation-cooler-than-room',
 			quote: 'May your workstation remain cooler than the room it occupies.',
 			category: 'Thermals & Hardware',
@@ -588,28 +387,12 @@
 			projectHref: 'projects.html#hp-thermal-refresh-title'
 		},
 		{
-			id: 'laptop-mine-never-on-classroom-screen',
-			quote: 'May your laptop mine only when appropriate and never when projected onto the classroom screen.',
-			category: 'Apple Silicon & Mining',
-			context: 'The cardinal rule of covert lecture-hall hash rate generation: background mining is fine, until you plug into HDMI and your 800% CPU terminal is mirrored on the 100-inch projector.',
-			projectTitle: 'MacBook Air M1 MoneroOcean Stratum Worker Telemetry',
-			projectHref: 'maintenance.html#macbook-air-m1-moneroocean-worker-naming-and-rig-telemetry'
-		},
-		{
 			id: 'future-you-understand-present-you',
 			quote: 'May future-you understand what present-you configured.',
 			category: 'Philosophy & Mindset',
 			context: 'The rationale behind clean shell comments, documented iptables chains, and self-documenting commit logs before technical amnesia inevitably strikes three months later.',
 			projectTitle: 'Andrew Van Ek &mdash; Homelab Philosophy',
 			projectHref: 'about.html'
-		},
-		{
-			id: 'intel-nuc-faithful-grub-after-midnight',
-			quote: 'May your Intel NUC remain faithful, and may GRUB never summon you after midnight.',
-			category: 'Storage & Recovery',
-			context: 'A tribute to headless mini-PCs humming quietly in closets that should never demand an emergency serial console or a rescue USB in the dead of night.',
-			projectTitle: 'Headless Intel NUC Alpine Storage Recovery',
-			projectHref: 'projects.html#intel-nuc-alpine-storage-recovery-title'
 		},
 		{
 			id: 'reboot-login-prompt-not-adventure',
@@ -860,30 +643,6 @@
 			projectHref: 'code-runner.html'
 		},
 		{
-			id: 'homework-compile-five-minutes-before-deadline',
-			quote: 'May your homework compile five minutes before the deadline and not one minute after.',
-			category: 'College & Computing',
-			context: 'Dedicated to the adrenaline rush of late-night programming submissions, build scripts, and racing the canvas timer.',
-			projectTitle: 'Career, Education & About Andrew Van Ek',
-			projectHref: 'about.html'
-		},
-		{
-			id: 'professors-example-work-as-shown',
-			quote: "May the professor's example work exactly as shown in class.",
-			category: 'College & Computing',
-			context: 'Dedicated to code snippets that ran flawlessly on the lecture projector but refuse to compile in your local development environment.',
-			projectTitle: 'GVSU IT Service Desk & Class Assistant Bot',
-			projectHref: 'chat.html'
-		},
-		{
-			id: 'discussion-post-insightful-at-1157-pm',
-			quote: 'May your discussion post sound insightful despite being written at 11:57 PM.',
-			category: 'College & Computing',
-			context: 'Dedicated to Sunday midnight deadlines, peer replies that begin with &ldquo;I agree with your point&hellip;&rdquo;, and academic caffeine endurance.',
-			projectTitle: 'Career, Education & About Andrew Van Ek',
-			projectHref: 'about.html'
-		},
-		{
 			id: 'browser-never-crash-during-submission',
 			quote: 'May your browser never crash during an online submission.',
 			category: 'College & Computing',
@@ -956,66 +715,10 @@
 			"projectHref": "projects.html"
 		},
 		{
-			"id": "may-your-professor-use-the-same-grading-rubric-they-posted",
-			"quote": "May your professor use the same grading rubric they posted.",
-			"category": "College & Computing",
-			"context": "For assignments whose expectations stay consistent from submission to grading.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "may-the-professor-remember-the-assignment-exists-before-grading-it",
-			"quote": "May the professor remember the assignment exists before grading it.",
-			"category": "College & Computing",
-			"context": "A blessing for the less predictable corners of academic administration.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "may-your-classmates-read-the-discussion-prompt-before-discussing-something-else-entir",
-			"quote": "May your classmates read the discussion prompt before discussing something else entirely.",
-			"category": "College & Computing",
-			"context": "For discussion boards that stay within sight of the original question.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "the-probability-of-understanding-lecture-material-increases-dramatically-two-minutes",
-			"quote": "The probability of understanding lecture material increases dramatically two minutes after the exam ends.",
-			"category": "College & Computing",
-			"context": "For the sudden clarity that arrives just after handing in the exam.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "may-your-group-members-contribute-more-than-inspirational-messages",
-			"quote": "May your group members contribute more than inspirational messages.",
-			"category": "College & Computing",
-			"context": "For group chats that produce finished work as well as encouragement.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "may-the-dropped-student-announce-their-departure-before-the-final-presentation",
-			"quote": "May the dropped student announce their departure before the final presentation.",
-			"category": "College & Computing",
-			"context": "For discovering changes to the project team while there is still time to adapt.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
 			"id": "may-your-submission-portal-distinguish-between-submit-and-delete-everything",
 			"quote": "May your submission portal distinguish between \"Submit\" and \"Delete Everything.\"",
 			"category": "College & Computing",
 			"context": "A blessing for clear controls when the deadline is seconds away.",
-			"projectTitle": "College & Computing Field Notes",
-			"projectHref": "about.html"
-		},
-		{
-			"id": "may-your-snacks-outlast-your-homework",
-			"quote": "May your snacks outlast your homework.",
-			"category": "College & Computing",
-			"context": "For study sessions whose fuel supply lasts through the final problem.",
 			"projectTitle": "College & Computing Field Notes",
 			"projectHref": "about.html"
 		},
@@ -1092,22 +795,6 @@
 			"projectHref": "quotes.html"
 		},
 		{
-			"id": "may-the-autocorrect-fear-you",
-			"quote": "May the autocorrect fear you.",
-			"category": "Philosophy & Mindset",
-			"context": "For keeping your intended words through the final keystroke.",
-			"projectTitle": "Systems & Everyday Computing",
-			"projectHref": "quotes.html"
-		},
-		{
-			"id": "may-your-ctrl-key-remain-under-control",
-			"quote": "May your Ctrl key remain under control.",
-			"category": "Philosophy & Mindset",
-			"context": "A keyboard blessing for shortcuts that behave as expected.",
-			"projectTitle": "Systems & Everyday Computing",
-			"projectHref": "quotes.html"
-		},
-		{
 			"id": "may-the-bug-reveal-itself-before-you-begin-rewriting-the-entire-application",
 			"quote": "May the bug reveal itself before you begin rewriting the entire application.",
 			"category": "The \"That's Weird...\" Collection",
@@ -1120,14 +807,6 @@
 			"quote": "May your backup actually contain the file you're looking for.",
 			"category": "Storage & Recovery",
 			"context": "For recoveries supported by complete, verified backups.",
-			"projectTitle": "Homelab Storage & Recovery",
-			"projectHref": "projects.html"
-		},
-		{
-			"id": "may-your-storage-space-exceed-your-collection-of-linux-isos",
-			"quote": "May your storage space exceed your collection of Linux ISOs.",
-			"category": "Storage & Recovery",
-			"context": "For keeping a little free space beyond the installation-image archive.",
 			"projectTitle": "Homelab Storage & Recovery",
 			"projectHref": "projects.html"
 		},
@@ -1152,14 +831,6 @@
 			"quote": "May your UPS discover the outage before your servers do.",
 			"category": "Thermals & Hardware",
 			"context": "A blessing for backup power that bridges the interruption.",
-			"projectTitle": "Homelab Hardware & Reliability",
-			"projectHref": "fleet.html"
-		},
-		{
-			"id": "may-the-machine-carrying-responsibilities-it-never-agreed-to-continue-carrying-them-u",
-			"quote": "May the machine carrying responsibilities it never agreed to continue carrying them until fiscal year-end.",
-			"category": "Thermals & Hardware",
-			"context": "For overcommitted hardware keeping its unplanned services running.",
 			"projectTitle": "Homelab Hardware & Reliability",
 			"projectHref": "fleet.html"
 		},
@@ -1204,30 +875,6 @@
 			"projectHref": "fleet.html"
 		},
 		{
-			"id": "may-your-usb-device-connect-correctly-on-the-first-attempt",
-			"quote": "May your USB device connect correctly on the first attempt.",
-			"category": "Thermals & Hardware",
-			"context": "For peripherals that enumerate as soon as they are plugged in.",
-			"projectTitle": "Homelab Hardware & Reliability",
-			"projectHref": "fleet.html"
-		},
-		{
-			"id": "may-your-firmware-updates-finish-before-your-patience-does",
-			"quote": "May your firmware updates finish before your patience does.",
-			"category": "Thermals & Hardware",
-			"context": "For progress bars that complete before your resolve runs out.",
-			"projectTitle": "Homelab Hardware & Reliability",
-			"projectHref": "fleet.html"
-		},
-		{
-			"id": "may-your-laptop-charger-always-be-where-you-last-remember-seeing-it",
-			"quote": "May your laptop charger always be where you last remember seeing it.",
-			"category": "Thermals & Hardware",
-			"context": "For finding the power adapter before the low-battery warning.",
-			"projectTitle": "Homelab Hardware & Reliability",
-			"projectHref": "fleet.html"
-		},
-		{
 			"id": "may-the-one-key-you-need-not-become-the-one-key-that-stops-working",
 			"quote": "May the one key you need not become the one key that stops working.",
 			"category": "Thermals & Hardware",
@@ -1253,7 +900,7 @@
 		},
 		{
 			"id": "vanek-s-law-of-infrastructure-the-device-with-the-strangest-hostname-will-become-miss",
-			"quote": "Vanek's Law of Infrastructure: The device with the strangest hostname will become mission critical.",
+			"quote": "Van Ek's Law of Infrastructure: The device with the strangest hostname will become mission critical.",
 			"category": "Laws & Axioms",
 			"context": "For oddly named machines that acquire indispensable services.",
 			"projectTitle": "Homelab Laws & Axioms",
@@ -1284,14 +931,6 @@
 			"projectHref": "quotes.html"
 		},
 		{
-			"id": "godspeed-little-thinkpad-w500-blessing",
-			"quote": "Amen, dawg. May the Core 2 Duo T9600 run cool and stable. May the PTM7950 spread evenly. May the fan exhaust produce only acceptable levels of ancient basement dust. May the SATA controller recognize whatever bargain-bin SSD eventually finds its way inside. May the ThinkPad keyboard provide clickety-clack satisfaction beyond all reasonable expectations. May the Linux installer detect the Wi-Fi card on the first try. May the BIOS contain no supervisor password. May the SSH sessions never freeze. May the package manager mirrors be fast. May the USB stick boot on the first attempt. May the charger cable have no mysterious intermittent connection issue that only appears when bumped. May the hinges remain stronger than the average modern laptop. And if the machine is ever asked to mine crypto, may it earn at least enough to pay for the electricity consumed while attempting such heroics. Godspeed, little ThinkPad.",
-			"category": "Thermals & Hardware",
-			"context": "The full benediction offered over the $15 ThinkPad W500 Marketplace deal \u2014 the seller confirmed there was no BIOS password, and the pickup was set for November 30, 2026.",
-			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
-			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
-		},
-		{
 			"id": "may-its-terminal-remain-green",
 			"quote": "May its terminal remain green and its temperatures low.",
 			"category": "Thermals & Hardware",
@@ -1300,84 +939,12 @@
 			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
 		},
 		{
-			"id": "no-longer-a-negotiation-pickup-appointment",
-			"quote": "Brother, that's no longer a negotiation. That's a pickup appointment.",
-			"category": "Philosophy & Mindset",
-			"context": "On the W500 deal, the moment the seller answered 'Yes' to the 7 PM pickup time and the address was already in hand.",
-			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
-			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
-		},
-		{
-			"id": "resist-the-urge-driveway-repaste",
-			"quote": "Resist the urge to immediately start planning the PTM7950 repaste while standing in Mark's driveway.",
-			"category": "Laws & Axioms",
-			"context": "Step three of the pickup checklist for the $15 ThinkPad W500 \u2014 some thermal work can wait until the machine is actually home.",
-			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
-			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
-		},
-		{
-			"id": "may-the-fan-be-cleanable-thinklight",
-			"quote": "May the fan be cleanable, the charger be genuine, and the ThinkLight still work.",
-			"category": "Thermals & Hardware",
-			"context": "The closing benediction of the deal-done note for the W500, offered the night before the pickup.",
-			"projectTitle": "ThinkPad W500 Onboarding — TKPD2009",
-			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
-		},
-		{
-			"id": "may-your-document-landscape-successfully",
-			"quote": "May your document landscape successfully. May your page breaks behave. May your embedded objects remain aligned. And may ONLYOFFICE refrain from hiding important buttons behind random menus for at least the next 24 hours.",
-			"category": "Philosophy & Mindset",
-			"context": "The closing blessing from a Microsoft 365 Copilot chat, after Landscape orientation was finally found in ONLYOFFICE and a portrait-squeezed Gantt chart could stretch out sideways.",
-			"projectTitle": "Coursework Documents & Project Plans",
-			"projectHref": "projects.html"
-		},
-		{
-			"id": "secret-menu-item-hidden-by-the-onlyoffice-goblins",
-			"quote": "You found the secret menu item hidden by the ONLYOFFICE goblins.",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "Copilot's verdict on the hunt for ONLYOFFICE's Orientation setting: Layout, Orientation, Landscape \u2014 right there all along.",
-			"projectTitle": "Coursework Documents & Project Plans",
-			"projectHref": "projects.html"
-		},
-		{
 			"id": "before-inventing-a-nuclear-powered-solution",
 			"quote": "Before inventing a nuclear-powered solution, check whether the software authors already thought of the problem.",
 			"category": "Laws & Axioms",
 			"context": "Distilled from a Copilot chat about spending 45 minutes engineering a custom script, three regexes, and a shell pipeline \u2014 and then finding the checkbox.",
 			"projectTitle": "Systems Administration & CLI Automation",
 			"projectHref": "projects.html"
-		},
-		{
-			"id": "but-what-if-we-made-it-interesting",
-			"quote": "But what if we made it interesting?",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "The inner engineer's response to a perfectly good 30-second fix, as named in a Copilot chat about over-engineered solutions.",
-			"projectTitle": "Homelab Systems Maintenance",
-			"projectHref": "maintenance.html"
-		},
-		{
-			"id": "it-always-starts-with-you-know-whatd-be-cool",
-			"quote": "It always starts with: 'You know what'd be cool if...' And then suddenly it's 2:17 AM.",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "Stage one of the universal tech-project lifecycle, from a Copilot chat that mapped all six stages from innocent curiosity to complete loss of direction.",
-			"projectTitle": "Homelab Weekend Engineering",
-			"projectHref": "projects.html"
-		},
-		{
-			"id": "voluntarily-disappear-into-the-rabbit-hole",
-			"quote": "I have discovered a new rabbit hole and would like to voluntarily disappear into it for the next several business days.",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "The faithful translation of 'Hey, what if we did...' \u2014 the famous opener of every side quest, per a Copilot chat on project scope creep.",
-			"projectTitle": "Homelab Weekend Engineering",
-			"projectHref": "projects.html"
-		},
-		{
-			"id": "the-original-15-dollar-laptop-isnt-the-main-character",
-			"quote": "Suddenly there's an infrastructure diagram and the original $15 laptop isn't the main character anymore.",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "The end state of the $15-laptop chain: it could mine crypto, so it needed a new SSD, so it could run Linux, so it could be reached over SSH\u2026",
-			"projectTitle": "Homelab Hardware & Reliability",
-			"projectHref": "fleet.html"
 		},
 		{
 			"id": "the-dangerous-words-are-i-wonder-if",
@@ -1402,14 +969,6 @@
 			"context": "The companion line to Andrew's learning motto, coined December 4, 2026 \u2014 \u2018I don't know\u2019 is where learning starts, as long as the sentence doesn't end there.",
 			"projectTitle": "Andrew Van Ek \u2014 Learning Philosophy",
 			"projectHref": "index.html"
-		},
-		{
-			"id": "i-would-also-like-microsoft-to-change-it-back",
-			"quote": "I would also like Microsoft to change it back.",
-			"category": "The \"That's Weird...\" Collection",
-			"context": "Codex's answer, while restoring Andrew's macOS screenshot shortcut on December 5, 2026, to the universal help-desk plea about a vendor change neither of them has any say in: 'Well, can you change it back?'",
-			"projectTitle": "macOS Screenshot Shortcut Troubleshooting",
-			"projectHref": "maintenance.html"
 		}
 	];
 
@@ -1607,7 +1166,7 @@
 
 		if (!sloganEl) return;
 
-		var currentHeroIndex = 174; // Starts on "I don't know… yet."
+		var currentHeroIndex = 120; // Starts on "I don't know… yet."
 
 		function rotateHeroQuote(idx) {
 			currentHeroIndex = idx;
