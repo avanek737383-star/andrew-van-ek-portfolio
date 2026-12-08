@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 303 Workbench Captures across 6 Curated Categories
+ * - 304 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "infinity-blade-no-longer-available",
+        title: "\u201CInfinity Blade\u201D Is No Longer Available \u2014 the sideloaded apps reach their 7-day profile expiry \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "Apple Watch Development",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/infinity-blade-no-longer-available.jpg",
+        thumb: "images/gallery/additions-2026-12-08/infinity-blade-no-longer-available-thumb.jpg",
+        downloadFilename: "infinity-blade-no-longer-available-2026-12-08.jpg",
+        tags: [
+            "WatchMouse",
+            "Sideloading",
+            "iPhone",
+            "Provisioning Profile",
+            "Infinity Blade"
+        ],
+        summary: "Andrew\u2019s iPhone home screen, December 8, 2026, 4:20 PM: tapping Infinity Blade raises the system alert \u201CInfinity Blade\u201D Is No Longer Available. Nothing has gone wrong \u2014 this is the 7-day provisioning-profile expiry arriving exactly on schedule. The three sideloaded apps on the phone (WatchMouse, Flappy Bird, and Infinity Blade I) are signed under Andrew\u2019s own bundle IDs with a free Personal Team, whose profiles live for seven days; this set was installed November 30, 2026 and its profiles expired December 7, 2026 at 11:46 PM EST. iOS now refuses to launch them, but nothing is deleted: the apps and their data sit dormant until the weekly re-sign installs fresh builds over them, and they revive exactly as they were.",
+        sandboxObservation: "An iPhone home screen at 4:20 PM with the centered iOS alert \u201CInfinity Blade\u201D Is No Longer Available and its OK button. Around it, a grid of ordinary app icons \u2014 UTM SE, iZip, LG ThinQ, AliExpress, Hitster, Bluefy, PowerPoint, Keynote, Sheets, Spotify \u2014 with two of the three sideloaded apps visible in the grid: WatchMouse and Flappy Bird. The status bar shows 4:20 and an 81% battery indicator. No message content, contact names, phone numbers, or account details appear anywhere in the frame.",
+        technicalBreakdown: "Free provisioning is the trade at the heart of the sideloading setup: apps signed with a Personal Team carry a provisioning profile with a seven-day lifetime, and when it lapses iOS treats the app as no longer available rather than merely untrusted \u2014 launch is refused, but the app bundle, its settings, and its data remain on the device untouched. The standing fix is the weekly renewal: re-sign the builds on the Mac and install them over the existing apps, which starts a fresh seven-day clock without disturbing anything the apps hold. This cycle the renewal was deliberately allowed to slip a day past expiry, so the December 8 alert is the expected state, not a failure \u2014 the same maintenance rhythm documented in the WatchMouse project entry.",
+        defensePlaybook: [
+            "Original dimensions: 1170 \u00D7 2532 pixels.",
+            "Captured December 8, 2026, 4:20 PM EST (screenshot clock and EXIF timestamp).",
+            "Captured by Andrew Van Ek on his iPhone 16e on December 8, 2026; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The frame shows only generic app icons and the system expiry alert itself. Nothing personal \u2014 no messages, names, numbers, or account details \u2014 appears in it, so the capture is published unredacted.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "nielsen-network-extension-setup",
         title: "Nielsen Panel setup \u2014 enabling the network extension in Login Items & Extensions \u2014 December 7, 2026",
