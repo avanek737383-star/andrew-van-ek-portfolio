@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 304 Workbench Captures across 6 Curated Categories
+ * - 308 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,134 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "wireless-diagnostics-library-report",
+        title: "Wireless Diagnostics at Work \u2014 generating a report in the GVSU library while the network falls apart \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/wireless-diagnostics-library-report.jpg",
+        thumb: "images/gallery/additions-2026-12-08/wireless-diagnostics-library-report-thumb.jpg",
+        downloadFilename: "wireless-diagnostics-library-report-2026-12-08.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "Wi-Fi",
+            "Network Extensions",
+            "Passive Panels Audit"
+        ],
+        summary: "December 8, 2026, GVSU library: a day after the Nielsen panel\u2019s Mac leg was installed for the passive data-panel audit, the Mac\u2019s networking fell apart on campus \u2014 pages failing, remote access dead. The first move was the built-in tool: Wireless Diagnostics, caught here mid-run (\u201CCreating diagnostics report\u2026\u201D) over the Scam Defense Dashboard. The report it produced was thorough; the fault was not in the Wi-Fi at all. It was in the network extensions stacked in the Mac\u2019s traffic path \u2014 the subject of the next three captures.",
+        sandboxObservation: "A MacBook Air screen photographed in the library: the Wireless Diagnostics \u2018Generate Report\u2019 window centered, its progress bar partway through \u2018Creating diagnostics report\u2026\u2019, with the Scam Defense Dashboard and a Google Docs tab behind it. Call-list details visible at the edges of the dashboard have been redacted. Library seating and a drinks cup show, out of focus, above the screen.",
+        technicalBreakdown: "Wireless Diagnostics is macOS\u2019 built-in Wi-Fi examiner: it gathers logs and system state into a report under /var/tmp. It answers questions about signal, interference, and association \u2014 none of which were the problem here. The Mac\u2019s radio was fine (once the fault cleared, the student network measured \u221253 dBm); the breakage sat one layer up, in software that filters traffic after the connection is made. The full story is written up in the projects entry \u201CAuditing Passive Data Panels Against My Own Network.\u201D",
+        defensePlaybook: [
+            "Original dimensions: 1170 \u00D7 1560 pixels.",
+            "Captured December 8, 2026, in the GVSU library.",
+            "Captured by Andrew Van Ek on his iPhone; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The dashboard is visible behind the diagnostics window, and call-list details at the frame\u2019s edges have been redacted before publication, per the standing rule that call-list numbers, names, and notes never appear on this site. Nothing else in the frame is sensitive.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "network-extensions-lineup",
+        title: "The Lineup \u2014 every network extension on the Mac, in one list \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/network-extensions-lineup.jpg",
+        thumb: "images/gallery/additions-2026-12-08/network-extensions-lineup-thumb.jpg",
+        downloadFilename: "network-extensions-lineup-2026-12-08.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "Network Extensions",
+            "AdGuard",
+            "Passive Panels Audit"
+        ],
+        summary: "The suspects, photographed December 8, 2026: the Network Extensions list in System Settings \u2192 Login Items & Extensions. Tailscale on, Nielsen on, AdGuard on \u2014 and Proton VPN\u2019s extensions enabled but not connected, which cleared Proton on the spot: a registered extension with no tunnel up carries no traffic. That left two always-on content filters stacked in the Mac\u2019s traffic path, either of which could be the one breaking campus networking.",
+        sandboxObservation: "The Login Items & Extensions sheet listing the Mac\u2019s network extensions with their toggles: Tailscale, Nielsen, and AdGuard switched on; ProtonVPN with its WireGuard and Split Tunneling extensions listed below. The Settings sidebar shows Andrew\u2019s own account name and generic settings categories. A strip of the Scam Defense Dashboard shows below the sheet; call-list details in it have been redacted.",
+        technicalBreakdown: "macOS network extensions come in kinds: packet tunnels (VPNs such as Tailscale and Proton) and content filters (Nielsen\u2019s meter, AdGuard). Filters sit inline with traffic from every app, so two of them stacked means every connection is inspected twice, by software from two different vendors \u2014 a classic recipe for breakage that appears on one network and vanishes on another. This list is also where the fix happened: both filter toggles were switched off here, one authentication prompt later (next capture).",
+        defensePlaybook: [
+            "Original dimensions: 1170 \u00D7 1560 pixels.",
+            "Captured December 8, 2026, in the GVSU library.",
+            "Captured by Andrew Van Ek on his iPhone; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "A strip of the Scam Defense Dashboard shows below the Settings sheet, and the call-list details in it have been redacted before publication. The settings content itself is generic.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "touch-id-system-extension-prompt",
+        title: "\u201CTouch ID or Enter Your Password\u201D \u2014 macOS guards the extension toggles \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/touch-id-system-extension-prompt.jpg",
+        thumb: "images/gallery/additions-2026-12-08/touch-id-system-extension-prompt-thumb.jpg",
+        downloadFilename: "touch-id-system-extension-prompt-2026-12-08.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "System Extensions",
+            "Touch ID",
+            "Passive Panels Audit"
+        ],
+        summary: "Mid-troubleshooting, December 8, 2026: changing a system extension is a privileged act, so macOS stops the toggle with an authentication prompt \u2014 \u2018System Extensions is trying to modify a System Extension.\u2019 Andrew authenticated, switched the Nielsen and AdGuard network extensions off, and the campus network recovered on the spot. This prompt is the moment the fix actually happened.",
+        sandboxObservation: "A Touch ID authentication dialog centered over the Network Extensions list, the Wireless Diagnostics report window still open behind it at right, and the Settings sidebar at left. A strip of the Scam Defense Dashboard runs along the bottom of the frame; call-list details in it have been redacted.",
+        technicalBreakdown: "System extensions replaced kernel extensions with a user-space model gated by explicit approval: installing, enabling, or disabling one requires administrator authentication, and every extension is listed and revocable in one place. That gate is why the December 7 panel install was a series of deliberate prompts rather than a click-through \u2014 and why sidelining a misbehaving extension is a thirty-second job once you know where the list lives.",
+        defensePlaybook: [
+            "Original dimensions: 1170 \u00D7 1560 pixels.",
+            "Captured December 8, 2026, in the GVSU library.",
+            "Captured by Andrew Van Ek on his iPhone; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Call-list details in the dashboard strip along the bottom of the frame have been redacted before publication. The dialogs and settings panes show no personal content beyond Andrew\u2019s own account name.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "campus-wifi-recovered",
+        title: "Back Online \u2014 Google loading and a 4 ms ping with the filters off \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "macOS Privacy & Permissions",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/campus-wifi-recovered.jpg",
+        thumb: "images/gallery/additions-2026-12-08/campus-wifi-recovered-thumb.jpg",
+        downloadFilename: "campus-wifi-recovered-2026-12-08.jpg",
+        tags: [
+            "Nielsen Panel",
+            "macOS",
+            "Wi-Fi",
+            "Troubleshooting",
+            "Passive Panels Audit"
+        ],
+        summary: "The recovery, minutes later on December 8, 2026: with the Nielsen and AdGuard network extensions disabled, the Mac simply works again \u2014 a Google results page fully loaded and a speed test in the corner reporting a 4 ms ping and 105 Mbps up. Remote access came back with it, and the Mac was on the student network at \u221253 dBm. Andrew then removed the Nielsen app entirely: the panel leg installed for the audit on December 7 lasted about a day.",
+        sandboxObservation: "A MacBook Air in the library showing a loaded Google results page, a speed-test result card at top right (Ping: 4 ms, Upload: 105), the Scam Defense Dashboard tab idle behind the browser, and the Mac keyboard below. No dashboard call details are visible anywhere in the frame.",
+        technicalBreakdown: "Nothing about the Wi-Fi changed between the failure and this frame \u2014 same library, same network, same Mac. The only change was removing two inline content filters from the traffic path, which is as clean an isolation result as field troubleshooting gets: the fault was in the filter stack, not the radio, the access point, or the campus network. Which of the two filters is individually guilty stays open until a one-at-a-time re-enable; the Nielsen app did not wait for the verdict and was uninstalled.",
+        defensePlaybook: [
+            "Original dimensions: 1170 \u00D7 1560 pixels.",
+            "Captured December 8, 2026, in the GVSU library.",
+            "Captured by Andrew Van Ek on his iPhone; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The frame shows a public web page, a speed test, and the Mac\u2019s own dock and keyboard. No call-list content, messages, or account details appear, so the capture is published unredacted.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "infinity-blade-no-longer-available",
         title: "\u201CInfinity Blade\u201D Is No Longer Available \u2014 the sideloaded apps reach their 7-day profile expiry \u2014 December 8, 2026",
