@@ -23,7 +23,7 @@ const api = window.galleryTest;
 const grid = ids.get('gallery-grid'), pager = ids.get('gallery-pagination'), status = ids.get('gallery-page-status');
 const total = api.galleryItems.length;
 const pageCount = Math.ceil(total / api.state.pageSize);
-assert.equal(total, 309);
+assert.equal(total, 310);
 assert.equal(new Set(api.galleryItems.map(x => x.id)).size, total);
 api.renderGrid();
 assert.equal(grid.children.length, 24);
@@ -43,7 +43,7 @@ assert.ok(status.textContent.includes(`${(pageCount - 1) * 24 + 1}–${total} of
 api.state.activeCategory = 'homelab';
 api.updateCategoryUI();
 assert.equal(api.state.page, 1);
-assert.match(status.textContent, /of 115 captures · Page 1 of 5/);
+assert.match(status.textContent, /of 116 captures · Page 1 of 5/);
 api.state.activeCategory = 'xp-wallpapers';
 api.updateCategoryUI();
 assert.equal(grid.children.length, 20);
