@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 308 Workbench Captures across 6 Curated Categories
+ * - 309 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -139,6 +139,38 @@
         playbookHeading: "Capture Details",
         outcomeHeading: "What This Capture Shows",
         containment: "The frame shows a public web page, a speed test, and the Mac\u2019s own dock and keyboard. No call-list content, messages, or account details appear, so the capture is published unredacted.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "onefive-finder-loading-stale-mount",
+        title: "ONEFIVE, Loading\u2026 \u2014 a Finder window stuck on a stale share mount \u2014 December 8, 2026",
+        category: "homelab",
+        categoryLabel: "Workstations & Troubleshooting",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-08/onefive-finder-loading-stale-mount.jpg",
+        thumb: "images/gallery/additions-2026-12-08/onefive-finder-loading-stale-mount-thumb.jpg",
+        downloadFilename: "onefive-finder-loading-stale-mount-2026-12-08.jpg",
+        tags: [
+            "ONEFIVE",
+            "macOS",
+            "Finder",
+            "SMB",
+            "Networking"
+        ],
+        summary: "The fallout reached the file shares too. Minutes after the Mac\u2019s networking recovered on December 8, 2026, the Finder window on the ONEFIVE share \u2014 the 500 GB drive on the NUC that the Mac reaches over SMB \u2014 sat stuck on \u2018Loading\u2026\u2019: the share selected, the tab bar normal, the content area empty. Nothing was wrong with the drive or the NUC; both checked out healthy. The Mac\u2019s mount of the share had gone stale in the afternoon\u2019s network chaos \u2014 the extensions came out of the traffic path, but the mount they had disturbed did not refresh itself.",
+        sandboxObservation: "A Finder window, cropped from the full screenshot: ONEFIVE selected in the tab bar alongside Downloads, Desktop, and 03. WebsiteAdditions, the sidebar showing Andrew\u2019s own folders and network locations, and the content area empty except for a centered \u2018Loading\u2026\u2019 spinner. The published image is cropped to the Finder window; a Messages conversation visible elsewhere in the original screenshot is not included.",
+        technicalBreakdown: "ONEFIVE is a 500 GB exFAT drive in a USB enclosure on the NUC, shared over Samba and mounted on the Mac as an SMB share. SMB mounts are stateful: when the network path underneath one churns \u2014 networks switched, content filters toggled, addresses changed \u2014 the mount can go stale, and Finder answers with an endless spinner while the server and the disk sit healthy on the other end. It is the mirror of the drive\u2019s December 5 scare, when a flapping USB link imitated a dying disk: in both cases the drive was fine and the path to it was not.",
+        defensePlaybook: [
+            "Original file: Screenshot_2026-12-08_at_5.08.58_PM.png, 2600 \u00D7 1800 pixels, cropped to the Finder window (2176 \u00D7 1131) for publication.",
+            "Captured December 8, 2026, 5:08 PM EST (screenshot filename timestamp).",
+            "Captured by Andrew Van Ek on his Mac; published the same day."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The published image is cropped to the Finder window alone; the Messages conversation elsewhere in the original screenshot is excluded entirely. The window itself shows only Andrew\u2019s own folder names and network locations.",
         actionText: "View Capture &amp; Details &rarr;",
         observationHeading: "Visible in the Capture",
         technicalHeading: "Details & Context",
