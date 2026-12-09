@@ -220,7 +220,7 @@
 		},
 		{
 			id: 'third-law-of-upgrades',
-			quote: "The Second Law of Upgrades: The phrase \"while we're at it\" doubles project duration.",
+			quote: "The Second Law of Upgrades: The phrase 'while we're at it' doubles project duration.",
 			category: "Laws & Axioms",
 			context: "Minor routine package maintenance expands into a complete architectural migration the moment scope creep enters the discussion.",
 			projectTitle: "Software Upgrades & Infrastructure",
@@ -492,7 +492,7 @@
 		},
 		{
 			id: 'outage-report-brief-service-interruption',
-			quote: 'May your outage report contain the phrase "brief service interruption" and not "global event."',
+			quote: 'May your outage report contain the phrase \'brief service interruption\' and not \'global event.\'',
 			category: 'Philosophy & Mindset',
 			context: 'The ultimate systems administration goal: keeping blast radiuses small, failovers automated, and post-mortems celebratory rather than waking up to a trending hashtag on social media.',
 			projectTitle: 'Intranet Gathering Slideshow, TLS & Recovery',
@@ -508,7 +508,7 @@
 		},
 		{
 			id: 'production-systems-never-try-it-live',
-			quote: 'May your production systems never hear the phrase, "Let\'s try it live."',
+			quote: 'May your production systems never hear the phrase, \'Let\'s try it live.\'',
 			category: 'Philosophy & Mindset',
 			context: 'The golden rule of infrastructure engineering and continuous deployment: test in sandbox, verify in staging, and leave live production unthreatened by impromptu guesswork.',
 			projectTitle: 'Code Runner & AI Coach Infrastructure',
@@ -588,7 +588,7 @@
 		},
 		{
 			id: 'phrase-thats-weird-not-four-hour-investigation',
-			quote: 'May the phrase "that\'s weird" not be followed by a four-hour investigation.',
+			quote: 'May the phrase \'that\'s weird\' not be followed by a four-hour investigation.',
 			category: 'The "That\'s Weird..." Collection',
 			context: 'Dedicated to every innocent muttered observation that rapidly spirals into disassembling an entire production stack on a Friday evening.',
 			projectTitle: 'Portfolio Infrastructure Maintenance Log',
@@ -620,7 +620,7 @@
 		},
 		{
 			id: 'critical-outage-turn-out-loose-cable',
-			quote: 'May every "critical outage" turn out to be a loose cable.',
+			quote: 'May every \'critical outage\' turn out to be a loose cable.',
 			category: 'Networking & DNS',
 			context: 'Dedicated to severity-1 alerts, flashing status lights, and emergency escalations that resolve with a single satisfying click of an RJ45 jack.',
 			projectTitle: 'Distraction-Free Workstation Filtering: AdGuard Cloud DNS & Tailscale Coexistence',
@@ -668,7 +668,7 @@
 		},
 		{
 			id: 'never-seen-that-before-know-whats-wrong',
-			quote: 'May "I\'ve never seen that before" be followed immediately by "but I know exactly what\'s wrong."',
+			quote: 'May \'I\'ve never seen that before\' be followed immediately by \'but I know exactly what\'s wrong.\'',
 			category: 'The "That\'s Weird..." Collection',
 			context: 'Dedicated to senior engineer intuition when encountering unprecedented edge cases and instantly connecting the clues to a solution.',
 			projectTitle: 'Homelab Diagnostics & Systems Administration',
@@ -716,7 +716,7 @@
 		},
 		{
 			"id": "may-your-submission-portal-distinguish-between-submit-and-delete-everything",
-			"quote": "May your submission portal distinguish between \"Submit\" and \"Delete Everything.\"",
+			"quote": "May your submission portal distinguish between 'Submit' and 'Delete Everything.'",
 			"category": "College & Computing",
 			"context": "A blessing for clear controls when the deadline is seconds away.",
 			"projectTitle": "College & Computing Field Notes",
@@ -740,7 +740,7 @@
 		},
 		{
 			"id": "may-your-temporary-fix-remain-temporary",
-			"quote": "May your \"temporary fix\" remain temporary.",
+			"quote": "May your 'temporary fix' remain temporary.",
 			"category": "Philosophy & Mindset",
 			"context": "A reminder to return to the workaround before it becomes permanent infrastructure.",
 			"projectTitle": "Systems & Everyday Computing",
@@ -788,7 +788,7 @@
 		},
 		{
 			"id": "may-your-five-minute-task-inhabit-the-same-universe-as-five-actual-minutes",
-			"quote": "May your \"five-minute task\" inhabit the same universe as five actual minutes.",
+			"quote": "May your 'five-minute task' inhabit the same universe as five actual minutes.",
 			"category": "Philosophy & Mindset",
 			"context": "For quick jobs that finish within the time originally promised.",
 			"projectTitle": "Systems & Everyday Computing",
