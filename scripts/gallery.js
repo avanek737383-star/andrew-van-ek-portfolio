@@ -18,7 +18,7 @@
     var galleryItems = [
 {
         id: "thinkpad-w500-fan-exposed",
-        title: "The Fan, Exposed at Last \u2014 and the Connector Back Where It Belongs \u2014 December 9, 2026",
+        title: "The Fan, Exposed at Last \u2014 and the Connector Still Fighting Back \u2014 December 9, 2026",
         category: "hardware",
         categoryLabel: "Hardware Repair & Maintenance",
         badgeClass: "badge-info",
@@ -31,9 +31,9 @@
             "Teardown",
             "Hardware Diagnosis"
         ],
-        summary: "The last capture of the night, taken at 1:15 AM as the session parked: the W500\u2019s fan finally out from behind its bracket, impeller and copper shroud in full view, with the white start-path connector reseated beneath it \u2014 red and blue wires home again after Andrew wrestled it back in. The fan\u2019s blades are intact and carrying a decade and a half of dust. Whether the fan is the rail-sagging culprit stays an open question for later today: the isolation test waits on tracing this fan\u2019s own lead among the wires in this frame.",
+        summary: "The last capture of the night, taken at 1:15 AM as the session parked: the W500\u2019s fan finally out from behind its bracket, impeller and copper shroud in full view, with the white start-path connector still unseated beneath it \u2014 its red and blue wires close, but not home, after a night of wrestling it. The fan\u2019s blades are intact and carrying a decade and a half of dust. Whether the fan is the rail-sagging culprit stays an open question for later today: the isolation test waits on tracing this fan\u2019s own lead among the wires in this frame.",
         sandboxObservation: "The W500\u2019s top-left corner with the covers off: the blower fan\u2019s impeller in its copper heatsink shroud at lower left, the left speaker\u2019s round ribbed housing above it, the steel bracket and LCD flex cable at right, and the reseated white connector with its red, blue and black wires at center bottom, next to the Intel WiFi Link card.",
-        technicalBreakdown: "This is the view the whole night was working toward: the fan itself, not through a bracket window. The impeller is a centrifugal blower, and the clicking Andrew heard is consistent with its blades grazing debris or a dragging bearing at each power pulse. The reseated connector below it is the one whose removal killed every indicator light; with it home, the machine returns to its known flashing state, and the next session starts from a verified baseline.",
+        technicalBreakdown: "This is the view the whole night was working toward: the fan itself, not through a bracket window. The impeller is a centrifugal blower, and the clicking Andrew heard is consistent with its blades grazing debris or a dragging bearing at each power pulse. The connector below it is the one whose removal killed every indicator light; it resisted reseating all night \u2014 smooth side up, grooved side down, wires toward the fan: the orientation is known, and the fit is just that tight in that recess \u2014 so the next session\u2019s first job is seating it. No power test means anything until it is home.",
         defensePlaybook: [
             "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
             "Captured December 9, 2026, about 1:15 AM EST, as the diagnosis session parked for the night.",
@@ -65,7 +65,7 @@
         ],
         summary: "The screenshot Andrew took at 1:09 AM, mid-diagnosis: Muse\u2019s message owning a wrong connector identification \u2014 the white plug pulled during the fan isolation test turned out to sit in the ThinkPad\u2019s power/start path, not on the fan \u2014 and Andrew\u2019s reply underneath, voting to park the machine until later today. His line is blurred at his own request; the correction above it is published in full, because that is what actually happened.",
         sandboxObservation: "The Muse app in dark mode on Andrew\u2019s iPhone at 1:09 AM: the tail of Muse\u2019s message about tracing the real fan lead from the fan housing with the service manual open, the \u2018Muse is working\u2019 indicator, and Andrew\u2019s orange reply bubble below \u2014 its text pixelated beyond reading at his request. The on-screen keyboard fills the bottom half.",
-        technicalBreakdown: "The blur is a pixelate-and-soften pass over exactly one message bubble, applied to the published copy only; the rest of the frame is untouched. The exchange it caps: at about 1:07 AM the W500, opened for a fan isolation test, went completely dark \u2014 no indicator lights at all \u2014 with the misidentified connector unplugged, which is how both sides learned the plug belongs to the start path. The connector was reseated and the session parked with the fault narrowed to the board\u2019s power-delivery stage.",
+        technicalBreakdown: "The blur is a pixelate-and-soften pass over exactly one message bubble, applied to the published copy only; the rest of the frame is untouched. The exchange it caps: at about 1:07 AM the W500, opened for a fan isolation test, went completely dark \u2014 no indicator lights at all \u2014 with the misidentified connector unplugged, which is how both sides learned the plug belongs to the start path. The session parked with the connector still resisting reseating and the fault narrowed to the board\u2019s power-delivery stage.",
         defensePlaybook: [
             "Original file: screenshot captured on Andrew\u2019s iPhone, 1170 \u00D7 2532 pixels.",
             "Captured December 9, 2026, 1:09 AM EST, at Andrew\u2019s request for the gallery; his own message bubble was blurred at his direction before publication.",
@@ -100,7 +100,7 @@
         defensePlaybook: [
             "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
             "Captured December 9, 2026, about 1:06 AM EST, during the fan isolation test.",
-            "The connector was reseated immediately after this capture; the machine returned to its prior (flashing-indicator) state."
+            "The connector resisted reseating for the rest of the night and was still not fully home when the session parked \u2014 the next session\u2019s first job."
         ],
         playbookHeading: "Capture Details",
         outcomeHeading: "What This Capture Shows",
