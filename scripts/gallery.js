@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 310 Workbench Captures across 6 Curated Categories
+ * - 311 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,38 @@
     "use strict";
 
     var galleryItems = [
+{
+    "id": "helen-voicemail-narration-blooper",
+    "title": "It Described What It Did \\u2014 the Live Transcript Narrates Helen\\u2019s Voicemail Instead of Transcribing It \\u2014 December 8, 2026",
+    "category": "homelab",
+    "categoryLabel": "Creative Lab & Everyday Automation",
+    "badgeClass": "badge-info",
+    "image": "images/gallery/additions-2026-12-08/helen-voicemail-narration-blooper.jpg",
+    "thumb": "images/gallery/additions-2026-12-08/helen-voicemail-narration-blooper-thumb.jpg",
+    "downloadFilename": "helen-voicemail-narration-blooper-2026-12-08.jpg",
+    "tags": [
+        "Scam Defense Dashboard",
+        "Voicemail",
+        "AI Persona",
+        "Blooper",
+        "Twilio"
+    ],
+    "summary": "The blooper from the night the dashboard\\u2019s calling fault finally died. After an evening of test calls stuck on \\u2018Queued with carrier\\u2026\\u2019 \\u2014 traced to the original Tailscale node name\\u2019s funnel silently no longer routing \\u2014 the first fully successful call went out to a scammer case\\u2019s number, reached its voicemail, and the Helen persona left her callback message after the beep. The transcript, though, does not transcribe anything: its voicemail row narrates the system\\u2019s own play-by-play \\u2014 \\u2018A voicemail beep was heard after the prompt; leaving the message after the beep\\u2019 \\u2014 a stage direction sitting where a transcript should be, above Helen\\u2019s delivered message line. Andrew\\u2019s verdict: it described what it did, lol.",
+    "sandboxObservation": "The Scam Defense Dashboard in dark mode just after the call: the persona header (Helen \\u00b7 Shelley) with \\u2018Helen finished speaking; call completed\\u2019 beneath it, Sound off and Test sound buttons, the PIN/digits field and Hang up / Speak callback info buttons, then the Live transcript panel holding exactly two rows \\u2014 the amber VOICEMAIL narration line and Helen\\u2019s message with the bait address. Below, the Target Wagon case carousel (183) and the empty Recycle Bin. Both phone numbers in the frame are blacked out.",
+    "technicalBreakdown": "The narration line is the voicemail pipeline logging itself: the gate listens to the greeting, detects the beep, and posts its state transitions \\u2014 beep heard, message playing \\u2014 into the same transcript feed the operator watches, because during a voicemail drop there is no caller speech to transcribe. On a live conversation those log rows sit among real transcribed turns; on a voicemail they are the whole show, which is what makes the capture read as the system commentating on itself. The call itself was the evening\\u2019s proof: webhooks, media stream, beep gate, spoken message, and a completed status all landed after the launcher began deriving the Twilio webhook base from the node\\u2019s live Tailscale DNS name.",
+    "defensePlaybook": [
+        "Original file: Screenshot_2026-12-08_at_8.29.15_PM.png, 2832 \\u00D7 1798 pixels.",
+        "Captured December 8, 2026, 8:29 PM EST on Andrew\\u2019s Mac, seconds after the confirmation call completed.",
+        "Captured by Andrew Van Ek; published the same day."
+    ],
+    "playbookHeading": "Capture Details",
+    "outcomeHeading": "What This Capture Shows",
+    "containment": "Both phone numbers visible in the frame \\u2014 the target\\u2019s number (header pill and case card) and the callback number inside Helen\\u2019s message text \\u2014 were blacked out before publication. The callback number is never published: a published number is a burned number. The street address in the message is the persona\\u2019s fictional bait address, not a real residence.",
+    "actionText": "View Capture &amp; Details &rarr;",
+    "observationHeading": "Visible in the Capture",
+    "technicalHeading": "Details & Context",
+    "credit": "Original capture by Andrew Van Ek. Captioning, redactions, and gallery integration by Muse (Meta)."
+},
 {
         id: "finder-sync-extension-crash-report",
         title: "Finder Wouldn\u2019t Come Back \u2014 a Google Drive Finder extension crash report in Console \u2014 December 8, 2026",
