@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 311 Workbench Captures across 6 Curated Categories
+ * - 317 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,193 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "thinkpad-w500-fan-exposed",
+        title: "The Fan, Exposed at Last \u2014 and the Connector Back Where It Belongs \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-fan-exposed.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-fan-exposed-thumb.jpg",
+        downloadFilename: "thinkpad-w500-fan-exposed-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Cooling Fan",
+            "Teardown",
+            "Hardware Diagnosis"
+        ],
+        summary: "The last capture of the night, taken at 1:15 AM as the session parked: the W500\u2019s fan finally out from behind its bracket, impeller and copper shroud in full view, with the white start-path connector reseated beneath it \u2014 red and blue wires home again after Andrew wrestled it back in. The fan\u2019s blades are intact and carrying a decade and a half of dust. Whether the fan is the rail-sagging culprit stays an open question for later today: the isolation test waits on tracing this fan\u2019s own lead among the wires in this frame.",
+        sandboxObservation: "The W500\u2019s top-left corner with the covers off: the blower fan\u2019s impeller in its copper heatsink shroud at lower left, the left speaker\u2019s round ribbed housing above it, the steel bracket and LCD flex cable at right, and the reseated white connector with its red, blue and black wires at center bottom, next to the Intel WiFi Link card.",
+        technicalBreakdown: "This is the view the whole night was working toward: the fan itself, not through a bracket window. The impeller is a centrifugal blower, and the clicking Andrew heard is consistent with its blades grazing debris or a dragging bearing at each power pulse. The reseated connector below it is the one whose removal killed every indicator light; with it home, the machine returns to its known flashing state, and the next session starts from a verified baseline.",
+        defensePlaybook: [
+            "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
+            "Captured December 9, 2026, about 1:15 AM EST, as the diagnosis session parked for the night.",
+            "The sixth capture from the session, added at Andrew\u2019s direction as the batch was being assembled."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The frame was checked before publication: it shows only the machine\u2019s own hardware and factory labels (the WiFi card\u2019s FRU label among them). No people, documents, or unrelated screens appear.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original photograph by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-1am-verdict",
+        title: "A Problem for Later Today \u2014 the 1 AM Verdict on the W500 Diagnosis, With Andrew\u2019s Joke Blurred at His Own Request \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-1am-verdict.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-1am-verdict-thumb.jpg",
+        downloadFilename: "thinkpad-w500-1am-verdict-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Troubleshooting",
+            "Muse",
+            "Late Night",
+            "Meta"
+        ],
+        summary: "The screenshot Andrew took at 1:09 AM, mid-diagnosis: Muse\u2019s message owning a wrong connector identification \u2014 the white plug pulled during the fan isolation test turned out to sit in the ThinkPad\u2019s power/start path, not on the fan \u2014 and Andrew\u2019s reply underneath, voting to park the machine until later today. His line is blurred at his own request; the correction above it is published in full, because that is what actually happened.",
+        sandboxObservation: "The Muse app in dark mode on Andrew\u2019s iPhone at 1:09 AM: the tail of Muse\u2019s message about tracing the real fan lead from the fan housing with the service manual open, the \u2018Muse is working\u2019 indicator, and Andrew\u2019s orange reply bubble below \u2014 its text pixelated beyond reading at his request. The on-screen keyboard fills the bottom half.",
+        technicalBreakdown: "The blur is a pixelate-and-soften pass over exactly one message bubble, applied to the published copy only; the rest of the frame is untouched. The exchange it caps: at about 1:07 AM the W500, opened for a fan isolation test, went completely dark \u2014 no indicator lights at all \u2014 with the misidentified connector unplugged, which is how both sides learned the plug belongs to the start path. The connector was reseated and the session parked with the fault narrowed to the board\u2019s power-delivery stage.",
+        defensePlaybook: [
+            "Original file: screenshot captured on Andrew\u2019s iPhone, 1170 \u00D7 2532 pixels.",
+            "Captured December 9, 2026, 1:09 AM EST, at Andrew\u2019s request for the gallery; his own message bubble was blurred at his direction before publication.",
+            "Published alongside the evening\u2019s five hardware captures from the same diagnosis session."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Andrew\u2019s own message bubble is blurred at his request \u2014 the one redaction in the frame. Muse\u2019s message is published unaltered, including the correction it contains. Nothing else in the frame is private: it is the chat itself.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original screenshot by Andrew Van Ek; the blur was applied by Muse (Meta) at his direction. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-wrong-connector",
+        title: "Not the Fan: the White Connector That Turned Out to Run the Start Path \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-wrong-connector.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-wrong-connector-thumb.jpg",
+        downloadFilename: "thinkpad-w500-wrong-connector-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Hardware Diagnosis",
+            "Connector",
+            "Teardown"
+        ],
+        summary: "The white five-pin connector at the center of the W500\u2019s fan mystery: unplugged on the theory that it was the fan\u2019s lead, it took every indicator light on the machine with it \u2014 no plug light, no power light, nothing. A disconnected fan earns a \u2018Fan error\u2019 message on a lit screen; a totally dark machine means the plug lives in the power/start path. It went straight back in, and the real fan lead is to be traced from the fan housing itself.",
+        sandboxObservation: "The W500\u2019s top-left innards with the keyboard bezel off: the steel bracket with its square inspection window over the fan hub, the heat pipes running beneath it, the unplugged white connector hanging in the middle of the frame with its red, blue, orange and black wires, and the Intel WiFi Link card with its antenna leads at lower right.",
+        technicalBreakdown: "The identification error came from wire colors and neighborhood \u2014 the plug sits beside the fan assembly and carries the kind of colored leads a fan cable uses. The machine\u2019s behavior corrected it: the standby indicators are lit by the embedded controller whenever AC is attached, and they vanished with this plug, placing it upstream of everything the night\u2019s earlier tests had measured. It is recorded here because the misstep is part of the diagnosis \u2014 it proved, by accident, where the start path runs.",
+        defensePlaybook: [
+            "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
+            "Captured December 9, 2026, about 1:06 AM EST, during the fan isolation test.",
+            "The connector was reseated immediately after this capture; the machine returned to its prior (flashing-indicator) state."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Nothing required redaction: the frame shows only the machine\u2019s internals and its own component labels.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original photograph by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-fan-inspection",
+        title: "Poking the Fan: a Pin, a Bracket Window, and a Hub That Only Budges \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-fan-inspection.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-fan-inspection-thumb.jpg",
+        downloadFilename: "thinkpad-w500-fan-inspection-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Cooling Fan",
+            "Hardware Diagnosis",
+            "Video Frame"
+        ],
+        summary: "A frame from Andrew\u2019s video of the fan inspection: the W500\u2019s fan hub sits behind a square window in its steel bracket, and a pin nudges it to test whether it turns. It budges \u2014 it is not seized solid \u2014 but it never spins freely, and all evening the fan had been clicking at its own rate, out of sync with the flashing indicator lights. A dragging fan motor draws locked-rotor current and can sag a power rail exactly the way this machine\u2019s power stage was collapsing, which is why the fan stayed a suspect even after memory was cleared.",
+        sandboxObservation: "The fan\u2019s steel bracket filling the frame: the square window with the black circular hub behind it, the pin entering from the right to nudge it, the speaker grille\u2019s perforations across the top, and the neighboring cables visible below the bracket.",
+        technicalBreakdown: "Still frame extracted from Andrew\u2019s hand-held video of the inspection (720 \u00D7 1280). The test distinguishes three fan states: free-spinning (healthy), fully seized (a hard fault on its rail), and dragging (intermittent overcurrent \u2014 the hardest to catch, and the one the clicking suggested). The fan\u2019s own isolation test was interrupted by the connector misidentification in the neighboring capture and remains on the list for the next session.",
+        defensePlaybook: [
+            "Original file: frame extracted from Andrew\u2019s video, 720 \u00D7 1280 pixels.",
+            "Recorded December 9, 2026, about 1:02 AM EST, during the first power-test diagnosis.",
+            "One of six captures from the session; the full sequence is written up in the ThinkPad W500 project entry\u2019s December 9 follow-up."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Nothing required redaction: the frame shows only the machine\u2019s internals. The video\u2019s audio is not published; this is a silent still.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original video by Andrew Van Ek; frame extracted by Muse (Meta). Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-cmos-battery",
+        title: "BOOM: the Backup Battery Comes Out \u2014 a Coin Cell From the Machine\u2019s First Life \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-cmos-battery.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-cmos-battery-thumb.jpg",
+        downloadFilename: "thinkpad-w500-cmos-battery-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "CMOS Battery",
+            "BIOS",
+            "Teardown"
+        ],
+        summary: "Andrew holding the W500\u2019s backup battery seconds after unplugging it: a CR2032 in its yellow wrap, part 02K6541, FRU 02K6572, out from under the palm rest. The pull was the December 2 plan\u2019s reserve move \u2014 clearing CMOS to undo the BIOS\u2019s Discrete Graphics setting, the prime suspect after the machine began dying at power-on. Andrew\u2019s one-word verdict on the extraction: \u2018BOOM\u2019. The clear changed the machine\u2019s behavior (it woke on AC attach) but the rapid flashing was still there \u2014 the setting was not the whole fault. The cell itself, old enough to have kept this machine\u2019s clock since roughly 2008, is due a $9.99 replacement either way.",
+        sandboxObservation: "Andrew\u2019s fingers holding the yellow-wrapped coin cell by its red and black leads, its label readable \u2014 CR-2032/S5LE, P/N 02K6541, FRU P/N 02K6572 \u2014 with the W500\u2019s keyboard and dark screen behind it.",
+        technicalBreakdown: "On the W500 the backup battery lives under the palm rest and holds the real-time clock and BIOS settings while the machine has no other power. Removing it with AC disconnected and draining the power button clears those settings to factory defaults \u2014 including the graphics device selection, which defaults back to switchable/integrated. It is the standard recovery when a settings change itself is what bricks the boot, which is exactly the trap the Discrete Graphics selection had set.",
+        defensePlaybook: [
+            "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
+            "Captured December 9, 2026, about 12:40 AM EST, mid-teardown.",
+            "The battery was left out for a full drain before the test power-on, then set aside for replacement."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Nothing required redaction: the label in the frame is the manufacturer\u2019s own part label (P/N 02K6541, FRU 02K6572).",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original photograph by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "thinkpad-w500-flashing-lights",
+        title: "The First Power Test on the Genuine 135W: Three Lights, a Black Screen, and a Fault Loop \u2014 December 9, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/thinkpad-w500-flashing-lights.jpg",
+        thumb: "images/gallery/additions-2026-12-09/thinkpad-w500-flashing-lights-thumb.jpg",
+        downloadFilename: "thinkpad-w500-flashing-lights-2026-12-09.jpg",
+        tags: [
+            "ThinkPad W500",
+            "Power Diagnosis",
+            "Indicator LEDs",
+            "135W Adapter"
+        ],
+        summary: "The indicator strip that narrated the whole night: power on, battery amber, AC connected \u2014 and a screen that never lit. This was the genuine Lenovo 135W adapter\u2019s first full test, the test the December 2 follow-up prescribed to prove the undersized-brick diagnosis. Instead the machine collapsed into a rapid flash of the plug and battery lights, no fan, no POST, no Caps Lock \u2014 the power stage aborting and retrying several times a second. The adapter was exonerated as the whole story; the hunt moved inside the machine.",
+        sandboxObservation: "A tight shot of the W500\u2019s status strip under the dark screen: the power indicator lit green, the battery indicator amber, the AC plug indicator green, the sleep moon dark \u2014 photographed while the machine sat in its fault state, plugged into the 135W adapter, battery removed (the pack was recycled December 7) and the Ultrabay empty.",
+        technicalBreakdown: "On this generation of ThinkPad the strip is the embedded controller\u2019s testimony: a steady plug light means standby power is accepted; the plug and battery lights flashing together mean the controller starts the power sequence, a rail fails, and it retries. Read against the night\u2019s other evidence \u2014 no fan spin (the fan\u2019s power-on twitch never came), no beep codes, no output on the internal panel or a VGA projector \u2014 the pattern localizes the fault to the power-delivery stage, before the processor starts. The full elimination sequence is written up in the project entry\u2019s December 9 follow-up.",
+        defensePlaybook: [
+            "Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.",
+            "Captured December 9, 2026, about 12:20 AM EST, at the start of the first power test.",
+            "The first of six captures from the session, published newest-first in the gallery."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Nothing required redaction: the frame shows only the machine\u2019s indicator strip. The battery indicator sits lit amber with no battery installed \u2014 the power circuit reporting its own fault state, the detail the night\u2019s diagnosis started from.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original photograph by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "helen-voicemail-narration-blooper",
         title: "It Described What It Did \u2014 the Live Transcript Narrates Helen\u2019s Voicemail Instead of Transcribing It \u2014 December 8, 2026",
