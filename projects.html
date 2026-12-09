@@ -2161,6 +2161,15 @@
 </ul>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek reported both problems from this morning&rsquo;s reading &mdash; the phantom stepper arrows and the 197 systolic &mdash; and supplied the photo. <strong>Muse (Meta)</strong> diagnosed the segment-fill root cause, implemented the margin rule, cross-framing assembly, and stepper removal, and verified the fix against the real photo and the saved-readings corpus. This credit applies to the December 7, 2026 follow-up.</p>
 <p>Code state for this fix: commit <code>9e35d56</code> (local repository).</p>
+
+<h3 id="blood-pressure-tablet-layout-20261209">Tablet Middle Layout Removed &mdash; December 9, 2026</h3>
+<p>Andrew reported an awkward in-between state at tablet widths: with the window too wide for the stacked layout but too narrow for the desktop one, the Review &amp; Confirm card squeezed its three reading fields until the <strong>DIASTOLIC (DIA)</strong> label wrapped onto two lines and pushed its input out of line with Systolic and Pulse. Desktop and phone widths were both fine &mdash; only the middle band distorted.</p>
+<ul>
+<li><strong>One breakpoint, moved:</strong> The two-column layout&rsquo;s stacking breakpoint rose from <code>850px</code> to the page&rsquo;s <code>1100px</code> container maximum, so there is no tablet layout left &mdash; any width at or below the container gets the full-width stacked (portrait) layout, and the side-by-side layout appears only where each card has full desktop room.</li>
+<li><strong>Verified at both widths:</strong> Headless renders at 1000px and 1280px confirm it &mdash; at 1000px the cards stack and all three field labels sit on one line with the inputs aligned; at 1280px the desktop two-column layout is unchanged. The tracker&rsquo;s 19 unit tests pass.</li>
+</ul>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek reported the tablet-width distortion and specified the fix &mdash; drop the middle state for a larger portrait layout. <strong>Muse (Meta)</strong> implemented the breakpoint change, verified it at both widths, and authored this follow-up. This credit applies to the December 9, 2026 follow-up.</p>
+<p>Code state for this fix: commit <code>e6a1afc</code> (local repository).</p>
 </section>
 
 
