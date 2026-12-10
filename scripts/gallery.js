@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 319 Workbench Captures across 6 Curated Categories
+ * - 320 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "hello-mail-watcher-manual-test",
+        title: "One Ack, Then Silence \u2014 hello-mail-watcher Manual Test Verified, Service Handover \u2014 December 10, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-10/hello-mail-watcher-manual-test.jpg",
+        thumb: "images/gallery/additions-2026-12-10/hello-mail-watcher-manual-test-thumb.jpg",
+        downloadFilename: "hello-mail-watcher-manual-test-2026-12-10.jpg",
+        tags: ["hello-mail-watcher", "iCloud Custom Domain", "IMAP", "OpenRC", "NUC", "Email Automation"],
+        summary: "The terminal log from December 10, 2026 that proved the hello-mail-watcher works exactly as designed: a first email to hello@ got its one-time notifications-only reply, a first email to contact@ got its acknowledgement, and the follow-ups got silence \u2014 hello@ ghosted forever, contact@ rate-limited inside its 15-minute window. The traceback at the top is the honest part of the story: the first login failed because the config used the Gmail address instead of the iCloud one, fixed with a one-line sed. After this manual test verified, the watcher handed over to an OpenRC service on the NUC so it survives reboots.",
+        sandboxObservation: "A Mac terminal SSH session to the NUC: an IMAP authentication-failed traceback from the first attempt, the sed fix swapping the config username domain, then the live watcher log \u2014 replied, acked, ghosted, seen, rate-limited \u2014 each line one test email landing exactly as designed.",
+        technicalBreakdown: "The watcher polls the iCloud mailbox over IMAP every five minutes. hello@ senders get one automated note ever, tracked in SQLite so a reboot cannot reset the memory; contact@ senders get an acknowledgement at most once per 15-minute window, and rate-limited follow-ups get deliberate silence rather than a confirmation a spammer could use. Andrew designed the behavior and ran the manual test emails; Muse built the watcher and installed it as an OpenRC service with auto-start and auto-restart.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-10 at 3.19.24 PM.png.", "Original dimensions: 1522 \u00D7 1026 pixels.", "Captured December 10, 2026, after the manual test verified and the manual process stopped for service handover."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no password value appears \u2014 only the config key name in the traceback. The visible email address is Andrew\u2019s GVSU address, already public in his signature; the SSH target is a tailnet address, unreachable from the public internet.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture and manual test by Andrew Van Ek, who designed the one-ack-then-silence behavior. Watcher and OpenRC service by Muse (Meta); captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "lm-studio-glm-46v-flash-download-options",
         title: "Browsing Local Model Options in LM Studio \u2014 GLM 4.6V Flash in GGUF and MLX \u2014 December 5, 2026",
