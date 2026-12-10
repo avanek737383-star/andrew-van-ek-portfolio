@@ -101,6 +101,40 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="tiny-packet-donkey-title">
+<h2 id="tiny-packet-donkey-title">The Tiny Packet Donkey &mdash; Feeding Windows XP Through an ESP32</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>ESP32 &middot; ESP-WROOM-32 &middot; Intel NUC &middot; Wi-Fi &middot; USB Serial &middot; Windows XP &middot; Serial Protocol &middot; <time datetime="2026-12-10">Started December 10, 2026</time></span></p>
+<p>Any sane person would move files to a Windows XP machine with a USB flash drive. Find the drive, copy the file, eject it, walk it over, plug it in, copy again, then lose the drive somewhere. This project exists because the sane solution is boring &mdash; and because an ESP32 was sitting around doing nothing.</p>
+<p>The XP box has no Ethernet and no Wi-Fi adapter in use, which first suggested turning the ESP32 into a wireless bridge. That idea hit a hardware wall: the board on hand is a classic ESP-WROOM-32 dev board with no Ethernet PHY, no RJ45, and no USB-native gadget support. Its USB connection runs through a USB-serial chip &mdash; which turned out to be the clue. If the board already speaks serial, why not lean all the way in?</p>
+<h3>The design</h3>
+<pre><code>Phone / browser
+      &darr;
+Intel NUC &mdash; storage, web page, transfer queue, logs
+      &darr; Wi-Fi
+ESP32 &mdash; the tiny packet donkey
+      &darr; USB serial / COM3
+Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
+<p>The NUC does the thinking because it is already on 24/7. It hosts the files, the queue, and the web interface. The ESP32 does not need to understand the file at all; it streams chunks from Wi-Fi to the serial link. XP never joins a network, never needs SMB compatibility, modern TLS, or a Wi-Fi driver. As far as XP knows, some strange program is talking over COM3.</p>
+<h3>Why it works for this job</h3>
+<p>This is not a terabyte-transfer system. It is for the files the XP machine actually needs: a 3 MB MP3, a driver package, a PDF, a utility ZIP, a retro game. At a pushed UART rate around 921600 baud, the Copilot brainstorm estimated roughly 100 KB/s &mdash; about 30 seconds for that MP3. A 700 MB ISO would still be a &ldquo;go make lunch&rdquo; transfer, and that is fine. The win is that the bridge is always ready: open a webpage, click a file, and it appears on XP. No hunting for a flash drive.</p>
+<h3>The engineering hiding inside the joke</h3>
+<p>Serial is just bytes, and one dropped byte can quietly corrupt a file. So the &ldquo;simple&rdquo; bridge needs a real little protocol: chunked streaming so the ESP32 never holds a whole file in RAM, packets with sequence numbers, checksums, acknowledgements, and retransmission. In other words, a tiny custom network protocol built to avoid using the network.</p>
+<h3>Roadmap</h3>
+<ol>
+<li>Transfer files to XP</li>
+<li>XP uploads files back</li>
+<li>Transfer queue on the NUC</li>
+<li>Progress-bar webpage</li>
+<li>Automatic checksum verification</li>
+<li>An &ldquo;XP Inbox&rdquo; folder</li>
+<li>A bespoke file-delivery infrastructure for one retro computer</li>
+</ol>
+<p>Because the serial link is bidirectional, a later stretch goal is a small command channel &mdash; the XP agent could eventually accept simple, tightly-scoped commands from the NUC side. That turns the file courier into a tiny remote-management system, so it comes last and with guardrails.</p>
+<p><strong>Status:</strong> Design worked out; build not started yet. Next step is the smallest proof: NUC sends one file in chunks, ESP32 ferries it over COM3, XP receiver reconstructs it byte-for-byte.</p>
+<p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; concept and direction. Microsoft Copilot &mdash; architecture brainstorming. Muse &mdash; entry draft.</p>
+<ul class="chips"><li>ESP32</li><li>ESP-WROOM-32</li><li>Intel NUC</li><li>Wi-Fi</li><li>USB Serial</li><li>Windows XP</li><li>Serial Protocol</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="custom-fm-cli-agent-title">
 <h2 id="custom-fm-cli-agent-title">Custom <code>fm</code> CLI Agent &mdash; Apple&rsquo;s On-Device Model, Given Hands</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Apple Foundation Models &middot; Local AI &middot; Python &middot; macOS &middot; Command-Line Agent &middot; <time datetime="2026-10-06">October 6, 2026</time> &middot; Written up December 10, 2026</span></p>
