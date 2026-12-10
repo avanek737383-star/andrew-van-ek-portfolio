@@ -31,7 +31,11 @@
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/footer.css?v=20261126-site-audit-446">
 <style>
-.updates-main{max-width:760px;margin:0 auto;gap:16px}
+.updates-main{max-width:1100px;margin:0 auto;gap:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.updates-hero{grid-column:1/-1}
+.updates-main>.contact-card{min-width:0}
+.updates-main [hidden]{display:none!important}
+@media (max-width:700px){.updates-main{grid-template-columns:minmax(0,1fr)}.updates-hero{grid-column:auto}}
 .updates-hero h1{margin:6px 0 10px;font-size:clamp(1.6rem,4vw,2.1rem)}
 .updates-hero h2{margin:0 0 10px;border-bottom:0;font-size:1.25rem}
 .updates-main p,.updates-main a{overflow-wrap:anywhere}
@@ -54,6 +58,8 @@
 .updates-danger{background:#fff;color:#a11!important;border:1px solid #c66}
 .updates-danger:hover{background:#fdf0f0}
 .updates-note{font-size:.95rem}
+.updates-choices label.is-disabled{opacity:.45;cursor:not-allowed}
+.updates-choices input:disabled{cursor:not-allowed}
 @media (max-width:480px){.updates-main .contact-card{padding:16px}.updates-actions .btn{width:100%;text-align:center}}
 </style>
 </head>
@@ -206,6 +212,7 @@
    <div class="updates-choices">
     <label><input type="radio" name="pref-frequency" value="daily"> Daily digest</label>
     <label><input type="radio" name="pref-frequency" value="weekly"> Weekly digest</label>
+    <label><input type="radio" name="pref-frequency" value="unsubscribe"> Unsubscribe</label>
    </div>
   </fieldset>
   <fieldset>
@@ -227,13 +234,12 @@
  <span class="contact-card-label">What you receive</span>
  <h3>A useful link, without the noise.</h3>
  <p>Each digest links to what changed on the site for the topics you picked. Daily means at most one digest a day, and only on days with new updates; weekly rolls the week into one digest.</p>
- <p>Questions? <a href="mailto:contact@andrewtvanekportfolio.online">contact@andrewtvanekportfolio.online</a> · <a href="privacy.html">Privacy Policy</a></p>
 </section>
 </main>
 
 			<footer>
 				<p class="footer-pill">&copy; 2026 Andrew Van Ek. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="mailto:contact@andrewtvanekportfolio.online">contact@andrewtvanekportfolio.online</a></p>
-				<p class="footer-pill">Last modified: <time datetime="2026-12-10T16:17:24-05:00">Dec 10, 2026, 4:17 PM EST</time></p>
+				<p class="footer-pill">Last modified: <time datetime="2026-12-10T16:36:28-05:00">Dec 10, 2026, 4:36 PM EST</time></p>
 				<p class="footer-version footer-pill">Version v2.6.446 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
 			</footer>
 		</div>
@@ -387,6 +393,29 @@
     }).then(function () { setBusy(button, false); });
   });
 
+  function syncPreferenceTopics() {
+    var unsubscribing = selectedValue('pref-frequency') === 'unsubscribe';
+    document.querySelectorAll('input[name="pref-topics"]').forEach(function (input) {
+      input.disabled = unsubscribing;
+      var label = input.closest('label');
+      if (label) label.classList.toggle('is-disabled', unsubscribing);
+    });
+    var save = document.getElementById('preferences-save');
+    if (save) save.textContent = unsubscribing ? 'Save — unsubscribe me' : 'Save preferences';
+  }
+  document.querySelectorAll('input[name="pref-frequency"]').forEach(function (input) {
+    input.addEventListener('change', syncPreferenceTopics);
+  });
+
+  function enterMagicLinkMode() {
+    document.getElementById('subscribe-section').hidden = true;
+    document.getElementById('manage-section').hidden = true;
+  }
+  function exitMagicLinkMode() {
+    document.getElementById('subscribe-section').hidden = false;
+    document.getElementById('manage-section').hidden = false;
+  }
+
   function applyPreferences(data) {
     var prefs = (data && (data.preferences || data.subscription || data)) || {};
     if (prefs.email) {
@@ -403,6 +432,11 @@
     document.querySelectorAll('input[name="pref-topics"]').forEach(function (input) {
       input.checked = topics.indexOf(input.value) !== -1;
     });
+    if (prefs.unsubscribed || prefs.status === 'unsubscribed' || frequency === 'unsubscribe') {
+      document.querySelector('input[name="pref-frequency"][value="unsubscribe"]').checked = true;
+    }
+    syncPreferenceTopics();
+    enterMagicLinkMode();
     document.getElementById('preferences-section').hidden = false;
   }
 
@@ -416,9 +450,13 @@
 
   document.getElementById('preferences-form').addEventListener('submit', function (event) {
     event.preventDefault();
+    if (selectedValue('pref-frequency') === 'unsubscribe') {
+      document.getElementById('unsubscribe-button').click();
+      return;
+    }
     var topics = checkedValues('pref-topics');
     if (!topics.length) {
-      showStatus('preferences-status', 'Pick at least one topic, or use Unsubscribe to stop all email.', true);
+      showStatus('preferences-status', 'Pick at least one topic, or choose Unsubscribe above to stop all email.', true);
       return;
     }
     var button = document.getElementById('preferences-save');
@@ -443,6 +481,7 @@
     setBusy(button, true, 'Unsubscribing…');
     postJson('/unsubscribe', { token: token }).then(function (data) {
       document.getElementById('preferences-section').hidden = true;
+      exitMagicLinkMode();
       showStatus('token-status', messageFrom(data,
         'You have been unsubscribed. You can subscribe again any time from this page.'));
       document.getElementById('token-status').scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -454,6 +493,7 @@
   // Token links from email. Confirming is the double opt-in click; a
   // preferences/unsubscribe link only reveals the preferences UI — it never
   // unsubscribes by itself, so mail-scanner prefetching cannot cancel anyone.
+  if (token) enterMagicLinkMode();
   if (token && action === 'confirm') {
     showStatus('token-status', 'Confirming your subscription…');
     request('/confirm?token=' + encodeURIComponent(token), { method: 'GET' })
@@ -463,6 +503,7 @@
         return loadPreferences().catch(function () { /* confirmed; preferences can be reopened by magic link */ });
       })
       .catch(function (err) {
+        exitMagicLinkMode();
         showStatus('token-status',
           err.message + ' The link may have expired — subscribe again below to get a fresh confirmation link.', true);
       });
@@ -470,10 +511,11 @@
     showStatus('token-status', 'Opening your preferences…');
     loadPreferences().then(function () {
       showStatus('token-status', action === 'unsubscribe'
-        ? 'Use the Unsubscribe button below to stop all website-update emails.'
+        ? 'Choose Unsubscribe below and save to stop all website-update emails.'
         : 'Your preferences are below.');
       document.getElementById('preferences-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }).catch(function (err) {
+      exitMagicLinkMode();
       showStatus('token-status',
         err.message + ' The link may have expired — request a fresh preferences link below.', true);
     });
