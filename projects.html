@@ -6969,7 +6969,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3 id="custom-domain-email-hello-watcher-openrc-20261210">Follow-up: hello-mail-watcher Now a Persistent OpenRC Service (December 10, 2026)</h3>
 <p>The watcher no longer depends on a manually started process. It is now installed as a persistent <strong>OpenRC</strong> service on the NUC &mdash; the NUC runs OpenRC, not systemd &mdash; enabled in the <code>default</code> runlevel so it starts automatically at boot. <code>supervise-daemon</code> watches it and restarts it if it exits, and it runs as the <code>avanek</code> user rather than root. The manually started process was replaced by the service, which was verified live and polling the mailbox after the switch.</p>
 <p>Its SQLite state database (<code>state.db</code>) stays on disk across the change, so the one-time rules survive restarts and reboots: a sender who already received the hello@ note does not get a second one just because the service restarted.</p>
-<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek requested that the watcher be made persistent. <strong>Muse</strong> installed the OpenRC service and verified it live.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek requested that the watcher be made persistent. <strong>Muse</strong> installed the OpenRC service and verified it live. <span class="commit-stamp">(commit 257300d)</span></p>
 </section>
 
 <section class="project-entry" aria-labelledby="gmail-spam-title">
