@@ -1,0 +1,484 @@
+<!doctype html>
+<!-- This website template was created by: Andrew Van Ek -->
+<html lang="en">
+	<head>
+		<title>Website updates by email | Andrew Van Ek</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="css/styles.css?v=20261203-favicon">
+		<link rel="icon" href="favicon.ico" sizes="any">
+		<link rel="icon" href="favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="apple-touch-icon.png">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<meta name="description" content="Optional website-update email digest from Andrew Van Ek. Double opt-in by magic link; manage preferences only from a link sent to your own inbox.">
+
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website">
+		<meta property="og:url" content="https://andrewtvanekportfolio.online/updates.html">
+		<meta property="og:title" content="Website updates by email | Andrew Van Ek Portfolio">
+		<meta property="og:description" content="Get a daily or weekly email digest when Andrew publishes website updates. Confirm from your own inbox — no account or password.">
+		<meta property="og:image" content="https://andrewtvanekportfolio.online/images/andrewvanek.jpg">
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image">
+		<meta property="twitter:url" content="https://andrewtvanekportfolio.online/updates.html">
+		<meta property="twitter:title" content="Website updates by email | Andrew Van Ek Portfolio">
+		<meta property="twitter:description" content="Get a daily or weekly email digest when Andrew publishes website updates. Confirm from your own inbox — no account or password.">
+		<meta property="twitter:image" content="https://andrewtvanekportfolio.online/images/andrewvanek.jpg">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/footer.css?v=20261126-site-audit-446">
+<style>
+.updates-main{max-width:760px;margin:0 auto;gap:16px}
+.updates-hero h1{margin:6px 0 10px;font-size:clamp(1.6rem,4vw,2.1rem)}
+.updates-hero h2{margin:0 0 10px;border-bottom:0;font-size:1.25rem}
+.updates-main p,.updates-main a{overflow-wrap:anywhere}
+.updates-form{display:grid;gap:16px;margin-top:14px}
+.updates-field{display:grid;gap:6px}
+.updates-field label,.updates-form legend{font-weight:700}
+.updates-form fieldset{border:1px solid #d5e0eb;border-radius:8px;padding:12px 14px;margin:0}
+.updates-choices{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:6px}
+.updates-choices label{font-weight:400;display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.updates-form input[type="email"]{box-sizing:border-box;width:100%;padding:11px 13px;border:1px solid #9db8cf;border-radius:8px;background:#fff;color:#17212b;font:inherit}
+.updates-form input[type="email"]:focus{outline:3px solid #bcd8f5;outline-offset:1px;border-color:#0056b3}
+.updates-form input[type="checkbox"],.updates-form input[type="radio"]{width:18px;height:18px;accent-color:#0056b3}
+.updates-honeypot{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.updates-status{margin-top:14px;padding:12px 14px;border-radius:8px;background:#eef6ff;border:1px solid #bcd8f5}
+.updates-status[hidden]{display:none}
+.updates-status.is-error{background:#fdf0f0;border-color:#efc2c2}
+.updates-actions{display:flex;flex-wrap:wrap;gap:10px}
+.updates-actions .btn{font:inherit}
+.updates-actions .btn[disabled]{opacity:.6;cursor:wait}
+.updates-danger{background:#fff;color:#a11!important;border:1px solid #c66}
+.updates-danger:hover{background:#fdf0f0}
+.updates-note{font-size:.95rem}
+@media (max-width:480px){.updates-main .contact-card{padding:16px}.updates-actions .btn{width:100%;text-align:center}}
+</style>
+</head>
+
+	<body>
+		<div class="container">
+						<nav class="tablet-desktop">
+			<ul id="site-navigation">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="projects.html">Projects</a></li>
+				<li><a href="featured-exchange.html">Featured Exchange</a></li>
+				<li><a href="gallery.html">Gallery</a></li>
+				<li class="nav-item-dropdown">
+					<button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+						AI Labs <span class="nav-arrow" aria-hidden="true">&#9662;</span>
+					</button>
+					<ul class="nav-dropdown-menu">
+						<li><a href="chat.html">Class &amp; Service Desk Bot</a></li>
+						<li><a href="lab.html">Live AI Lab</a></li>
+						<li><a href="council.html">AI Chatroom</a></li>
+						<li><a href="moltbook.html">Moltbook Agent</a></li>
+						<li><a href="sudoku.html">Sudoku Logic Solver</a></li>
+						<li><a href="ai-predictor.html">Neural Coin Predictor</a></li>
+						<li><a href="code-runner.html">Code Runner &amp; Coach</a></li>
+<li><a href="ai-bias.html">AI Bias &amp; Fairness Lab</a></li>
+					</ul>
+				</li>
+				<li class="nav-item-dropdown">
+                    <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+                        Sims &amp; 3D <span class="nav-arrow" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <ul class="nav-dropdown-menu">
+						<li><a href="repair-shop.html">Cursed Repair Shop</a></li>
+						<li><a href="incident-sim.html">Homelab Incident Simulator</a></li>
+						<li><a href="fleet.html">Hardware Fleet &amp; 3D Setup</a></li>
+						<li><a href="map.html">3D Knowledge Map</a></li>
+						<li><a href="globe.html">3D Underwater Fiber Map</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item-dropdown">
+					<button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+						Systems &amp; Stats <span class="nav-arrow" aria-hidden="true">&#9662;</span>
+					</button>
+					<ul class="nav-dropdown-menu">
+						<li><a href="stats.html">Stats for Nerds</a></li>
+						<li><a href="status.html">Essential Services Status</a></li>
+						<li><a href="maintenance.html">Maintenance Log</a></li>
+						<li><a href="changelog.html">Changelog &amp; Releases</a></li>
+						<li><a href="clock.html">Homelab Desk Clock</a></li>
+						<li><a href="quotes.html">Quotes</a></li>
+						</ul>
+				</li>
+				<li class="nav-item-dropdown">
+					<button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+						Career &amp; About <span class="nav-arrow" aria-hidden="true">&#9662;</span>
+					</button>
+					<ul class="nav-dropdown-menu">
+						<li><a href="job.html">Skills &amp; Toolkit</a></li>
+						<li><a href="resume.html">Resume</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="contact.html">Contact</a></li>
+						<li><a href="sms-updates.html">SMS Assistant &amp; Updates</a></li>
+<li><a href="updates.html" aria-current="page">Email Updates</a></li>
+<li><a href="sms-privacy.html">SMS Privacy</a></li>
+<li><a href="sms-terms.html">SMS Terms</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+					</ul>
+				</li>
+			<li class="nav-item-search">
+				<a href="search.html" class="nav-search-link" id="nav-search-trigger" title="Search entire website (Ctrl+K or /)" aria-label="Search website">
+					<svg class="nav-search-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+					<span>Search</span>
+					<kbd class="nav-search-badge" aria-hidden="true">Ctrl+K</kbd>
+				</a>
+			</li>
+			</ul>
+		</nav>
+
+<main class="contact-main updates-main">
+<section class="contact-card updates-hero" aria-labelledby="updates-heading">
+ <p class="contact-eyebrow">Andrew Van Ek · Optional email updates</p>
+ <h1>Website updates by email</h1>
+ <h2 id="updates-heading">A digest, only when something changes.</h2>
+ <p>Get an email digest when Andrew publishes project or maintenance updates — daily or weekly, your choice. No email when there is nothing new to report. You can always read the <a href="changelog.html">changelog</a> without subscribing. Prefer texts? See <a href="sms-updates.html">website updates by text</a>.</p>
+ <p><strong>Double opt-in, no account:</strong> subscribing only sends a confirmation (magic) link to that inbox. Nothing is subscribed until the person who owns that inbox clicks the link — so nobody can sign someone else up, and there is no password to create.</p>
+ <div class="updates-status" id="token-status" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="contact-card" id="subscribe-section" aria-labelledby="subscribe-heading">
+ <span class="contact-card-label">Subscribe</span>
+ <h3 id="subscribe-heading">Choose your digest</h3>
+ <form class="updates-form" id="subscribe-form" novalidate>
+  <div class="updates-field">
+   <label for="subscribe-email">Email address</label>
+   <input type="email" id="subscribe-email" name="email" autocomplete="email" required placeholder="you@example.com">
+  </div>
+  <fieldset>
+   <legend>How often?</legend>
+   <div class="updates-choices">
+    <label><input type="radio" name="frequency" value="daily" checked> Daily digest</label>
+    <label><input type="radio" name="frequency" value="weekly"> Weekly digest</label>
+   </div>
+  </fieldset>
+  <fieldset>
+   <legend>What topics?</legend>
+   <div class="updates-choices">
+    <label><input type="checkbox" name="topics" value="projects" checked> Projects</label>
+    <label><input type="checkbox" name="topics" value="maintenance" checked> Maintenance</label>
+   </div>
+  </fieldset>
+  <div class="updates-honeypot" aria-hidden="true">
+   <label for="subscribe-website">Website (leave blank)</label>
+   <input type="text" id="subscribe-website" name="website" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="updates-actions">
+   <button class="btn" type="submit" id="subscribe-submit">Email me a confirmation link</button>
+  </div>
+  <p class="updates-note">We will email a confirmation link to that address. Your subscription starts only when you click it. Consent is optional and is not a condition of any purchase or access to this website. Every digest includes links to manage preferences and unsubscribe.</p>
+ </form>
+ <div class="updates-status" id="subscribe-status" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="contact-card" id="manage-section" aria-labelledby="manage-heading">
+ <span class="contact-card-label">Already subscribed?</span>
+ <h3 id="manage-heading">Manage preferences by magic link</h3>
+ <p>Preferences are <strong>not</strong> open to anyone who types an address here. Enter your email and we will send a private magic link to that inbox; only clicking that link opens your preferences, so nobody else can view, change, or cancel your subscription. The same kind of link confirms a new subscription (double opt-in).</p>
+ <form class="updates-form" id="manage-form" novalidate>
+  <div class="updates-field">
+   <label for="manage-email">Email address</label>
+   <input type="email" id="manage-email" name="email" autocomplete="email" required placeholder="you@example.com">
+  </div>
+  <div class="updates-honeypot" aria-hidden="true">
+   <label for="manage-website">Website (leave blank)</label>
+   <input type="text" id="manage-website" name="website" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="updates-actions">
+   <button class="btn btn-secondary" type="submit" id="manage-submit">Email me a preferences link</button>
+  </div>
+ </form>
+ <div class="updates-status" id="manage-status" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="contact-card" id="preferences-section" aria-labelledby="preferences-heading" hidden>
+ <span class="contact-card-label">Your preferences</span>
+ <h3 id="preferences-heading">Digest preferences</h3>
+ <p id="preferences-email" class="updates-note"></p>
+ <form class="updates-form" id="preferences-form" novalidate>
+  <fieldset>
+   <legend>How often?</legend>
+   <div class="updates-choices">
+    <label><input type="radio" name="pref-frequency" value="daily"> Daily digest</label>
+    <label><input type="radio" name="pref-frequency" value="weekly"> Weekly digest</label>
+   </div>
+  </fieldset>
+  <fieldset>
+   <legend>What topics?</legend>
+   <div class="updates-choices">
+    <label><input type="checkbox" name="pref-topics" value="projects"> Projects</label>
+    <label><input type="checkbox" name="pref-topics" value="maintenance"> Maintenance</label>
+   </div>
+  </fieldset>
+  <div class="updates-actions">
+   <button class="btn" type="submit" id="preferences-save">Save preferences</button>
+   <button class="btn updates-danger" type="button" id="unsubscribe-button">Unsubscribe</button>
+  </div>
+ </form>
+ <div class="updates-status" id="preferences-status" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="contact-card" aria-label="What you receive">
+ <span class="contact-card-label">What you receive</span>
+ <h3>A useful link, without the noise.</h3>
+ <p>Each digest links to what changed on the site for the topics you picked. Daily means at most one digest a day, and only on days with new updates; weekly rolls the week into one digest.</p>
+ <p>Questions? <a href="mailto:contact@andrewtvanekportfolio.online">contact@andrewtvanekportfolio.online</a> · <a href="privacy.html">Privacy Policy</a></p>
+</section>
+</main>
+
+			<footer>
+				<p class="footer-pill">&copy; 2026 Andrew Van Ek. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="mailto:contact@andrewtvanekportfolio.online">contact@andrewtvanekportfolio.online</a></p>
+				<p class="footer-pill">Last modified: <time datetime="2026-12-10T16:17:24-05:00">Dec 10, 2026, 4:17 PM EST</time></p>
+				<p class="footer-version footer-pill">Version v2.6.446 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
+			</footer>
+		</div>
+		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
+		<script src="scripts/script.js?v=20261206-availability"></script>
+<script>
+(function () {
+  'use strict';
+  var API_BASE = 'https://nucwol3-ssd.taile72a68.ts.net/email-updates';
+  var params = new URLSearchParams(window.location.search);
+  var token = params.get('token') || '';
+  var action = (params.get('action') || '').toLowerCase();
+
+  function showStatus(id, message, isError) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = message;
+    el.classList.toggle('is-error', !!isError);
+    el.hidden = false;
+  }
+
+  function messageFrom(data, fallback) {
+    if (!data) return fallback;
+    if (typeof data === 'string' && data.trim()) return data.trim();
+    var fields = ['message', 'detail', 'error', 'status'];
+    for (var i = 0; i < fields.length; i++) {
+      var value = data[fields[i]];
+      if (typeof value === 'string' && value.trim()) return value.trim();
+      if (Array.isArray(value) && value.length) {
+        return value.map(function (item) {
+          return (item && (item.msg || item.message)) || String(item);
+        }).join(' ');
+      }
+    }
+    return fallback;
+  }
+
+  function request(path, options) {
+    options = options || {};
+    options.headers = Object.assign({ 'Accept': 'application/json' }, options.headers || {});
+    return fetch(API_BASE + path, options).then(function (response) {
+      return response.text().then(function (text) {
+        var data = null;
+        if (text) {
+          try { data = JSON.parse(text); } catch (e) { data = text; }
+        }
+        if (!response.ok) {
+          throw new Error(messageFrom(data, 'Something went wrong (HTTP ' + response.status + '). Please try again.'));
+        }
+        return data;
+      });
+    }).catch(function (err) {
+      if (err instanceof TypeError) {
+        throw new Error('Could not reach the email-updates service. Please try again in a few minutes.');
+      }
+      throw err;
+    });
+  }
+
+  function postJson(path, payload) {
+    return request(path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+  }
+
+  function checkedValues(name) {
+    return Array.prototype.map.call(
+      document.querySelectorAll('input[name="' + name + '"]:checked'),
+      function (input) { return input.value; }
+    );
+  }
+
+  function selectedValue(name) {
+    var input = document.querySelector('input[name="' + name + '"]:checked');
+    return input ? input.value : '';
+  }
+
+  function setBusy(button, busy, busyText) {
+    if (!button) return;
+    if (busy) {
+      button.dataset.originalText = button.textContent;
+      button.textContent = busyText;
+      button.disabled = true;
+    } else {
+      button.textContent = button.dataset.originalText || button.textContent;
+      button.disabled = false;
+    }
+  }
+
+  function validEmail(input, statusId) {
+    var email = input.value.trim();
+    if (!email || !input.checkValidity()) {
+      showStatus(statusId, 'Please enter a valid email address.', true);
+      input.focus();
+      return '';
+    }
+    return email;
+  }
+
+  // Subscribe: double opt-in. This only asks the service to email a
+  // confirmation (magic) link; nothing is subscribed until it is clicked.
+  var subscribeForm = document.getElementById('subscribe-form');
+  subscribeForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var email = validEmail(document.getElementById('subscribe-email'), 'subscribe-status');
+    if (!email) return;
+    var topics = checkedValues('topics');
+    if (!topics.length) {
+      showStatus('subscribe-status', 'Pick at least one topic (projects or maintenance).', true);
+      return;
+    }
+    var button = document.getElementById('subscribe-submit');
+    setBusy(button, true, 'Sending…');
+    postJson('/subscribe', {
+      email: email,
+      frequency: selectedValue('frequency') || 'daily',
+      topics: topics,
+      website: document.getElementById('subscribe-website').value
+    }).then(function (data) {
+      showStatus('subscribe-status', messageFrom(data,
+        'Check your inbox: we sent a confirmation link to ' + email + '. Click it to start your subscription — nothing is subscribed until you do.'));
+      subscribeForm.reset();
+      document.querySelector('input[name="frequency"][value="daily"]').checked = true;
+      document.querySelectorAll('input[name="topics"]').forEach(function (input) { input.checked = true; });
+    }).catch(function (err) {
+      showStatus('subscribe-status', err.message, true);
+    }).then(function () { setBusy(button, false); });
+  });
+
+  // Manage preferences: request a magic link. Typing an address here never
+  // opens or changes anyone's preferences; only the link emailed to that
+  // inbox (with its token) can do that.
+  var manageForm = document.getElementById('manage-form');
+  manageForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var email = validEmail(document.getElementById('manage-email'), 'manage-status');
+    if (!email) return;
+    var button = document.getElementById('manage-submit');
+    setBusy(button, true, 'Sending…');
+    postJson('/preferences/request', {
+      email: email,
+      website: document.getElementById('manage-website').value
+    }).then(function (data) {
+      showStatus('manage-status', messageFrom(data,
+        'If that address is subscribed, a private preferences link is on its way to ' + email + '. Open it from that inbox to manage your digest.'));
+      manageForm.reset();
+    }).catch(function (err) {
+      showStatus('manage-status', err.message, true);
+    }).then(function () { setBusy(button, false); });
+  });
+
+  function applyPreferences(data) {
+    var prefs = (data && (data.preferences || data.subscription || data)) || {};
+    if (prefs.email) {
+      document.getElementById('preferences-email').textContent = 'Managing the digest for ' + prefs.email + '.';
+    }
+    var frequency = prefs.frequency || 'daily';
+    document.querySelectorAll('input[name="pref-frequency"]').forEach(function (input) {
+      input.checked = input.value === frequency;
+    });
+    var topics = prefs.topics || [];
+    if (topics && !Array.isArray(topics)) {
+      topics = Object.keys(topics).filter(function (key) { return topics[key]; });
+    }
+    document.querySelectorAll('input[name="pref-topics"]').forEach(function (input) {
+      input.checked = topics.indexOf(input.value) !== -1;
+    });
+    document.getElementById('preferences-section').hidden = false;
+  }
+
+  function loadPreferences() {
+    return request('/preferences?token=' + encodeURIComponent(token), { method: 'GET' })
+      .then(function (data) {
+        applyPreferences(data);
+        return data;
+      });
+  }
+
+  document.getElementById('preferences-form').addEventListener('submit', function (event) {
+    event.preventDefault();
+    var topics = checkedValues('pref-topics');
+    if (!topics.length) {
+      showStatus('preferences-status', 'Pick at least one topic, or use Unsubscribe to stop all email.', true);
+      return;
+    }
+    var button = document.getElementById('preferences-save');
+    setBusy(button, true, 'Saving…');
+    postJson('/preferences', {
+      token: token,
+      frequency: selectedValue('pref-frequency') || 'daily',
+      topics: topics
+    }).then(function (data) {
+      if (data && (data.frequency || data.topics || data.preferences || data.subscription)) {
+        applyPreferences(data);
+      }
+      showStatus('preferences-status', messageFrom(data, 'Preferences saved.'));
+    }).catch(function (err) {
+      showStatus('preferences-status', err.message, true);
+    }).then(function () { setBusy(button, false); });
+  });
+
+  document.getElementById('unsubscribe-button').addEventListener('click', function () {
+    if (!window.confirm('Unsubscribe from all website-update emails?')) return;
+    var button = document.getElementById('unsubscribe-button');
+    setBusy(button, true, 'Unsubscribing…');
+    postJson('/unsubscribe', { token: token }).then(function (data) {
+      document.getElementById('preferences-section').hidden = true;
+      showStatus('token-status', messageFrom(data,
+        'You have been unsubscribed. You can subscribe again any time from this page.'));
+      document.getElementById('token-status').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function (err) {
+      showStatus('preferences-status', err.message, true);
+    }).then(function () { setBusy(button, false); });
+  });
+
+  // Token links from email. Confirming is the double opt-in click; a
+  // preferences/unsubscribe link only reveals the preferences UI — it never
+  // unsubscribes by itself, so mail-scanner prefetching cannot cancel anyone.
+  if (token && action === 'confirm') {
+    showStatus('token-status', 'Confirming your subscription…');
+    request('/confirm?token=' + encodeURIComponent(token), { method: 'GET' })
+      .then(function (data) {
+        showStatus('token-status', messageFrom(data,
+          'Confirmed — you are subscribed. Your preferences are below; every digest also links here.'));
+        return loadPreferences().catch(function () { /* confirmed; preferences can be reopened by magic link */ });
+      })
+      .catch(function (err) {
+        showStatus('token-status',
+          err.message + ' The link may have expired — subscribe again below to get a fresh confirmation link.', true);
+      });
+  } else if (token) {
+    showStatus('token-status', 'Opening your preferences…');
+    loadPreferences().then(function () {
+      showStatus('token-status', action === 'unsubscribe'
+        ? 'Use the Unsubscribe button below to stop all website-update emails.'
+        : 'Your preferences are below.');
+      document.getElementById('preferences-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }).catch(function (err) {
+      showStatus('token-status',
+        err.message + ' The link may have expired — request a fresh preferences link below.', true);
+    });
+  }
+})();
+</script>
+	</body>
+</html>
