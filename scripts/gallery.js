@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 317 Workbench Captures across 6 Curated Categories
+ * - 319 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,73 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "lm-studio-glm-46v-flash-download-options",
+        title: "Browsing Local Model Options in LM Studio \u2014 GLM 4.6V Flash in GGUF and MLX \u2014 December 5, 2026",
+        category: "homelab",
+        categoryLabel: "Local AI & Model Downloads",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/lm-studio-glm-46v-flash-download-options.jpg",
+        thumb: "images/gallery/additions-2026-12-09/lm-studio-glm-46v-flash-download-options-thumb.jpg",
+        downloadFilename: "lm-studio-glm-46v-flash-download-options-2026-12-05.jpg",
+        tags: [
+            "LM Studio",
+            "GLM 4.6V Flash",
+            "GGUF",
+            "MLX",
+            "Local AI",
+            "Vision Models"
+        ],
+        summary: "The model-shopping screen from a December 5, 2026 LM Studio session: GLM 4.6V Flash, a 9B vision-and-reasoning model from zai-org, offered in two formats and seven quantizations \u2014 GGUF builds (Q4_K_M at 7.95 GB, Q6_K at 10.05 GB, Q8_0 at 11.79 GB) for llama.cpp-style runtimes and MLX builds (4bit at 7.09 GB, 6bit at 9.44 GB, 8bit at 11.79 GB) tuned for Apple silicon, with the MLX 4bit build selected. The capability row is the part that matters: Vision, Tool Use, and Reasoning \u2014 a multimodal model that can take images, screenshots, and document pages as tool inputs directly, exactly the profile the homelab\u2019s local-AI pipelines keep shopping for.",
+        sandboxObservation: "The LM Studio model page for GLM 4.6V Flash: header chips reading PARAMS 9B, ARCH glm4v, DOMAIN llm, and FORMAT GGUF/MLX, with capability badges for Vision, Tool Use, and Reasoning; below, the open download-options menu lists the GGUF and MLX builds with their file sizes, the MLX 4bit row checked; the left rail shows download counts and ages for sibling models from zai-org.",
+        technicalBreakdown: "The format split is the real decision on this screen. GGUF quantizations trade a little fidelity for size inside the llama.cpp ecosystem, while MLX builds run on Apple\u2019s own framework on the Mac. At 7.09 GB the MLX 4bit build fits comfortably in the MacBook Air\u2019s unified memory alongside everything else the machine runs; the 8bit builds roughly double the footprint for a quality step the pipelines would rarely notice. Vision plus tool use is the headline \u2014 a local model that can look at a screenshot and act on it is a missing piece for several of Andrew\u2019s automation projects.",
+        defensePlaybook: [
+            "Original file: LM Studio browsing for model options bit.png.",
+            "Original dimensions: 1554 \u00D7 1084 pixels.",
+            "Captured December 5, 2026, during a local-model evaluation session on the Mac.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 9, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "The frame shows only a public model catalog page \u2014 model names, formats, and file sizes. No accounts, keys, or private files appear.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
+{
+        id: "securing-router-admin-password-tplink",
+        title: "Securing the Router\u2019s Admin Password \u2014 TP-Link Archer AX3000 Account Management \u2014 December 4, 2026",
+        category: "security",
+        categoryLabel: "Network Security & Router Hardening",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-09/securing-router-admin-password-tplink.jpg",
+        thumb: "images/gallery/additions-2026-12-09/securing-router-admin-password-tplink-thumb.jpg",
+        downloadFilename: "securing-router-admin-password-tplink-2026-12-04.jpg",
+        tags: [
+            "TP-Link Archer AX3000",
+            "Router Administration",
+            "Password Hygiene",
+            "Tailscale",
+            "Network Security"
+        ],
+        summary: "The router hardening screen from December 4, 2026: the TP-Link Archer AX3000\u2019s Administration page, under Advanced and System Tools, reached through the NUC\u2019s Tailscale printer/router relay, with the Account Management form open to set a new administrator password. The same page tells the rest of the hardening story: local management via HTTPS is on, remote management from the internet is off, and default password recovery is disabled \u2014 the router\u2019s front door gets a real password while its internet-facing door stays shut.",
+        sandboxObservation: "Safari on the Mac showing the TP-Link admin interface served through the tailnet relay: the Advanced tab with Account Management at the top \u2014 Old Password, New Password with its Low/Middle/High strength meter, and Confirm Password fields, all empty \u2014 then Default Password Recovery (disabled), Local Management (HTTPS on, access for all LAN devices on), and Remote Management (not enabled). The footer reads Firmware Version 1.0.6 Build 20230831, Hardware Version Archer AX3000 v1.0.",
+        technicalBreakdown: "Three settings on one page carry the whole posture. HTTPS-only local management keeps admin traffic encrypted on the LAN, disabled remote management means the admin panel does not exist from the internet side at all, and the password change itself retires whatever the router shipped with or previously used. The page arrives through the NUC\u2019s custom relay \u2014 tailnet HTTPS in, the router\u2019s own HTTPS out \u2014 the same plumbing that serves the home printer, so the router keeps no exposure beyond the tailnet.",
+        defensePlaybook: [
+            "Original file: securing-router-admin-password.png.",
+            "Original dimensions: 1922 \u00D7 1074 pixels.",
+            "Captured December 4, 2026, during the router administration session.",
+            "Staged by Andrew in the WebsiteAdditions folder; published December 9, 2026."
+        ],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "All three password fields are empty in the frame \u2014 the capture shows the form, not a credential. The browser chrome shows the tailnet relay hostname and a Gmail tab title carrying Andrew\u2019s email address, both already matters of record on this site; no password, key, or private content appears.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek. Captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "thinkpad-w500-fan-exposed",
         title: "The Fan, Exposed at Last \u2014 and the Connector Still Fighting Back \u2014 December 9, 2026",

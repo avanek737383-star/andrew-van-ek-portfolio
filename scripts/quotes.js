@@ -969,6 +969,214 @@
 			"context": "The companion line to Andrew's learning motto, coined December 4, 2026 \u2014 \u2018I don't know\u2019 is where learning starts, as long as the sentence doesn't end there.",
 			"projectTitle": "Andrew Van Ek \u2014 Learning Philosophy",
 			"projectHref": "index.html"
+		},
+		{
+			"id": "may-your-sql-injections-be-caught-by-snort",
+			"quote": "May your SQL injections always be caught by Snort before the attacker finds UNION SELECT.",
+			"category": "Security & Forensics",
+			"context": "An intrusion detection blessing for anyone who has watched a Snort rule fire on exactly the payload it was written for.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "access-control-questions-acl-vs-capability",
+			"quote": "May your access control questions always be ACL vs Capability List and not some obscure thing buried on slide 137.",
+			"category": "College & Computing",
+			"context": "For information assurance exams, where the difference between an access control list and a capability list is fair game and slide 137 is not.",
+			"projectTitle": "College & Computing Field Notes",
+			"projectHref": "about.html"
+		},
+		{
+			"id": "may-your-bell-lapadula-stay-no-read-up",
+			"quote": "May your Bell-LaPadula stay 'No Read Up, No Write Down' and not become 'No Remembering, No Points.'",
+			"category": "Security & Forensics",
+			"context": "The Bell-LaPadula confidentiality model is two rules long; the exam version adds a third, unwritten one about memory.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-passwords-never-be-stored-in-plaintext",
+			"quote": "May your passwords never be stored in plaintext.",
+			"category": "Security & Forensics",
+			"context": "The shortest possible postmortem for a depressing number of real-world credential breaches.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-hashes-have-good-collision-resistance",
+			"quote": "May your hashes have good collision resistance.",
+			"category": "Security & Forensics",
+			"context": "A blessing for every fingerprint, checksum, and password hash quietly holding the modern internet together.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-detectors-have-low-false-positives",
+			"quote": "May your detectors have low false positives.",
+			"category": "Security & Forensics",
+			"context": "An intrusion detector that cries wolf on every port scan trains its operator to ignore the one alert that matters.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "security-commandment-one-patch-thy-systems",
+			"quote": "Security Commandment #1: Thou shalt patch thy systems.",
+			"category": "Laws & Axioms",
+			"context": "The first and greatest commandment of systems administration, from which all other security guidance descends.",
+			"projectTitle": "Andrew Van Ek \u2014 Homelab Axioms",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "security-commandment-two-see-commandment-one",
+			"quote": "Security Commandment #2: If Commandment #1 is ignored, see Commandment #1.",
+			"category": "Laws & Axioms",
+			"context": "The complete patch-management policy, in two lines, with no exceptions process.",
+			"projectTitle": "Andrew Van Ek \u2014 Homelab Axioms",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-patches-beat-the-vulnerability-scanner",
+			"quote": "May your patches be installed before the vulnerability scanner finds them.",
+			"category": "Security & Forensics",
+			"context": "The race every administrator runs monthly: the patch cycle versus the scanner's findings report.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-certificates-never-expire-at-2am",
+			"quote": "May your certificates never expire at 2:00 AM on a holiday weekend.",
+			"category": "Security & Forensics",
+			"context": "Certificate expirations observe a strict schedule: nights, weekends, and holidays, in that order.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-backups-actually-restore",
+			"quote": "May your backups actually restore.",
+			"category": "Storage & Recovery",
+			"context": "A backup is a rumor until the day a restore succeeds; this blessing is for the verification, not the copy.",
+			"projectTitle": "Homelab Storage & Recovery",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "may-your-ips-signatures-be-updated",
+			"quote": "May your IPS signatures be updated.",
+			"category": "Security & Forensics",
+			"context": "An intrusion prevention system with a three-year-old threat database can stop every attack from three years ago.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "fin-hangs-up-politely-rst-pulls-the-phone-line",
+			"quote": "FIN is hanging up politely. RST is pulling the phone line out of the wall.",
+			"category": "Networking & DNS",
+			"context": "The whole difference between a graceful TCP teardown and an IPS-injected reset, in one telephone analogy.",
+			"projectTitle": "Networking & DNS",
+			"projectHref": "projects.html"
+		},
+		{
+			"id": "may-your-ips-be-inline-not-on-a-span-port",
+			"quote": "May your IPS actually be inline and not accidentally plugged into a forgotten SPAN port while confidently claiming it's protecting the network.",
+			"category": "Security & Forensics",
+			"context": "An IPS on a monitor port can watch every attack succeed in high definition; prevention requires sitting in the traffic path.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-tcp-resets-reset-the-attacker",
+			"quote": "May your TCP resets reset the attacker and not the production database.",
+			"category": "Security & Forensics",
+			"context": "An injected RST packet is indiscriminate about which endpoint's day it ruins; aim is a professional virtue.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-firewall-rules-have-human-comments",
+			"quote": "May your firewall rules have comments written by a human.",
+			"category": "Security & Forensics",
+			"context": "Every uncommented rule is a future archaeology project with production consequences.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-siem-alerts-be-actionable",
+			"quote": "May your SIEM alerts be actionable instead of 4,000 copies of 'port 443 was used.'",
+			"category": "Security & Forensics",
+			"context": "Alert volume is not situational awareness; a SIEM that reports everything has reported nothing.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-voice-transcribers-stay-in-this-dimension",
+			"quote": "May your voice transcribers transcribe words from this dimension.",
+			"category": "AI & Local Models",
+			"context": "Speech-to-text remains the only software category whose errors read like dispatches from a parallel universe.",
+			"projectTitle": "AI Labs & Diagnostics",
+			"projectHref": "lab.html"
+		},
+		{
+			"id": "ids-observes-ips-prevents-firewall-refuses-siem-emails",
+			"quote": "IDS: 'I have observed a crime.' IPS: 'I have prevented a crime.' Firewall: 'I never let them in.' SIEM: 'I have generated 73 emails about the crime.'",
+			"category": "Security & Forensics",
+			"context": "Four security appliances introduce themselves; only one of them measures success in notifications sent.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-honeypot-remain-isolated",
+			"quote": "May your honeypot remain isolated and your domain controller remain a mythical creature attackers can never find.",
+			"category": "Security & Forensics",
+			"context": "The two-part ideal of network defense: the decoy is easy to find, and the crown jewels are folklore.",
+			"projectTitle": "Security & Everyday Computing",
+			"projectHref": "quotes.html"
+		},
+		{
+			"id": "may-your-packets-be-routed-blackboard-microwave-timer",
+			"quote": "May your packets be routed, may your USB survive, and may your Blackboard stay online longer than a microwave timer.",
+			"category": "College & Computing",
+			"context": "A three-part blessing for students whose coursework depends on routing, removable media, and an LMS with a sense of timing.",
+			"projectTitle": "College & Computing Field Notes",
+			"projectHref": "about.html"
+		},
+		{
+			"id": "may-your-thinkpad-post",
+			"quote": "May your ThinkPad POST.",
+			"category": "Thermals & Hardware",
+			"context": "The shortest prayer in hardware repair, said over a certain $15 ThinkPad W500 more nights than anyone counted.",
+			"projectTitle": "ThinkPad W500 Onboarding \u2014 TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "may-your-ptm7950-earn-its-keep",
+			"quote": "May your PTM7950 earn its keep.",
+			"category": "Thermals & Hardware",
+			"context": "Phase-change thermal pads ask for one thing \u2014 a few honest heat cycles \u2014 and then quietly outperform paste for years.",
+			"projectTitle": "ThinkPad W500 Onboarding \u2014 TKPD2009",
+			"projectHref": "projects.html#thinkpad-w500-tkpd2009-title"
+		},
+		{
+			"id": "may-your-one-more-topic-not-become-a-thinkpad-investigation",
+			"quote": "May your 'I'll just review one more topic real quick' not turn into a ThinkPad investigation at 2 AM.",
+			"category": "Philosophy & Mindset",
+			"context": "Every study session ends with one final topic; every ThinkPad investigation begins the same way.",
+			"projectTitle": "Andrew Van Ek \u2014 Homelab Philosophy",
+			"projectHref": "index.html"
+		},
+		{
+			"id": "may-your-cool-if-not-eat-the-whole-day",
+			"quote": "May your 'you know what it'd be cool if...' not turn into a situation where you go to sleep and wake up on the same day.",
+			"category": "Philosophy & Mindset",
+			"context": "Andrew's own coinage, earned honestly: the most dangerous sentence in computing is the one that starts as a five-minute curiosity.",
+			"projectTitle": "Andrew Van Ek \u2014 Homelab Philosophy",
+			"projectHref": "index.html"
+		},
+		{
+			"id": "may-your-side-quests-remain-side-quests",
+			"quote": "May your side quests remain side quests.",
+			"category": "Philosophy & Mindset",
+			"context": "Filed next to the dangerous words 'I wonder if...', which have launched more side quests than the entirety of Skyrim.",
+			"projectTitle": "Andrew Van Ek \u2014 Homelab Philosophy",
+			"projectHref": "index.html"
 		}
 	];
 
