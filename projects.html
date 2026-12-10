@@ -7012,6 +7012,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3 id="custom-domain-email-updates-polish-20261210">Follow-up: Updates Page Polish (December 10, 2026)</h3>
 <p>Andrew&rsquo;s screenshot review tightened the <a href="updates.html">updates page</a>: a two-column card grid on desktop/tablet (stacking only on mobile) cuts the wasted space, magic-link visitors now see only their preferences instead of the Subscribe form too, and preferences gained an Unsubscribe radio beside Daily/Weekly &mdash; selecting it disables the topic checkboxes, and Save unsubscribes. A redundant contact line duplicating the footer was removed.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek directed the layout and preference fixes. <strong>Muse</strong> implemented and verified them live. <span class="commit-stamp">(commit 9fb4256)</span></p>
+<h3 id="custom-domain-email-updates-confirm-20261210">Follow-up: Confirmation Emails, One Unsubscribe (December 10, 2026)</h3>
+<p>The separate Unsubscribe button is gone &mdash; the Unsubscribe radio under &ldquo;How often?&rdquo; is now the single way out, and Save carries it out. Verifying a magic link now triggers a welcome email from <code>hello@andrewtvanekportfolio.online</code> confirming the selected frequency and topics, and a successful unsubscribe gets its own confirmation email, so subscribers always have a receipt. Magic links are now single-use and expire 15 minutes after being sent; managing again means requesting a fresh link.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek specified removing the duplicate button and adding both confirmation emails. <strong>Muse</strong> implemented and verified them live. <span class="commit-stamp">(commit 31e32fd)</span></p>
 </section>
 
 <section class="project-entry" aria-labelledby="gmail-spam-title">

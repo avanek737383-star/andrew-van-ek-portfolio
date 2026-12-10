@@ -185,7 +185,7 @@
 <section class="contact-card" id="manage-section" aria-labelledby="manage-heading">
  <span class="contact-card-label">Already subscribed?</span>
  <h3 id="manage-heading">Manage preferences by magic link</h3>
- <p>Preferences are <strong>not</strong> open to anyone who types an address here. Enter your email and we will send a private magic link to that inbox; only clicking that link opens your preferences, so nobody else can view, change, or cancel your subscription. The same kind of link confirms a new subscription (double opt-in).</p>
+ <p>Preferences are <strong>not</strong> open to anyone who types an address here. Enter your email and we will send a private magic link to that inbox; only clicking that single-use link (expires in 15 minutes) opens your preferences, so nobody else can view, change, or cancel your subscription. The same kind of link confirms a new subscription (double opt-in).</p>
  <form class="updates-form" id="manage-form" novalidate>
   <div class="updates-field">
    <label for="manage-email">Email address</label>
@@ -224,7 +224,6 @@
   </fieldset>
   <div class="updates-actions">
    <button class="btn" type="submit" id="preferences-save">Save preferences</button>
-   <button class="btn updates-danger" type="button" id="unsubscribe-button">Unsubscribe</button>
   </div>
  </form>
  <div class="updates-status" id="preferences-status" role="status" aria-live="polite" hidden></div>
@@ -251,6 +250,7 @@
   var API_BASE = 'https://nucwol3-ssd.taile72a68.ts.net/email-updates';
   var params = new URLSearchParams(window.location.search);
   var token = params.get('token') || '';
+  var sessionToken = '';
   var action = (params.get('action') || '').toLowerCase();
 
   function showStatus(id, message, isError) {
@@ -417,6 +417,7 @@
   }
 
   function applyPreferences(data) {
+    if (data && data.session_token) sessionToken = data.session_token;
     var prefs = (data && (data.preferences || data.subscription || data)) || {};
     if (prefs.email) {
       document.getElementById('preferences-email').textContent = 'Managing the digest for ' + prefs.email + '.';
@@ -451,7 +452,18 @@
   document.getElementById('preferences-form').addEventListener('submit', function (event) {
     event.preventDefault();
     if (selectedValue('pref-frequency') === 'unsubscribe') {
-      document.getElementById('unsubscribe-button').click();
+      if (!window.confirm('Unsubscribe from all website-update emails?')) return;
+      var ub = document.getElementById('preferences-save');
+      setBusy(ub, true, 'Unsubscribing…');
+      postJson('/unsubscribe', { token: sessionToken }).then(function (data) {
+        document.getElementById('preferences-section').hidden = true;
+        exitMagicLinkMode();
+        showStatus('token-status', messageFrom(data,
+          'You have been unsubscribed. A confirmation email is on its way. You can subscribe again any time from this page.'));
+        document.getElementById('token-status').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }).catch(function (err) {
+        showStatus('preferences-status', err.message, true);
+      }).then(function () { setBusy(ub, false); });
       return;
     }
     var topics = checkedValues('pref-topics');
@@ -462,7 +474,7 @@
     var button = document.getElementById('preferences-save');
     setBusy(button, true, 'Saving…');
     postJson('/preferences', {
-      token: token,
+      token: sessionToken,
       frequency: selectedValue('pref-frequency') || 'daily',
       topics: topics
     }).then(function (data) {
@@ -470,21 +482,6 @@
         applyPreferences(data);
       }
       showStatus('preferences-status', messageFrom(data, 'Preferences saved.'));
-    }).catch(function (err) {
-      showStatus('preferences-status', err.message, true);
-    }).then(function () { setBusy(button, false); });
-  });
-
-  document.getElementById('unsubscribe-button').addEventListener('click', function () {
-    if (!window.confirm('Unsubscribe from all website-update emails?')) return;
-    var button = document.getElementById('unsubscribe-button');
-    setBusy(button, true, 'Unsubscribing…');
-    postJson('/unsubscribe', { token: token }).then(function (data) {
-      document.getElementById('preferences-section').hidden = true;
-      exitMagicLinkMode();
-      showStatus('token-status', messageFrom(data,
-        'You have been unsubscribed. You can subscribe again any time from this page.'));
-      document.getElementById('token-status').scrollIntoView({ behavior: 'smooth', block: 'center' });
     }).catch(function (err) {
       showStatus('preferences-status', err.message, true);
     }).then(function () { setBusy(button, false); });
@@ -500,7 +497,7 @@
       .then(function (data) {
         showStatus('token-status', messageFrom(data,
           'Confirmed — you are subscribed. Your preferences are below; every digest also links here.'));
-        return loadPreferences().catch(function () { /* confirmed; preferences can be reopened by magic link */ });
+        applyPreferences(data);
       })
       .catch(function (err) {
         exitMagicLinkMode();
