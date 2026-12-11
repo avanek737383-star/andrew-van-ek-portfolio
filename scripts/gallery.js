@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 333 Workbench Captures across 6 Curated Categories
+ * - 334 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-first-time",
+        title: "Getting Ready to Run Windows for the First Time \u2014 Windows 98 SE \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-98-se-first-time.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-98-se-first-time-thumb.jpg",
+        downloadFilename: "windows-98-se-first-time-2026-12-11.jpg",
+        tags: ["Windows 98 SE", "UTM", "First Boot", "Virtual Machine", "Retro Computing", "macOS"],
+        summary: "December 11, 2026, 4:19 PM: Setup has finished copying files and restarted into the classic Windows 98 splash screen in UTM \u2014 \u201CGetting ready to run Windows for the first time.\u201D",
+        sandboxObservation: "The Windows 98 SE UTM window shows the full-screen Microsoft Windows 98 splash: the waving four-pane flag dissolving into pixels over a cloudy sky, with \u201CGetting ready to run Windows for the first time\u201D along the bottom.",
+        technicalBreakdown: "This is the first-boot moment of the install: file copying is done, Setup has restarted the virtual machine, and Windows 98 is about to detect hardware and finalize settings on the emulated period hardware. The splash screen is the payoff shot of the whole install sequence.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 4.19.49 PM.png.", "Original dimensions: 1322 \u00D7 896 pixels.", "Captured December 11, 2026, during the Windows 98 SE install in UTM.", "No passwords, codes, or network identifiers visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or network identifiers visible. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine, is installing Windows 98 SE, and supplied the capture. Muse (Meta) authored the gallery, project, and maintenance entries."
+    },
 {
         id: "windows-98-se-welcome-copying",
         title: "Welcome to Microsoft Windows 98 \u2014 Copying Files, 37 Minutes to Go \u2014 December 11, 2026",
