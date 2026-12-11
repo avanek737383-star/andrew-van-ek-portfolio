@@ -102,6 +102,41 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="onefive-consolidation-title">
+<h2 id="onefive-consolidation-title">ONEFIVE Consolidation &mdash; One Drive, Finally Sorted</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>ONEFIVE &middot; Storage Audit &middot; Deduplication &middot; File Organization &middot; Canonical Homes &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p>Think of ONEFIVE as a house that kept gaining rooms. Every collection that arrived got a numbered folder and a sensible home &mdash; and then, over years of copying, syncing, zipping, and &ldquo;I will sort this later,&rdquo; extra rooms appeared between the numbered ones, the same theme moved into three of them, and a few things never got a room at all. Andrew asked for an audit of the whole drive and a plan to consolidate the odds and ends, with one hard rule: <strong>nothing is deleted without his permission</strong>.</p>
+<h3>The audit (December 11, 2026)</h3>
+<p>The drive is a 466G volume with 407G used and 60G free &mdash; 88% full, close enough to capacity that sorting is no longer just tidiness. The files themselves total <strong>380.8 GiB across 66,064 files in 3,099 directories</strong>, 231 of those directories empty. The biggest residents explain where the space went:</p>
+<ul>
+<li>Wii ISOs &mdash; 72 GiB</li>
+<li>Google Photos &mdash; 59.6 GiB</li>
+<li>The music pool &mdash; 44.9 GiB</li>
+<li>WiiU &mdash; 43.8 GiB</li>
+<li>Software &mdash; 43.3 GiB, including a 24 GiB macOS Tahoe ISO</li>
+<li>Backups &mdash; 28.1 GiB</li>
+<li>ROMs/BIOS &mdash; 27.5 GiB</li>
+<li>The Heyboer zip &mdash; 22 GiB, a single 21.5 GiB zip file</li>
+<li>iCloud Photos &mdash; 6.4 GiB; 3DS &mdash; 6 GiB; Z10 music &mdash; 5.3 GiB; <code>_TEMP</code> &mdash; 5.2 GiB</li>
+<li><code>67. Misc</code> &mdash; 4.1 GiB, and very much the dumpster drawer</li>
+</ul>
+<h3>What the audit found</h3>
+<p>The organizing scheme is sound &mdash; numbered folders 00 through 31 &mdash; but it has accreted a shadow scheme alongside it: Z, Z1, Z2, Z3, Z4, Z9, Z10, and Z100, plus <code>67. Misc</code> and unnumbered folders including <code>Fishbeck</code>, <code>MayBeDif</code>, <code>iCloud_Photos</code>, <code>salvaged_photos</code>, and <code>Misc HomeDell</code>. Themes repeat across homes: Fishbeck material lives in three places (<code>Fishbeck</code>, <code>24. Fishbeck</code>, and <code>21. misc fishbeck stuf</code>), and music is spread across the 00 pool, Z2, Z10, and the Z CD lists.</p>
+<p>Inside <code>67. Misc</code>, Google-Drive-style timestamped duplicates sit in pairs &mdash; NTLite, Minecraft, XP/Vista material, and Windows sounds each appear twice &mdash; and Google Photos carries a run of <code>Untitled(n)</code> albums. The drive root has loose files that never got filed, including a 2.2 GiB <em>Treasure Planet</em> mkv, an XP update exe, and sync bat files. The usual cross-platform junk is everywhere: <code>.DS_Store</code>, <code>._*</code> AppleDouble files, <code>Thumbs.db</code>, <code>desktop.ini</code>, and <code>__MACOSX</code> folders. A first duplicate pass found 34 duplicate basename-and-size groups over 10 MiB, worth roughly 5.16 GiB if the copies prove identical &mdash; the single biggest candidate is <code>naomi.zip</code>, 3 GiB, present twice. One Windows 7 cursor pack in <code>67. Misc</code> is flagged as a delete candidate, pending Andrew&rsquo;s permission; nothing has been deleted.</p>
+<h3>The plan</h3>
+<ol>
+<li><strong>Manifest and hash:</strong> inventory everything and hash contents, so every later decision rests on what files actually are, not what they are named.</li>
+<li><strong>Junk sweep:</strong> clear the <code>.DS_Store</code>/<code>._*</code>/<code>Thumbs.db</code>/<code>desktop.ini</code>/<code>__MACOSX</code> layer and the empty directories.</li>
+<li><strong>Fold duplicate themes home:</strong> merge the repeated-theme folders &mdash; the three Fishbecks, the scattered music, the unnumbered strays &mdash; into their numbered canonical homes.</li>
+<li><strong>Deduplicate by exact hash:</strong> identical content collapses to one copy, starting with the 34 large duplicate groups.</li>
+<li><strong>Triage the holding areas:</strong> work through <code>_TEMP</code> and the Z-folder miscellany item by item.</li>
+<li><strong>Big-file review:</strong> a deliberate pass over the largest residents, where a single decision frees more than a thousand small ones.</li>
+</ol>
+<p><strong>Status:</strong> In progress, started December 11, 2026. The audit and plan are done; no deletions have been made, and none will be without Andrew&rsquo;s permission. The goal is the organizing principle behind the rest of this infrastructure: one canonical home for everything, instead of a million things in a million different places &mdash; this time applied to the drive everything else lives on.</p>
+<p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; directed the audit and set the no-deletes-without-permission rule. Muse &mdash; audited the drive, built the consolidation plan, and wrote this entry.</p>
+<ul class="chips"><li>ONEFIVE</li><li>Storage Audit</li><li>Deduplication</li><li>File Organization</li><li>Canonical Homes</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="music-reorganization-overhaul-title">
 <h2 id="music-reorganization-overhaul-title">Music Re-organization Overhaul &mdash; One Library, Finally Sorted</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Music Library &middot; ONEFIVE &middot; Apple Music &middot; Metadata &middot; Deduplication &middot; Album Art &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
@@ -197,6 +232,12 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>Verified before redeploying: the donkey test suite passes 22 of 22, including a new regression test that syntax-checks the generated JavaScript so this class of escaping bug cannot silently return. The fixed service was deployed on the NUC (<code>donkey-queue</code> restarted), and headless Firefox plus a DOM test confirmed the page renders, the refresh percentage displays, and Start posts as expected.</p>
 <p>Donkey code state for this follow-up: commits <code>055e4a1</code> and <code>5c6821b</code>.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek &mdash; reported the breakage and specified the controller-only model. Muse &mdash; diagnosed, fixed, deployed, and verified it, and wrote this follow-up.</p>
+<h3 id="tiny-packet-donkey-stale-frame-cancel-20261211">Follow-up: The Stale Frame &mdash; XP Browse Stuck on Inbox, and a Cancel Button (December 11, 2026)</h3>
+<p>Two rounds of polish and one proper ghost hunt. First, the small thing Andrew asked for: after navigating folders in either the ONEFIVE picker or the XP browser, the page now scrolls back to the top of that card, so a long listing no longer leaves you staring at its tail.</p>
+<p>Then the ghost. XP browse kept showing the Inbox layout even with Whole C: selected as the root &mdash; the page insisted one thing, the cache showed another. The root cause was stale-frame poisoning: the previous job&rsquo;s final frame was still buffered in the ESP32, so every reply arrived shifted by one and the NUC dutifully cached the previous job&rsquo;s answer as the new root&rsquo;s layout. The fix drains any buffered frame before sending a command, validates that a returned layout matches the root that was asked for, waits out long scans without firing duplicate commands, and handles buffered, coalesced frames &mdash; including a Desktop listing whose JSON arrived unterminated.</p>
+<p>Andrew also asked for a way to stop things, so refreshes and jobs can now be cancelled: a queued job cancels instantly, a running one is sent an ABORT. Duplicate refresh requests are deduplicated instead of stacking up, queued jobs resume after a service restart instead of evaporating, and the page now shows which root is actually cached versus which one is selected, so the two can never silently disagree again. The donkey test suite passes 24 of 24.</p>
+<p>Donkey code state for this follow-up: commits <code>6acf902</code>, <code>16a1e50</code>, and <code>ebbd5a1</code>.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek &mdash; reported the stuck-root behavior and directed the scroll-back and cancel work. Muse &mdash; diagnosed the stale-frame poisoning, fixed and verified it, and wrote this follow-up.</p>
 <p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; concept and direction. Microsoft Copilot &mdash; architecture brainstorming. Muse &mdash; entry draft.</p>
 <ul class="chips"><li>ESP32</li><li>ESP-WROOM-32</li><li>Intel NUC</li><li>Wi-Fi</li><li>USB Serial</li><li>Windows XP</li><li>Serial Protocol</li></ul>
 </section>
