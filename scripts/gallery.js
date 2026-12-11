@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 331 Workbench Captures across 6 Curated Categories
+ * - 332 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-11-vm-andrew-vm-test",
+        title: "Andrew-VM-Test \u2014 Booting the Windows 11 VM for Updates \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-11-vm-andrew-vm-test.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-11-vm-andrew-vm-test-thumb.jpg",
+        downloadFilename: "windows-11-vm-andrew-vm-test-2026-12-11.jpg",
+        tags: ["Windows 11", "VMware Workstation", "Virtual Machine", "Updates", "Andrew-VM-Test"],
+        summary: "December 11, 2026, 4:04 PM: Andrew booted the Windows 11 x64 virtual machine in VMware Workstation to check for updates, and the sign-in screen greeted him as \u201CAndrew-VM-Test\u201D \u2014 a username he is rightly pleased with. A macOS 26 VM tab sits beside it, and a Google Drive \u201CFiles not synced\u201D popup photobombs the corner.",
+        sandboxObservation: "VMware Workstation with the Windows 11 x64 tab active beside a macOS 26 tab. The guest is on its blue Welcome screen for the local account Andrew-VM-Test, spinner turning, while a Google Drive notification about unsynced files overlaps the bottom-right corner.",
+        technicalBreakdown: "Routine virtual-machine hygiene: boot the guest, sign in, and let Windows Update do its thing so the VM is current whenever it is needed. The cool username is doing most of the work in this capture \u2014 Andrew-VM-Test sounds like a machine with a purpose.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 4.04.01 PM.png.", "Original dimensions: 2880 \u00D7 1800 pixels.", "Captured December 11, 2026, while booting the Windows 11 VM to check for updates.", "The email address in the Google Drive popup is black-barred in the published copy and thumbnail. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: email address in the Drive popup black-barred in full image and thumbnail, no passwords or codes visible. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who booted the Windows 11 virtual machine to check for updates and supplied the capture. Muse (Meta) redacted the email address and authored the gallery and maintenance entries."
+    },
 {
         id: "windows-98-se-preparing-directory",
         title: "Preparing Directory \u2014 Windows 98 SE Setup, 48 Minutes to Go \u2014 December 11, 2026",
