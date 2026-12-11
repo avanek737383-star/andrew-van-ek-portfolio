@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 334 Workbench Captures across 6 Curated Categories
+ * - 335 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "graphics-driver-reboot-uptime",
+        title: "Uptime 2:53 \u2014 The Graphics Driver Rebooted the Whole PC \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/graphics-driver-reboot-uptime.jpg",
+        thumb: "images/gallery/additions-2026-12-11/graphics-driver-reboot-uptime-thumb.jpg",
+        downloadFilename: "graphics-driver-reboot-uptime-2026-12-11.jpg",
+        tags: ["Windows PC", "Graphics Driver", "Task Manager", "Uptime", "VMware", "Windows App"],
+        summary: "December 11, 2026, 4:26 PM: Task Manager on the Windows PC shows an uptime of 0:00:02:53 \u2014 proof that updating the graphics driver through the Windows App connection did not just reset the remote session, it rebooted the whole machine. Everything came back fresh and the Windows 11 VM that had been running was powered off.",
+        sandboxObservation: "Task Manager\u2019s Performance tab shows the i7-11800H at 11% with an uptime of 2 minutes 53 seconds, 15.3 of 47.7 GB of memory in use, and the NVIDIA RTX A2000 idling at 0%. A Google Drive \u201CFiles not synced\u201D popup photobombs the corner, its email address black-barred.",
+        technicalBreakdown: "A graphics driver update can reset the display driver and kick a remote session, which is expected \u2014 but this installer went further and rebooted the PC without an obvious warning. The tell is the uptime counter: under three minutes, with every program closed and the previously running Windows 11 VMware guest powered off. Lesson learned: treat a graphics driver update over a remote connection as a full reboot \u2014 save work, expect VMs to go down, and do not start one with anything important open.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 4.26.52 PM.png.", "Original dimensions: 2880 \u00D7 1800 pixels.", "Captured December 11, 2026, after the graphics driver update rebooted the Windows PC.", "Email address in the Google Drive popup black-barred in the published copy and thumbnail. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the email address in the Google Drive popup is black-barred in both the full image and thumbnail. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who updated the graphics driver, spotted that everything had come back fresh with the VM off, and supplied the capture. Muse (Meta) redacted the email address and authored the gallery and maintenance entries."
+    },
 {
         id: "windows-98-se-first-time",
         title: "Getting Ready to Run Windows for the First Time \u2014 Windows 98 SE \u2014 December 11, 2026",
