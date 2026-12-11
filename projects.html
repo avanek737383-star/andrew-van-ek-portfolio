@@ -102,6 +102,24 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="windows-98-se-utm-title">
+<h2 id="windows-98-se-utm-title">Windows 98 SE in UTM &mdash; Because Why Not</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>UTM &middot; Virtualization &middot; Retro Computing &middot; Windows 98 Second Edition &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p>Sometimes the reason is the whole reason. On December 11, 2026, Andrew started installing <strong>Windows 98 Second Edition</strong> in a UTM virtual machine on his Mac &mdash; not to solve a problem, not for a class, just because a 1999 operating system running on 2020s hardware is its own reward. The <a href="gallery.html#windows-98-se-utm-install">gallery capture</a> catches the install at its most honest moment: before the graphical Setup wizard, before the teal desktop, back when installing Windows meant booting into DOS and loading drivers by hand.</p>
+<h3>The machine (December 11, 2026)</h3>
+<p>UTM is emulating period-appropriate hardware, which is the trick that makes this work at all. Windows 98 has no idea what a modern Mac is, so it gets a machine from its own era instead:</p>
+<ul>
+<li><strong>Standard PC (i440FX + PIIX)</strong> chipset with an <strong>i386 (x86)</strong> CPU</li>
+<li><strong>512 MB</strong> of RAM &mdash; generous by 1999 standards, a rounding error by today&rsquo;s</li>
+<li><strong>Shared networking</strong> on an emulated <strong>NE2000 ISA</strong> adapter (<code>ne2k_isa</code>), a card Windows 98 already knows how to talk to</li>
+<li>The <strong>Windows 98 Second Edition ISO</strong> mounted as the CD/DVD drive</li>
+</ul>
+<h3>Where the install stands</h3>
+<p>The capture shows the installer&rsquo;s DOS phase: choice 1 entered at the boot menu, the <strong>Oak Technology ATAPI CD-ROM driver</strong> loaded as <code>OEMCD001</code> so Setup can read its own install media, two <strong>Adaptec ASPI managers</strong> initialized for storage controllers, and &ldquo;PCI bus scan complete.&rdquo; This is the part of a Windows 98 install that modern installers hide entirely &mdash; real-mode drivers, loaded in sequence, before any graphical setup appears.</p>
+<p>Still ahead: the graphical Setup phase, first boot to the desktop, and whatever driver wrangling 98 SE decides to demand from the emulated hardware. This entry will grow as the install does.</p>
+<p><em>Credit:</em> Andrew Van Ek set up the UTM virtual machine, mounted the install media, and is running the Windows 98 SE install. Muse (Meta) documented it here and in the gallery, with the VM&rsquo;s MAC address redacted from the published capture.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="onefive-consolidation-title">
 <h2 id="onefive-consolidation-title">ONEFIVE Consolidation &mdash; One Drive, Finally Sorted</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>ONEFIVE &middot; Storage Audit &middot; Deduplication &middot; File Organization &middot; Canonical Homes &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>

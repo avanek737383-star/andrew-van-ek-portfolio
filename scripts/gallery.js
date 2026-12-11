@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 323 Workbench Captures across 6 Curated Categories
+ * - 324 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-utm-install",
+        title: "Why Not? \u2014 Windows 98 SE Installing in UTM \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-98-se-utm-install.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-98-se-utm-install-thumb.jpg",
+        downloadFilename: "windows-98-se-utm-install-2026-12-11.jpg",
+        tags: ["Windows 98 SE", "UTM", "Virtualization", "Retro Computing", "macOS", "i440FX"],
+        summary: "December 11, 2026, 2:07 PM: Andrew installing Windows 98 Second Edition in a UTM virtual machine on his Mac \u2014 because why not. The installer has just booted from the CD image into its DOS-era setup environment: choice 1 selected at the boot menu, the Oak Technology ATAPI CD-ROM driver loaded as OEMCD001, Adaptec ASPI managers initialized, and the PCI bus scan complete. Behind the VM window, UTM shows the machine profile: a Standard PC (i440FX + PIIX) with an i386 CPU, 512 MB of RAM, shared networking on an emulated NE2000 ISA adapter, and the Windows 98 Second Edition ISO mounted as the CD/DVD drive.",
+        sandboxObservation: "The UTM window titled Windows 98 SE over the Mac desktop. The guest console shows the tail of the boot menu (options 2 and 3 visible, choice 1 entered), Oak Technology CD-ROM driver messages, two Adaptec ASPI manager banners, and \u201CPCI bus scan complete.\u201D The UTM sidebar lists the VM as Started, i386 (x86), 512 MB, 200 KB disk size so far, Shared Network (ne2k_isa), and the mounted Windows 98 Second Edition ISO. The VM\u2019s MAC address is redacted in the published copy.",
+        technicalBreakdown: "Windows 98 SE predates plug-and-play as modern systems know it, so its installer boots into a DOS environment first and loads real-mode drivers by hand: an ATAPI CD-ROM driver so Setup can read its own install media, then ASPI layers for storage controllers, before the graphical phase ever starts. UTM emulates period-appropriate hardware for it \u2014 an i440FX/PIIX chipset and an NE2000 ISA network card, the kind of adapter Windows 98 already knows how to talk to \u2014 which is what makes a 1999 operating system installable on a 2020s Mac at all. The full story is the new project entry, Windows 98 SE in UTM.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 2.07.35 PM.png.", "Original dimensions: 2278 \u00D7 1800 pixels.", "Captured December 11, 2026, during the Windows 98 SE install in UTM.", "The VM MAC address visible in the UTM sidebar is redacted in the published copy; EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the VM MAC address is redacted; no passwords, codes, or private file contents appear. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine and is installing Windows 98 SE. Muse (Meta) redacted the MAC address, authored the gallery, project, and maintenance entries, and published them."
+    },
 {
         id: "drive-phantom-upload-activity-monitor",
         title: "Twelve Hours Left, 1.7 MB Sent \u2014 Google Drive\u2019s Phantom Upload \u2014 December 11, 2026",
