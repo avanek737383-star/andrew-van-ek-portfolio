@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 326 Workbench Captures across 6 Curated Categories
+ * - 327 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "three-wheeled-harley-wifi",
+        title: "3 Wheeled Harley \u2014 A Wi-Fi Name With Character \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/three-wheeled-harley-wifi.jpg",
+        thumb: "images/gallery/additions-2026-12-11/three-wheeled-harley-wifi-thumb.jpg",
+        downloadFilename: "three-wheeled-harley-wifi-2026-12-11.jpg",
+        tags: ["Wi-Fi", "SSID", "Networking", "Homelab"],
+        summary: "December 11, 2026, 2:35 PM: spotted in the Wi-Fi list while working with AGY on something Andrew will share the output for later \u2014 two locked networks named \u201C3 Wheeled Harley_EXT\u201D and \u201C3 Wheeled Harley.\u201D Some SSIDs are just router defaults. This one has a story, even if nobody outside that house knows what it is.",
+        sandboxObservation: "A cropped Wi-Fi network list showing two locked networks: \u201C3 Wheeled Harley_EXT\u201D and \u201C3 Wheeled Harley,\u201D the _EXT twin presumably the range extender.",
+        technicalBreakdown: "The _EXT suffix is the giveaway of a Wi-Fi range extender repeating the main network under a near-identical name. Both networks are locked, as they should be. The name itself is the whole exhibit: a three-wheeled Harley is a trike, and somebody liked theirs enough to name the house network after it.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 2.35.42 PM.png.", "Original dimensions: 604 \u00D7 184 pixels.", "Captured December 11, 2026, while Andrew was working with AGY; the coordination output for that work comes later.", "EXIF stripped from the published copy."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the two network names are visible; no passwords, codes, or MAC addresses appear. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who spotted the networks while working with AGY and supplied the capture; the AGY coordination output follows later. Muse (Meta) authored the gallery and maintenance entries and published them."
+    },
 {
         id: "windows-98-se-scandisk",
         title: "ScanDisk Says Hello \u2014 Windows 98 SE Setup in UTM \u2014 December 11, 2026",
