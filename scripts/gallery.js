@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 329 Workbench Captures across 6 Curated Categories
+ * - 330 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-app-4625-event",
+        title: "Event 4625 \u2014 The Rejection, On the Record \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-app-4625-event.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-app-4625-event-thumb.jpg",
+        downloadFilename: "windows-app-4625-event-2026-12-11.jpg",
+        tags: ["Windows App", "Event 4625", "Security Log", "NTLM", "Troubleshooting", "Codex"],
+        summary: "December 11, 2026, 3:36 PM: the settings are cleared, so Andrew and Codex read the rejection itself. This is Windows Security event 4625 \u2014 \u201CAn account failed to log on\u201D \u2014 from the 3:35 PM attempt: Logon Type 3 (network), Failure Reason \u201CUnknown user name or bad password,\u201D Status 0xC000006D, Sub Status 0xC000006A, authentication package NTLM. Two screenshots of the same PowerShell output, cropped and merged into one continuous capture. The sub-status is the tell Codex asked for: it distinguishes a wrong password from an unknown username, which decides whether this is a credential problem or an identity problem. The account email and source address are redacted in the published copy.",
+        sandboxObservation: "Administrator PowerShell on FREEHPGAMER running Get-WinEvent for Security event 4625: TimeCreated 12/11/2026 3:35:44 PM, Logon Type 3, Account For Which Logon Failed with the account name redacted, Failure Reason \u201CUnknown user name or bad password,\u201D Status 0xC000006D, Sub Status 0xC000006A, Logon Process NtLmSsp, Authentication Package NTLM, Key Length 0, followed by the event\u2019s standard explanation text.",
+        technicalBreakdown: "Event 4625 is Windows writing the failed logon down instead of just refusing it. The generic failure reason covers both unknown usernames and bad passwords; the Sub Status separates them \u2014 0xC000006A is the bad-password branch, while an unknown user would carry a different sub-status. That matters here because the account name in the event is Andrew\u2019s Microsoft account email: Windows recognized who was knocking and still rejected the password, over NTLM, on a network logon. Combined with the earlier checks \u2014 passwordless Off, no credential-provider block, DevicePasswordLessBuildVersion 0x0 \u2014 the mystery narrows from \u201Csome setting disables passwords\u201D to why this password, for this account, over this path, does not validate. The full story is the Windows App Password project entry.",
+        defensePlaybook: ["Original files: Screenshot 2026-12-11 at 3.36.25 PM.png and 3.36.35 PM.png, cropped to the PowerShell window and merged at the overlap into one continuous capture.", "Merged dimensions: 1653 \u00D7 1860 pixels.", "Captured December 11, 2026, during Codex-assisted troubleshooting of the Windows App password rejection.", "The account email and source network address are black-barred in the published copy; the browser chrome and remote-desktop session URL were cropped out entirely. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: account email and source IP black-barred in full image and thumbnail, session URL cropped out, no password or security code appears. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original captures by Andrew Van Ek, who is running the troubleshooting with Codex and supplied the captures and the merge idea. Codex (OpenAI) directed the Security event log check. Muse (Meta) cropped, merged, and redacted the captures, and authored and published the gallery, project, and maintenance entries."
+    },
 {
         id: "windows-app-password-troubleshooting",
         title: "The Right Password, Rejected \u2014 Windows App Sign-In Troubleshooting \u2014 December 11, 2026",
