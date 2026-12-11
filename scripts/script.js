@@ -4732,7 +4732,9 @@
 
 			seasonalCanvas = document.createElement("canvas");
 			seasonalCanvas.id = "seasonal-particle-canvas";
+			seasonalCanvas.setAttribute("aria-hidden", "true");
 			document.body.appendChild(seasonalCanvas);
+			var prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 			var ctx = seasonalCanvas.getContext("2d");
 			var width = (seasonalCanvas.width = window.innerWidth);
@@ -4742,7 +4744,41 @@
 				if (!seasonalCanvas) return;
 				width = seasonalCanvas.width = window.innerWidth;
 				height = seasonalCanvas.height = window.innerHeight;
+				if (prefersReducedMotion) renderParticles(false);
 			});
+
+			// Pre-render each snow colour once as a classic six-pointed outline.
+			// The animation then only drawImage()s sprites instead of rebuilding
+			// dozens of branched paths on every frame.
+			function makeSnowflakeSprite(rgb) {
+				var sprite = document.createElement("canvas");
+				sprite.width = sprite.height = 64;
+				var g = sprite.getContext("2d");
+				g.translate(32, 32);
+				g.strokeStyle = "rgba(" + rgb + ", 0.95)";
+				g.lineWidth = 3.4;
+				g.lineCap = "round";
+				g.lineJoin = "round";
+				g.beginPath();
+				for (var arm = 0; arm < 6; arm++) {
+					g.save();
+					g.rotate((arm * Math.PI) / 3);
+					g.moveTo(0, 0);
+					g.lineTo(0, -27);
+					// Two pairs of angled branches give the familiar fir-tree arm.
+					g.moveTo(0, -13); g.lineTo(-8, -21);
+					g.moveTo(0, -13); g.lineTo(8, -21);
+					g.moveTo(0, -20); g.lineTo(-6, -27);
+					g.moveTo(0, -20); g.lineTo(6, -27);
+					g.restore();
+				}
+				g.stroke();
+				return sprite;
+			}
+			var snowflakeSprites = {
+				"125, 211, 252": makeSnowflakeSprite("125, 211, 252"),
+				"56, 189, 248": makeSnowflakeSprite("56, 189, 248")
+			};
 
 			var particles = [];
 			var numParticles = 60;
@@ -4823,18 +4859,20 @@
 					particles.push({
 						x: Math.random() * width,
 						y: Math.random() * height,
-						radius: 3.5 + Math.random() * 6.0,
+						radius: 6 + Math.random() * 7.5,
 						speedY: 0.6 + Math.random() * 1.6,
 						speedX: (Math.random() - 0.5) * 0.6,
 						wobble: Math.random() * Math.PI * 2,
 						wobbleSpeed: 0.015 + Math.random() * 0.02,
+						rot: Math.random() * Math.PI * 2,
+						rotSpeed: (Math.random() - 0.5) * 0.004,
 						opacity: 0.85 + Math.random() * 0.15,
 						color: (Math.random() > 0.4) ? "125, 211, 252" : "56, 189, 248"
 					});
 				}
 			}
 
-			function renderParticles() {
+			function renderParticles(animate) {
 				if (!seasonalCanvas) return;
 				ctx.clearRect(0, 0, width, height);
 
@@ -4915,28 +4953,30 @@
 						ctx.restore();
 						ctx.globalAlpha = 1.0;
 					} else {
-						p.y += p.speedY;
-						p.x += p.speedX + Math.sin(p.wobble) * 0.7;
+						if (animate !== false) {
+							p.y += p.speedY;
+							p.x += p.speedX + Math.sin(p.wobble) * 0.7;
+							p.rot += p.rotSpeed;
+						}
+						if (p.y > height + 16) { p.y = -16; p.x = Math.random() * width; }
+						if (p.x > width + 16) p.x = -16;
+						if (p.x < -16) p.x = width + 16;
 
-						if (p.y > height + 14) { p.y = -14; p.x = Math.random() * width; }
-						if (p.x > width + 14) p.x = -14;
-						if (p.x < -14) p.x = width + 14;
-
-						ctx.fillStyle = "rgba(" + p.color + ", " + p.opacity.toFixed(2) + ")";
-						ctx.beginPath();
-						ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-						ctx.fill();
-						// Faint deeper-blue rim: keeps the light-blue flakes readable against bright backgrounds
-						ctx.strokeStyle = "rgba(2, 132, 199, " + (p.opacity * 0.38).toFixed(2) + ")";
-						ctx.lineWidth = 1;
-						ctx.stroke();
+						ctx.save();
+						ctx.translate(p.x, p.y);
+						ctx.rotate(p.rot);
+						ctx.globalAlpha = p.opacity;
+						ctx.drawImage(snowflakeSprites[p.color], -p.radius, -p.radius, p.radius * 2, p.radius * 2);
+						ctx.restore();
 					}
 				});
 
-				seasonalParticleAnimId = requestAnimationFrame(renderParticles);
+				if (animate !== false) seasonalParticleAnimId = requestAnimationFrame(renderParticles);
 			}
 
-			seasonalParticleAnimId = requestAnimationFrame(renderParticles);
+			// Reduced-motion visitors get one still snowfall, not a falling loop.
+			if (prefersReducedMotion) renderParticles(false);
+			else seasonalParticleAnimId = requestAnimationFrame(renderParticles);
 		}
 
 		function stopSeasonalParticles() {

@@ -1,0 +1,10 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path");
+const js=fs.readFileSync(path.join(__dirname,"..","scripts","script.js"),"utf8");
+assert.match(js,/for \(var arm = 0; arm < 6; arm\+\+\)/,"snowflake must have six arms");
+assert.match(js,/makeSnowflakeSprite/,"snowflakes should be pre-rendered sprites");
+assert.match(js,/drawImage\(snowflakeSprites\[p\.color\]/,"animation should reuse sprites");
+assert.match(js,/prefers-reduced-motion: reduce/,"reduced motion must be honoured");
+assert.match(js,/renderParticles\(false\)/,"reduced motion should render a still frame");
+assert.match(js,/seasonalCanvas\.setAttribute\("aria-hidden", "true"\)/,"decorative canvas hidden from AT");
+assert.doesNotMatch(js,/ctx\.arc\(p\.x, p\.y, p\.radius/,"snow must not fall as circles");
+console.log("PASS: six-pointed snowflake sprites, reduced-motion still frame, decorative canvas hidden.");
