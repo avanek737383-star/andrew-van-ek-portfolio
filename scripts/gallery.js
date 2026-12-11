@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 328 Workbench Captures across 6 Curated Categories
+ * - 329 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-app-password-troubleshooting",
+        title: "The Right Password, Rejected \u2014 Windows App Sign-In Troubleshooting \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-app-password-troubleshooting.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-app-password-troubleshooting-thumb.jpg",
+        downloadFilename: "windows-app-password-troubleshooting-2026-12-11.jpg",
+        tags: ["Windows App", "Remote Desktop", "Microsoft Account", "Windows Hello", "Troubleshooting", "Codex"],
+        summary: "December 11, 2026, 3:33 PM: Andrew and Codex are troubleshooting why his Microsoft account password \u2014 the right password \u2014 is not being accepted by the Windows App for FREEHPGAMER. The capture shows the investigation mid-flight: Codex ruling out suspects on the left, the PC\u2019s Sign-in options in the middle, and registry queries on the right checking whether a passwordless or credential-provider policy is quietly blocking password sign-in. So far the obvious culprits are innocent: DevicePasswordLessBuildVersion is 0x0, neither blocking policy value exists, and passwordless is Off on the account. The cause is still at large, which is why this grew from a maintenance note into its own In Progress project.",
+        sandboxObservation: "A layered desktop: Codex\u2019s troubleshooting thread on the left, a Chrome Remote Desktop session to FREEHPGAMER showing Accounts > Sign-in options (facial recognition unavailable, fingerprint, PIN, security key), and a Command Prompt with reg query results \u2014 DevicePasswordLessBuildVersion REG_DWORD 0x0, and ERROR: unable to find the specified registry key or value for both ExcludedCredentialProviders and the credential provider Disabled value. A Google Drive \u201CFiles not synced\u201D popup photobombs the corner.",
+        technicalBreakdown: "The working theory was that a policy might be disabling password sign-in: Windows Hello-only enforcement, a passwordless device build version, or a disabled credential provider. The registry says otherwise \u2014 0x0 means the passwordless build flag is not set, and the two policy values simply do not exist, which Codex correctly reads as \u201Cthat particular block isn\u2019t configured\u201D rather than proof of innocence for everything else. With passwordless Off and two-step verification as expected on the Microsoft account, the next step is evidence instead of settings: the detailed logon rejection in Windows\u2019 Security event log, whose Failure Information and Sub Status distinguish an unknown username from a wrong password. The full story is the Windows App Password project entry.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 3.33.55 PM.png.", "Original dimensions: 2400 \u00D7 1500 pixels.", "Captured December 11, 2026, during Codex-assisted troubleshooting of the Windows App password rejection.", "The Chrome Remote Desktop session ID in the address bar and the email address in the Drive popup are redacted in the published copy; EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the remote-desktop session ID and the email address in the Drive popup are black-barred in both the full image and the thumbnail; no password or security code appears. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who is running the troubleshooting with Codex and supplied the capture and the story. Codex (OpenAI) directed the registry and account checks visible here. Muse (Meta) redacted the session ID and email, and authored and published the gallery and project entries."
+    },
 {
         id: "queue-failed-http-400-donkey",
         title: "Queue Failed: HTTP 400 \u2014 The Movie Was Too Big for the Donkey (For Now) \u2014 December 11, 2026",

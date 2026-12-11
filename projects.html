@@ -102,6 +102,24 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="windows-app-password-title">
+<h2 id="windows-app-password-title">The Right Password, Rejected &mdash; Windows App Sign-In Troubleshooting</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Windows App &middot; Remote Desktop &middot; Microsoft Account &middot; Windows Hello &middot; Troubleshooting &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p>Think of it as a bouncer who knows your face, checks your ID, agrees it is really you &mdash; and still will not open the door. Andrew&rsquo;s Microsoft account password is set, and it is the right password, but the <strong>Windows App</strong> will not accept it for signing in to <strong>FREEHPGAMER</strong>, his Windows PC. This started as the kind of thing that would have been a maintenance-log entry. It is a project entry now because the obvious explanations keep coming back innocent.</p>
+<h3>The investigation so far (December 11, 2026)</h3>
+<p>Andrew is working the problem with <strong>Codex</strong>, and the <a href="gallery.html#windows-app-password-troubleshooting">gallery capture</a> catches it mid-flight: Codex&rsquo;s thread on one side, the PC&rsquo;s <strong>Accounts &gt; Sign-in options</strong> in the middle, and registry queries on the other. The suspects interrogated so far:</p>
+<ul>
+<li><strong>Windows Hello-only enforcement:</strong> the &ldquo;only allow Windows Hello sign-in&rdquo; setting was checked and toggled, but nothing proved it caused the rejection &mdash; it is never <code>0x2</code>, as Andrew put it.</li>
+<li><strong>Passwordless device flag:</strong> <code>DevicePasswordLessBuildVersion</code> reads <code>REG_DWORD 0x0</code> &mdash; the passwordless build version is not set.</li>
+<li><strong>Credential-provider policies:</strong> neither <code>ExcludedCredentialProviders</code> nor the credential provider&rsquo;s <code>Disabled</code> value exists. As Codex noted, &ldquo;unable to find&rdquo; is useful too: that particular block simply is not configured.</li>
+<li><strong>The account itself:</strong> passwordless is <strong>Off</strong> on the Microsoft account and two-step verification is as expected, ruling out the account being passwordless &mdash; a state in which Remote Desktop is among the features that still require a password the account does not have.</li>
+</ul>
+<h3>Where it stands</h3>
+<p>Every setting that could quietly disable password sign-in has been checked and cleared, and Windows still says no. The next step, per Codex, is to stop guessing at settings and read the rejection itself: the detailed logon-failure record in Windows&rsquo; <strong>Security event log</strong>, whose Failure Information section &mdash; especially the <strong>Sub Status</strong> and the <strong>Account For Which Logon Failed</strong> &mdash; distinguishes an unknown username from a wrong password. That distinction decides whether this is a credential problem or an identity problem wearing a credential problem&rsquo;s clothes.</p>
+<p>This entry will grow as the hunt does. The explanation from Codex is coming, and when the door finally opens, the reason it was shut goes here.</p>
+<p><em>Credit:</em> Andrew Van Ek spotted the rejection, is running the troubleshooting, and supplied the capture and the story. Codex (OpenAI) directed the registry and account checks and framed the next diagnostic step. Muse (Meta) redacted the remote-desktop session ID and email address from the published capture and documented the project here and in the gallery.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
 <h2 id="windows-98-se-utm-title">Windows 98 SE in UTM &mdash; Because Why Not</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>UTM &middot; Virtualization &middot; Retro Computing &middot; Windows 98 Second Edition &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
