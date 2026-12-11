@@ -281,7 +281,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="koi-pond-title">
 <h2 id="koi-pond-title">Koi Pond &mdash; a Live Wallpaper That Outgrew the Phone</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>WebGL &middot; Three.js &middot; Python &middot; Tailscale Serve &middot; Homelab &middot; <time datetime="2026-12-08">Started December 8, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>WebGL &middot; Three.js &middot; Python &middot; Tailscale Serve &middot; Homelab &middot; <time datetime="2026-12-08">Started December 8, 2026</time></span></p>
 <p>The inspiration is an Android live wallpaper &mdash; a koi pond living behind your home screen. It had two problems for me: my daily driver is an iPhone, and a wallpaper&rsquo;s screen does not stay on. So the pond moved off the phone entirely. It is a persistent service on my homelab server, served tailnet-only over HTTPS, openable on any screen I own &mdash; phone, laptop, desktop &mdash; a desk aquarium that lives in the network instead of on one device.</p>
 <h3>What swims in it</h3>
 <p>The koi are procedural 3D fish (Three.js/WebGL, self-hosted &mdash; no sprite sheets): eight classic varieties &mdash; Kohaku, Sanke, Showa, Ogon, Tancho, Asagi, Platinum, and Ki Utsuri &mdash; with spine-and-fin swimming animation. Three cameras watch them: top-down by default (the classic pond), a side cross-section, and a free 3D orbit. The pond&rsquo;s bounds derive from the viewport, so on a portrait phone or an ultrawide monitor the fish swim edge to edge instead of inside a fixed box.</p>
@@ -747,7 +747,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="essential-services-status-title">
 <h2 id="essential-services-status-title">Essential Services Status &mdash; A Plain-Language Health Page for the Homelab</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Website &middot; JavaScript &middot; Monitoring &middot; Homelab &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Website &middot; JavaScript &middot; Monitoring &middot; Homelab &middot; <time datetime="2026-12-03">Started December 3, 2026</time></span></p>
 <p>The <a href="stats.html">Stats for Nerds</a> page already tracks this homelab in depth &mdash; GPU thermals, VRAM pressure, mining hashrates, request timings. What it never answered at a glance was the only question most visitors actually have: <em>is the stuff I use working right now?</em> The <a href="status.html">Essential Services Status</a> page, built December 3, 2026, is that answer &mdash; one column of big, readable rows, each in plain words: Up, Busy, Down, or No data.</p>
 <h3>What it watches</h3>
 <ul>
@@ -766,6 +766,8 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <li>Wire in a real training feed (progress, throughput, ETA) once the VanEk-100M training pipeline reports one.</li>
 <li>Add more household services to the board as they become essential enough to deserve a row.</li>
 </ul>
+<h3 id="essential-services-status-closed-20261211">Follow-up: Closed Out (December 11, 2026)</h3>
+<p>The status page shipped and was live-verified on December 3, 2026, and it has been doing its job since: one plain-language board that names only what is affected. A richer training feed remains a possible later pass, not an unfinished gate. Andrew called the project complete on December 11, 2026; Muse implemented the flip.</p>
 <p class="credit"><strong>Credit:</strong> Directed by Andrew Van Ek, who asked for the simpler page and set the rule that the banner names only what is affected. The page, its status script and styles, and this entry were built by Muse (Meta).</p>
 <ul class="chips"><li>Website</li><li>JavaScript</li><li>Monitoring</li><li>Homelab</li><li>Status Page</li></ul>
 </section>
@@ -940,7 +942,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="google-voice-code-forwarding-title">
 <h2 id="google-voice-code-forwarding-title">Two Voice Numbers, One Inbox &mdash; Consolidating Google Voice Into Gmail</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>Communications &middot; Automation &middot; Google Voice &middot; Gmail &middot; <time datetime="2026-12-02">Started December 2, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Communications &middot; Automation &middot; Google Voice &middot; Gmail &middot; <time datetime="2026-12-02">Started December 2, 2026</time></span></p>
 <p>I run two Google Voice numbers: my long-time number, (•••) •••-1489, and the screening number, (•••) •••-8146, that my Scam Defense Dashboard uses. Google Voice is supposed to be able to forward texts into email, which would give both numbers one condensed inbox in Gmail instead of messages scattered across two apps: everything searchable in one place, nothing missed because it landed in the app I did not open, and routine message handling &mdash; spotting a delivery notice, a one-time code a service just sent me, a reply I was waiting on &mdash; can be automated instead of me babysitting two inboxes. Pure time-saving.</p>
 <p>The catch, found on December 2, 2026: the forwarding leg is silently not working. A text sent to the 1489 number that evening arrived in the Google Voice app right on time, but it never appeared in either of my Gmail inboxes, even though forwarding is exactly what was supposed to happen. Until that is fixed, the one-inbox idea is just an idea. This project is finding out why &mdash; a setting that is off, a feature that moved, or a feature that was retired &mdash; and getting both numbers flowing into Gmail again.</p>
 <h3>Next steps</h3>
@@ -992,7 +994,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="ai-roundtable-podcast-title">
 <h2 id="ai-roundtable-podcast-title">AI Roundtable Podcast &mdash; Three AIs, One Topic, One Clock</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Discussion &middot; Podcast Generation &middot; Apple On-Device Model &middot; LiquidFM &middot; Muse &middot; Text-to-Speech &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>AI Discussion &middot; Podcast Generation &middot; Apple On-Device Model &middot; LiquidFM &middot; Muse &middot; Text-to-Speech &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
 <p>My site already has a gated debate page: log in, pose a topic, and two local models &mdash; Apple&rsquo;s on-device model and LiquidFM &mdash; argue it in rounds of text. This project asks what happens when you take away the rounds and give the exchange a clock and voices instead: a time-boxed, podcast-style discussion you listen to rather than read, built for walks. The conversation starts from a single topic and gradually develops &mdash; positions get defended, concessions get made, and it lands somewhere &mdash; the way a good podcast segment does.</p>
 <p>The cast is the interesting part: three-way. Apple&rsquo;s on-device model and LiquidFM, both running on my Mac, plus Muse as the third participant. The setup is deliberately separate from my working Twilio phone AI on the NUC &mdash; that system stays untouched &mdash; and these participants are general conversationalists, not grounded in my class material.</p>
 <p><strong>Proof of concept (December 1, 2026):</strong> Muse scripted and produced a demo episode, &ldquo;iPhone or Android? Two AIs, One Clock&rdquo; (3 minutes 23 seconds, two synthesized voices, Muse defending the iPhone against a second voice on Android), to test whether the format is genuinely listenable. The verdict: the voices and the back-and-forth work. One flaw to fix &mdash; the letters &ldquo;A I&rdquo; were read aloud as &ldquo;A Es&rdquo; &mdash; and the demo used cloud voices as stand-ins for the real three-way cast.</p>
@@ -1013,6 +1015,8 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>The macOS <code>say</code> voices were the weak link &mdash; capable, but unmistakably robotic, and the better Siri voices turned out to be locked to Siri itself, unavailable to scripts. The table now speaks with Microsoft Edge neural voices (via <code>edge-tts</code>, free, no account): Ava for Apple, Ryan for Liquid, Andrew for Bionic, and Sonia narrating. Each turn also gets a small deterministic rate and pitch offset &mdash; the same cadence-variation idea the Scam Defense Dashboard uses &mdash; so no two turns land metronome-identical. Rendering is slower (each line is synthesized over the network), and <code>say</code> remains as an offline fallback. First episode in the new voices: &ldquo;Is a hot dog a sandwich?&rdquo; (3 minutes 3 seconds), which also stayed on topic noticeably better than the pineapple test. One pronunciation gremlin was fixed along the way: the plural &ldquo;AIs&rdquo; was spelled out letter by letter, so it now renders as &ldquo;A.I. agents.&rdquo;</p>
 <h3 id="ai-roundtable-dashboard-loudness-20261201">Dashboard Launcher &amp; Louder Episodes &mdash; December 1, 2026</h3>
 <p>Two quality-of-life upgrades. Episodes are now loudness-normalized in the mixdown (to &minus;16 LUFS, the usual podcast target) after Andrew found the first Edge-voiced episode noticeably quiet (it had averaged about &minus;22 dB). And there is a proper front door: <strong>AI Roundtable Dashboard.command</strong> on the Desktop asks for the topic and the episode length (2&ndash;10 minutes) in dialog boxes, checks whether Bionic is at the table, runs the generator with the usual verbose logging, and opens the finished episode and the episodes folder when it is done. The original terminal-prompt launcher still works.</p>
+<h3 id="ai-roundtable-podcast-closed-20261211">Follow-up: Closed Out (December 11, 2026)</h3>
+<p>The generator, the dashboard launcher, and three-chair episodes have all been live since December 1, 2026. The project set out to give the debate page a clock and voices, and it does. Andrew called it complete on December 11, 2026; Muse implemented the flip.</p>
 <p class="credit"><strong>Credit:</strong> Concept and direction by Andrew Van Ek. The proof-of-concept episode was scripted and produced by Muse (Meta) with two catalog voices. The local participants are Apple&rsquo;s on-device model and LiquidFM (Liquid AI), as already used in the Council debate page and the SMS AI.</p>
 <ul class="chips"><li>AI Discussion</li><li>Podcast Generation</li><li>Apple On-Device AI</li><li>LiquidFM</li><li>Muse (Meta)</li><li>Text-to-Speech</li><li>macOS</li></ul>
 </section>
@@ -1206,7 +1210,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="sideloading-classic-ipas-title">
 <h2 id="sideloading-classic-ipas-title">Sideloading Classic Games onto the iPhone 16e: Flappy Bird, and a Certain Sword-Swinging Legend</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>iPhone 16e &middot; iOS 27 &middot; Xcode Personal Team &middot; Provisioning Profiles &middot; codesign &middot; devicectl &middot; <time datetime="2026-11-29">Started November 29, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>iPhone 16e &middot; iOS 27 &middot; Xcode Personal Team &middot; Provisioning Profiles &middot; codesign &middot; devicectl &middot; <time datetime="2026-11-29">Started November 29, 2026</time></span></p>
 <p>Apps that are not on the App Store can still be installed on my own iPhone by re-signing the <code>.ipa</code> with my free Apple Personal Team identity — the same seven-day provisioning machinery the WatchMouse apps already live on, so anything sideloaded simply joins the weekly renewal rhythm. No jailbreak and no paid developer account involved. This project tracks the first two candidates.</p>
 <h3>Target 1: Flappy Bird (the recreation)</h3>
 <p>Brandon Plank’s open-source Flappy Bird recreation, release 4.5 (“iOS 27 Rework”), is a modern 64-bit build, so unlike the classics it can actually run on current hardware. Before anything else happened, the release IPA’s SHA-256 was verified against the digest published on the GitHub release page. Next steps: obtain a Personal Team provisioning profile for its bundle ID, re-sign, install with <code>devicectl</code>, and launch-test on the phone.</p>
@@ -1226,7 +1230,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="thinkpad-w500-tkpd2009-title">
 <h2 id="thinkpad-w500-tkpd2009-title">ThinkPad W500 Onboarding — TKPD2009: the Repurposed Slax USB Gives a  Marketplace Find a Second Life</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>Lenovo ThinkPad W500 &middot; Slax Linux &middot; Debian &middot; Xfce &middot; Live USB &middot; Tailscale &middot; OpenSSH &middot; x11vnc &middot; XMRig &middot; <time datetime="2026-11-29">Started November 29, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Lenovo ThinkPad W500 &middot; Slax Linux &middot; Debian &middot; Xfce &middot; Live USB &middot; Tailscale &middot; OpenSSH &middot; x11vnc &middot; XMRig &middot; <time datetime="2026-11-29">Started November 29, 2026</time></span></p>
 <p>A 2009-vintage Lenovo ThinkPad W500, bought for  on Facebook Marketplace (pickup scheduled for the evening of Monday, November 30, 2026), is being onboarded the zero-install way: it will boot the custom Slax live USB originally built for the 2011 MacBook Pro — the stick that machine never got to use after its empty-bay boot refusal sent it down the Alpine path instead. One stick, second machine: the ThinkPad inherits a ready-made Debian/Xfce environment with the <code>avanek</code> user, SSH, x11vnc, Tailscale, and Monero mining launchers.</p>
 <h3>Preparation (November 29, 2026)</h3>
 <ul>
@@ -4369,7 +4373,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="interactive-3d-knowledge-map-title">
 <h2 id="interactive-3d-knowledge-map-title">Interactive 3D Knowledge Map &amp; Homelab Project Constellation: Three.js WebGL Force Graph, Dynamic Node Clustering &amp; Task Orbiters</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>Three.js &middot; WebGL &middot; 3d-force-graph &middot; Dynamic Force Simulation &middot; Client-Side Static Architecture &middot; Kinetic Orbiters &middot; Antigravity AI &middot; <time datetime="2026-11-19">November 19, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Three.js &middot; WebGL &middot; 3d-force-graph &middot; Dynamic Force Simulation &middot; Client-Side Static Architecture &middot; Kinetic Orbiters &middot; Antigravity AI &middot; <time datetime="2026-11-19">November 19, 2026</time></span></p>
 <div class="project-architecture" aria-label="Interactive 3D Knowledge Map Architecture"><span>projects.html Source Archive</span><span aria-hidden="true">&rarr;</span><span>Python Graph Extraction Pipeline</span><span aria-hidden="true">&rarr;</span><span>Hierarchical Graph JSON (Domains, Projects, Tasks, Tech)</span><span aria-hidden="true">&rarr;</span><span>WebGL Three.js / 3d-force-graph Engine</span><span aria-hidden="true">&rarr;</span><span>Zero-Backend Client-Side Rendering</span><span aria-hidden="true">&rarr;</span><span>Kinetic Camera Fly-To &amp; Telemetry Drawer</span></div>
 
 <p>With over 75 active, completed, and experimental projects spanning physical homelab infrastructure, self-hosted AI models, legacy hardware reversing, and enterprise automation, standard linear lists make it difficult to visualize the complex interconnections between systems. To transform this documentation archive into an engaging, living exploratory experience—accessible to anyone on the public web without requiring private Tailscale tunnels or specialized backend proxies—I collaborated with <strong>Antigravity AI (Google DeepMind agentic assistant)</strong> to engineer and deploy an interactive 3D WebGL knowledge map and project constellation accessible under the <em>Systems &amp; Stats</em> navigation menu.</p>
@@ -5714,7 +5718,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="macbook-2011-battery-removal-title">
 <h2 id="macbook-2011-battery-removal-title">2011 MacBook Pro Battery Removal: Stripped Screws, Power Isolation &amp; Learning from Photos</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>2011 MacBook Pro &middot; Battery removal &middot; Plastic spudger &middot; Updated <time datetime="2026-11-05">November 5, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>2011 MacBook Pro &middot; Battery removal &middot; Plastic spudger &middot; Updated <time datetime="2026-11-05">November 5, 2026</time></span></p>
 <p>I started removing the battery from my always-plugged-in 2011 MacBook Pro, hoping to make it lighter. A stripped battery mounting screw, uncertainty about what still held the battery, and another damaged screw near the logic board turned this into a lesson in careful disassembly and verifying assumptions.</p>
 <h3>The obstacle and the change in priority</h3>
 <p>After reporting that the first screw was out, I examined the battery connector and clearance around the logic board. During the attempt, I reported a brief possible spark when a screw or metal screwdriver contacted exposed contacts near the still-connected battery. I stopped to reassess rather than continue rushing the disassembly. I reported no burnt smell; that observation did not establish that the circuitry was undamaged.</p>
@@ -5723,6 +5727,8 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3>Current status and remaining work</h3>
 <p>Battery disconnection is the latest confirmed milestone. The overall project remains in progress: final resolution of the remaining fastener and removal path, complete reassembly, and a functional boot test have not been documented. The photos also do not prove whether the reported short caused any damage.</p>
 <p><a href="gallery.html#repair-05-stripped-battery-screw">View the six MacBook repair photos and the evolving diagnosis &rarr;</a></p>
+<h3 id="macbook-2011-battery-removal-closed-20261211">Follow-up: Closed Out (December 11, 2026)</h3>
+<p>The battery is out: it was removed and dropped off for recycling on November 30, 2026, which was the point of the project. Andrew called it complete on December 11, 2026; Muse implemented the flip.</p>
 <p class="credit"><strong>AI collaboration credit:</strong> I performed the hardware work and took the photographs. Microsoft Copilot helped me interpret the images and work through the repair questions. OpenAI Codex reviewed the conversation, organized the photos, wrote these project notes, and integrated the gallery and website updates using my follow-up observations.</p><ul class="chips"><li>2011 MacBook Pro</li><li>Battery removal</li><li>Stripped screws</li><li>Power isolation</li><li>Microsoft Copilot</li><li>OpenAI Codex</li></ul>
 </section>
 
@@ -5846,7 +5852,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="blackboard-autologin-title">
 <h2 id="blackboard-autologin-title">macOS Blackboard Single Sign-On Automation: UI Scripting, Apple Events Security &amp; Safari Credential Isolation</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>macOS zsh &middot; AppleScript / System Events &middot; Safari Touch ID &middot; SSO Authentication &middot; In-Progress <time datetime="2026-09-12">Updated September 12, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>macOS zsh &middot; AppleScript / System Events &middot; Safari Touch ID &middot; SSO Authentication &middot; In-Progress <time datetime="2026-09-12">Updated September 12, 2026</time></span></p>
 
 <p>At Grand Valley State University, accessing coursework on Blackboard requires repeatedly navigating through multi-step Single Sign-On (SSO) login screens and two-factor authentication (2FA/MFA) prompts. To streamline my daily academic workflow on macOS without compromising security, I set out to engineer a desktop automation shortcut that launches Safari and minimizes repetitive credential entry.</p>
 
@@ -5954,7 +5960,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="internal-drive-c-forensics-title">
 <h2 id="internal-drive-c-forensics-title">Autonomous Drive C Forensics &amp; Precision Reclamation: Reclaiming 65+ GB on Windows with Antigravity AI</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Parallel File Tree Forensics &middot; Reparse Point Auditing &middot; PyTorch Checkpoint Pruning &middot; Antigravity AI Pair Programming &middot; Active <time datetime="2026-10-28">October 28, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Parallel File Tree Forensics &middot; Reparse Point Auditing &middot; PyTorch Checkpoint Pruning &middot; Antigravity AI Pair Programming &middot; Active <time datetime="2026-10-28">October 28, 2026</time></span></p>
 <p class="subtitle" style="color: #64748b; font-size: 1.05rem; font-weight: 500; margin-top: -6px; margin-bottom: 18px;">How systematic parallel filesystem inspection with Google DeepMind's Antigravity AI diagnosed a critical 93.2% capacity bottleneck on my primary Windows SSD, recovered over 65 GB in safe multi-stage sweeps, and established a zero-loss roadmap to reclaim 40+ GB more.</p>
 
 <h3>The Capacity Wall: 93.2% Full on Primary Drive C</h3>
@@ -6030,6 +6036,8 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
     <pre><code>agy --resume 362b53f1-3a98-4019-bde4-e886b81f209a</code></pre>
     Or open the Antigravity session manager and select this conversation to continue directly from the current filesystem state.</li>
 </ul>
+<h3 id="internal-drive-c-forensics-closed-20261211">Follow-up: Closed Out (December 11, 2026)</h3>
+<p>The reclamation this entry documents already happened back in October 2026 &mdash; 65+ GB recovered on the Windows drive. The forensics did their job, so Andrew called the project complete on December 11, 2026; Muse implemented the flip.</p>
 </section>
 
 
@@ -7230,13 +7238,15 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="glpi-inventory-title">
 <h2 id="glpi-inventory-title">GLPI: Personal Computer &amp; Software Inventory</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Dashboard live; eight computers reporting inventory; expanding the fleet</span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Dashboard live; eight computers reporting inventory; expanding the fleet</span></p>
 <p>I built a free inventory system for the computers I manage, inspired by the asset management tools I used during my Fishbeck internship. Tailscale helps me connect to my machines and see when they were last online; GLPI adds a central view of their operating systems, hardware, and installed software.</p>
 <p>I worked with AI to deploy GLPI 12 and a MariaDB database in <span class="tech-term" data-term="docker">Docker</span> on my always-on Alpine Linux Intel NUC. The database and application files live on persistent storage, and the containers are configured to restart at boot. I can open the management page from a browser on my laptop or phone through private Tailscale HTTPS. Inventory uploads use a separate authentication credential, and a daily backup job saves the database, application files, and deployment configuration. I verified the first backup completed.</p>
 <p>Eight computers are now reporting: my Linux Mint laptop, Alpine NUC, Debian-based Slax computer, Debian Mac, Kali Linux virtual machine, macOS virtual machine, Windows computer, and Windows 11 virtual machine. The enrolled computers have reported more than 11,000 software installation entries in total. I configured the agents as startup services so they can keep reporting after reboot.</p>
 <p>The different platforms needed different approaches. On Alpine, I installed the official GLPI Agent source release with native Perl dependencies and an OpenRC service so it inventories the host's APK packages. Slax runs from a USB drive, so I checked that its boot menu resumes the configured persistent session and flushed the installation and configuration changes to the USB.</p>
 <p>Windows also took file-permission troubleshooting. I had to take ownership of the files copied over SSH with my Windows administrator account and adjust access for the Windows system account, NT AUTHORITY\SYSTEM. I worked through the different SSH key locations for standard users and administrators, corrected the key-file permissions, and completed the inventory-agent installation with administrator elevation. I then checked that Windows had uploaded its hardware and software inventory successfully. My <a href="maintenance.html#remote-access">maintenance log</a> records those permission fixes and the macOS VM's SSH setup.</p>
 <p>I am continuing the rollout to more virtual machines and my Apple Silicon Mac. This project focuses on keeping an accurate inventory; managing software updates centrally is a possible future addition.</p>
+<h3 id="glpi-inventory-closed-20261211">Follow-up: Closed Out (December 11, 2026)</h3>
+<p>GLPI is deployed on the NUC with machines reporting inventory, and the work wrapped up at the end of November 2026. Enrolling more machines from here is operations, not an open project. Andrew called it complete on December 11, 2026; Muse implemented the flip.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="nuc-remote-desktop-title">
@@ -7293,7 +7303,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 				<section class="project-entry" aria-labelledby="tahoe-iso-title">
 					<h2 id="tahoe-iso-title">macOS Tahoe Installer &amp; VM Setup</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Completed Project</span> <span>Bootable installer and VM running; SMBIOS hardware identity injected with Antigravity AI</span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Bootable installer and VM running; SMBIOS hardware identity injected with Antigravity AI</span></p>
 <p>I used Codex to help build a Python workflow that turns Apple’s official macOS Tahoe installer into an ISO, a disk-image file that a virtual machine can boot from.</p>
 <p>I worked through installer verification errors and limited disk space, then used Apple’s tools to create and convert the bootable installer. The ISO successfully booted in the virtual machine on my Windows PC, where Tahoe is now running. I also created two snapshots so I could return to an earlier state while testing.</p>
 <p>The VM now also has passwordless SSH, administrator access for maintenance, and a GLPI inventory agent configured to start at boot. Its first hardware and software inventory reached the dashboard successfully.</p>
