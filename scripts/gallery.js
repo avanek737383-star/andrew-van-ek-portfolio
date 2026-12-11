@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 327 Workbench Captures across 6 Curated Categories
+ * - 328 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "queue-failed-http-400-donkey",
+        title: "Queue Failed: HTTP 400 \u2014 The Movie Was Too Big for the Donkey (For Now) \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/queue-failed-http-400-donkey.jpg",
+        thumb: "images/gallery/additions-2026-12-11/queue-failed-http-400-donkey-thumb.jpg",
+        downloadFilename: "queue-failed-http-400-donkey-2026-12-11.jpg",
+        tags: ["Tiny Packet Donkey", "ESP32", "Windows XP", "ONEFIVE", "HTTP 400", "File Transfer"],
+        summary: "December 11, 2026, 2:41 PM: Andrew ticked a 2249.11 MiB .mp4 movie file in the Tiny Packet Donkey\u2019s ONEFIVE picker, hit Add selected to queue, and got \u201CQueue failed: api/add-path -> HTTP 400.\u201D The movie was not too big for the Donkey \u2014 the queue was applying its 500 MB browser-upload cap to a file picked from ONEFIVE, where no browser upload happens at all. That cap now applies only to browser uploads; ONEFIVE picks stream into the queue and stream back out on send, so nothing loads a multi-gigabyte file into RAM. At roughly 9\u201311 KiB/s, the roughly 2.36 GB movie is still about a three-day trot to Windows XP \u2014 and Andrew will queue and start that transfer himself.",
+        sandboxObservation: "The Donkey ONEFIVE picker in Safari: a checked .mp4 file listed at 2249.11 MiB (filename redacted in the published copy, only the .mp4 extension visible), Up, Add selected to queue, and Delete selected buttons below it, and the message \u201CQueue failed: api/add-path -> HTTP 400\u201D beside them.",
+        technicalBreakdown: "The 500 MB limit made sense for files uploaded through the browser, but an ONEFIVE pick never passes through the browser \u2014 the NUC copies it from the drive itself. Applying the upload cap there rejected exactly the large files the picker exists for. The fix streams both legs: the queue copy reads and writes in chunks, and the send path streams from disk instead of loading the file into memory, so file size stops being a RAM question. Error messages now show the server\u2019s actual reason instead of a bare HTTP code, sizes format in GiB where that reads better, rows shade slightly gray on hover and darker gray when checked in both the ONEFIVE and XP listings, and the page follows Hudsonville / Georgetown Township sunrise and sunset for its light and dark theme. The full story is the Tiny Packet Donkey project entry.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 2.41.34 PM.png.", "Original dimensions: 2190 \u00D7 964 pixels.", "Captured December 11, 2026, when queueing the movie from the ONEFIVE picker failed with HTTP 400.", "The movie filename is redacted in the published copy, keeping only the .mp4 extension; EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the movie filename is redacted with only .mp4 visible, in both the full image and the thumbnail; no passwords or codes appear. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who spotted and reported the HTTP 400 failure, supplied the capture, and designed the hover/selected row shading and the sunrise/sunset theme. Muse (Meta) diagnosed and fixed the size-cap bug, deployed the streaming fix, redacted the filename, and authored and published the gallery, project, and maintenance entries."
+    },
 {
         id: "three-wheeled-harley-wifi",
         title: "3 Wheeled Harley \u2014 A Wi-Fi Name With Character \u2014 December 11, 2026",
