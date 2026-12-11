@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 332 Workbench Captures across 6 Curated Categories
+ * - 333 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-welcome-copying",
+        title: "Welcome to Microsoft Windows 98 \u2014 Copying Files, 37 Minutes to Go \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-98-se-welcome-copying.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-98-se-welcome-copying-thumb.jpg",
+        downloadFilename: "windows-98-se-welcome-copying-2026-12-11.jpg",
+        tags: ["Windows 98 SE", "UTM", "Setup Wizard", "Virtual Machine", "Retro Computing", "macOS"],
+        summary: "December 11, 2026, 4:08 PM: Windows 98 Second Edition Setup in UTM has moved on to \u201CCopying Windows 98 files to your computer.\u201D The classic blue Welcome screen invites Andrew to sit back and relax while it installs, with an estimated 37 minutes remaining.",
+        sandboxObservation: "The Windows 98 Setup window inside UTM: \u201CCopying Windows 98 files to your computer\u201D is the active phase, the main panel reads \u201CWelcome to Microsoft Windows 98\u201D and \u201CPlease sit back and relax while Windows 98 installs on your computer,\u201D and the sidebar estimates 37 minutes remaining while Setup prepares to copy new system files.",
+        technicalBreakdown: "Setup has finished collecting information and preparing the directory; now it is in the file-copying phase, the long middle stretch of a Windows 98 install. The Welcome billboard and the Discover Windows 98 tour invitation are pure 1998 installer theatre, playing over emulated period hardware in UTM on a modern Mac.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 4.08.20 PM.png.", "Original dimensions: 1290 \u00D7 1070 pixels.", "Captured December 11, 2026, during the Windows 98 SE install in UTM.", "No passwords, codes, or network identifiers visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or network identifiers visible. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine, is installing Windows 98 SE, and supplied the capture. Muse (Meta) authored the gallery, project, and maintenance entries."
+    },
 {
         id: "windows-11-vm-andrew-vm-test",
         title: "Andrew-VM-Test \u2014 Booting the Windows 11 VM for Updates \u2014 December 11, 2026",
