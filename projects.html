@@ -102,6 +102,41 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="music-reorganization-overhaul-title">
+<h2 id="music-reorganization-overhaul-title">Music Re-organization Overhaul &mdash; One Library, Finally Sorted</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Music Library &middot; ONEFIVE &middot; Apple Music &middot; Metadata &middot; Deduplication &middot; Album Art &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p>Think of it as several record collections that each grew up in a different house, then all got carried into one room. There is the big playlist archive on ONEFIVE, the established Apple Music library, an older iTunes library, and a LimeWire-era collection &mdash; each with its own folder habits, naming quirks, and duplicates of the others. Nothing is exactly lost, but finding the one good copy of a song, with the right artist, album, and artwork, is harder than it should be. This project is the overhaul: audit everything first, then merge it into one canonical library instead of several overlapping ones.</p>
+<h3>The audit (December 11, 2026)</h3>
+<p>The starting point was counting what is actually there, before moving anything. The main archive is the ONEFIVE folder <code>00. All Music Playlists Revamped LOCAL</code>: <strong>44 GB across 3,797 files</strong>, including 1,739 MP3s, 1,372 M4As, 423 FLACs, 96 WMAs, and 10 Opus files. Its largest pieces show how many different collections are living inside it:</p>
+<ul>
+<li><code>VGM-Full</code> &mdash; 9.6 GB</li>
+<li><code>Dads Other CDs</code> &mdash; 8.0 GB</li>
+<li><code>Purchased Songs V</code> &mdash; 5.5 GB</li>
+<li><code>Kutless2</code> &mdash; 4.3 GB</li>
+<li><code>Study Music</code> &mdash; 3.5 GB</li>
+<li><code>iPodBackup.zip</code> &mdash; 3.4 GB, still zipped</li>
+<li><code>white noise 24hrs</code> &mdash; 3.2 GB, and that is a single MP3</li>
+</ul>
+<p>Two more collections are being brought into ONEFIVE so the whole library can be sorted in one place, with the local copies removed only after the copies verify: a LimeWire collection from the Heyboer 2_0 drive (2.8 GB, 760 files &mdash; 630 MP3s and 122 JPGs) and an old iTunes library (1.3 GB, 207 files &mdash; 139 M4As and 29 IPAs, a reminder that not everything filed under &ldquo;music&rdquo; over the years was a song).</p>
+<p>The established Apple Music library is the closest thing to a finished shape: 4.0 GB, 201 artist folders, roughly 397 album folders, and 798 audio files in an Artist/Album layout. But even it needs work &mdash; 360 of its files sit in &ldquo;Unknown Album,&rdquo; and the artist list carries near-duplicate spellings side by side: Beyonce next to Beyonc&eacute;, Cold Play next to Coldplay, Colbie Caillat next to Colbie Caillet, and Alison Krauss next to Alison Kruass. A scan for an embedded-art marker in the first 2 MB of each file found one in only about 48 of the 798 files, so most of the library is currently playing without its cover.</p>
+<h3>What the audit found</h3>
+<p>The mess is structural, not just cosmetic. Most of the ONEFIVE playlist folders contain a same-name folder nested inside themselves, along with <code>__MACOSX</code> baggage from past zipping and unzipping &mdash; 8 <code>__MACOSX</code> folders and 38 <code>.DS_Store</code>/junk files in total. There are 35 duplicate audio basenames inside the archive alone. And the collections overlap each other: the old iTunes library shares 104 files with the Apple Music library by both basename and size, while the LimeWire collection shares 56 basenames with Apple Music, 53 of them at the same size. Same songs, filed in several places, not always under the same name or spelling.</p>
+<p>One merge is already done. On December 11, <code>Dads Other CDs2</code> was folded into <code>Dads Other CDs</code> with an instant same-drive rename &mdash; no copying, no re-uploading, just one folder where there used to be two.</p>
+<h3>The plan</h3>
+<p>The guiding rule, at Andrew&rsquo;s direction, is that <strong>metadata is not trusted alone</strong>. Past custom album art and tags already &ldquo;ruined the magic&rdquo; once &mdash; a file that confidently claims to be one song while actually being another is worse than an honestly unknown file. So identification will triangulate: filename plus existing tags first, then audio fingerprinting (Shazam-style identification) and, where a track still will not identify, Whisper transcription of the lyrics on the Mac to work out what the song actually is.</p>
+<ol>
+<li><strong>Consolidate:</strong> finish copying the LimeWire and old iTunes collections to ONEFIVE, verify them, then remove the local copies.</li>
+<li><strong>Identify:</strong> name every track by filename and tags, confirmed by fingerprinting or transcription where those disagree or fall short.</li>
+<li><strong>Deduplicate by hash:</strong> identical files collapse to one copy based on content, not on name &mdash; basename matches are only a hint.</li>
+<li><strong>Flatten:</strong> undo the same-name folder nesting and clear out <code>__MACOSX</code> and <code>.DS_Store</code> junk.</li>
+<li><strong>Canonical layout:</strong> one Artist/Album structure modeled on the Apple Music library, but fixed &mdash; one spelling per artist, and no 360-file &ldquo;Unknown Album&rdquo; dumping ground.</li>
+<li><strong>Artwork and tagging:</strong> remake album art for all files as a later pass, and add genre/type tagging so the library can be browsed by kind, not just by artist.</li>
+</ol>
+<p><strong>Status:</strong> In progress, started December 11, 2026. The audit is done and the first folder merge is complete; consolidation of the remaining collections onto ONEFIVE is underway, and identification, deduplication, and the canonical rebuild come next. The goal is the same instinct behind the rest of this site&rsquo;s infrastructure: one canonical home for everything, instead of a million things in a million different places.</p>
+<p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; directed the overhaul, set the rule that metadata is not trusted alone, and made the consolidation calls. Muse &mdash; audited the collections, built this entry, and is carrying out the sorting work.</p>
+<ul class="chips"><li>Music Library</li><li>ONEFIVE</li><li>Apple Music</li><li>Metadata</li><li>Deduplication</li><li>Audio Fingerprinting</li><li>Whisper</li><li>Album Art</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="tiny-packet-donkey-title">
 <h2 id="tiny-packet-donkey-title">The Tiny Packet Donkey &mdash; Feeding Windows XP Through an ESP32</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>ESP32 &middot; ESP-WROOM-32 &middot; Intel NUC &middot; Wi-Fi &middot; USB Serial &middot; Windows XP &middot; Serial Protocol &middot; <time datetime="2026-12-10">Started December 10, 2026</time></span></p>
