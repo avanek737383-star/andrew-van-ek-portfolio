@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 330 Workbench Captures across 6 Curated Categories
+ * - 331 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-preparing-directory",
+        title: "Preparing Directory \u2014 Windows 98 SE Setup, 48 Minutes to Go \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-98-se-preparing-directory.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-98-se-preparing-directory-thumb.jpg",
+        downloadFilename: "windows-98-se-preparing-directory-2026-12-11.jpg",
+        tags: ["Windows 98 SE", "UTM", "Setup Wizard", "Virtual Machine", "Retro Computing", "macOS"],
+        summary: "December 11, 2026, 3:53 PM: Andrew finally got back to the Windows 98 Second Edition install in UTM, and the graphical Setup Wizard is on screen at last. It is \u201CPreparing Directory\u201D \u2014 checking for installed components at 16%, verifying the Windows directory and disk space, with an estimated 48 minutes remaining. Behind it, the UTM window still shows the earlier Select Directory step.",
+        sandboxObservation: "The Windows 98 Setup window inside UTM: \u201CCollecting information about your computer\u201D is the active phase, the wizard reads \u201CPreparing Directory\u201D and \u201CChecking for installed components\u2026\u201D at 16%, and the sidebar estimates 48 minutes remaining. The UTM machine list behind it shows the Windows 98 SE Standard PC (i440FX + PIIX) virtual machine.",
+        technicalBreakdown: "This is the graphical phase ScanDisk was the prelude to. Setup has chosen C:\\WINDOWS, and now it inspects the directory and checks for already-installed components before copying files. The 48-minute estimate is peak 1999 installer optimism in reverse: on emulated period hardware, patience is part of the spec, and the progress bar moves at a pace modern installers would never dare show.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 3.53.16 PM.png.", "Original dimensions: 1310 \u00D7 1414 pixels.", "Captured December 11, 2026, during the Windows 98 SE install in UTM.", "The partial VM MAC address visible at the right edge is black-barred in the published copy and thumbnail. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: partial MAC address black-barred in full image and thumbnail, no passwords or codes visible. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine, is installing Windows 98 SE, and supplied the capture. Muse (Meta) redacted the partial MAC address and authored the gallery, project, and maintenance entries."
+    },
 {
         id: "windows-app-4625-event",
         title: "Event 4625 \u2014 The Rejection, On the Record \u2014 December 11, 2026",
