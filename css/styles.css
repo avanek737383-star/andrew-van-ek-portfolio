@@ -376,6 +376,11 @@ footer {
     color: #664d03;
 }
 
+.project-on-hold {
+    background: #dbe4f0;
+    color: #33475b;
+}
+
 .project-status {
     display: flex;
     flex-wrap: wrap;

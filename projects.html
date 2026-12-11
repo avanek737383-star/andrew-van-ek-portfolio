@@ -1189,7 +1189,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="windows-cua-master-title">
 <h2 id="windows-cua-master-title">Windows CUA “Master”: Computer Use for Antigravity CLI, Aiming Tailnet-Wide</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Windows PC (FREEHPGAMER) &middot; Python MCP Server &middot; UI Automation &middot; SendInput &middot; Tailscale &middot; macOS LaunchAgent Peer &middot; Antigravity CLI &middot; GitHub Copilot CLI &middot; <time datetime="2026-11-28">Started November 28, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Windows PC (FREEHPGAMER) &middot; Python MCP Server &middot; UI Automation &middot; SendInput &middot; Tailscale &middot; macOS LaunchAgent Peer &middot; Antigravity CLI &middot; GitHub Copilot CLI &middot; <time datetime="2026-11-28">Started November 28, 2026</time></span></p>
 <p>Antigravity CLI (AGY) has no built-in way to see or drive a Windows desktop the way Codex CLI’s @Computer-Use can. This project builds that capability as a local MCP server — and then goes one step further: because the server speaks Streamable HTTP, the plan is to grow it into a “Master” hub that can see and act on <em>any</em> device in my tailnet through thin per-OS peer agents, not just the PC it runs on.</p>
 <h3>Phase 1: Windows CUA on the PC (built)</h3>
 <ul>
@@ -1206,6 +1206,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <li><strong>Where it stopped:</strong> macOS GUI permissions. The peer’s first window-list call came back “osascript is not allowed assistive access” — the Accessibility and Screen &amp; System Audio Recording grants (Privacy &amp; Security, for <code>/usr/bin/osascript</code> and the capture process) still have to be applied in the Mac’s own Settings, and the first attempts landed in the wrong Accessibility section. AGY also hit its usage quota mid-phase; GitHub Copilot (Copilot Fusion, GPT-6 Luna) picked the work up from there.</li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek conceived the project and the Master-hub expansion and directed both phases. Antigravity CLI (AGY) built the Phase 1 Windows CUA server, supervisor, and Antigravity wiring, and designed the Master architecture. GitHub Copilot (Copilot Fusion, GPT-6 Luna) continued Phase 2: the Copilot CLI computer-use enablement, the Mac peer and LaunchAgent, and the permissions troubleshooting.</p>
+<h3 id="windows-cua-on-hold-20261211">Follow-up: Parked &mdash; On Hold (December 11, 2026)</h3>
+<p>Phase 1 is built and the Mac peer is installed, but the Master node router is still unbuilt and the Mac side is waiting on Accessibility and Screen Recording grants being applied in person. Nothing is actively moving, so calling this &ldquo;In Progress&rdquo; stopped being honest. It is parked, not abandoned: apply the Mac grants, build the router, and it wakes back up.</p>
+<p>Status changed from In Progress to the new On Hold badge at Andrew&rsquo;s direction on December 11, 2026; Muse implemented the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="sideloading-classic-ipas-title">
@@ -3196,7 +3199,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="pixel-buds-ios-ble-companion-title">
 <h2 id="pixel-buds-ios-ble-companion-title">Google Pixel Buds on iOS: Web Bluetooth BLE Companion, Tailscale HTTPS Gateway &amp; Audio Profile Reverse Engineering</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Apple iPhone &middot; iOS WebKit &middot; Web Bluetooth API &middot; Google Pixel Buds &middot; CoreBluetooth BLE vs. Classic A2DP &middot; Tailscale HTTPS :8451 &middot; Bluefy &middot; OpenRC &middot; Alpine Linux &middot; Antigravity AI &middot; <time datetime="2026-11-21">November 21, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Apple iPhone &middot; iOS WebKit &middot; Web Bluetooth API &middot; Google Pixel Buds &middot; CoreBluetooth BLE vs. Classic A2DP &middot; Tailscale HTTPS :8451 &middot; Bluefy &middot; OpenRC &middot; Alpine Linux &middot; Antigravity AI &middot; <time datetime="2026-11-21">November 21, 2026</time></span></p>
 
 <p>Google provides a first-party web companion application (<code>mypixelbuds.google.com</code>) allowing users on desktop operating systems (macOS, Windows, ChromeOS) to manage Google Pixel Buds—toggling Active Noise Cancellation (ANC), Transparency mode, equalizer curves, and firmware updates over Web Bluetooth. However, on iOS, Apple strictly omits the <span class="tech-term" data-term="web-bluetooth-api">Web Bluetooth API</span> (<code>navigator.bluetooth</code>) from Mobile Safari and WebKit, and Google's web app explicitly inspects client <code>User-Agent</code> strings to block mobile devices. The goal of this project is to build and host an autonomous, persistent companion bridge on the local Alpine Linux NUC, accessible over a secure Tailscale HTTPS link (<code>https://nucwol2-0--hdd.taile72a68.ts.net:8451</code>), enabling full earbud telemetry and ANC control directly from an iPhone.</p>
 
@@ -3228,6 +3231,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <p class="credit"><strong>AI collaboration credit:</strong> Protocol investigation, Bluetooth stack architectural diagnosis, service engineering, and documentation conducted in pair programming with <strong>Google DeepMind Antigravity AI</strong>. Antigravity AI diagnosed the Classic Bluetooth A2DP vs. BLE beacon suppression mechanism, analyzed CoreBluetooth advertising packet behavior, engineered the Alpine Linux Python service and OpenRC init script, configured the Tailscale HTTPS persistent serve gateway on port 8451, developed the Web Bluetooth interface with Google Fast Pair (0xFE2C) support, and documented the end-to-end technical path.</p>
 <ul class="chips"><li>Google Pixel Buds</li><li>Apple iPhone</li><li>iOS WebKit</li><li>Web Bluetooth API</li><li>Bluefy</li><li>CoreBluetooth</li><li>Tailscale HTTPS</li><li>Alpine Linux</li><li>OpenRC</li><li>Bluetooth Low Energy</li><li>Reverse Engineering</li><li>Google DeepMind Antigravity AI</li></ul>
+<h3 id="pixel-buds-on-hold-20261211">Follow-up: Parked &mdash; On Hold (December 11, 2026)</h3>
+<p>The wall here is architectural: once iOS locks onto the buds over Classic Bluetooth, they stop advertising over BLE, so a Web Bluetooth companion has nothing to discover. No recent motion and no new iOS capability to exploit, so this is parked rather than in progress. If Apple ever ships Web Bluetooth in Safari, this is the first project that gets revived.</p>
+<p>Status changed from In Progress to the new On Hold badge at Andrew&rsquo;s direction on December 11, 2026; Muse implemented the badge and this note.</p>
 </section>
 
 
@@ -5329,7 +5335,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="samsung-i435-rooting-title">
 <h2 id="samsung-i435-rooting-title">Samsung Galaxy S4 Mini (SCH-I435): Firmware Flashing, Rollback Triage &amp; Frontier AI Guardrails</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Samsung Odin3 &middot; Bootloader Rollback Protection &middot; Legacy Android &middot; AI DevEx &middot; <time datetime="2026-11-19">November 19, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Samsung Odin3 &middot; Bootloader Rollback Protection &middot; Legacy Android &middot; AI DevEx &middot; <time datetime="2026-11-19">November 19, 2026</time></span></p>
 
 <p>What began as a hardware driver troubleshooting session evolved into a deep dive into Samsung Knox bootloader rollback protections, Odin firmware reconstruction, and the real-world boundaries of frontier AI developer tooling. Working with an obsolete Verizon Samsung Galaxy S4 Mini (SCH-I435) running Android 4.4.2 KitKat (stock firmware <code>I435VRSBQA1</code>), the goal was to stabilize communications, analyze kernel revisions, and investigate vintage privilege escalation pathways—navigating both hardware-level security locks and modern AI safety filters along the way.</p>
 
@@ -5370,8 +5376,11 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
     <li>AI Safety Guardrails</li>
     <li>OpenAI Codex</li>
     <li>Antigravity AI</li>
-    <li>In Progress</li>
+    <li>On Hold</li>
 </ul>
+<h3 id="samsung-i435-on-hold-20261211">Follow-up: Parked &mdash; On Hold (December 11, 2026)</h3>
+<p>Knox bootloader rollback protection won this round, and the phone&rsquo;s useful second life is already covered by the separate, completed Duino-Coin miner entry. The rooting investigation is parked: honest status is On Hold, not In Progress, until there is a new reason to fight the rollback protection again.</p>
+<p>Status changed from In Progress to the new On Hold badge at Andrew&rsquo;s direction on December 11, 2026; Muse implemented the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="adguard-home-scheduled-traffic-filtering-title">
@@ -6519,7 +6528,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="tiger-vm-title">
 <h2 id="tiger-vm-title">Mac OS X Tiger: Preparing a Retro VMware Experiment</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Intel installer prepared; Windows VM boot test pending &middot; Started <time datetime="2026-10-15">October 15, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Intel installer prepared; Windows VM boot test pending &middot; Started <time datetime="2026-10-15">October 15, 2026</time></span></p>
 <p>I wanted to explore an early 2000s Mac desktop without needing a PowerPC computer. That led to Mac OS X Tiger, the release that brought Mac OS X to Intel Macs beginning with version 10.4.4 in January 2006. My target is a Windows x64 PC running VMware Workstation Pro.</p>
 <h3>Choosing installation media for the VM</h3>
 <p>The first distinction was between the earliest Intel-compatible release and the first release to drop PowerPC entirely. Tiger fits the first goal; Snow Leopard 10.6 fits the second. Choosing Tiger also meant finding Intel installation media, since the original Tiger retail DVD was for PowerPC.</p>
@@ -6529,6 +6538,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>The next step is to configure and test the VM on the Windows PC. Intel compatibility alone does not make Tiger a supported VMware Workstation guest: its old firmware, CPU assumptions, and installer hardware checks may need additional work. I have not yet verified a successful boot, installation, or working desktop. This entry records the preparation stage, and I will update it with the actual results.</p>
 <p>Codex helped research the release history, select the image, automate the download checks, and document the project. I chose Tiger and the Windows VMware target. The useful lesson so far is that CPU architecture, installer format, and VM hardware compatibility are separate checks.</p>
 <p><a href="https://www.apple.com/ie/newsroom/2006/01/10Apple-Unveils-New-iMac-with-Intel-Core-Duo-Processor/" target="_blank" rel="noopener">Apple's Intel Tiger announcement</a> &middot; <a href="https://www.downtowndougbrown.com/2017/10/virtualizing-mac-os-x-10-4-with-vmware/" target="_blank" rel="noopener">VMware Tiger compatibility research</a></p>
+<h3 id="tiger-vm-on-hold-20261211">Follow-up: Parked &mdash; On Hold (December 11, 2026)</h3>
+<p>The Intel Tiger installer is prepared and checksum-verified; the VMware boot test on the Windows PC is still pending and nothing has moved since. Parked as On Hold until a free afternoon and the Windows machine line up for the boot test.</p>
+<p>Status changed from In Progress to the new On Hold badge at Andrew&rsquo;s direction on December 11, 2026; Muse implemented the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="tailscale-router-title">
@@ -7315,9 +7327,12 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3 id="tahoe-vm-closed-20261210">Follow-up: Closed Out (December 10, 2026)</h3>
 <p>The Tahoe VM work is complete without Apple Account sign-in, which Andrew parked. Machine identity values formerly printed here have been redacted. Status flipped to Completed at Andrew&rsquo;s direction; Muse implemented the flip and redaction.</p>
 <h2 id="powerpc-qemu-title">Running Older Mac OS X in an Emulator</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Active emulation and legacy-platform workflow</span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Active emulation and legacy-platform workflow</span></p>
 <p>I am working toward running Mac OS X 10.3 Panther on Windows using an emulator, software that imitates older computer hardware.</p>
 <p>My first attempt with PearPC did not launch successfully. After troubleshooting, I kept the original Panther disc files and moved on to QEMU as another option. I downloaded the QEMU installer and checked its checksum, a value used to check that a file matches the expected download. Installation and boot testing are still next steps.</p>
+<h3 id="powerpc-qemu-on-hold-20261211">Follow-up: Parked &mdash; On Hold (December 11, 2026)</h3>
+<p>PearPC did not launch, the QEMU installer is downloaded and checksum-checked, and installation plus boot testing are still the next steps. With no recent motion, On Hold is the honest badge; the Panther disc files are kept for whenever this resumes.</p>
+<p>Status changed from In Progress to the new On Hold badge at Andrew&rsquo;s direction on December 11, 2026; Muse implemented the badge and this note.</p>
 </section>
 
 				<section class="project-entry" aria-labelledby="slax-busybox-title">
