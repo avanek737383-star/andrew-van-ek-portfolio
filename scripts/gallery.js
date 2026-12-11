@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 322 Workbench Captures across 6 Curated Categories
+ * - 323 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "drive-phantom-upload-activity-monitor",
+        title: "Twelve Hours Left, 1.7 MB Sent \u2014 Google Drive\u2019s Phantom Upload \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/drive-phantom-upload-activity-monitor.jpg",
+        thumb: "images/gallery/additions-2026-12-11/drive-phantom-upload-activity-monitor-thumb.jpg",
+        downloadFilename: "drive-phantom-upload-activity-monitor-2026-12-11.jpg",
+        tags: ["Google Drive", "macOS", "Activity Monitor", "Storage Cleanup", "Sync"],
+        summary: "December 11, 2026, 11:45 AM: Google Drive claimed one file was still syncing with more than 12 hours left \u2014 but would not say which file. Andrew checked Activity Monitor, and the numbers told a different story: Drive had sent only 1.7 MB all session, nowhere near a giant VM or video upload actually moving. That made the 12-hour estimate look like a stuck queue rather than real progress, so Muse started verifying the staged uploads against their manifests right then instead of waiting for the scheduled 1 PM check.",
+        sandboxObservation: "Activity Monitor on the Network tab, processes sorted by bytes sent: codex, Muse, Safari, and Firefox all ahead of Google Drive, which sits at 1.7 MB sent and 93 KB received. The totals at the bottom show 100.26 GB sent overall, so the machine had clearly been busy \u2014 just not through Drive.",
+        technicalBreakdown: "A sync client\u2019s time estimate is only as honest as its queue. When a large staged upload finishes, gets cancelled, or errors out, the client can keep displaying the old estimate for a leftover item that is barely moving. The way to settle it is not to watch the spinner: compare what the cloud actually holds against a checksum manifest of what was staged, and only evict local copies once every file verifies. That verification is what Muse kicked off from this screenshot.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 11.45.06 AM.png.", "Original dimensions: 1482 \u00D7 1680 pixels.", "Captured December 11, 2026, while Drive claimed one file had more than 12 hours of syncing left."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only process names, byte counts, and the local username appear \u2014 no passwords, codes, or private file contents. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who spotted that Drive\u2019s 12-hour claim did not match its actual traffic. Muse (Meta) investigated the staged uploads against their manifests and authored the gallery and maintenance entries."
+    },
 {
         id: "tiny-packet-donkey-xp-first-file",
         title: "The Donkey Delivers \u2014 First File Lands on Windows XP \u2014 December 11, 2026",
