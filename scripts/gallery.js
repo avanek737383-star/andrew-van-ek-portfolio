@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 320 Workbench Captures across 6 Curated Categories
+ * - 321 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "mac-storage-full-drive-sync",
+        title: "Local Storage Is Full \u2014 Google Drive Sync vs. a 494 GB Mac \u2014 December 10, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-10/mac-storage-full-drive-sync.jpg",
+        thumb: "images/gallery/additions-2026-12-10/mac-storage-full-drive-sync-thumb.jpg",
+        downloadFilename: "mac-storage-full-drive-sync-2026-12-10.jpg",
+        tags: ["Google Drive", "macOS", "Storage Cleanup", "MacBook Air", "Disk Space"],
+        summary: "The December 10, 2026 moment Google Drive announced local storage was full: Drive was syncing 21 files with about four hours left, including multi-gigabyte VirtualBox images, while the Mac itself sat at 493.96 GB of 494.38 GB used. Andrew flagged it, left the Mac on overnight, and Muse audited the disk and cleaned safe caches and stale downloads, freeing about 41 GiB so sync and overnight work could resume.",
+        sandboxObservation: "Google Drive for desktop on macOS showing Syncing, 21 files and four hours left, one sync error, and several 4 GB VBox downloads in progress over the Muse chat window.",
+        technicalBreakdown: "Cloud sync quietly turns into local disk pressure when large VM images are marked for offline availability: every synced gigabyte needs a real gigabyte on the internal SSD. The fix was to pause the pressure, audit what was actually consuming the disk, remove only safe caches and stale material, and verify the freed space before resuming overnight generation work.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-10 at 11.01.00 PM.png.", "Original dimensions: 2310 \u00D7 1800 pixels.", "Captured December 10, 2026, during the local-storage-full cleanup."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or private file contents appear \u2014 only Drive sync status, generic VBox filenames, and the Muse chat already documenting the cleanup.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details & Context",
+        credit: "Original capture by Andrew Van Ek, who spotted the storage-full warning and left the Mac on for the cleanup. Disk audit, cleanup freeing about 41 GiB, captioning, and gallery integration by Muse (Meta)."
+    },
 {
         id: "hello-mail-watcher-manual-test",
         title: "One Ack, Then Silence \u2014 hello-mail-watcher Manual Test Verified, Service Handover \u2014 December 10, 2026",
