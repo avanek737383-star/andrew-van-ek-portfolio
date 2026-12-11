@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 324 Workbench Captures across 6 Curated Categories
+ * - 325 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "and-he-thought-this-was-slow",
+        title: "And He Thought This Was Slow \u2014 Prepping a Movie for the Donkey \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/and-he-thought-this-was-slow.jpg",
+        thumb: "images/gallery/additions-2026-12-11/and-he-thought-this-was-slow-thumb.jpg",
+        downloadFilename: "and-he-thought-this-was-slow-2026-12-11.jpg",
+        tags: ["Tiny Packet Donkey", "ESP32", "Windows XP", "ONEFIVE", "File Transfer", "macOS"],
+        summary: "December 11, 2026, 2:12 PM: Andrew prepping a 2.36 GB .mp4 movie file for the Tiny Packet Donkey by copying it to _TEMP on ONEFIVE first. Finder estimates about 16 minutes for this leg \u2014 and he thought this was slow. The actual Donkey leg, NUC to ESP32 to Windows XP over USB serial at 115200 baud, runs at roughly 9\u201311 KiB/s, which puts the same file at roughly three days. Netflix by mail, except the envelope is an ESP32.",
+        sandboxObservation: "A macOS Finder copy dialog: a redacted .mp4 filename copying to \u201C_TEMP,\u201D progress bar just started, \u201C251.7 MB of 2.36 GB \u2013 About 16 minutes.\u201D The movie filename is redacted in the published copy; only the .mp4 extension remains visible.",
+        technicalBreakdown: "This copy is only the staging leg. Once the file sits in _TEMP on ONEFIVE, the Donkey queue page on the NUC can send it over Wi-Fi to the ESP32, which ferries it down USB serial to the receiver on Windows XP. At the measured 9.4 KiB/s bench rate, 2.36 GB takes about 69 hours; nearer 11 KiB/s, about 59 hours. A USB drive would be faster and completely forgettable \u2014 the Donkey has lore now. The full story is the Tiny Packet Donkey project entry.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 2.12.16 PM.png.", "Original dimensions: 812 \u00D7 178 pixels.", "Captured December 11, 2026, while staging the movie file in _TEMP on ONEFIVE for the Donkey transfer.", "The movie filename is redacted in the published copy, keeping only the .mp4 extension; EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the movie filename is redacted with only .mp4 visible; no passwords, codes, or private contents appear. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who staged the movie file for the Donkey transfer and supplied the capture and caption. Muse (Meta) redacted the filename, authored the gallery and maintenance entries, and published them."
+    },
 {
         id: "windows-98-se-utm-install",
         title: "Why Not? \u2014 Windows 98 SE Installing in UTM \u2014 December 11, 2026",
