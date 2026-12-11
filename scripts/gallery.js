@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 321 Workbench Captures across 6 Curated Categories
+ * - 322 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "tiny-packet-donkey-xp-first-file",
+        title: "The Donkey Delivers \u2014 First File Lands on Windows XP \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/tiny-packet-donkey-xp-first-file.jpg",
+        thumb: "images/gallery/additions-2026-12-11/tiny-packet-donkey-xp-first-file-thumb.jpg",
+        downloadFilename: "tiny-packet-donkey-xp-first-file-2026-12-11.jpg",
+        tags: ["Tiny Packet Donkey", "ESP32", "Windows XP", "USB Serial", "CP210x", "COM4"],
+        summary: "December 11, 2026, 8:38 AM: donkey-xp-test.txt open in Notepad on the Windows XP machine \u2014 the first file delivered end to end by the Tiny Packet Donkey. The NUC sent it over Wi-Fi to the ESP32, the board ferried the packets down USB serial at 115200 baud to COM4, and the XP receiver reassembled, hash-verified, and saved it into C:\\XP-Inbox. No flash drive was walked across the room.",
+        sandboxObservation: "A photo of the XP screen: the donkey-xp-test Text Document icon in Explorer with donkey-xp-test.txt open in Notepad below it, reading \u201CTiny Packet Donkey XP test\u201D.",
+        technicalBreakdown: "The chain is NUC sender \u2192 Wi-Fi \u2192 ESP-WROOM-32 ferry (TCP port 7331) \u2192 CP210x USB serial at 115200 baud \u2192 a single-file C# receiver on XP listening on COM4. The custom protocol frames chunks with sequence numbers and CRC32, acknowledges each one, retransmits on loss, and only renames the file into the inbox after its size and SHA-256 verify \u2014 so what Notepad shows is byte-for-byte what the NUC sent.",
+        defensePlaybook: ["Original dimensions: 1170 \u00D7 1560 pixels.", "Captured December 11, 2026, minutes after the first successful transfer.", "Sender log: 27 bytes, 1 chunk, 1 retransmission, SHA-256 verified."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the XP desktop, the test file, and Notepad appear \u2014 no passwords, codes, or private contents. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who installed the CP210x driver, ran the receiver on COM4, and verified the file on XP. Donkey firmware, protocol, sender, and XP receiver by Muse (Meta) to Andrew\u2019s concept and direction; captioning and gallery integration by Muse (Meta)."
+    },
 {
         id: "mac-storage-full-drive-sync",
         title: "Local Storage Is Full \u2014 Google Drive Sync vs. a 494 GB Mac \u2014 December 10, 2026",
