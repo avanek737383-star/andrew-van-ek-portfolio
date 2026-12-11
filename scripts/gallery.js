@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 325 Workbench Captures across 6 Curated Categories
+ * - 326 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-scandisk",
+        title: "ScanDisk Says Hello \u2014 Windows 98 SE Setup in UTM \u2014 December 11, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-11/windows-98-se-scandisk.jpg",
+        thumb: "images/gallery/additions-2026-12-11/windows-98-se-scandisk-thumb.jpg",
+        downloadFilename: "windows-98-se-scandisk-2026-12-11.jpg",
+        tags: ["Windows 98 SE", "UTM", "ScanDisk", "Virtual Machine", "Retro Computing", "macOS"],
+        summary: "December 11, 2026, 2:19 PM: the Windows 98 Second Edition install in UTM has moved past loading DOS CD-ROM and ASPI drivers and reached Setup\u2019s routine system check. Microsoft ScanDisk is examining drive C: at 2% complete, with the media descriptor, file allocation tables, and directory structure already checked and the file-system pass in progress.",
+        sandboxObservation: "A blue Microsoft ScanDisk screen inside the Windows 98 SE UTM window. Media descriptor, file allocation tables, and directory structure carry check marks; file system is the active stage, while free space and surface scan are still ahead. The progress bar reads 2% complete.",
+        technicalBreakdown: "This is Windows 98 Setup doing its pre-flight inspection before the graphical installer takes over. ScanDisk verifies the virtual disk\u2019s basic structures first, then works through the file system, free space, and surface scan. It is a small moment, but a very 1999 one: even a fresh virtual disk gets interrogated before Windows trusts it with an operating system.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-11 at 2.19.29 PM.png.", "Original dimensions: 1732 \u00D7 1382 pixels.", "Captured December 11, 2026, during the Windows 98 SE install in UTM.", "EXIF stripped from the published copy."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, MAC addresses, or private contents are visible. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine, is installing Windows 98 SE, and supplied the capture. Muse (Meta) authored the gallery, project, and maintenance entries and published them."
+    },
 {
         id: "and-he-thought-this-was-slow",
         title: "And He Thought This Was Slow \u2014 Prepping a Movie for the Donkey \u2014 December 11, 2026",
