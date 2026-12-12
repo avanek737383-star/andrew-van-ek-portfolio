@@ -4755,8 +4755,6 @@
 				sprite.width = sprite.height = 64;
 				var g = sprite.getContext("2d");
 				g.translate(32, 32);
-				g.strokeStyle = "rgba(" + rgb + ", 0.95)";
-				g.lineWidth = 3.4;
 				g.lineCap = "round";
 				g.lineJoin = "round";
 				g.beginPath();
@@ -4772,16 +4770,26 @@
 					g.moveTo(0, -20); g.lineTo(6, -27);
 					g.restore();
 				}
+				// Pale halo first, navy core second, over the same path: the
+				// navy reads against the light page background, and the halo
+				// keeps the outline visible over dark nav/footer areas.
+				g.strokeStyle = "rgba(224, 242, 254, 0.9)";
+				g.lineWidth = 6.5;
+				g.stroke();
+				g.strokeStyle = "rgba(" + rgb + ", 0.95)";
+				g.lineWidth = 3.4;
 				g.stroke();
 				return sprite;
 			}
 			var snowflakeSprites = {
-				"125, 211, 252": makeSnowflakeSprite("125, 211, 252"),
-				"56, 189, 248": makeSnowflakeSprite("56, 189, 248")
+				"30, 58, 138": makeSnowflakeSprite("30, 58, 138"),
+				"29, 78, 216": makeSnowflakeSprite("29, 78, 216")
 			};
 
 			var particles = [];
-			var numParticles = 60;
+			// Snow falls heavier than the other seasons (90 flakes, up from
+			// 60); sprite drawImage keeps the extra flakes cheap.
+			var numParticles = (type === "christmas" || type === "winter") ? 90 : 60;
 
 			for (var i = 0; i < numParticles; i++) {
 				if (type === "thanksgiving") {
@@ -4855,11 +4863,13 @@
 						color: colors[Math.floor(Math.random() * colors.length)]
 					});
 				} else {
-					// Christmas & Winter: Light-Blue Snowfall (deep enough blue to read against the light page background)
+					// Christmas & Winter: navy snowfall, 50% larger flakes
+					// (radius 9-20.25px, was 6-13.5px) in deep navy / royal
+					// blue so they read against the light page background
 					particles.push({
 						x: Math.random() * width,
 						y: Math.random() * height,
-						radius: 6 + Math.random() * 7.5,
+						radius: 9 + Math.random() * 11.25,
 						speedY: 0.6 + Math.random() * 1.6,
 						speedX: (Math.random() - 0.5) * 0.6,
 						wobble: Math.random() * Math.PI * 2,
@@ -4867,7 +4877,7 @@
 						rot: Math.random() * Math.PI * 2,
 						rotSpeed: (Math.random() - 0.5) * 0.004,
 						opacity: 0.85 + Math.random() * 0.15,
-						color: (Math.random() > 0.4) ? "125, 211, 252" : "56, 189, 248"
+						color: (Math.random() > 0.4) ? "30, 58, 138" : "29, 78, 216"
 					});
 				}
 			}
@@ -4958,9 +4968,9 @@
 							p.x += p.speedX + Math.sin(p.wobble) * 0.7;
 							p.rot += p.rotSpeed;
 						}
-						if (p.y > height + 16) { p.y = -16; p.x = Math.random() * width; }
-						if (p.x > width + 16) p.x = -16;
-						if (p.x < -16) p.x = width + 16;
+						if (p.y > height + 24) { p.y = -24; p.x = Math.random() * width; }
+						if (p.x > width + 24) p.x = -24;
+						if (p.x < -24) p.x = width + 24;
 
 						ctx.save();
 						ctx.translate(p.x, p.y);
@@ -5033,7 +5043,7 @@
 				showSeasonalToast("❄️ <strong>Winter Mode Active!</strong> Icy blue and silver with snowfall. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			} else {
 				startSeasonalParticles("christmas");
-				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & light-blue snow. <em>(Shake a supported device or tap Secrets to turn off)</em>");
+				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & navy snow. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			}
 			syncThemedFavicon();
 			return true;

@@ -7,4 +7,9 @@ assert.match(js,/prefers-reduced-motion: reduce/,"reduced motion must be honoure
 assert.match(js,/renderParticles\(false\)/,"reduced motion should render a still frame");
 assert.match(js,/seasonalCanvas\.setAttribute\("aria-hidden", "true"\)/,"decorative canvas hidden from AT");
 assert.doesNotMatch(js,/ctx\.arc\(p\.x, p\.y, p\.radius/,"snow must not fall as circles");
-console.log("PASS: six-pointed snowflake sprites, reduced-motion still frame, decorative canvas hidden.");
+assert.match(js,/30, 58, 138/,"snowflakes should be deep navy");
+assert.match(js,/29, 78, 216/,"snowflakes should include royal navy-blue");
+assert.doesNotMatch(js,/125, 211, 252/,"pale sky-blue snow should be gone");
+assert.match(js,/radius: 9 \+ Math\.random\(\) \* 11\.25/,"flakes 50% larger (radius 9-20.25)");
+assert.match(js,/\? 90 : 60/,"snowfall count 90, other seasons 60");
+console.log("PASS: six-pointed navy snowflake sprites, 50% larger, 90 flakes, reduced-motion still frame, decorative canvas hidden.");
