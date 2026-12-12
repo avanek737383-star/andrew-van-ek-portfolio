@@ -7114,6 +7114,10 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>The voice suite passes 44 of 44, and the dashboard was restarted and verified answering with HTTP 200.</p>
 <p>Site state for this follow-up: dashboard commit <code>75d82aa</code>.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek reported the early voicemail start, the caption desync, and the partial, all-at-once greeting transcript. <strong>Muse</strong> diagnosed, fixed, tested, deployed, and restarted the dashboard. This credit applies to the December 11, 2026 follow-up.</p>
+<h3 id="scam-defense-launcher-no-auto-open-20261211">Follow-up: Launcher No Longer Auto-Opens Safari (December 11, 2026)</h3>
+<p>Andrew asked for the dashboard launcher to stop opening a new Safari tab on its own. Startup now just prints the dashboard address in its Terminal window &mdash; the window is still the app, and Ctrl+C or closing it still stops everything &mdash; and he opens the page himself when he wants it. Typing <code>reo</code> in that window still opens a Safari tab on demand, so the shortcut survives; only the automatic tab is gone. The MyApps launcher was edited in place so its custom icon is preserved, and its banner now says plainly that Safari will not open automatically.</p>
+<p>Site state for this follow-up: dashboard commit <code>9b29314</code>.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek asked for the automatic Safari tab to go. <strong>Muse</strong> removed the auto-open from the launcher, updated the MyApps banner, and verified no startup browser-open remains. This credit applies to the December 11, 2026 follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="ace-step-title">
