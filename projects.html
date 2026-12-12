@@ -142,7 +142,7 @@
 
 <section class="project-entry" aria-labelledby="hitster-replacement-title">
 <h2 id="hitster-replacement-title">Hitster Replacement &mdash; Scan, Listen, Guess the Year</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Music Game &middot; QR Cards &middot; yt-dlp &middot; Tailscale &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Music Game &middot; QR Cards &middot; yt-dlp &middot; Tailscale &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
 <p>A homemade take on the Hitster timeline game: print a deck of QR cards, scan one, hear the song with <strong>no title, artist, or year shown anywhere</strong>, place it on your timeline, then reveal. First to 10 correctly placed hits wins. The whole thing runs as a persistent service on Andrew&rsquo;s Mac, reachable tailnet-only over Tailscale, so any phone in the house can scan and play.</p>
 <h3>The MVP (December 11, 2026)</h3>
 <ul>
@@ -154,6 +154,15 @@
 </ul>
 <p>The catalog download batch kicked off the same evening the service went live; this entry will grow as the deck fills in and the first real game night happens.</p>
 <p><em>Credit:</em> Andrew Van Ek directed the build and the rules. Muse (Meta) built the service, catalog, downloader, and player, deployed it on the Mac, and verified playback, QR codes, and the no-spoilers guarantee. Project repo commit <code>8e605d9</code>.</p>
+<h3 id="hitster-replacement-physical-cards-20261211">Follow-up: the physical cards dictate the flow (December 11, 2026)</h3>
+<p>Andrew tried the MVP mid-game and called the flow wrong: you should not be able to play out of a giant random mix &mdash; <strong>the QR codes on the physical cards dictate the flow</strong>. He was right, and it exposed a deeper bug: the first catalog was a generic 336-song list, not the songs printed on his actual US deck. Both are fixed.</p>
+<ul>
+<li><strong>In-page camera scanner</strong> is now the home screen: point the phone at a physical card&rsquo;s QR code and that card&rsquo;s song loads (native barcode detection where available, a bundled QR decoder fallback for iOS Safari, manual card-number entry as backup)</li>
+<li><strong>Catalog corrected to the real deck</strong>: card number now maps to that card&rsquo;s actual song &mdash; card 256 is &ldquo;Black Hole Sun,&rdquo; as printed. 26 already-downloaded songs matched the real deck and were reused; the rest re-download in the background, and scanning a not-yet-downloaded card bumps it to the front of the queue</li>
+<li><strong>Random-card mode removed.</strong> The flow is simply scan &rarr; play/pause &rarr; pause reveals <strong>&ldquo;Scan next card.&rdquo;</strong> Printing spare QR cards is now a small secondary link</li>
+<li><strong>No longer a persistent service:</strong> the LaunchAgent is gone. The MyApps launcher opens a Terminal window that <em>is</em> the app &mdash; window open means running, Ctrl+C or closing it stops everything, and downloads resume from where they left off on the next launch</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek spotted the wrong flow, directed the scanner-first redesign and the non-persistent launcher. Muse (Meta) rebuilt the catalog against the physical deck, implemented the scanner and pause-to-scan flow, removed the LaunchAgent, deployed on the Mac, and verified start/stop and download resume. Andrew called the project complete with the scanner flow in place; the remaining songs fill in whenever the launcher window is open. Project repo commit <code>49c1b7c</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
