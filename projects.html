@@ -214,6 +214,16 @@
 <li><strong>Verified end to end</strong> in a terminal session on the Mac: launch, 336/336 answering, Ctrl+C, clean stop message, tab-close spawned, port closed &mdash; launcher icon and identity preserved</li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek live-tested, reported the rejection, and directed the blur and tab-close behavior. Muse (Meta) loosened the parser, added the masked blur, fixed the Ctrl+C path, tested, and deployed to the Mac. Project repo commit <code>f659b73</code>.</p>
+<h3 id="hitster-replacement-autoplay-theme-wakelock-20261212">Follow-up: the song just starts &mdash; autoplay, huge play button, sunrise theme, wake lock (December 12, 2026)</h3>
+<p>Super close, Andrew said &mdash; but the song did not start on its own after a scan; it waited for a manual tap. The player now lives on the same page as the scanner, so a successful scan swaps straight to the song and plays it immediately instead of navigating away and losing the browser&rsquo;s playback permission. If a browser still blocks autoplay, the fallback is one tap on a play button that is now as big as the screen allows while staying symmetrical, with <strong>Scan next card</strong> visible below it &mdash; no scrolling to reach it.</p>
+<ul>
+<li><strong>Theme follows the sun:</strong> the manual light/dark toggle is gone; the page computes local sunrise and sunset (Hudsonville, or the phone&rsquo;s location if already granted) and switches itself, rechecking every minute</li>
+<li><strong>Wake lock in its place:</strong> the header button now keeps the screen awake &mdash; off by default, tap to keep it on continuously, tap again to release</li>
+<li><strong>No framing twitch:</strong> the scan square reserves its shape before the camera stream starts, so the blur framing no longer jumps from portrait-in-landscape to filled</li>
+<li><strong>Quiet Terminal:</strong> a phone navigating away mid-song no longer dumps a BrokenPipe traceback; that is a normal disconnect, not an error</li>
+<li><strong>Git repo:</strong> the project lives in its own git repository, and each follow-up here is stamped with the commit that contains the change</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek live-tested and directed every change. Muse (Meta) implemented, tested, deployed to the Mac, and verified 336/336 answering. Project repo commit <code>6557b97</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
