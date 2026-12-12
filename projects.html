@@ -163,6 +163,14 @@
 <li><strong>No longer a persistent service:</strong> the LaunchAgent is gone. The MyApps launcher opens a Terminal window that <em>is</em> the app &mdash; window open means running, Ctrl+C or closing it stops everything, and downloads resume from where they left off on the next launch</li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek spotted the wrong flow, directed the scanner-first redesign and the non-persistent launcher. Muse (Meta) rebuilt the catalog against the physical deck, implemented the scanner and pause-to-scan flow, removed the LaunchAgent, deployed on the Mac, and verified start/stop and download resume. Andrew called the project complete with the scanner flow in place; the remaining songs fill in whenever the launcher window is open. Project repo commit <code>49c1b7c</code>.</p>
+<h3 id="hitster-replacement-launcher-not-found-20261211">Follow-up: &ldquo;Not found&rdquo; means the launcher is closed (December 11, 2026)</h3>
+<p>Andrew reported two annoyances in the new launcher-only setup: the Tailscale link answered <code>{"error":"Not found"}</code>, and the Mac <code>.command</code> launcher opened a browser tab he did not want. The first was not a broken server &mdash; it is the flip side of removing the persistent service. With the Terminal window closed, nothing sits behind the Tailscale Serve <code>:8791</code> route, so Tailscale itself returns that JSON. Once launched, the link was verified answering HTTP 200.</p>
+<ul>
+<li><strong>Launcher stays in Terminal:</strong> it no longer opens a browser tab and prints the phone link instead; the launcher was edited in place, preserving its icon</li>
+<li><strong>Serve route self-heals:</strong> the launcher re-adds the <code>:8791</code> &rarr; <code>127.0.0.1:8791</code> route if it is missing</li>
+<li><strong>Stale paths land on the scanner:</strong> old <code>/random</code> and <code>/scan</code> paths now redirect to the scanner</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek spotted and reported both issues. Muse (Meta) diagnosed the &ldquo;Not found&rdquo; response, fixed the launcher and redirects, deployed, and verified the link live; tests pass. Project repo commit <code>b0f8c58</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
