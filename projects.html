@@ -196,6 +196,16 @@
 <h3 id="hitster-replacement-no-start-camera-20261212">Follow-up: no Start Camera button &mdash; it just starts (December 12, 2026)</h3>
 <p>With the phone link working, Andrew pointed at the one redundant step left on the scanner page: a <strong>&ldquo;Start camera&rdquo; button</strong> sitting under a camera that was already starting. Opening the page prompts for camera permission on its own, and granting it starts the scanner automatically &mdash; the button never did anything the page load was not already doing. So it is gone, handler and all. The manual card-number entry stays as the backup, and if permission is denied the page now says to allow access and reload, or type the number.</p>
 <p><em>Credit:</em> Andrew Van Ek spotted the redundancy and directed the removal. Muse (Meta) removed the button, added a regression test asserting it stays gone and the camera auto-starts, deployed to the Mac, and verified the served page. Project repo commit <code>4e3ef64</code>.</p>
+<h3 id="hitster-replacement-inverted-qr-20261212">Follow-up: the cards are white-on-black &mdash; scanner fixed (December 12, 2026)</h3>
+<p>Then the scanner would not scan at all, even a clear card. The evidence was sitting in Andrew&rsquo;s Mac Photos: a sharp photo of card 256 that macOS Vision decodes instantly. Running that exact photo through the web scanner&rsquo;s decoder reproduced the failure and exposed two compounding bugs. First, <strong>physical Hitster QR codes are white modules on a black card</strong> &mdash; inverted &mdash; and the decoder was explicitly told never to try inverted codes, so it could not read a real card no matter how clear. Second, each frame was downscaled whole to 640 pixels, shrinking the QR past readability even with inversion allowed.</p>
+<ul>
+<li><strong>Inverted-first decoding:</strong> the decoder now tries inverted codes first (physical cards) and still reads normal black-on-white spare prints</li>
+<li><strong>Center crop at 960 pixels</strong> around the scan box instead of a 640-pixel whole frame, with a higher-resolution camera request</li>
+<li><strong>Both decoders alternate</strong> &mdash; native barcode detection and the bundled QR decoder &mdash; so neither can starve the other</li>
+<li><strong>Manual card-number entry removed</strong> at Andrew&rsquo;s direction: scan the card, that is the flow</li>
+</ul>
+<p>Verified against the actual card-256 photo: the old pipeline returns nothing, the new one decodes it, in both orientations. Project repo commit <code>3a55022</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek reported the scanner not scanning and directed removing the manual entry. Muse (Meta) found the card photo, reproduced the failure, diagnosed the inverted-QR and downscale bugs, fixed and tested the decoder, and deployed to the Mac.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
