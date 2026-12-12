@@ -206,6 +206,14 @@
 </ul>
 <p>Verified against the actual card-256 photo: the old pipeline returns nothing, the new one decodes it, in both orientations. Project repo commit <code>3a55022</code>.</p>
 <p><em>Credit:</em> Andrew Van Ek reported the scanner not scanning and directed removing the manual entry. Muse (Meta) found the card photo, reproduced the failure, diagnosed the inverted-QR and downscale bugs, fixed and tested the decoder, and deployed to the Mac.</p>
+<h3 id="hitster-replacement-parser-blur-ctrlc-20261212">Follow-up: decoded but rejected, blur outside the square, Ctrl+C closes the tab (December 12, 2026)</h3>
+<p>Live testing found the next layer: the scanner <em>decoded</em> a clear physical card and still answered &ldquo;That QR is not a Hitster card.&rdquo; The card&rsquo;s payload is the expected edition-and-number form, so the parser was too strict about spelling &mdash; decoder and camera variants (case, scheme, trailing slash or query, URL-encoded separators) could all fall outside one exact pattern. The parser now matches the edition and card number loosely and case-insensitively, in the page and on the server, and a genuinely foreign QR now reports what it actually decoded as instead of a bare rejection.</p>
+<ul>
+<li><strong>Blur around the curved square:</strong> everything outside the scan box is blurred and dimmed, masked with a rounded-rect hole so the inside stays sharp &mdash; the card is the only clear thing on screen</li>
+<li><strong>Ctrl+C behaves:</strong> no more Python stack trace, and stopping the server closes its Terminal tab automatically, the same pattern as the Blood Pressure Tracker; a duplicate launch closes its own tab too</li>
+<li><strong>Verified end to end</strong> in a terminal session on the Mac: launch, 336/336 answering, Ctrl+C, clean stop message, tab-close spawned, port closed &mdash; launcher icon and identity preserved</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek live-tested, reported the rejection, and directed the blur and tab-close behavior. Muse (Meta) loosened the parser, added the masked blur, fixed the Ctrl+C path, tested, and deployed to the Mac. Project repo commit <code>f659b73</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
