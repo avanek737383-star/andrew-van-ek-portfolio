@@ -185,6 +185,14 @@
 <li><strong>Stale paths land on the scanner:</strong> old <code>/random</code> and <code>/scan</code> paths now redirect to the scanner</li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek spotted and reported both issues. Muse (Meta) diagnosed the &ldquo;Not found&rdquo; response, fixed the launcher and redirects, deployed, and verified the link live; tests pass. Project repo commit <code>b0f8c58</code>.</p>
+<h3 id="hitster-replacement-phone-link-20261212">Follow-up: the phone link, verified (December 12, 2026)</h3>
+<p>Andrew hit <code>{"error":"Not found"}</code> again &mdash; this time with the launcher running and the link copied character for character. The server was healthy: listening locally, answering HTTP 200, all <strong>336 of 336 songs downloaded</strong>. The printed tailnet hostname was also correct. The likely culprit was a stale cached page from the earlier route-missing period and/or the phone&rsquo;s Tailscale state, but the launcher had a real weakness worth closing: its self-heal check could match a stale route for a different hostname while this hostname&rsquo;s route was missing &mdash; exactly the &ldquo;Not found&rdquo; failure mode.</p>
+<ul>
+<li><strong>Route always re-asserted:</strong> the launcher now re-adds the <code>:8791</code> Serve route on every launch (idempotent), instead of grepping status output and hoping</li>
+<li><strong>Phone URL verified:</strong> when already running, the launcher checks the exact phone link and reports whether it answers</li>
+<li><strong>Deck complete:</strong> the last 24 songs landed after YouTube&rsquo;s bot check cleared overnight &mdash; <strong>336/336</strong></li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek spotted and reported the running-but-Not-found link. Muse (Meta) diagnosed it, hardened the launcher, deployed in place preserving its icon, and verified the exact phone URL answering. Project repo commit <code>1a64b43</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
