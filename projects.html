@@ -102,6 +102,20 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="document-name-generator-title">
+<h2 id="document-name-generator-title">Document Name Generator &mdash; Never &ldquo;Document 7&rdquo; Again</h2>
+<p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Mac Utility &middot; MyApps Launcher &middot; Python &middot; <time datetime="2026-12-12">Started December 12, 2026</time></span></p>
+<p>Andrew saves a lot of study notes out of ONLYOFFICE, and ONLYOFFICE saves them under its default name &mdash; <strong>&ldquo;Document 7.docx&rdquo;</strong> and friends. That works until the default names run out and every save becomes a collision hunt. His fix: a tiny custom app that generates a random name on demand, so the save dialog&rsquo;s default can be overwritten in one paste.</p>
+<ul>
+<li><strong>Random 12-character names</strong> from macOS-safe characters (letters, digits, hyphen, underscore), always starting with a letter and with look-alike characters (<code>0</code>/<code>O</code>, <code>1</code>/<code>l</code>/<code>I</code>) left out so a name read off the screen is never ambiguous</li>
+<li><strong>Generate new</strong> button for a fresh name whenever one does not spark joy</li>
+<li><strong>Copy name.docx</strong> button copies the full filename, extension included, straight to the clipboard &mdash; paste it over the whole default name in the save dialog and it just works</li>
+<li>Launches from the <strong>MyApps flyout</strong> like the rest of the fleet: opens in a new Safari tab, and the Terminal window is the app &mdash; Ctrl+C or closing the window stops it. Automatic light/dark following the system</li>
+</ul>
+<p>Stdlib-only Python on the Mac, verified live the same afternoon: names generate, the page serves, and the port closes cleanly on stop. Project repo commit <code>b78dfbc</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek had the idea and specified the flow &mdash; 12 characters, Generate new, copy with <code>.docx</code> attached. Muse (Meta) built the app and launcher, deployed it on the Mac, tested it, and documented it here.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="windows-app-password-title">
 <h2 id="windows-app-password-title">The Right Password, Rejected &mdash; Windows App Sign-In Troubleshooting</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Windows App &middot; Remote Desktop &middot; Microsoft Account &middot; Windows Hello &middot; Troubleshooting &middot; <time datetime="2026-12-11">Started December 11, 2026</time> &middot; <time datetime="2026-12-11">Completed December 11, 2026</time></span></p>
