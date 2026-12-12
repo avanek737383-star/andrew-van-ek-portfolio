@@ -242,6 +242,14 @@
 <li><strong>Scan Next anytime:</strong> always available now, stopping playback before returning to the scanner</li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek reported and directed all four fixes. Muse (Meta) diagnosed, fixed, tested, and deployed to the Mac. Final proof is Andrew&rsquo;s next phone test. Project repo commit <code>f05f47c</code>.</p>
+<h3 id="hitster-replacement-scan-next-camera-20261212">Follow-up: Scan Next keeps the camera, tap hint answers back (December 12, 2026)</h3>
+<p>Andrew live-tested again: hitting <strong>Scan next card</strong> &mdash; playing or paused &mdash; landed on a black camera box reading &ldquo;Camera unavailable,&rdquo; and tapping the &ldquo;tap anywhere to enable sound&rdquo; hint appeared to do nothing. The Ctrl+C tab-close, at least, worked exactly as designed.</p>
+<ul>
+<li><strong>Same stream, resumed:</strong> the scanner used to stop the camera tracks when a card was found and re-ask iOS for the camera on Scan Next, which Safari often refuses in the same page. The stream now stays alive while the song plays and simply resumes &mdash; instant, no new permission</li>
+<li><strong>Honest failures:</strong> a rejected video <code>play()</code> is no longer reported as &ldquo;camera unavailable&rdquo; when the stream is live, acquisition falls back to plainer camera requests before giving up, and a genuine failure now names the error and offers tap-to-retry on the scan box</li>
+<li><strong>Hint feedback:</strong> the silent priming clip is now an MP3 (the WAV could fail silently on iOS, leaving the hint up forever), and the hint disappears the moment it is tapped</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek live-tested and reported both faults. Muse (Meta) diagnosed, fixed, tested, and deployed to the Mac. Final proof is Andrew&rsquo;s next phone test. Project repo commit <code>02997f2</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
