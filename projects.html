@@ -233,6 +233,15 @@
 <h3 id="hitster-replacement-no-reveal-20261212">Follow-up: no Reveal button &mdash; the card back already says it (December 12, 2026)</h3>
 <p>Andrew&rsquo;s call: the Reveal button was answering a question the physical card already answers. Title, artist, and year are printed on the back of the card in your hand, so the button, its reveal panel, and the server endpoint behind it are all gone. <strong>Scan next card</strong> now expands across the whole row where the two buttons used to sit, centered, still enabled only while paused and still reachable without scrolling.</p>
 <p><em>Credit:</em> Andrew Van Ek directed removing Reveal and expanding Scan next card. Muse (Meta) removed the button, panel, and endpoint, restyled the next-card button full-width and centered, tested, and deployed to the Mac. Project repo commit <code>5ccc80d</code>.</p>
+<h3 id="hitster-replacement-first-scan-autoplay-20261212">Follow-up: first-scan autoplay, no camera flash, Scan Next anytime (December 12, 2026)</h3>
+<p>Andrew live-tested the player and reported four things: the camera view flashed between landscape and portrait before settling, the first scanned card did not autoplay (the second did), the wake button&rsquo;s wording did not say what state it was in and toggling it made the header wrap, and <strong>Scan next card</strong> should be available while a song is playing, not just paused.</p>
+<ul>
+<li><strong>No camera flash:</strong> the stream is now requested in the phone&rsquo;s held orientation and stays hidden until its frame size settles, then fades in</li>
+<li><strong>First-scan autoplay:</strong> iOS will not autoplay audio that has never played inside a real tap &mdash; that is why only the second scan started on its own &mdash; so the first tap anywhere primes the audio element with a silent clip, with a one-time &ldquo;tap anywhere to enable sound&rdquo; hint</li>
+<li><strong>Header holds still:</strong> the brand is always two lines and the wake button is fixed-width, reading &ldquo;Screen not kept awake &mdash; tap to turn on&rdquo; or &ldquo;Screen kept awake &mdash; tap to turn off&rdquo;</li>
+<li><strong>Scan Next anytime:</strong> always available now, stopping playback before returning to the scanner</li>
+</ul>
+<p><em>Credit:</em> Andrew Van Ek reported and directed all four fixes. Muse (Meta) diagnosed, fixed, tested, and deployed to the Mac. Final proof is Andrew&rsquo;s next phone test. Project repo commit <code>f05f47c</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
