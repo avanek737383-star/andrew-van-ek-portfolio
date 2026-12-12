@@ -777,6 +777,10 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>The resumed run was uneventful in the best way: no refusals this time, and the only hiccups were two generic generation errors, each of which recovered on its single allowed retry in a fresh chat. Every download was ferried into Temp and byte-verified on arrival.</p>
 <p>So the stockpile is complete, and what remains is the part with no deadline: the watcher keeps rendering arrivals as they land, turning 143 songs into finished videos at whatever pace the Mac feels like. The perishable half of the project &mdash; the trial account&rsquo;s generosity &mdash; has been fully harvested; the rest is inventory.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek approved the resume and set the cycle&rsquo;s scope. <strong>Muse</strong> ran the generation, ferried the downloads into Temp, and wrote this follow-up. This credit applies to the December 5, 2026 follow-up.</p>
+<h3 id="gemini-song-video-pipeline-live-counts-20261211">Follow-up: Live Counts &mdash; Created, Rendered, Remaining (December 11, 2026)</h3>
+<p>The stockpile has outgrown the numbers written into this entry, so the entry now carries the pipeline&rsquo;s own live count: <strong data-gemini-count="created">649</strong> Gemini songs created, <strong data-gemini-count="rendered">456</strong> rendered to finished videos, and <strong data-gemini-count="remaining">193</strong> still waiting their turn. <span data-gemini-count-updated>Last synced 2026-12-11T23:11:56-05:00.</span></p>
+<p>The numbers are not hand-entered. The watcher derives them from its own records &mdash; created is the prefixed audio stockpile in Temp, rendered is the unique songs with a successful entry in its state file, and remaining is the difference &mdash; then publishes <code>data/gemini-song-counts.json</code> through a fresh clean checkout of this site, committing only when a count changes. It syncs at watcher start, after each finished render, and after new arrivals settle; this page reads that JSON when it loads, with the figures above as the fallback if the fetch ever fails. A sync failure is logged and retried later, never allowed to fail a render.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek directed the live count. <strong>Muse</strong> built the counter and sync, wired them into the watcher, added the JSON-backed display, and verified the counts against the pipeline&rsquo;s records. This credit applies to the December 11, 2026 follow-up. <span class="commit-stamp">(commit 8434d27)</span></p>
 <p class="credit"><strong>Credit:</strong> Directed by Andrew Van Ek &mdash; the folder layout, the two prompts, the generation defaults, and the stockpile-first call are his. The renderer consolidation and the watcher were built by Muse (Meta); Codex located the saved prompt files on the Mac. This entry written by Muse (Meta).</p>
 <ul class="chips"><li>Gemini</li><li>Automation</li><li>Python</li><li>Demucs</li><li>MuseScore</li><li>ffmpeg</li><li>macOS</li></ul>
 </section>
@@ -7814,5 +7818,6 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 		<script src="scripts/site-search.js?v=20261026-nav-search-2"></script>
 		<script src="scripts/script.js?v=20261206-availability"></script>
 		<script src="scripts/vanek-charts.js?v=20261204-vanekcharts"></script>
+<script src="scripts/gemini-song-counts.js?v=20261211-live-counts"></script>
 	</body>
 </html>
