@@ -140,6 +140,22 @@
 <p><em>Credit:</em> Andrew Van Ek spotted the rejection, is running the troubleshooting, and supplied the capture and the story. Codex (OpenAI) directed the registry and account checks and framed the next diagnostic step. Muse (Meta) redacted the remote-desktop session ID and email address from the published capture and documented the project here and in the gallery.</p>
 </section>
 
+<section class="project-entry" aria-labelledby="hitster-replacement-title">
+<h2 id="hitster-replacement-title">Hitster Replacement &mdash; Scan, Listen, Guess the Year</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Music Game &middot; QR Cards &middot; yt-dlp &middot; Tailscale &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p>A homemade take on the Hitster timeline game: print a deck of QR cards, scan one, hear the song with <strong>no title, artist, or year shown anywhere</strong>, place it on your timeline, then reveal. First to 10 correctly placed hits wins. The whole thing runs as a persistent service on Andrew&rsquo;s Mac, reachable tailnet-only over Tailscale, so any phone in the house can scan and play.</p>
+<h3>The MVP (December 11, 2026)</h3>
+<ul>
+<li><strong>336 songs</strong> spanning the 1950s&ndash;2020s in a SQLite catalog, shuffled so card numbers leak nothing about era</li>
+<li><strong>Sequential, resumable downloads</strong> via yt-dlp &mdash; one song at a time, state in the database, restart-safe; audio metadata stripped so files carry no spoilers</li>
+<li><strong>Spoiler-free player</strong>: opaque card tokens, Play/Pause, <strong>Next only while paused</strong>, Reveal/Hide toggle, light/dark toggle following the system by default</li>
+<li><strong>Printable QR deck</strong> and a random-card mode for phone-only play</li>
+<li>Persistent LaunchAgent service on the Mac behind Tailscale Serve, plus a MyApps launcher</li>
+</ul>
+<p>The catalog download batch kicked off the same evening the service went live; this entry will grow as the deck fills in and the first real game night happens.</p>
+<p><em>Credit:</em> Andrew Van Ek directed the build and the rules. Muse (Meta) built the service, catalog, downloader, and player, deployed it on the Mac, and verified playback, QR codes, and the no-spoilers guarantee. Project repo commit <code>8e605d9</code>.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
 <h2 id="windows-98-se-utm-title">Windows 98 SE in UTM &mdash; Because Why Not</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>UTM &middot; Virtualization &middot; Retro Computing &middot; Windows 98 Second Edition &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
