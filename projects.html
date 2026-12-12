@@ -193,6 +193,9 @@
 <li><strong>Deck complete:</strong> the last 24 songs landed after YouTube&rsquo;s bot check cleared overnight &mdash; <strong>336/336</strong></li>
 </ul>
 <p><em>Credit:</em> Andrew Van Ek spotted and reported the running-but-Not-found link. Muse (Meta) diagnosed it, hardened the launcher, deployed in place preserving its icon, and verified the exact phone URL answering. Project repo commit <code>1a64b43</code>.</p>
+<h3 id="hitster-replacement-no-start-camera-20261212">Follow-up: no Start Camera button &mdash; it just starts (December 12, 2026)</h3>
+<p>With the phone link working, Andrew pointed at the one redundant step left on the scanner page: a <strong>&ldquo;Start camera&rdquo; button</strong> sitting under a camera that was already starting. Opening the page prompts for camera permission on its own, and granting it starts the scanner automatically &mdash; the button never did anything the page load was not already doing. So it is gone, handler and all. The manual card-number entry stays as the backup, and if permission is denied the page now says to allow access and reload, or type the number.</p>
+<p><em>Credit:</em> Andrew Van Ek spotted the redundancy and directed the removal. Muse (Meta) removed the button, added a regression test asserting it stays gone and the camera auto-starts, deployed to the Mac, and verified the served page. Project repo commit <code>4e3ef64</code>.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-98-se-utm-title">
