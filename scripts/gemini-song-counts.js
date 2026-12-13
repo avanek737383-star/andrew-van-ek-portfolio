@@ -14,6 +14,20 @@
       doc.querySelectorAll('[data-gemini-count="' + key + '"]').forEach(
         function (node) { node.textContent = counts[key].toLocaleString(); });
     });
+    ["score", "edm"].forEach(function (route) {
+      var split = counts[route];
+      if (!split || !validCount(split.created) ||
+          !validCount(split.rendered) || !validCount(split.remaining)) {
+        return;
+      }
+      ["created", "rendered", "remaining"].forEach(function (key) {
+        doc.querySelectorAll(
+          '[data-gemini-count="' + route + "-" + key + '"]').forEach(
+          function (node) {
+            node.textContent = split[key].toLocaleString();
+          });
+      });
+    });
     if (typeof counts.updated_at === "string" && counts.updated_at) {
       doc.querySelectorAll("[data-gemini-count-updated]").forEach(
         function (node) {
