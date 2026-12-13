@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 337 Workbench Captures across 6 Curated Categories
+ * - 338 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-desktop",
+        title: "Welcome to Windows 98 \u2014 The Desktop, At Last \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/windows-98-se-desktop.jpg",
+        thumb: "images/gallery/additions-2026-12-13/windows-98-se-desktop-thumb.jpg",
+        downloadFilename: "windows-98-se-desktop-2026-12-13.jpg",
+        tags: ["Windows 98 SE", "UTM", "Desktop", "Virtual Machine", "Retro Computing", "macOS"],
+        summary: "December 13, 2026, 5:56 PM: the install is finished and Windows 98 Second Edition has booted to its teal desktop in UTM, Welcome window and all \u2014 \u201CWelcome to the exciting new world of Windows 98, where your computer desktop meets the Internet.\u201D The VM works; SPICE tools mouse integration is the remaining polish, which Andrew plans to tackle with Codex later.",
+        sandboxObservation: "The Windows 98 SE UTM window shows the classic teal desktop with My Computer, Connect to the Internet, My Documents, Internet Explorer, Network Neighborhood, Recycle Bin, and Setup MSN Internet Access icons down the left side. The Welcome to Windows 98 window is open in the center with Register Now, Connect to the Internet, Discover Windows 98, and Maintain Your Computer options, and the taskbar clock reads 5:56 PM.",
+        technicalBreakdown: "This is the end of the install sequence that started December 11: DOS drivers, ScanDisk, the graphical Setup wizard, file copying, first-boot hardware detection, and now a working desktop on emulated period hardware. The one loose end is mouse integration \u2014 the SPICE tools are not handing the pointer over cleanly yet, so the VM is usable but not seamless. That is polish, not a blocker: Andrew will work on it with Codex later, and the project counts as complete with a booting, working Windows 98 SE machine.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 5.56.57 PM.png.", "Original dimensions: 1294 \u00D7 1048 pixels.", "Captured December 13, 2026, after the Windows 98 SE install in UTM booted to the desktop.", "No passwords, codes, or network identifiers visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or network identifiers visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who set up the UTM virtual machine, ran the Windows 98 SE install through to the desktop, and supplied the capture. Muse (Meta) authored the gallery, project, and maintenance entries."
+    },
 {
         id: "thinkpad-w500-display-removed",
         title: "The Display, Off \u2014 W500 Part-Out Begins \u2014 December 13, 2026",
