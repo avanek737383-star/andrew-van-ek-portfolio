@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 335 Workbench Captures across 6 Curated Categories
+ * - 337 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,50 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "thinkpad-w500-display-removed",
+        title: "The Display, Off \u2014 W500 Part-Out Begins \u2014 December 13, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/thinkpad-w500-display-removed.jpg",
+        thumb: "images/gallery/additions-2026-12-13/thinkpad-w500-display-removed-thumb.jpg",
+        downloadFilename: "thinkpad-w500-display-removed-2026-12-13.jpg",
+        tags: ["ThinkPad W500", "Display Assembly", "Teardown", "Part-Out", "Hardware Repair"],
+        summary: "December 13, 2026, about 3:23 PM EST: the W500 part-out is underway and the complete display assembly is off, resting face-up on the carpet with its hinges and cables still attached. Andrew is taking the machine apart piece by piece \u2014 and, before anything is sold, preparing to try booting the bare motherboard on its own, borrowing the VGA cable from the Windows XP machine for the test. During the teardown he found the little power-supply connector on the motherboard had not been fully seated, which makes the naked-board boot test a genuinely open question rather than a formality. No boot result yet at capture time.",
+        sandboxObservation: "The removed W500 lid assembly face-up on beige carpet: dark matte screen in its black bezel, Lenovo and W500 badges at lower right, status-icon strip along the bottom bezel, both metal hinge ends visible, and the display and antenna leads trailing from the lower-left corner with a small taped connector resting on the screen.",
+        technicalBreakdown: "Removing the complete lid assembly is the cleanest way to part out a ThinkPad display: panel, bezel, hinges, and cables come away as one unit a buyer can bolt on, instead of a bare panel that needs transplanting. It also clears the way for the more interesting test \u2014 powering the motherboard outside the chassis. A half-seated power connector can pass enough current to flash indicator lights and then collapse when the board tries to draw real load, so finding that connector not fully home reopens a diagnosis that had pointed at the board\u2019s power-delivery stage. The boot test, with VGA borrowed from the XP machine, decides whether this display is a part for sale or part of a working laptop again.",
+        defensePlaybook: ["Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.", "Captured December 13, 2026, about 3:23 PM EST, during the W500 part-out.", "No serial numbers, MAC addresses, or other identifiers visible. EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no serial numbers, MAC addresses, passwords, or network identifiers visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original photograph by Andrew Van Ek, who performed the teardown, removed the display assembly, and found the power-supply connector not fully seated. Muse (Meta) checked the image, stripped EXIF, and authored the gallery and maintenance entries."
+    },
+{
+        id: "thinkpad-w500-motherboard-naked",
+        title: "The Naked Board \u2014 W500 Motherboard Out, Boot Test Next \u2014 December 13, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/thinkpad-w500-motherboard-naked.jpg",
+        thumb: "images/gallery/additions-2026-12-13/thinkpad-w500-motherboard-naked-thumb.jpg",
+        downloadFilename: "thinkpad-w500-motherboard-naked-2026-12-13.jpg",
+        tags: ["ThinkPad W500", "Motherboard", "Teardown", "Part-Out", "Boot Test", "Hardware Diagnosis"],
+        summary: "December 13, 2026, about 3:23 PM EST: the W500 motherboard is out of the chassis and lying bare on the carpet \u2014 CPU and GPU exposed with the heatsink removed, both RAM slots empty, and the yellow DC power jack lead trailing off the left side. Andrew\u2019s plan is to boot just the board, for kicks and for science, borrowing the VGA cable from the Windows XP machine. The plot twist from the teardown: the little power-supply connector on the motherboard had not been fully seated, so the board blamed for a power-delivery fault may have been starved by a connector that was only barely hanging on. The test had not happened yet when this was captured.",
+        sandboxObservation: "The bare W500 system board top side on beige carpet: exposed CPU in its socket at upper left with a barcode label blurred, the GPU and Intel chipset below it, empty white RAM slots at bottom center, ports along the left edge, the yellow DC jack and its red-and-black lead at upper left, and loose antenna leads trailing to the upper right. The MAC address and serial labels below the RAM slots are blurred in the published copy.",
+        technicalBreakdown: "Booting a laptop board outside its chassis \u2014 a naked-board or bench test \u2014 strips away every suspect at once: no case to short against, no keyboard, no display assembly, no battery. What remains is the board, CPU, RAM, heatsink, and power. That matters here because the W500\u2019s fault (rapidly flashing lights, no boot, on both 90W and genuine 135W adapters) had been cornered in the board\u2019s power-delivery stage \u2014 until Andrew found the little power-supply connector not fully seated during this teardown. A connector making partial contact can behave exactly like a dying power stage: enough current for indicator lights, not enough to start. Seating it fully and bench-booting the board is the decisive test, and it costs nothing but a borrowed VGA cable.",
+        defensePlaybook: ["Original file: photo captured on Andrew\u2019s iPhone, 1170 \u00D7 1560 pixels.", "Captured December 13, 2026, about 3:23 PM EST, during the W500 part-out, before the naked-board boot test.", "MAC address, serial, and barcode labels blurred in the published copy and thumbnail. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the MAC address label, serial label, and CPU barcode label are blurred in both the full image and thumbnail. EXIF stripped from the published copy.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original photograph by Andrew Van Ek, who performed the teardown, removed the motherboard, and found the power-supply connector not fully seated. Muse (Meta) blurred the MAC/serial/barcode labels, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "graphics-driver-reboot-uptime",
         title: "Uptime 2:53 \u2014 The Graphics Driver Rebooted the Whole PC \u2014 December 11, 2026",
