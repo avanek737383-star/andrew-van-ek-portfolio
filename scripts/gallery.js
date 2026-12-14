@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 341 Workbench Captures across 6 Curated Categories
+ * - 342 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "donkey-first-rover-screenshot",
+        title: "First Mars-Rover Frame \u2014 the XP Desktop, Streamed over Serial \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/donkey-first-rover-screenshot.jpg",
+        thumb: "images/gallery/additions-2026-12-13/donkey-first-rover-screenshot-thumb.jpg",
+        downloadFilename: "donkey-first-rover-screenshot-2026-12-13.jpg",
+        tags: ["Tiny Packet Donkey", "Windows XP", "ESP32", "Serial", "Screenshot", "Receiver8"],
+        summary: "December 13, 2026, 9:53 PM: the first Mars-rover screenshot from the Windows XP machine, streamed back through the Tiny Packet Donkey over the ESP32 serial link. The grayscale 1024\u00D7768 frame \u2014 the XP desktop at native resolution, VLC open beside the Receiver window \u2014 built up progressively in the dashboard as the pixels flew in, patience training included.",
+        sandboxObservation: "The dashboard shows the completed grayscale frame: XP desktop icons down the left, a VLC window with its cone paused mid-playback, and the Receiver console beside it logging the Receiver7 and Receiver8 deliveries, the remote swap, and shell exits. The taskbar clock reads 9:53 PM, matching the capture.",
+        technicalBreakdown: "Receiver7 added screenshot-on-demand rover control and Receiver8 kept it while adding priority preemption. XP captures its own screen at native resolution, the frame crosses the 115200-baud serial link in chunks as a server-side job on the NUC \u2014 closing the dashboard does not stop it \u2014 and the page renders it progressively as data arrives. This first frame is grayscale to keep the frame small over serial; color is the obvious next upgrade.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 9.53.27 PM.png.", "Original dimensions: 2488 \u00D7 1742 pixels.", "Captured December 13, 2026, when the first rover screenshot completed.", "Checked before publication: no passwords or codes visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who asked for Mars-rover control, ran the first screenshot, and supplied the capture. Muse (Meta) built the screenshot streaming and dashboard rendering, and authored the gallery and maintenance entries."
+    },
 {
         id: "donkey-receiver8-remote-dir",
         title: "Mars Rover Link Live \u2014 a Remote dir on the XP Box \u2014 December 13, 2026",
