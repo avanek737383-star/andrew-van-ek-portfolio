@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T18:11:56+00:00",
+  "generatedAt": "2026-12-14T19:46:59+00:00",
   "stats": {
-    "totalProjects": 150,
-    "totalNodes": 494,
-    "totalLinks": 1012,
+    "totalProjects": 151,
+    "totalNodes": 499,
+    "totalLinks": 1017,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "graduation-photo-creation-title",
+      "name": "Graduation Photo Creation \u2014 Iterative Development, One Wonky Letter at a Time",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 14, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew wanted a graduation photo of himself seated sideways on the GVSU sign, looking like a real photo \u2014 which meant the sign had to keep its real proportions. That turned out to be the whole project. In his source photo the G and the left arm of the V sat lower than the S an...",
+      "tech": [
+        "Gemini",
+        "ChatGPT",
+        "Codex",
+        "Prompt Engineering"
+      ],
+      "tasks": [
+        {
+          "title": "Round 1, prompts",
+          "desc": "Andrew had Codex look at his Gemini tab and write him better prompts to paste into Gemini \u2014 explicit top alignment, measurable corrections (..."
+        },
+        {
+          "title": "Round 2, reference",
+          "desc": "attaching a correctly proportioned sign photo, then a fresh chat with both photos clearly labeled by job (\u201cedit this one\u201d vs. \u201ccopy this sig..."
+        },
+        {
+          "title": "Round 3, Andrew\u2019s idea \u2014 change the approach",
+          "desc": "crop Andrew out of the broken-geometry photo entirely, then composite him onto a clean empty-sign reference so the sign geometry is never re..."
+        },
+        {
+          "title": "Round 4, lighting",
+          "desc": "the same composite in Gemini kept the pose, hand placement, and gown drape, but Andrew looked sharper and brighter than the softer scene \u2014 t..."
+        }
+      ],
+      "url": "projects.html#graduation-photo-creation-title"
+    },
+    {
+      "id": "task-graduation-photo-creation-title-0",
+      "name": "Round 1, prompts",
+      "type": "task",
+      "parentProject": "Graduation Photo Creation \u2014 Iterative Development, One Wonky Letter at a Time",
+      "parentId": "graduation-photo-creation-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Andrew had Codex look at his Gemini tab and write him better prompts to paste into Gemini \u2014 explicit top alignment, measurable corrections (...",
+      "url": "projects.html#graduation-photo-creation-title"
+    },
+    {
+      "id": "task-graduation-photo-creation-title-1",
+      "name": "Round 2, reference",
+      "type": "task",
+      "parentProject": "Graduation Photo Creation \u2014 Iterative Development, One Wonky Letter at a Time",
+      "parentId": "graduation-photo-creation-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "attaching a correctly proportioned sign photo, then a fresh chat with both photos clearly labeled by job (\u201cedit this one\u201d vs. \u201ccopy this sig...",
+      "url": "projects.html#graduation-photo-creation-title"
+    },
+    {
+      "id": "task-graduation-photo-creation-title-2",
+      "name": "Round 3, Andrew\u2019s idea \u2014 change the approach",
+      "type": "task",
+      "parentProject": "Graduation Photo Creation \u2014 Iterative Development, One Wonky Letter at a Time",
+      "parentId": "graduation-photo-creation-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "crop Andrew out of the broken-geometry photo entirely, then composite him onto a clean empty-sign reference so the sign geometry is never re...",
+      "url": "projects.html#graduation-photo-creation-title"
+    },
+    {
+      "id": "task-graduation-photo-creation-title-3",
+      "name": "Round 4, lighting",
+      "type": "task",
+      "parentProject": "Graduation Photo Creation \u2014 Iterative Development, One Wonky Letter at a Time",
+      "parentId": "graduation-photo-creation-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the same composite in Gemini kept the pose, hand placement, and gown drape, but Andrew looked sharper and brighter than the softer scene \u2014 t...",
+      "url": "projects.html#graduation-photo-creation-title"
     },
     {
       "id": "us-mobile-dual-network-title",
@@ -8742,6 +8828,36 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "graduation-photo-creation-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "graduation-photo-creation-title",
+      "target": "task-graduation-photo-creation-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "graduation-photo-creation-title",
+      "target": "task-graduation-photo-creation-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "graduation-photo-creation-title",
+      "target": "task-graduation-photo-creation-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "graduation-photo-creation-title",
+      "target": "task-graduation-photo-creation-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
     {
       "source": "domain-homelab-infra",
       "target": "us-mobile-dual-network-title",
