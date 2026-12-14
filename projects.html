@@ -102,6 +102,21 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="earth-mars-globe-title">
+<h2 id="earth-mars-globe-title">Earth &amp; Mars Globe &mdash; Google Earth, Minus the Ads, Mars First</h2>
+<p class="project-status"><span class="status-badge project-completed">Live &amp; Deployed</span> <span>Self-Hosted Web App &middot; Three.js &middot; NUC &middot; <time datetime="2026-12-14">Started December 14, 2026</time></span></p>
+<p>Andrew&rsquo;s idea, hatched December 14, 2026 in the middle of exam season: a Google-Earth-like 3D globe of his own &mdash; self-hosted on the NUC, no ads, and <strong>Mars first</strong>. Earth is one toggle away, but the red planet is what greets you, because that is the one worth spinning.</p>
+<ul>
+<li><strong>Mars-first 3D globe:</strong> drag to orbit, scroll or pinch to zoom, with an auto-spin toggle for just watching it turn</li>
+<li><strong>Landing sites with fly-to:</strong> markers and fly-to buttons for Perseverance, Curiosity, InSight, Opportunity, Spirit, and Viking 1, plus Olympus Mons and Valles Marineris &mdash; each with NASA mission links out to the surface panoramas</li>
+<li><strong>Earth toggle:</strong> the same globe, swapped to the home planet</li>
+<li><strong>No ads, no accounts, no tracking:</strong> it runs on Andrew&rsquo;s own hardware and answers to nobody else</li>
+<li><strong>Light/dark follows the system</strong>, like the rest of the fleet</li>
+</ul>
+<p>Under the hood it is deliberately simple: a stdlib Python server on the NUC (127.0.0.1:8471) behind Tailscale Serve HTTPS, kept alive as a persistent OpenRC service (<code>earth-mars-globe</code>) so it survives reboots, with Three.js vendored locally and 2K planet textures from Solar System Scope (CC BY 4.0). Live on Andrew&rsquo;s tailnet at <a href="https://nucwol3-ssd.taile72a68.ts.net:8471/">nucwol3-ssd.taile72a68.ts.net:8471</a>. On the roadmap: NASA Mars Trek WMTS high-resolution tiles (Viking MDIM / MOLA) for real zoom detail; Cesium Mars terrain was looked at and skipped, since it needs an ion token. Project repo commit <code>2e35560</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek had the idea and set the direction &mdash; Mars first, landing sites, no ads, self-hosted. Muse (Meta) built the globe, deployed it on the NUC as a persistent service, and documented it here.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="document-name-generator-title">
 <h2 id="document-name-generator-title">Document Name Generator &mdash; Never &ldquo;Document 7&rdquo; Again</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Mac Utility &middot; MyApps Launcher &middot; Python &middot; <time datetime="2026-12-12">Started December 12, 2026</time></span></p>
