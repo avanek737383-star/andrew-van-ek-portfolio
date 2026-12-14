@@ -560,6 +560,10 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>Receiver9 was delivered through the donkey and <strong>remotely swapped in, verified by its HELLO answering as <code>xp-receiver9</code></strong> &mdash; no trip to the XP machine required.</p>
 <p>Donkey code state for this follow-up: commit <code>3cb6585</code>.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek &mdash; tested the screenshot and Task Manager panel and reported the grayscale frame and missing clicks. Muse &mdash; built Receiver9&rsquo;s color capture, the right-/double-click handlers, and the history graphs, delivered and remotely swapped Receiver9, verified its HELLO, and wrote this follow-up.</p>
+<h3 id="tiny-packet-donkey-auto-screenshot-20261213">Follow-up: The Screenshot That Takes Itself (December 13, 2026)</h3>
+<p>Andrew&rsquo;s game-changer idea, built the same evening: after a <strong>confirmed click, right-click, or double-click</strong> through the screenshot, the dashboard now <strong>automatically takes a fresh screenshot</strong> &mdash; no reaching for the Screenshot button to see what your click did. It waits a <strong>600 ms settle</strong> so XP can react first, then runs as the same <strong>server-side job</strong> on the NUC as a manual capture, with its <strong>status visible</strong> on the page while the new frame trots in. Click, wait a beat, see the result: the rover loop closes itself.</p>
+<p>Donkey code state for this follow-up: commit <code>41be4da</code>.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek &mdash; the auto-screenshot idea. Muse &mdash; built it and wrote this follow-up.</p>
 <p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; concept and direction. Microsoft Copilot &mdash; architecture brainstorming. Muse &mdash; entry draft.</p>
 <ul class="chips"><li>ESP32</li><li>ESP-WROOM-32</li><li>Intel NUC</li><li>Wi-Fi</li><li>USB Serial</li><li>Windows XP</li><li>Serial Protocol</li></ul>
 </section>
