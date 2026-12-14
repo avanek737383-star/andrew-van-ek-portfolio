@@ -1,11 +1,3137 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T20:17:02+00:00",
-  "sourceHead": "7836126980f8a9ae3922508b786767e28b901412",
-  "count": 968,
+  "generatedAt": "2026-12-14T23:42:28+00:00",
+  "sourceHead": "b1ed61b9c35754767fbe099674d1757b66332571",
+  "count": 1489,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b1ed61b9c35754767fbe099674d1757b66332571",
+      "date": "2026-12-14T18:42:25-05:00",
+      "subject": "SMS digest follow-up: frozen changelog snapshot repaired, dedicated worktree refresh (e51871b) \u2014 Dec 14, 2026",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e51871b17d2e2f41799518d815aa0eadf1cdb475",
+      "date": "2026-12-14T18:42:10-05:00",
+      "subject": "Digest pipeline: refresh public data from dedicated worktree, not dirty main tree",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9eab42d282739eb35f7ff8d521a4d7f681b06c66",
+      "date": "2026-12-14T18:41:59-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "a56cf44bddc6de1e7d5f34d3cd20ebc5ad24b55b",
+      "date": "2026-12-14T18:41:53-05:00",
+      "subject": "Update live Scam Defense telemetry: 581 calls, 378m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "1d85a5aff6bd76abbe5230ffba82e500ea51ee18",
+      "date": "2026-12-14T18:41:05-05:00",
+      "subject": "Phone AI follow-up Dec 14: truthful voice deferral, enhanced phone_call STT with low-confidence reprompt, Bionic restored after PC reboot (11/11 tests; live owner/non-owner test pending)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "41f065babe90a6dfe907069a0d2a9a4639a949da",
+      "date": "2026-12-14T18:33:02-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 734 rendered (SCORE 459/341, EDM 466/393)",
+      "category": "Feature"
+    },
+    {
+      "sha": "13c6bbfddc4280fbcbaf112646cee3c670a2c9cd",
+      "date": "2026-12-14T18:17:26-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 733 rendered (SCORE 459/341, EDM 466/392)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e3f60dfcf672816e9f6ed96d10c8e1ac21fe42aa",
+      "date": "2026-12-14T18:01:50-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 732 rendered (SCORE 459/341, EDM 466/391)",
+      "category": "Feature"
+    },
+    {
+      "sha": "795b3fbcb035dd95141887937da2484be80c6cb6",
+      "date": "2026-12-14T17:22:48-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 731 rendered (SCORE 459/341, EDM 466/390)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ab901d68fab6bd4db12f48ae2e77cad8a032dfe1",
+      "date": "2026-12-14T17:07:17-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 730 rendered (SCORE 459/341, EDM 466/389)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cd843c57a676c919e51860108c11a9f38ca7a94e",
+      "date": "2026-12-14T16:51:45-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 729 rendered (SCORE 459/341, EDM 466/388)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e0c870c7075bcdc06cf9cae4be3be44fa2f33b49",
+      "date": "2026-12-14T16:36:17-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 728 rendered (SCORE 459/341, EDM 466/387)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ed8027d4d154be2f8ea122477f18ee9e60913d23",
+      "date": "2026-12-14T16:20:52-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 727 rendered (SCORE 459/341, EDM 466/386)",
+      "category": "Feature"
+    },
+    {
+      "sha": "317b1567e25fe5ae69e541b5deeb25813f88973c",
+      "date": "2026-12-14T16:05:28-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 726 rendered (SCORE 459/341, EDM 466/385)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d538673c389d9c67840376bd48524137dcf6d812",
+      "date": "2026-12-14T15:50:06-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 725 rendered (SCORE 459/341, EDM 466/384)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0901a44a49c1e60d635a439017d160d295b53631",
+      "date": "2026-12-14T15:34:40-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 724 rendered (SCORE 459/341, EDM 466/383)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aa5465a9909599afedf289cdbfd2c142d0b4a753",
+      "date": "2026-12-14T15:19:24-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 723 rendered (SCORE 459/341, EDM 466/382)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2af76a3c647d20b93bd4efd215057ddd3edc1330",
+      "date": "2026-12-14T15:04:10-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 722 rendered (SCORE 445/341, EDM 452/381)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7138967e0b80bc1fc86087e573995e564bd2fde5",
+      "date": "2026-12-14T14:55:10-05:00",
+      "subject": "Graduation photo preview lightbox, first picture on listing",
+      "category": "Feature"
+    },
+    {
+      "sha": "4fdd1624feb02a5097ff20d828a8a86c474a24b1",
+      "date": "2026-12-14T14:48:52-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 721 rendered (SCORE 445/341, EDM 452/380)",
+      "category": "Feature"
+    },
+    {
+      "sha": "966d3152494bc0ddda4a75f47a76cf98b20d7373",
+      "date": "2026-12-14T14:47:13-05:00",
+      "subject": "Graduation Photo Creation project entry (In Progress)",
+      "category": "Feature"
+    },
+    {
+      "sha": "832ce33bf5039c89fcf955a39405424309b6ff59",
+      "date": "2026-12-14T14:45:25-05:00",
+      "subject": "Rephrase Codex gallery caption: prompts written for Gemini",
+      "category": "Feature"
+    },
+    {
+      "sha": "e047f2f471bb1fb1b944ab2aa7b1a331ec185618",
+      "date": "2026-12-14T14:41:01-05:00",
+      "subject": "Codex Gemini prompt gallery capture + maintenance 865",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "824b348e29bb28fb0ed96d46686e48367e4f2a59",
+      "date": "2026-12-14T14:33:27-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 720 rendered (SCORE 445/341, EDM 452/379)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aba81ba8bacdcbe2725096afd83368bc3f476d6f",
+      "date": "2026-12-14T14:20:37-05:00",
+      "subject": "Blood Pressure Tracker GitHub canonical follow-up (7375c5d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "212a5f18b2bacdc93f84d6ccc79fc7647ab2da23",
+      "date": "2026-12-14T14:18:12-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 719 rendered (SCORE 445/341, EDM 452/378)",
+      "category": "Feature"
+    },
+    {
+      "sha": "19ae359036984e6a90cdbf35c394a4e08e53412c",
+      "date": "2026-12-14T14:02:59-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 718 rendered (SCORE 445/341, EDM 452/377)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1350df9beda507fcee205b90f0208f7c16f7402f",
+      "date": "2026-12-14T13:47:49-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 717 rendered (SCORE 445/341, EDM 452/376)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c9fdb6c2fa94456a00f261e8f5fa7d4c942b752c",
+      "date": "2026-12-14T13:32:45-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 716 rendered (SCORE 445/341, EDM 452/375)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8f5393d1b3e5be08eb185ff08ef96e5c6cf2a046",
+      "date": "2026-12-14T13:31:04-05:00",
+      "subject": "Rebuild search index in worktree",
+      "category": "Feature"
+    },
+    {
+      "sha": "02c12035be7b1116f8184bb80ff47ac195531652",
+      "date": "2026-12-14T13:30:48-05:00",
+      "subject": "Blood Pressure duplicate guard and per-row OCR follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "c20e48374ccbc8c1bbad3c4c024cb212ca5d6d3e",
+      "date": "2026-12-14T13:29:18-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "94efbb74d92857c941c5a563dd4ef2f907f71a91",
+      "date": "2026-12-14T13:29:12-05:00",
+      "subject": "Update live Blood Pressure telemetry: 16 records, 30 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "1acd7bddad667d51e5701079b7913a87cdc90854",
+      "date": "2026-12-14T13:26:51-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "96b6a9bb2635197103fdecd2530f70c76646ef48",
+      "date": "2026-12-14T13:26:45-05:00",
+      "subject": "Update live Blood Pressure telemetry: 16 records, 29 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "f4f078481697138f0e8781d53f2cfae0e9e862a0",
+      "date": "2026-12-14T13:23:09-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "a876adba593133f38b2db129b188cefdaefc7073",
+      "date": "2026-12-14T13:23:03-05:00",
+      "subject": "Update live Blood Pressure telemetry: 16 records, 28 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "c58eca199328024f64006d9fe194c4983077f38d",
+      "date": "2026-12-14T13:20:01-05:00",
+      "subject": "Add W500 naked-board carpet gallery capture with ESD lesson (346), maintenance 864",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "56de587ec32d3ef5ee55a1e065ed7b7c3cf2ef08",
+      "date": "2026-12-14T13:19:58-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "fafba2bff78e7cabc236fac802df806cb8c7785a",
+      "date": "2026-12-14T13:19:50-05:00",
+      "subject": "Update live Blood Pressure telemetry: 16 records, 26 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "7046803561ac5c0f414a84f1d6054d7f3132b32d",
+      "date": "2026-12-14T13:17:35-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 715 rendered (SCORE 445/341, EDM 452/374)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b6a6e339afe99ef67960513187c46bd5f56c4d86",
+      "date": "2026-12-14T13:12:32-05:00",
+      "subject": "Rebuild search index (1427 items) after stale pre-commit staging",
+      "category": "Feature"
+    },
+    {
+      "sha": "595499629689b2e8002159661cecca4e5077e0df",
+      "date": "2026-12-14T13:12:12-05:00",
+      "subject": "Add US Mobile dual-network plan project entry (In Progress)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "549bd9829ccba1bf2b0a51f4e0628129a64d92a1",
+      "date": "2026-12-14T13:02:31-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 714 rendered (SCORE 445/341, EDM 452/373)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1ad111657f499b902e91e021eb9eced7747ee833",
+      "date": "2026-12-14T12:47:33-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 713 rendered (SCORE 445/341, EDM 452/372)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d14f5bd0314b486b9924cc090ebb9852f639b3c8",
+      "date": "2026-12-14T12:32:33-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 712 rendered (SCORE 445/341, EDM 452/371)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d489a2a9d54e8bafc0ef7c23e6b3d2b797e3dbb3",
+      "date": "2026-12-14T12:17:26-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 711 rendered (SCORE 445/341, EDM 452/370)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0bfdb7bb64f00896ad078e44dadd41ced388c54c",
+      "date": "2026-12-14T12:02:26-05:00",
+      "subject": "Update live Gemini song counts: 897 created, 710 rendered (SCORE 445/341, EDM 452/369)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d41dbb166817ada044508f151a418b4503a8dd29",
+      "date": "2026-12-14T10:24:55-05:00",
+      "subject": "Rebuild search index in worktree (1426 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8c073710f46d943e153f4e9e0a8fa484783a5c8d",
+      "date": "2026-12-14T10:24:34-05:00",
+      "subject": "Earth & Mars Globe Trek tiles follow-up v1.1.0 (84d2e37)",
+      "category": "Feature"
+    },
+    {
+      "sha": "79531029d366e42c3c1d60dd2a9f8c8220c815f3",
+      "date": "2026-12-14T10:17:03-05:00",
+      "subject": "Document Name Generator Ctrl+C fix follow-up (debbc05)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "88014851ff000d925c6994ede6d1835d9f244165",
+      "date": "2026-12-14T10:14:51-05:00",
+      "subject": "Earth & Mars Globe live GitHub commit/version line, knowledge map rebuild, maintenance 863 (globe 624d547)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "85b879c5bba40629d23d31a6dcb3e6967e54eea2",
+      "date": "2026-12-14T10:14:08-05:00",
+      "subject": "Rebuild search index in worktree (1425 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7e6d3776abe4f3ed2499f1438b533721ff3fa1ce",
+      "date": "2026-12-14T10:13:53-05:00",
+      "subject": "Service Launcher project entry + maintenance 862 + knowledge map (launcher 57e10bf)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6a80018c18c182594914f6f55c5fe8c1990d9582",
+      "date": "2026-12-14T10:11:33-05:00",
+      "subject": "Earth & Mars Globe project entry + maintenance 861 (globe 2e35560)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "426bd42bef3a18d7918aa3f7024550becf749be0",
+      "date": "2026-12-14T10:01:47-05:00",
+      "subject": "Donkey counters sync follow-up (78f68dd)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1dfc16e5bdbeea370ceb8f97ae0b1370b04bdd06",
+      "date": "2026-12-14T10:01:11-05:00",
+      "subject": "Update live Tiny Packet Donkey counters: {\"clicks_sent\": 0, \"images_returned\": 0, \"commands_sent\": 0}",
+      "category": "Feature"
+    },
+    {
+      "sha": "d20e0132e2da63dd2d286e72a25fbe630c3fa3d4",
+      "date": "2026-12-14T09:50:57-05:00",
+      "subject": "Donkey live counters in project entry and Stats (donkey c2d5f34)",
+      "category": "Feature"
+    },
+    {
+      "sha": "eb326b00960d036c4bdd8b2973f47e22eefe3c0f",
+      "date": "2026-12-14T09:49:12-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 14: auto-retry, live screenshot % (donkey 84a031b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5351d0a234c9381f68271e74f52576c554616c26",
+      "date": "2026-12-13T22:49:29-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Donkey's 3 Stages of Feedback overlay (donkey 093e0f6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3cb7f9bcaa97fee0ab06482cc2b4837d1ade76c0",
+      "date": "2026-12-13T22:28:51-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver11/12 taskbar clicks, Send text, stale-reply fix (donkey 9f3f0c4 + ed1c2ab + a12ab3c)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7b7a8f4c5cb5929b01161d39ba20f0062189e878",
+      "date": "2026-12-13T22:17:29-05:00",
+      "subject": "Phone AI follow-up Dec 13: voice line web search wired to sms_search",
+      "category": "Local AI"
+    },
+    {
+      "sha": "df928be05ff927dd8b299cae9d9b223bf3d58013",
+      "date": "2026-12-13T22:15:36-05:00",
+      "subject": "Gallery #345 Dec 13: SMS AI sunset answer, maintenance 860",
+      "category": "Local AI"
+    },
+    {
+      "sha": "0b9bcf80b5faf1f4ad95905da192f86fe345a1b9",
+      "date": "2026-12-13T22:14:02-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver10 first-click reliability (donkey 8fbe47b + 96bc774)",
+      "category": "Feature"
+    },
+    {
+      "sha": "72581d90f1bb6c2b7ce6157e873e782dae92bcb1",
+      "date": "2026-12-13T22:05:17-05:00",
+      "subject": "Gallery #344 Dec 13: rover right-click Taskbar Properties, maintenance 859",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7adfc457bc6268acd900e5b8d76775d7e6e633a1",
+      "date": "2026-12-13T22:03:39-05:00",
+      "subject": "Gallery #343 Dec 13: first color Donkey rover screenshot, maintenance 858",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fbbb318a99a1b162a08b5838a0f64e420fa98b2e",
+      "date": "2026-12-13T22:02:44-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: auto-screenshot after click (donkey 41be4da)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ad91bcf8dfc77b922b540b9a79e072fea260643b",
+      "date": "2026-12-13T21:59:38-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver9 color + history graphs (donkey 3cb6585)",
+      "category": "Feature"
+    },
+    {
+      "sha": "99316c9d40d114e55de4ac1094f0f2a53aaa78ca",
+      "date": "2026-12-13T21:57:38-05:00",
+      "subject": "Gallery #342 Dec 13: first Donkey Mars-rover screenshot, maintenance 857",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d6404978d48751fe4796e33a36284db748c20d66",
+      "date": "2026-12-13T21:54:22-05:00",
+      "subject": "Document Name Generator follow-up Dec 13: name only (no .docx), reo reopen (05d991b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d0dea6c6ac0b366f84a4e9247ecd46652b4c0590",
+      "date": "2026-12-13T21:39:25-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Task Manager panel + PF Usage (donkey ee42931)",
+      "category": "Feature"
+    },
+    {
+      "sha": "04e710719db9497a1479ba25bd32df797ff6671a",
+      "date": "2026-12-13T21:37:09-05:00",
+      "subject": "Gallery #341 Dec 13: Donkey Receiver8 remote dir capture, maintenance 856",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6accb9fb3f3e2a146d6c4708e0af40f2bcc9c3ea",
+      "date": "2026-12-13T21:33:51-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: persistent scrollback/history, Clear Prompt (donkey d57b8ad)",
+      "category": "Feature"
+    },
+    {
+      "sha": "14c5d101647e2b5f94df916a10ca9bba3ac5d4fc",
+      "date": "2026-12-13T21:32:46-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: swap UI name+button, timeout internal (donkey 8724ca9)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4b2713e5c431a29b8b92c5eef7a2d28978df8337",
+      "date": "2026-12-13T21:31:35-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver8 swapped and HELLO-verified (donkey 3cce0db)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e66426625650589780e51e6bbb57afef44624744",
+      "date": "2026-12-13T21:30:27-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: priority preemption, Receiver8 staged (donkey bad2b15, 4d841ba)",
+      "category": "Feature"
+    },
+    {
+      "sha": "977e5b3a35b6e800357edc346b5b38cd346ac54d",
+      "date": "2026-12-13T21:28:49-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: cancelled jobs stay cancelled (donkey 5bd0b12)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a3ba113a79bb8757236f0986e8cd858f5b72204f",
+      "date": "2026-12-13T21:28:11-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: persistent shell token (donkey b7b323d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "697ac8c13974fc4f24b0cdf8c631b017bf8163fc",
+      "date": "2026-12-13T21:26:38-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Cancel fixes + final simplification (donkey 6196991, 13411da, 3c3c47f)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "bdefb2e9b04f0c6afab560d30c81612c9f727acd",
+      "date": "2026-12-13T21:22:17-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Dashboard rover redesign (donkey 7616095)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9b9480c9f82eafade22043b2dfd537acd4304fee",
+      "date": "2026-12-13T21:15:13-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Remove hover + semantics (donkey 01fc220)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ef17563f636f1df25351a35f4e0a463db60c532c",
+      "date": "2026-12-13T21:14:06-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver7 rover control (donkey a530b56, eb6d4fe)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6d23b744c9b3a6cc5ab98ca76b34d7353f59f28c",
+      "date": "2026-12-13T21:11:13-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "a7fb38f3a783da8847353b3e5eb05df0e44d995f",
+      "date": "2026-12-13T21:11:07-05:00",
+      "subject": "Update live Scam Defense telemetry: 581 calls, 372m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "26f059ab374748b053b81f05e35ec9374da2037d",
+      "date": "2026-12-13T21:08:43-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Receiver6 gated shell + self-update (donkey fb818c3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cc9b0890d5fd8f24926803bc193fa35bac1b0887",
+      "date": "2026-12-13T21:01:31-05:00",
+      "subject": "Tiny Packet Donkey follow-up Dec 13: Removing feedback + stall timeout (donkey 818a385, 292f57a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ced14e041d70f4056f3c65493a999d2385ffd487",
+      "date": "2026-12-13T20:57:19-05:00",
+      "subject": "Scam Defense follow-up Dec 13: quieter breaths, voicemail overlap guard, OCR chrome defaults (dashboard a82346b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "84f085ec5f810e879f3be10ab302906c821c4d0c",
+      "date": "2026-12-13T20:40:02-05:00",
+      "subject": "Windows 98 CERN gallery #339-340 + maintenance 855 + mouse captured",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1ec8954b43a4707eba79721e7b5a15f0f35be321",
+      "date": "2026-12-13T20:36:47-05:00",
+      "subject": "Windows 98 SE online follow-up: IRQ 9, Emulated VLAN, info.cern.ch",
+      "category": "Feature"
+    },
+    {
+      "sha": "697f36c3679a62219c9b4edfd06c4b1dce7414a4",
+      "date": "2026-12-13T18:35:13-05:00",
+      "subject": "Music Re-organization: folder-genre follow-up (b60ace0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "866a09ec9c9e1eaa52911b9ec247544ce8314306",
+      "date": "2026-12-13T18:01:29-05:00",
+      "subject": "Tiny Packet Donkey Receiver5 speed follow-up (e9be5c3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b74c002ee6b7e01eb14c8cd057dba5af78f30f5f",
+      "date": "2026-12-13T17:59:16-05:00",
+      "subject": "Windows 98 SE desktop gallery #338 + maintenance 854 + project complete",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7d3fcfe2b286dad8f8bc4171fe55aaa516318f28",
+      "date": "2026-12-13T17:54:30-05:00",
+      "subject": "Tiny Packet Donkey: Receiver4 browse fix follow-up",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9f16df4c66d1f365190237441aebaaeefa59b472",
+      "date": "2026-12-13T15:26:28-05:00",
+      "subject": "W500 teardown gallery: display removed + naked motherboard (337 captures) + maintenance 853",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "492f89ab5539b72aaae7a6c9bf4091f4283e8f27",
+      "date": "2026-12-13T10:53:39-05:00",
+      "subject": "Update live Gemini song counts: 685 created, 649 rendered (SCORE 338/320, EDM 347/329)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e2620e314d9a00480120c1507d3bb53fb4d6c6d7",
+      "date": "2026-12-13T10:53:02-05:00",
+      "subject": "Gemini song split counters (SCORE/EDM) + generation resumed follow-up (9783882)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0c8230e5a77b4c02cbdeb3dd8d37845e53b9b5b1",
+      "date": "2026-12-13T10:52:00-05:00",
+      "subject": "Update live Gemini song counts: 671 created, 648 rendered (SCORE 331/319, EDM 340/329)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0c8bb423091b5569b28f0990193ac0c52efbae44",
+      "date": "2026-12-13T10:51:02-05:00",
+      "subject": "Update live Gemini song counts: 662 created, 648 rendered",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b1cd58b958d86622477e3411661c845608d8f24",
+      "date": "2026-12-13T10:47:22-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "97794110b1d44ba69fabdbac23913b07548bb45b",
+      "date": "2026-12-13T10:47:16-05:00",
+      "subject": "Update live Scam Defense telemetry: 645 calls, 403m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "26b55b420292b6a373ec0e18a68795eeabb47229",
+      "date": "2026-12-12T18:48:04-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "0db32ca49268c9f3d6dbd073a6f050150657049e",
+      "date": "2026-12-12T18:47:57-05:00",
+      "subject": "Update live Scam Defense telemetry: 611 calls, 403m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "3774ff68ea6fc9e58d181fd4d261f3d65c8e982f",
+      "date": "2026-12-12T17:06:09-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "ba6c1e5f37b500d17eeffc96d42deeea8c6e20ce",
+      "date": "2026-12-12T17:06:02-05:00",
+      "subject": "Update live Scam Defense telemetry: 612 calls, 403m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "43588ce04742d1c08e05f31a893662e536fdc902",
+      "date": "2026-12-12T17:05:51-05:00",
+      "subject": "Hitster Scan Next camera + tap hint follow-up (02997f2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d504b09e0f37d260d56885b5e9d355c78009ed9f",
+      "date": "2026-12-12T17:03:01-05:00",
+      "subject": "Scam Defense mailbox-full purge + caption follow-up (0f2a37f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "871c59661ef63e2abb7e0c7251bdbef564265576",
+      "date": "2026-12-12T16:58:33-05:00",
+      "subject": "Hitster first-scan autoplay follow-up (f05f47c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5253b0d2edc490f31232516624340ecd745f36e6",
+      "date": "2026-12-12T16:55:32-05:00",
+      "subject": "Document Name Generator HTTPS + Ctrl+C tab-close follow-up (80c506e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b5d07b4e89b89714bcc82820dfc45bf5be17eaf5",
+      "date": "2026-12-12T16:53:49-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "3ee04e5b5c80bbed846e15d25550a41eb4318e4f",
+      "date": "2026-12-12T16:53:43-05:00",
+      "subject": "Update live Scam Defense telemetry: 610 calls, 401m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "ff12f030f831c4bad68b0ca657570aa94940bcc8",
+      "date": "2026-12-12T16:49:55-05:00",
+      "subject": "Scam Defense follow-up: Duo toggle, voicemail audio drain, mailbox-full queue cancel (dc1e773)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ef2a5b8ebe6f6c0b9093ce2e2eba02dfbf8fb0e4",
+      "date": "2026-12-12T16:24:50-05:00",
+      "subject": "Hitster follow-up: remove Reveal, full-width Scan next card (5ccc80d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9aca22fc66d935de38591d8893c5f66fe18924f7",
+      "date": "2026-12-12T16:22:28-05:00",
+      "subject": "Document Name Generator close-out follow-up (a036f5a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a33ef5fdcc814e4da8bd3b973f730fc9104e8442",
+      "date": "2026-12-12T16:21:53-05:00",
+      "subject": "Hitster follow-up: autoplay, sunrise theme, wake lock (6557b97)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cc10461824d35854140278330f3d768497b2f07c",
+      "date": "2026-12-12T16:18:55-05:00",
+      "subject": "Scam Defense follow-up: mobile buttons, Duo toggle, Eddy voice remap (99e061b)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "007741e7c3c7a0a9acb4329faa61df987499da0f",
+      "date": "2026-12-12T15:58:49-05:00",
+      "subject": "Hitster follow-up: loose QR parser, blur outside scan box, Ctrl+C closes tab (f659b73)",
+      "category": "Feature"
+    },
+    {
+      "sha": "428c8cae864ee6ce1527748e2065a04a1288e141",
+      "date": "2026-12-12T15:49:01-05:00",
+      "subject": "Hitster follow-up: inverted white-on-black QR scanner fix (3a55022)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a70da3ee413f51ce7bc6d46b3966a97ce146f3da",
+      "date": "2026-12-12T15:44:28-05:00",
+      "subject": "Hitster follow-up: no Start Camera button, camera auto-starts (4e3ef64)",
+      "category": "Feature"
+    },
+    {
+      "sha": "152a3b134a45d3b2f305f07a740d6df4406e862e",
+      "date": "2026-12-12T15:41:56-05:00",
+      "subject": "Hitster follow-up: phone link verified, launcher re-asserts Serve route (1a64b43)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b1e049c82c439c6dd819ca79076540f3d30c8c6e",
+      "date": "2026-12-12T14:01:12-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "56344e603865f2b878aee58844973c3c021f35f0",
+      "date": "2026-12-12T14:01:06-05:00",
+      "subject": "Update live Scam Defense telemetry: 589 calls, 385m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "4c6015e007b4b98bdfcd56dbf7de8224b21d883f",
+      "date": "2026-12-12T14:00:42-05:00",
+      "subject": "New project: Document Name Generator (b78dfbc)",
+      "category": "Feature"
+    },
+    {
+      "sha": "90db78af4a0c35c038cb8bc069fb02c013017c33",
+      "date": "2026-12-12T13:38:34-05:00",
+      "subject": "BP tracker follow-up: OCR timeout and sync /tmp fix (848d8e2)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "436837fbeeb4aa88f332dd6846ac92828496a604",
+      "date": "2026-12-12T13:37:31-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "1d56160e6d60f61cb14d9f0c9973aabe69d85026",
+      "date": "2026-12-12T13:37:24-05:00",
+      "subject": "Update live Blood Pressure telemetry: 15 records, 25 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "051650aab94d70edf0da8961c7b86ed920e3bc52",
+      "date": "2026-12-12T13:15:42-05:00",
+      "subject": "ONEFIVE follow-up: deep-dive reorganization, shadow Z folders folded into numbering scheme",
+      "category": "Feature"
+    },
+    {
+      "sha": "dedeb18449ec8a4f057df616955fda8431e1ceb2",
+      "date": "2026-12-12T12:59:17-05:00",
+      "subject": "Donkey follow-up: resume after 17.2% reset (c7c488b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "49530d2b36b406bcdc731fe58750482f5708df13",
+      "date": "2026-12-12T12:57:31-05:00",
+      "subject": "Scam Defense follow-up: launcher foreground fix (644cc8f)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "46a6e6487aa567951f2c3dbe63c106bfbd602862",
+      "date": "2026-12-12T12:51:55-05:00",
+      "subject": "Snowflakes: 50% bigger, navy, 90 flakes + maintenance 851",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1ea47c93b76de735091f92f1f685b463add8a0f4",
+      "date": "2026-12-11T23:16:41-05:00",
+      "subject": "Slideshow follow-up: same-scene dedupe, dad Facebook photos, Trash restored",
+      "category": "Feature"
+    },
+    {
+      "sha": "f87bc8a6de52ddb3432f0a93ad6d0799cf46bf68",
+      "date": "2026-12-11T23:12:42-05:00",
+      "subject": "Gemini song live counts: JSON pipeline sync, project follow-up, maintenance 850",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "506ee005faddc805a7a4ace8d2a86539026b6cda",
+      "date": "2026-12-11T22:12:14-05:00",
+      "subject": "Stamp score pipeline quiet-stem follow-up with 882a40f",
+      "category": "Feature"
+    },
+    {
+      "sha": "882a40f1bbcfdcd5879bfb7c49ec18f2f76d56fe",
+      "date": "2026-12-11T22:12:05-05:00",
+      "subject": "Projects: score pipeline quiet-stem fix, Bowser tracks four parts, watcher restarted (project-entry-only)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f4ca01c7c7708ee5f46fb41b419e7965e4bc690b",
+      "date": "2026-12-11T22:10:09-05:00",
+      "subject": "Maintenance 849: three VM disks evicted from Mac, low-disk guard removed",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fa24e28ed5a28ee72614e7904d049bfdac503be6",
+      "date": "2026-12-11T22:00:05-05:00",
+      "subject": "Scam Defense follow-up: launcher no longer auto-opens Safari (stamped 9b29314)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ffcb140766d08a18fdf66dba46c1fd189c0f88fd",
+      "date": "2026-12-11T21:55:47-05:00",
+      "subject": "Scam Defense follow-up: voicemail settle, greeting transcript, caption sync (stamped 75d82aa)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f268a68f60e893a72e0184ba231323a863c52f27",
+      "date": "2026-12-11T21:41:04-05:00",
+      "subject": "Hitster follow-up: launcher Not found diagnosis, no browser tab, Serve self-heal (stamped b0f8c58)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a0b14fc4094298b12ea7c89553440269dfbd25f3",
+      "date": "2026-12-11T21:34:26-05:00",
+      "subject": "Hitster follow-up: physical-card scanner flow, real deck catalog, Terminal launcher, Completed (stamped 49c1b7c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e152706c44e471d5475638adaccc645764459b78",
+      "date": "2026-12-11T20:55:24-05:00",
+      "subject": "Hitster Replacement project entry (In Progress), stamped 8e605d9",
+      "category": "Feature"
+    },
+    {
+      "sha": "369f6ded6a4fb9878dbbc3c369c9b0b43fa05427",
+      "date": "2026-12-11T17:55:38-05:00",
+      "subject": "Projects: Slax December 2026 rebuild follow-up, old builds kept",
+      "category": "Feature"
+    },
+    {
+      "sha": "d3cce92acc589a2984cd4edb241f3d7ac79f3548",
+      "date": "2026-12-11T17:33:51-05:00",
+      "subject": "Projects: kb-sync-drive OOM repair follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "356a58e65457215b832b0fe8a970453e744cec2d",
+      "date": "2026-12-11T16:28:47-05:00",
+      "subject": "Gallery + Maintenance: graphics driver update rebooted the Windows PC, uptime 2:53 capture",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fbd2b7e3fd71e666cd16fdb4d10cf279fcb3734b",
+      "date": "2026-12-11T16:21:09-05:00",
+      "subject": "Gallery + Projects + Maintenance: Windows 98 SE first-time splash capture",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "26ce014931b110155b254ed64f23c340aed1f373",
+      "date": "2026-12-11T16:20:27-05:00",
+      "subject": "Maintenance: Windows winget PATH warnings, stale rclone/ffmpeg entries removed with AGY",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "67b3553540dc20fe2308f155f95ed436cdab26f9",
+      "date": "2026-12-11T16:10:13-05:00",
+      "subject": "Projects: ONEFIVE calls executed, iPodBackup 208 unique rescued (project-entry-only)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9f5b3b79feb76b3a05866096457654026df276ee",
+      "date": "2026-12-11T16:10:06-05:00",
+      "subject": "Gallery + Projects + Maintenance: Windows 98 SE Welcome copying capture, 37 minutes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f8a1ef98c8ab4a98a4084bc13768f61e6d5dbfd5",
+      "date": "2026-12-11T16:08:57-05:00",
+      "subject": "Projects: Windows App fix verified in bot KB, kb-sync stall noted (project-entry-only)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "00d9cd2e79929f3bb7c3876c9de99c1609ddb13d",
+      "date": "2026-12-11T16:05:52-05:00",
+      "subject": "Gallery + Maintenance: Windows 11 VM Andrew-VM-Test capture, booting for updates",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3f3470f7b98b9a1b78aa4e37f90e24171d71f067",
+      "date": "2026-12-11T15:54:52-05:00",
+      "subject": "Gallery + Projects + Maintenance: Windows 98 SE Preparing Directory capture, 16 percent, 48 minutes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "872d0992754c32d8d8711b38b280819f63845cfa",
+      "date": "2026-12-11T15:52:11-05:00",
+      "subject": "Projects: Windows App password completed - stale credentials fix, reusable steps (project-entry-only)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d51f1f4fc196e577aba9ea10de5f110e8594bfd5",
+      "date": "2026-12-11T15:38:30-05:00",
+      "subject": "Gallery + Projects + Maintenance: Event 4625 merged capture, Windows App password follow-up",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d3a9f9dc9d53c491b725e554af8cb3198f1f8056",
+      "date": "2026-12-11T15:36:13-05:00",
+      "subject": "Gallery + Projects: Windows App password troubleshooting capture, new In Progress project (no maintenance entry)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "498e766ca89948f5fe2776d6c812be64276e510f",
+      "date": "2026-12-11T15:16:07-05:00",
+      "subject": "Projects: restore full search index after Donkey follow-up (pre-commit hook staged stale main-tree index)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9fd5f39b3dadabd4e2e95f6fbdf2fb8c7d276847",
+      "date": "2026-12-11T15:13:45-05:00",
+      "subject": "Projects: Tiny Packet Donkey Load Failed dedupe, copy progress, Clear Queue follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "b068a69cdee758f10c68e8539c52158acb02bc19",
+      "date": "2026-12-11T15:09:59-05:00",
+      "subject": "Projects: Music AcoustID matching complete, 1,556 tagged follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "5718aa59227da1950feb48eb22de294518a11cfc",
+      "date": "2026-12-11T14:47:06-05:00",
+      "subject": "Gallery: Queue failed HTTP 400 Donkey capture, project follow-up, maintenance 841",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ed38fa07f357d9f347b3be6181ea245676fbc5b3",
+      "date": "2026-12-11T14:41:59-05:00",
+      "subject": "Gallery: 3 Wheeled Harley Wi-Fi capture, maintenance 840",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "eb3ede7de9f82bc9fb023bedeeffaeca6413ea02",
+      "date": "2026-12-11T14:37:11-05:00",
+      "subject": "Snowfall: six-pointed snowflake outlines, maintenance 839",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2cbd70faf04817527ce87ff82016cac30bf5b5e8",
+      "date": "2026-12-11T14:21:12-05:00",
+      "subject": "Gallery: Windows 98 SE ScanDisk capture, project follow-up, maintenance 838",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "701a68d1d6ca2342225e88e2a91c7af9616f3de1",
+      "date": "2026-12-11T14:14:55-05:00",
+      "subject": "Gallery: And he thought this was slow Donkey movie prep capture, maintenance 837",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "0007c4f363e7a4c5634af478cf80774b431e2106",
+      "date": "2026-12-11T14:10:31-05:00",
+      "subject": "Gallery + Projects: Windows 98 SE UTM install capture, new In Progress entry, maintenance 836",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "70376c90729b753592eb0f05a6f0fdcca8c5992b",
+      "date": "2026-12-11T13:08:56-05:00",
+      "subject": "Projects: Facebook mail permanent forwarding fix follow-up",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "bab67d1614d5bb0ce8c576d84b5aae5f7ce0cf15",
+      "date": "2026-12-11T13:00:50-05:00",
+      "subject": "Projects: Music AcoustID matcher ready, Suno Sessions tagged follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "b8682ccfc8d44e19ddf6daf5c619daef76cd74ef",
+      "date": "2026-12-11T12:47:51-05:00",
+      "subject": "Projects: Music fingerprinting and ONEFIVE audit follow-ups",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "574360fe82cc468128b139f39d3605f37c90eb8d",
+      "date": "2026-12-11T12:06:37-05:00",
+      "subject": "Projects: Donkey ONEFIVE delete follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "c87dea41d9c4fc4ad7a12cc4d624ab59e6fb02b7",
+      "date": "2026-12-11T12:01:04-05:00",
+      "subject": "Projects: Music Re-organization identify-v2 counts follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "96c2e08ec69a15cc31f6f68e1950cbb43ad40d95",
+      "date": "2026-12-11T11:58:28-05:00",
+      "subject": "Projects: add On Hold badge, park five experiments",
+      "category": "Feature"
+    },
+    {
+      "sha": "34d64cb06dbe79a04866c831ce895df13d858232",
+      "date": "2026-12-11T11:57:27-05:00",
+      "subject": "Projects: flip five to Completed, fix badge classes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b3bb6ea805cc699a341e01f7aa8c1b9ee54351cd",
+      "date": "2026-12-11T11:54:51-05:00",
+      "subject": "Projects: Donkey UI overhaul closing follow-up, mark Completed",
+      "category": "Feature"
+    },
+    {
+      "sha": "5bbef767ba3f4e912906aa3fd89d5d5e9d4c4b20",
+      "date": "2026-12-11T11:53:32-05:00",
+      "subject": "Maintenance: Drive verify \u2014 Output Videos proven, canceled VM disks restarted",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4165c5a08db453fb0b748d41ff46e6e7160b86c0",
+      "date": "2026-12-11T11:49:20-05:00",
+      "subject": "Projects: Music Re-organization provenance-canonical milestone follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "7e84714b4eef1c4660f3c9d4fcdd8e7cb460d09a",
+      "date": "2026-12-11T11:47:16-05:00",
+      "subject": "Gallery + maintenance: Drive phantom upload Activity Monitor capture (323/122, counter 834)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "333852de277022fd78a338184c209bd2b0055262",
+      "date": "2026-12-11T11:41:33-05:00",
+      "subject": "Projects: ONEFIVE Consolidation entry + Tiny Packet Donkey stale-frame/cancel follow-up (6acf902/16a1e50/ebbd5a1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "014b41fd6ff1d93f5df7d77115d190bf1eb6edba",
+      "date": "2026-12-11T10:40:32-05:00",
+      "subject": "Projects: Music Re-organization Overhaul entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "8823a8f62e7af8ab8a68b5fba1291ebcb73302bb",
+      "date": "2026-12-11T10:37:54-05:00",
+      "subject": "Projects: Tiny Packet Donkey web UI fix follow-up (055e4a1/5c6821b)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c8e659206236f33e67f3d1905158e8e9ede8dd03",
+      "date": "2026-12-11T10:24:18-05:00",
+      "subject": "Maintenance: remove Dads Other CDs entry (moves to music re-org project)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fc331f53c346a03bef5b6226f73f98bd2d2f728d",
+      "date": "2026-12-11T10:14:15-05:00",
+      "subject": "Maintenance: ONEFIVE Dads Other CDs rename log",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "025f2a81d1c664bcfc07d4c768dce79d7a2ca477",
+      "date": "2026-12-11T09:05:29-05:00",
+      "subject": "Projects: Tiny Packet Donkey reverse browse follow-up (820d1e0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c5b32065d0c64d85f269b4f1861131f889b72d17",
+      "date": "2026-12-11T08:51:07-05:00",
+      "subject": "Projects: Tiny Packet Donkey ONEFIVE picker follow-up (c904813/81fbb83)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c05ab11c9b95e16bed46b003d80ab90fc6bac22",
+      "date": "2026-12-11T08:47:28-05:00",
+      "subject": "Projects: Tiny Packet Donkey web queue follow-up (33bcdf6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ba3b41c95a79f731366bd89180ec64f1fc260147",
+      "date": "2026-12-11T08:39:56-05:00",
+      "subject": "Donkey delivers: XP first-file gallery capture, project follow-up (e538d12/97aec8b), maintenance 833",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7f5f0d058c784e44701dab194abf4edb52636d99",
+      "date": "2026-12-10T23:08:03-05:00",
+      "subject": "Gallery: Mac storage-full Drive sync capture + maintenance entry 832 (41 GiB freed)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "0a62f72ef1bcae40da8ae1228bd5a991395e13f2",
+      "date": "2026-12-10T22:28:51-05:00",
+      "subject": "Projects: slideshow trash blanking/top-bar/music watchdog follow-up (502bf72)",
+      "category": "Feature"
+    },
+    {
+      "sha": "428c0b74d66af7a7c5275767e3acbe0af124686b",
+      "date": "2026-12-10T22:04:40-05:00",
+      "subject": "Projects: slideshow trash button follow-up note (45f4181)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ad5bbe277e7db3fa40e5e77cd4e547003b071f52",
+      "date": "2026-12-10T22:02:15-05:00",
+      "subject": "Projects: slideshow orientation/scaling/no-repeats/music follow-up (54452da)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d22f205a9675af7a9a55ee7de3025c54453c8e1b",
+      "date": "2026-12-10T20:17:11-05:00",
+      "subject": "Projects: Koi Pond fullscreen/music and slideshow fullscreen follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "221342e55557a42e8de3c163870633495f35d9d0",
+      "date": "2026-12-10T16:41:01-05:00",
+      "subject": "Updates: single unsubscribe path, confirmation emails, single-use 15-min magic links",
+      "category": "Feature"
+    },
+    {
+      "sha": "32804d0fadad6d1bdb506c6dca164a5fb8e48d8d",
+      "date": "2026-12-10T16:37:10-05:00",
+      "subject": "Stamp updates-page polish follow-up (9fb4256)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9fb4256d3e0be5e961f054fa72d5883a08be39d4",
+      "date": "2026-12-10T16:37:03-05:00",
+      "subject": "Updates page: grid layout, magic-link focus, Unsubscribe radio",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "b970a84c77fa86c4e5b1d06fd7a1f0a1957f0d21",
+      "date": "2026-12-10T16:23:35-05:00",
+      "subject": "Email updates page, magic-link service follow-up + maintenance",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a05aacbe436396655f92c275e9f943002195714e",
+      "date": "2026-12-10T16:20:04-05:00",
+      "subject": "Add email updates page with double opt-in magic-link preferences",
+      "category": "Feature"
+    },
+    {
+      "sha": "1d379b0c5b8a48fdb6eb05a3a49a92739d7aa4e6",
+      "date": "2026-12-10T16:24:06-05:00",
+      "subject": "Projects: Wi-Fi frames + cable pods follow-up with hosted STL downloads (e27f72f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "63a08e97ea5394743c3bb6a8faf75619469cb378",
+      "date": "2026-12-10T16:23:35-05:00",
+      "subject": "Email updates page, magic-link service follow-up + maintenance",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c5884dd6abbbf833b1047f31ed93b6f9cc81c722",
+      "date": "2026-12-10T16:20:04-05:00",
+      "subject": "Add email updates page with double opt-in magic-link preferences",
+      "category": "Feature"
+    },
+    {
+      "sha": "da53d2c3c3f9fff61e52c562e3878dc565d778dd",
+      "date": "2026-12-10T15:42:14-05:00",
+      "subject": "Stamp signature-mirror follow-up with fc859f7",
+      "category": "Feature"
+    },
+    {
+      "sha": "fc859f7089e7cbb6b83c8fdec431a0588415249c",
+      "date": "2026-12-10T15:42:07-05:00",
+      "subject": "Projects: Mac Mail signature mirror follow-up on Custom Domain Email entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "be8eebeefc85d22962ef1a1ccbb79bb5d8c14de5",
+      "date": "2026-12-10T15:21:20-05:00",
+      "subject": "Gallery: hello-mail-watcher manual test capture + maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e6d3dd159b1ae5d90ae90a1cd00b35dfd3165d6f",
+      "date": "2026-12-10T15:15:33-05:00",
+      "subject": "Stamp hello-mail-watcher OpenRC follow-up with 257300d",
+      "category": "Feature"
+    },
+    {
+      "sha": "257300dfc0ddcf13d44f7c8e7424ee3a399fa7f4",
+      "date": "2026-12-10T15:14:44-05:00",
+      "subject": "Projects: hello-mail-watcher OpenRC persistence follow-up on Custom Domain Email entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "d2ea50b79c134479fd34c005021fc573047943b9",
+      "date": "2026-12-10T15:02:55-05:00",
+      "subject": "Projects: hello-mail-watcher follow-up on Custom Domain Email entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "cdd353c39e0bcc48e8adbc22b76ed58e1a0712e4",
+      "date": "2026-12-10T14:45:10-05:00",
+      "subject": "Stamp custom domain email follow-up with 8d01d31",
+      "category": "Feature"
+    },
+    {
+      "sha": "8d01d315dddaaa743ea067beff85486eb1de9e67",
+      "date": "2026-12-10T14:45:04-05:00",
+      "subject": "Custom domain email live: project completed, site contact moved to contact@",
+      "category": "Feature"
+    },
+    {
+      "sha": "1d6d3ebc2bf51c9987a22bc4c716c76c11bea76e",
+      "date": "2026-12-10T14:14:23-05:00",
+      "subject": "Projects: close out seven entries, redact Voice numbers and Tahoe identity values",
+      "category": "Feature"
+    },
+    {
+      "sha": "393fe34c1a09a40ed4629f474f9d11696ba0f8f7",
+      "date": "2026-12-10T13:40:47-05:00",
+      "subject": "Maintenance 826: Mac tel: handler reclaimed from Chrome for Phone/iPhone relay",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f7d10db852d18c6809286d4ed8fb5f99b11adcaf",
+      "date": "2026-12-10T13:04:35-05:00",
+      "subject": "Maintenance 825: Antigravity CLI root-causes ChatGPT computer-use Sparkle failure",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "05c8d84ffb229245b413113e1523b589925fc398",
+      "date": "2026-12-10T12:24:59-05:00",
+      "subject": "Projects: stamp VanEk voice follow-up with 31f6efd",
+      "category": "Feature"
+    },
+    {
+      "sha": "31f6efda1d13fefbd8242920e549c99ee456c940",
+      "date": "2026-12-10T12:24:51-05:00",
+      "subject": "Projects: VanEk follow-up \u2014 GV fully whitelisted, greeting pun",
+      "category": "Feature"
+    },
+    {
+      "sha": "b92ca7e437240042f2e7b27b8ff9cddddfe2a02b",
+      "date": "2026-12-10T12:14:22-05:00",
+      "subject": "Clarify Muse reported explanation and evidence limits in maintenance 824",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "573258c8121e82a8a0beeea041a2fb5a70d0cfd4",
+      "date": "2026-12-10T12:13:12-05:00",
+      "subject": "Fix search index rebuilt from legacy checkout by shared hook",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f564e822251723f9723307f1fa12b7605db96d2c",
+      "date": "2026-12-10T12:12:44-05:00",
+      "subject": "Maintenance #824: document Muse side-chat workaround with Codex",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "25cf6ad82c527b9c00d6b393014bdc6fd104b277",
+      "date": "2026-12-10T12:02:38-05:00",
+      "subject": "Projects: add Tiny Packet Donkey ESP32-to-XP entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "c5441ba48334aa5e4e959da4086962660ee44d43",
+      "date": "2026-12-10T11:40:41-05:00",
+      "subject": "Maintenance #823: SSH screen capture enabled on the Mac (sshd-keygen-wrapper grant)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4396a9dda8e25b7862f94eb95e512027845321f4",
+      "date": "2026-12-10T09:19:14-05:00",
+      "subject": "Custom fm CLI agent project entry (Oct 6 build, documented Dec 10); maintenance #822",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "35bd076e17e54852385537a5a3474a96f0ba973d",
+      "date": "2026-12-10T08:42:41-05:00",
+      "subject": "Maintenance #821: Dock flyout entries repaired - Dec 9 aliases were malformed bookmark files",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "dda27512fae7f58a0f2e6b08147e0fe9cb88d155",
+      "date": "2026-12-09T20:38:29-05:00",
+      "subject": "Signature Quote teaser moves to the project entry (1d6b221); maintenance #820 trimmed to the stall repair",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "66aaa73e761fbd16799b6cebc8edf2024d6d30c9",
+      "date": "2026-12-09T20:14:14-05:00",
+      "subject": "Maintenance #820: Signature quote rotation found stalled \u2014 repaired; Quote API teaser added",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7d15dd5a41a3e04866d9cee0b28a3a62e35e2c23",
+      "date": "2026-12-09T20:12:52-05:00",
+      "subject": "WebsiteAdditions Dec 9 batch: 26 quotes (121->147) + 2 gallery captures (317->319) + maintenance #818/#819",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "78e11389b455ed8a35288699cb323ce2f248d43d",
+      "date": "2026-12-09T20:03:28-05:00",
+      "subject": "Family Slideshow entry: top-bar growing pains follow-up (0d074db)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e1069a3c0992f34d3416df349b7ab0882dd273ce",
+      "date": "2026-12-09T19:54:15-05:00",
+      "subject": "Maintenance #817: Folding@home watchdog stranded by a reboot, repaired to run without a logon",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "02ce7c425da2c13516ab45bb7e64a997e992291f",
+      "date": "2026-12-09T19:46:52-05:00",
+      "subject": "Slideshow HEIC follow-up (d2cae88) + overhaul stamp 2ee9887; Slide Remote HTTP wake-toggle follow-up (595a57f); MyApps stale-grant badge follow-up (5cc9995)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e606bb6ab1adab704a3b8187b5622fb3005fb91c",
+      "date": "2026-12-09T19:32:47-05:00",
+      "subject": "Stamp the W500 90W-test follow-up with its commit b9928a5",
+      "category": "Feature"
+    },
+    {
+      "sha": "b9928a5708d14bdff77409113eb5d4291ada97f5",
+      "date": "2026-12-09T19:32:38-05:00",
+      "subject": "ThinkPad W500 entry: original 90W adapter test follow-up \u2014 adapter cleared for good",
+      "category": "Feature"
+    },
+    {
+      "sha": "98989356426825aaca7a8330dcc5b1964a67a31a",
+      "date": "2026-12-09T19:22:40-05:00",
+      "subject": "Family Slideshow entry: music, source audit, shuffle bag and UI overhaul follow-up (6bb05e7)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cc4ec5252ff24e9255ece3f05b743dece1c33161",
+      "date": "2026-12-09T19:17:19-05:00",
+      "subject": "Maintenance #816: Gmail filter keeps Facebook mail out of spam",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "37d89051a95fcd0164bf6d5f4f70a9429c7b5e2e",
+      "date": "2026-12-09T14:56:34-05:00",
+      "subject": "Scam Defense entry: deletion audit follow-up (6000a20)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5bb68f69e438fa6ff653f2158fae03b410f0f015",
+      "date": "2026-12-09T14:50:34-05:00",
+      "subject": "Scam Defense entry: state-merge follow-up (6855580)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c04f9fdf4048fe69cf0d0b8b01b8f513e454ae3",
+      "date": "2026-12-09T14:46:30-05:00",
+      "subject": "FishDepth entry: the full chart follow-up (bc60a28)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f18d3002b735fdf4e09de274d3e31987de4bd4d3",
+      "date": "2026-12-09T14:30:27-05:00",
+      "subject": "FishDepth entry: chart goes local follow-up (e17bc54, a7fc290)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb55028077d062fd7405a2e350640c76ffdfc5df",
+      "date": "2026-12-09T14:02:21-05:00",
+      "subject": "FishDepth entry: empty-lake diagnosis follow-up (5829e9d, 226a1af)",
+      "category": "Feature"
+    },
+    {
+      "sha": "88aab8150d3adb417a7432bffc69028a4d01157c",
+      "date": "2026-12-09T13:51:07-05:00",
+      "subject": "CellRadar entry: national data lands follow-up (11880cb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "adc34e37d0b151e1e51c412bfdffe5c3bb658a4b",
+      "date": "2026-12-09T13:39:18-05:00",
+      "subject": "CellRadar entry: honesty overhaul follow-up (e283a77, 38f8f61)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d6e108e1cfae998aa6660ad170c08b7b7e27d74d",
+      "date": "2026-12-09T13:31:28-05:00",
+      "subject": "Koi Pond entry: feedback round five follow-up (pond e5fb598)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9a30f0ef4d93277dc750df7e815b1429bf0c98e8",
+      "date": "2026-12-09T13:23:29-05:00",
+      "subject": "Maintenance #815: Folding@home passkey configured on the Windows PC",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cf247b2431ec27425e4e4b7f02c2a15b489ccf2f",
+      "date": "2026-12-09T13:17:04-05:00",
+      "subject": "Scam Defense follow-up: launcher session logging (Dec 9, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "91c235f8ccd288782d9519651e4c2d3940260147",
+      "date": "2026-12-09T13:16:09-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "131f45de07a7e976f39554e9f1737599fe735c67",
+      "date": "2026-12-09T13:16:04-05:00",
+      "subject": "Update live Scam Defense telemetry: 586 calls, 383m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "31ca19419154017059742d2d6d108d41fe8dffb0",
+      "date": "2026-12-09T13:05:30-05:00",
+      "subject": "Slide Remote follow-up: renamed Mac, dead QR, orphaned Serve mapping (Dec 9, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f8cb859aef2c2d538041c9fcefc342681a1d7901",
+      "date": "2026-12-09T12:08:05-05:00",
+      "subject": "Fix nested quotation marks in the quote library + maintenance entry 814",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "516572ba7927fd20a6d973333ab3215f95108b74",
+      "date": "2026-12-09T11:32:28-05:00",
+      "subject": "Blood Pressure Tracker follow-up: tablet middle layout removed (Dec 9, 2026)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "adde3bf65e89c48c92ab20870a4214c67a2b9011",
+      "date": "2026-12-09T10:11:28-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "a63adcc75fc90e0fdf476d7f984bb40c6d78c941",
+      "date": "2026-12-09T10:11:23-05:00",
+      "subject": "Update live Blood Pressure telemetry: 14 records, 22 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "1ee4b5af9b345f7bfd2a53675112c8a52ad9e84c",
+      "date": "2026-12-09T01:46:08-05:00",
+      "subject": "Stamp the fan-cleared follow-up with its commit 4db70ed",
+      "category": "Feature"
+    },
+    {
+      "sha": "4db70ed9ac246361420722f02126daaa090a3891",
+      "date": "2026-12-09T01:45:51-05:00",
+      "subject": "ThinkPad W500 follow-up: the fan is cleared (real isolation test, Dec 9 1:45 AM) - fault is the board power stage; replacement board contemplated, undecided",
+      "category": "Feature"
+    },
+    {
+      "sha": "3ad453ba9888f759235b2016f50606d32d84a5dd",
+      "date": "2026-12-09T01:33:19-05:00",
+      "subject": "Correction: the W500 start-path connector was NOT reseated (Andrew, 1:22 AM) - follow-up and gallery captions amended, maintenance entry 813 documents the correction",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cf523f36b8f0cfe5de2e490747c57e41a471ad33",
+      "date": "2026-12-09T01:18:15-05:00",
+      "subject": "Stamp the W500 Dec 9 follow-up with its batch commit 6e0e3ff",
+      "category": "Feature"
+    },
+    {
+      "sha": "6e0e3ffbae5c5147fd4442f5b66c2841c225f98f",
+      "date": "2026-12-09T01:18:04-05:00",
+      "subject": "ThinkPad W500 Dec 9 follow-up (135W test, CMOS pull, elimination diagnosis) + six gallery captures from the 1 AM session (gallery 311 -> 317, hardware 64 -> 70) + maintenance entry 812",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ce2f561ef5f1dee9defb58ea116e3eef3fd39b0f",
+      "date": "2026-12-08T22:06:56-05:00",
+      "subject": "Stamp the movie-stills and launcher-icons follow-ups with their batch commit 2536720",
+      "category": "Feature"
+    },
+    {
+      "sha": "25367202489bb630dfce73a16dca42b7b41d2f71",
+      "date": "2026-12-08T22:06:43-05:00",
+      "subject": "Five follow-ups for the late Dec 8 batch: Koi Pond round four (mottled pads, jointed bamboo, Moving Light toggle, animated pelvics; pond 843318a), Scam Defense voicemail queue root cause + Eddy (UK) label (dashboard b842721, 71bc861), AI Tutor mic release + still orb + small talk (tutor 295d760), Christmas movie stills batch one + Real-ESRGAN detail pass, MyApps white-corner icons rebuilt on the template",
+      "category": "Local AI"
+    },
+    {
+      "sha": "9765702c934870920a18ddb7972badc872358737",
+      "date": "2026-12-08T21:41:36-05:00",
+      "subject": "Koi Pond entry: feedback round three follow-up (photo pads, viewer-lit shadows, honest turns; pond dde1409)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a36b6b377de9d5e845e823a5224fde292a32bd41",
+      "date": "2026-12-08T21:39:11-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "ce60ddebfc1b99e3667f23b54b87f6a15170f708",
+      "date": "2026-12-08T21:39:05-05:00",
+      "subject": "Update live Scam Defense telemetry: 585 calls, 380m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "b975caf1a57f69919abb2f6184906a46018cb649",
+      "date": "2026-12-08T21:33:22-05:00",
+      "subject": "Koi Pond entry: feedback round two follow-up (night calm, thinner green; pond 9665908)",
+      "category": "Feature"
+    },
+    {
+      "sha": "40c1791b9e59ce362588e7e1c9ff1a9458b88290",
+      "date": "2026-12-08T21:21:52-05:00",
+      "subject": "Koi Pond entry: photographic beds follow-up (pond 377f173)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8d8ca9883e34bc15772f3974d26b109bb314e1ab",
+      "date": "2026-12-08T21:15:07-05:00",
+      "subject": "Scam Defense follow-up: case-card interlock, Test Sound lock, voicemail greeting flush (dashboard 4008f8b, f29d631)",
+      "category": "Feature"
+    },
+    {
+      "sha": "15c0f820bb4acb82fc430d8b77f40e777d2d4ca8",
+      "date": "2026-12-08T21:09:52-05:00",
+      "subject": "Koi Pond entry: first feedback round follow-up (ripples, slider to 40, shaded-pebble floor; pond 136fb47)",
+      "category": "Feature"
+    },
+    {
+      "sha": "42ac73a238c313d08a96297a15751686ad92fab6",
+      "date": "2026-12-08T21:05:04-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "a9b5ae92e2ff24e909d05d5cca85c963e6952167",
+      "date": "2026-12-08T21:04:58-05:00",
+      "subject": "Update live Scam Defense telemetry: 582 calls, 380m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "85959c8f6feb5f4de871d5871738ffd88fc32e4f",
+      "date": "2026-12-08T21:03:42-05:00",
+      "subject": "Koi Pond entry: add site-state stamp",
+      "category": "Feature"
+    },
+    {
+      "sha": "78ab4f3f5cefd66c17bc85d938b6d99f5b035083",
+      "date": "2026-12-08T21:03:41-05:00",
+      "subject": "New project entry: Koi Pond - a live wallpaper that outgrew the phone (In Progress; AGY build + overhaul, Andrew concept/review; pond code 8a215ce)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4cf850a373eee7046f18ba56df1d185915bf6d1e",
+      "date": "2026-12-08T20:33:11-05:00",
+      "subject": "Fix gallery #311: rewrite the item in house style (the JSON-dumped version double-escaped its unicode escapes and was invisible to the search indexer)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "83508272e4a5bcf0489b9103b373c1951463836a",
+      "date": "2026-12-08T20:31:48-05:00",
+      "subject": "Gallery #311: Helen voicemail narration blooper (numbers redacted) + maintenance entry 811",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "78cb9559339956f8dba2c7e5317b371a9b3cf502",
+      "date": "2026-12-08T20:30:03-05:00",
+      "subject": "Scam Defense follow-up: queued fix confirmed live (full call lifecycle, voicemail message left)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5652b904a0d3cca26392f645638a25aebab6eca7",
+      "date": "2026-12-08T20:27:54-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "3fb984f476ad58ee4eb9a4aa9f3f07b3fffe5d1a",
+      "date": "2026-12-08T20:27:48-05:00",
+      "subject": "Update live Scam Defense telemetry: 581 calls, 376m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "2d4863b46253b4a222000face2f0372fe8ce1342",
+      "date": "2026-12-08T20:26:31-05:00",
+      "subject": "Scam Defense follow-up: queued-call root cause found live (dead funnel on the original node name); webhook base now derived from live DNS name (dashboard a89d800)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a3503925359f80ee1741d752faabfefcec27b444",
+      "date": "2026-12-08T20:23:55-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "d086c44b87e506764f2c4de10888579b296e4534",
+      "date": "2026-12-08T20:23:49-05:00",
+      "subject": "Update live Scam Defense telemetry: 580 calls, 376m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "181fe333d6c8fcbd1eabf4e934d27ae020c19a17",
+      "date": "2026-12-08T20:06:16-05:00",
+      "subject": "Scam Defense follow-up (content): audio +50% louder; queued-call diagnosis (Twilio 502s) + launcher Twilio-path check (dashboard 71016f0, 79ee68b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c8913c0ae1117c744a8ba6849c9812d92a26228b",
+      "date": "2026-12-08T20:05:03-05:00",
+      "subject": "Scam Defense follow-up: audio +50% louder; queued-call diagnosis (Twilio 502s) + launcher Twilio-path check (dashboard 71016f0, 79ee68b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "17b8d899cd639786a95ea6743f519e3e7571d816",
+      "date": "2026-12-08T19:54:01-05:00",
+      "subject": "Maintenance entry: Safari Cmd+Shift+R remapped to hard refresh, Reader moved (Codex assist), counter 810",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3c307f710594f4c1f8b4d0b348bfaec7a275df83",
+      "date": "2026-12-08T19:50:52-05:00",
+      "subject": "Decibel Meter follow-up 2: stop toggle, mic picker, calibration offset (decibel-meter 59fed0d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b82a8f567194dc6276d47d9a5a9de4ac0885a8cc",
+      "date": "2026-12-08T19:49:40-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "81b19b8f9bc8060933b8391d9c9fbdcee1af1736",
+      "date": "2026-12-08T19:49:34-05:00",
+      "subject": "Update live Scam Defense telemetry: 578 calls, 374m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "c1fc55a653ca37e26ac0695f26aa344f767b1f52",
+      "date": "2026-12-08T19:39:38-05:00",
+      "subject": "Decibel Meter follow-up: mic enable flow tells the truth, gauge labels uncut (decibel-meter a2a4b14)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d178f14cf4d6afd2b862dd17b468b867c483fac3",
+      "date": "2026-12-08T19:31:53-05:00",
+      "subject": "Scam Defense Dashboard retest follow-up: status line removed, wake lock truly opt-in, sounds trimmed, one-step carousel swipes, per-call caption personas + monitor follow, traceless reo (dashboard 9d6d07d, 3229ad0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f5dae7fc76f8c4adbc52af2e6b94ab1ce1288c76",
+      "date": "2026-12-08T19:12:17-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "7f5648645ba8ccbc6a9d4797f45b9a592e9d575b",
+      "date": "2026-12-08T19:12:12-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "dde722a3b71acbbf576dae72967d5f0e56dfbd56",
+      "date": "2026-12-08T19:12:07-05:00",
+      "subject": "Update live Scam Defense telemetry: 576 calls, 372m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "7159300d8b8b5bee161013e86a72ad3408465fe7",
+      "date": "2026-12-08T19:12:04-05:00",
+      "subject": "Maintenance entry: Folding@home Safari control restored via account re-link (Codex assist), counter 809",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5e1f3e48b7b2e33100512a1b747a611f6c58faff",
+      "date": "2026-12-08T19:03:29-05:00",
+      "subject": "Finder/ONEFIVE resolution follow-up (Codex offline exFAT check, clean) + gallery #310 resolution text",
+      "category": "Feature"
+    },
+    {
+      "sha": "f2afc67242aae31826eec3c0c80ee442f76e0b58",
+      "date": "2026-12-08T18:45:25-05:00",
+      "subject": "Maintenance entry: launcher Tailscale-address sweep, counter 808",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "4f6c94fbfa629b30bc8eaf0732f0bcc8d7d83ed2",
+      "date": "2026-12-08T18:40:25-05:00",
+      "subject": "Gallery count test: 309 -> 310, homelab 115 -> 116 for capture #310",
+      "category": "Feature"
+    },
+    {
+      "sha": "b6d995891f6d0cfc67574a73b1d4e8cd917159ee",
+      "date": "2026-12-08T18:40:02-05:00",
+      "subject": "Gallery #310: FinderSyncExtension crash report capture + maintenance entry, counter 807",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "081a42a60da59507194363cbb1b19b3abaeb37c5",
+      "date": "2026-12-08T18:32:14-05:00",
+      "subject": "Password Studio UI-cleanup follow-up (f6fd743) + AGY screenshot-location maintenance entry, counter 806",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b80b648b548f7dded6c3acf8645e4e658159a8dc",
+      "date": "2026-12-08T18:24:51-05:00",
+      "subject": "Scam Defense Dashboard entry: live-fire follow-up \u2014 greeting captions, full mailboxes, persona hygiene (Dec 8, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "68f8197d00e8c6f6150a34f9fcdf257a6c603dd4",
+      "date": "2026-12-08T17:50:48-05:00",
+      "subject": "Study Reader entry: follow-up \u2014 verse jump lands under the banner (Dec 8, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ce1ad920a6806ca4bbd5484737f6f943e93fa4d7",
+      "date": "2026-12-08T17:35:23-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "e80132212408cf52d00d85e038ab8449e0c8d654",
+      "date": "2026-12-08T17:35:18-05:00",
+      "subject": "Update live Scam Defense telemetry: 565 calls, 363m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "16d5070b9654d44b85075fe84c2dd25b13c2651b",
+      "date": "2026-12-08T17:28:35-05:00",
+      "subject": "Signature Quote entry: follow-up \u2014 rotator now runs every five minutes instead of daily (Dec 8, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c345a4973f18e236944ec6108a3105e78371501d",
+      "date": "2026-12-08T17:11:31-05:00",
+      "subject": "New project entry: The Day the Library Wi-Fi Broke \u2014 a Wireless Diagnostics deep dive (Dec 8, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7ac898c88504bd8f8e26f45df54cadfe646283cf",
+      "date": "2026-12-08T17:11:19-05:00",
+      "subject": "Gallery: ONEFIVE stale-mount capture added as capture 309 (gallery 308 -> 309) + maintenance entry 805",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3be437ba745ea87a581b6a58d4c217776e127faf",
+      "date": "2026-12-08T17:08:33-05:00",
+      "subject": "Gallery: four campus Wi-Fi troubleshooting captures added as captures 305-308 (gallery 304 -> 308) + maintenance entry 804",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e4969de3951fe873aaa3d62d0767762a63309d85",
+      "date": "2026-12-08T17:06:17-05:00",
+      "subject": "Panel audit follow-up: add site-state stamp",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "36857246a288e9e33f54c8e753103353a4d78e5a",
+      "date": "2026-12-08T17:06:17-05:00",
+      "subject": "Panel audit: follow-up \u2014 Nielsen extension breaks campus Wi-Fi and gets removed (Dec 8, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ef9068c251c109cc34760a8bdda0e504a1c1f86a",
+      "date": "2026-12-08T16:41:14-05:00",
+      "subject": "Scam Defense Dashboard: follow-up \u2014 single clean test tone + carousel respects vertical scrolling (Dec 8, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fa3af09b5c222d34c57059c108122dcde2166687",
+      "date": "2026-12-08T16:24:45-05:00",
+      "subject": "Gallery: Infinity Blade profile-expiry capture added as capture 304 (gallery 303 -> 304) + maintenance entry 803",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a7a012c0bb0f3f84fd46e5f62c1c56fa6ece837d",
+      "date": "2026-12-08T13:35:27-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e585435d59f0c1c1311c3d8eca4f8650fe7d572",
+      "date": "2026-12-08T13:35:21-05:00",
+      "subject": "Update live Scam Defense telemetry: 564 calls, 361m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "116880ad0c7f81797c1714a809877494da25d9a2",
+      "date": "2026-12-08T09:43:00-05:00",
+      "subject": "New project entry: The Signature Quote Project \u2014 one list, an API, and a self-rotating signature (stamps 7a30a2e + c2c1877)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7a30a2ef8d2d3436142d1d13b5df4353f5ba3b8f",
+      "date": "2026-12-07T21:33:29-05:00",
+      "subject": "Quotes library curated 176 to 121: keep-list applied (borderline cut per Andrew), near-duplicates removed, Laws renumbered, DNS framing fixed",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e8b6436d6bdf134ddc08964d0a808e933f11b43c",
+      "date": "2026-12-07T18:05:50-05:00",
+      "subject": "Persona Voice Lab entry: Dec 7 follow-up \u2014 the ear test (clone promising but not ready; sibilance, garbled words, warbly pitch; Edge stays the dashboard voice)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7252d1111e6c556d4fea3ff1fc11b667ef834731",
+      "date": "2026-12-07T18:00:53-05:00",
+      "subject": "Maintenance 802: VM library reorganization - Drive backups verified, Win11 VM relocated off C:",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a820fec71869c601ddc8b1b3880fdafaef1be32c",
+      "date": "2026-12-07T18:01:00-05:00",
+      "subject": "Maintenance #801: Duino-Coin mining keys rotated on both wallets and propagated to every miner in the fleet, verified on live shares",
+      "category": "Local AI"
+    },
+    {
+      "sha": "a45b075057b5e0c548f75c8f641061423dfa778d",
+      "date": "2026-12-07T17:50:52-05:00",
+      "subject": "Password Studio entry: stamp the round-2 follow-up with Mac repo fix commit ae749bd",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "aed59c7e45d1db8ea18e551fc3dcd7271786b9bc",
+      "date": "2026-12-07T17:50:46-05:00",
+      "subject": "Password Studio entry: Dec 7 round-2 follow-up \u2014 the first fix shut the Studio down by itself (bash 3.2 read-timeout return code); watcher now judges by elapsed time",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cc580896e10e5fcf13a273725b145af500cd09e0",
+      "date": "2026-12-07T17:46:32-05:00",
+      "subject": "Password Studio entry: Dec 7 follow-up \u2014 the shutdown that hung for two hours (zombie-blind reo watcher in the launcher), stamped with Mac repo fix commit 99b9038",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9b8b7e0c96a8ea6ce96ca6ce6795014ebf5d586a",
+      "date": "2026-12-07T17:44:45-05:00",
+      "subject": "Panels audit entry: stamp the Screenwise correction follow-up with commit 26b8a42",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "26b8a4297f61701f4f6da66ffb8cbf6b01f8de24",
+      "date": "2026-12-07T17:44:42-05:00",
+      "subject": "Panels audit entry: correct the Screenwise claim \u2014 the invite-only Panel (Ipsos) is alive; Screenwise Trends is what closed in 2018; add same-day correction follow-up (Dec 7, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c9a548211faa5bfb4ab38dc190b3a721010fd84a",
+      "date": "2026-12-07T15:55:35-05:00",
+      "subject": "Gallery: two Nielsen install captures added as captures 302-303 (gallery 301 -> 303) + maintenance entry 800",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f2cc52bef7e7362f919fc27206b18dd56d14cf2d",
+      "date": "2026-12-07T15:54:40-05:00",
+      "subject": "Panels audit entry: stamp the install follow-up with commit 54c24dd",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "54c24ddd52c1cfa9a4ebcd585cc93b0df150bf77",
+      "date": "2026-12-07T15:54:33-05:00",
+      "subject": "Panels audit follow-up: the asking-questions beat \u2014 permissions granted on understanding, not momentum",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cf9e1204787860fc03b29744d50270ca73aa26a6",
+      "date": "2026-12-07T15:52:40-05:00",
+      "subject": "Panels audit entry: same-day follow-up \u2014 what the Nielsen install itself taught (Dec 7, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9cd3a6efff5ab95320a5689a9045e2c6c1f3f046",
+      "date": "2026-12-07T15:51:12-05:00",
+      "subject": "Panels audit entry: stamp with commit 42bb599",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "42bb599ed74187467315a0454d8e1075a401df88",
+      "date": "2026-12-07T15:51:02-05:00",
+      "subject": "New project entry: Auditing Passive Data Panels Against My Own Network (Dec 7, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "690241a02ae98c9d163b72e717bf539b04864c6e",
+      "date": "2026-12-07T14:01:58-05:00",
+      "subject": "CIS 450 entry: stamp the Dec 7 documents follow-up with commit 684ea15",
+      "category": "Feature"
+    },
+    {
+      "sha": "684ea15af05ba8b458636889b21fbe54800b1971",
+      "date": "2026-12-07T14:01:52-05:00",
+      "subject": "CIS 450 entry: publish the Group 5 project documents (MAA 1-6, finalized Blackboard versions) with Dec 7 follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "8dca904f053ba533506f1306d8bc923a0d2955cb",
+      "date": "2026-12-07T12:29:42-05:00",
+      "subject": "New project entry: Persona Voice Lab \u2014 local cloned voices for the Scam Defense Dashboard (Phase 1, stamped with voice-lab commit 047168f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "945767540d6e952e841cc951960774aa3819a5c9",
+      "date": "2026-12-07T10:10:34-05:00",
+      "subject": "Blood Pressure Tracker entry: Dec 7 follow-up \u2014 the 3 that read as a 9 (segment margin fix, cross-framing assembly, stepper removal), stamped with app commit 9e35d56",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "36ae54c954f4d2cf8c92e711515ed2f3379947da",
+      "date": "2026-12-07T09:55:57-05:00",
+      "subject": "Rebuild search index after Blood Pressure telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "dd9bae463d10159a37c53a53368c742369762990",
+      "date": "2026-12-07T09:55:52-05:00",
+      "subject": "Update live Blood Pressure telemetry: 14 records, 21 photos",
+      "category": "Feature"
+    },
+    {
+      "sha": "460f753dd40297d29fa7b98bfbcf507a04321c3b",
+      "date": "2026-12-07T09:39:50-05:00",
+      "subject": "Study Reader entry: stamp the Dec 7 overhaul follow-up with code commit 37617e9 (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7b08566910e4fe3f0d023da5bdf03a460122d36c",
+      "date": "2026-12-07T08:49:34-05:00",
+      "subject": "Study Reader entry: sixth-pass follow-up note \u2014 hint line under the SA toggle removed so the toggle sits flush in its row (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8ed2b7485037bafdeb1f5aaa1cf6e3e087b362a0",
+      "date": "2026-12-07T08:42:34-05:00",
+      "subject": "Study Reader entry: fifth-pass follow-up note \u2014 Screen Awake toggle shortened to SA, sized to its row, text-size controls widened (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "deb0e7fd62f583e4db86c23f6ec560f3e8262b1b",
+      "date": "2026-12-07T08:37:31-05:00",
+      "subject": "Fleet appearance sweep: Dec 7 follow-ups for FishDepth, CellRadar, SkyTrack, ClearCast, SatTrack, GPS Speedometer, Decibel Meter, PaceScope, Scam Defense Dashboard, Instrumentify \u2014 interfaces now follow system light/dark automatically",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "a0066241565ef31fe20a801ce438851d7a8e783a",
+      "date": "2026-12-07T08:37:31-05:00",
+      "subject": "Study Reader entry: extend Dec 7 overhaul follow-up \u2014 brand banner removed, Screen Awake toggle moved into the controls row, Go label now white",
+      "category": "Feature"
+    },
+    {
+      "sha": "551221ed3fe8ccb86cecd397978d5dcbcf77eccf",
+      "date": "2026-12-07T08:24:02-05:00",
+      "subject": "Study Reader entry: extend Dec 7 overhaul follow-up \u2014 passage search bar removed, verse field moved right with its own Go button",
+      "category": "Feature"
+    },
+    {
+      "sha": "affe0004437d0cb7e5dffb70b1f9938e8e43133a",
+      "date": "2026-12-07T08:10:44-05:00",
+      "subject": "Study Reader entry: extend Dec 7 overhaul follow-up \u2014 passage title and Prev/Next row removed, text-size controls back to the left with a verse-number jump field",
+      "category": "Feature"
+    },
+    {
+      "sha": "89af7f1dbff129dfac30899855ccf897c46e441f",
+      "date": "2026-12-07T07:49:20-05:00",
+      "subject": "Study Reader entry: amend Dec 7 overhaul follow-up \u2014 header width rebalance and redundant badges dropped",
+      "category": "Feature"
+    },
+    {
+      "sha": "9d077bdab8e1e1290ef333ded353cdd8aff62825",
+      "date": "2026-12-07T07:39:06-05:00",
+      "subject": "Study Reader entry: follow-up \u2014 five-part reader interface overhaul (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4638729e3a252247d1959f3617e418dc34a2a159",
+      "date": "2026-12-07T07:25:48-05:00",
+      "subject": "New project entry: Is It Still There? \u2014 touch-pad presence checks for three desk items (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c4bfa0f4f9184f039577f5718a87777a54e5b12",
+      "date": "2026-12-07T07:25:40-05:00",
+      "subject": "Room sensors: touch-pad presence interpretation in the NUC API (per-pad raw thresholds a1 200 / a2 150 / a4 180) with homepage desk-item presence statuses (Cooling grid, Stylus, Keychain kit) and status-page summary; lands the deployed phase-1 touch pipeline files (snapshot touch validation, board worker, MinerHost) so the repo matches the live service; search index rebuilt; maintenance entry 799 (Dec 7, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ab1fbbc9a65b8904250d0dabb672def61f84606b",
+      "date": "2026-12-07T02:33:42-05:00",
+      "subject": "Christmas Movie entry: follow-up \u2014 the core shoot, fifty-one clips, a foot-contact test, and the blob (Dec 7, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "486da3bc702b9f019805b9f78670b36d3cc65ee7",
+      "date": "2026-12-06T20:05:22-05:00",
+      "subject": "Bluefruit room telemetry entry: follow-up \u2014 from rel to a real decibel scale, honestly labeled (Dec 6, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8c00ec1cfa9a1144536f7764ec6e5dd3c047d1ca",
+      "date": "2026-12-06T20:02:59-05:00",
+      "subject": "Room acoustics: convert raw sound readout to a relative decibel (dBFS-style) scale in the NUC API + maintenance entry 798 (Dec 6, 2026)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "6237f238477cdedb3134bfd0cf690c3d170f3dcc",
+      "date": "2026-12-06T19:54:24-05:00",
+      "subject": "Homepage telemetry boxes: workspace sensor cards and weather detail tiles move values onto the label row (label left, value right-aligned, units at full size); CSS cache-busts bumped on index.html; search index rebuilt (1298 -> 1300); maintenance entries 796-797",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "15c5b36f7201d274b6cea3df4c572c12a3a04745",
+      "date": "2026-12-06T18:02:23-05:00",
+      "subject": "Homepage weather panel: center the location, Use My Location, and unit-toggle controls above the forecast at all viewport widths (full-width centered header row); styles.css cache-bust bumped on index.html; search index rebuilt (1297 -> 1298); maintenance entry 795",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "cce8abbef22c45081120de904e9caf9d06dca5b4",
+      "date": "2026-12-06T17:43:12-05:00",
+      "subject": "Hotline/chatbot widgets: truthful busy reason from the gateway, single settled availability state (no flip-flop), panels coexist on desktop and exclude only on mobile; script.js cache-bust 20261206-availability; maintenance entries 793-794",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "c3052ddb8ca7d5960ce6c5d13e08def967bdb36f",
+      "date": "2026-12-06T17:24:02-05:00",
+      "subject": "Scam Defense Dashboard entry: follow-up \u2014 the voicemail that never heard the message, silence fallback (Dec 6, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "31fb865ac1b9c9ec6e942e9621aa6bb63e41329a",
+      "date": "2026-12-06T17:23:32-05:00",
+      "subject": "Gallery: Windows 11 VM in VMware Workstation capture added as capture 301 (gallery 300 -> 301) + maintenance entry 792",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4a31af56d3ebf984a2b8c531701404994e81aafe",
+      "date": "2026-12-06T17:04:50-05:00",
+      "subject": "Christmas Movie entry: follow-up \u2014 the film test, grain, pace, and the snow that tells the truth (Dec 6, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7c9da8c7c3914588cceec589a60a4a76dba163f1",
+      "date": "2026-12-06T15:02:49-05:00",
+      "subject": "Christmas Movie entry: follow-up \u2014 why spillover costs time, the chef/counter/pantry analogy (Dec 6, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ae96b42beaff6a43ee42b20ee51133a17164317e",
+      "date": "2026-12-06T14:55:00-05:00",
+      "subject": "New project entry: A Christmas Movie, Generated \u2014 a Feature-Style Short from a 4 GB GPU (In Progress, started Dec 6, 2026)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "4ab4a19267202451dd51ce9353ed9d6198693ca9",
+      "date": "2026-12-06T14:53:40-05:00",
+      "subject": "Gallery: first callback hit capture added as capture 300 (gallery 299 -> 300) + maintenance entry 791",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3e7662b1e475ff18adffbfde9e401d5405b5b7cb",
+      "date": "2026-12-06T14:49:00-05:00",
+      "subject": "Realistic Vision Generator entry: checkpoints, drain switch, and the silent backend follow-up (Dec 6, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "98a5b5d24d8adb782b72c020c8a415ef298a9d97",
+      "date": "2026-12-06T10:48:41-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "94ec8d519a34b46f515d676828bd3dc83cba47b1",
+      "date": "2026-12-06T10:48:35-05:00",
+      "subject": "Update live Scam Defense telemetry: 562 calls, 360m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "f8d40e62fc0fc850e095429353078780301ea38b",
+      "date": "2026-12-05T22:49:16-05:00",
+      "subject": "Projects: WatchMouse \u2014 ONEFIVE USB link failure and port fix follow-up (Dec 5, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "57a75d92b15aa7430e427124ebe5251f8cfd5b83",
+      "date": "2026-12-05T21:26:13-05:00",
+      "subject": "Projects: Scam Defense Dashboard \u2014 the real voices were never launching (Edge TTS shebang follow-up, Dec 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "87ca0b071a970e9668a4180e3a87dfc240f464d3",
+      "date": "2026-12-05T19:54:53-05:00",
+      "subject": "Projects: GitHub repos project complete \u2014 nineteen-for-nineteen follow-up, entry marked Completed",
+      "category": "Feature"
+    },
+    {
+      "sha": "189fabde2139a7d6f305aa9649cfca1982db26ca",
+      "date": "2026-12-05T17:46:19-05:00",
+      "subject": "Projects: Spotlight Search follow-up \u2014 source recovered by decompilation (AGY), repo filled",
+      "category": "Feature"
+    },
+    {
+      "sha": "070dc2fff469bae82afd45a39ecfb15f79a5bc6b",
+      "date": "2026-12-05T17:26:20-05:00",
+      "subject": "Gallery: Muse-Codex handshake capture added as capture 299 (gallery 298 -> 299) + maintenance entry 790",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3f441344dd729751d53dc153b25e7ceea046db94",
+      "date": "2026-12-05T17:22:02-05:00",
+      "subject": "Maintenance 789: AGY gets Codex unstuck \u2014 stale helpers from a mid-day app update",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1c3a4c753f7a052e51d03f8b419f6769304ce7a2",
+      "date": "2026-12-05T17:15:14-05:00",
+      "subject": "AI Tutor: Dec 5 follow-ups \u2014 hat and smile fix, hands-free voice loop, answer formatting, silent-TTS playback fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e3d8f87caa20f616c63b89ac84d32c09d1a6a55d",
+      "date": "2026-12-05T17:14:38-05:00",
+      "subject": "Scam Defense Dashboard: Dec 5 follow-ups - duplicate audit, case-bound call panel, test sound, mobile layout, monitor overlap, voicemail beep rule, Terminal launcher",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "fc973112510be3bfaa486cd6d10de0a882aa21f3",
+      "date": "2026-12-05T17:13:27-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "5305cc5c15059da2c98b1370aec2d525013ef011",
+      "date": "2026-12-05T17:13:22-05:00",
+      "subject": "Update live Scam Defense telemetry: 561 calls, 360m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "776813fc0fb9a76e238dec6b0eaba9791a01fa67",
+      "date": "2026-12-05T17:11:52-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "377950a08e8c0e27048a3e3ed3213baefc608a6c",
+      "date": "2026-12-05T17:11:47-05:00",
+      "subject": "Update live Scam Defense telemetry: 561 calls, 358m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "64038c713a78505644272f7c9af8384a87fbe890",
+      "date": "2026-12-05T17:01:47-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "f8010cdb8470f9845554d5176ce912d3677eb04a",
+      "date": "2026-12-05T17:01:42-05:00",
+      "subject": "Update live Scam Defense telemetry: 558 calls, 353m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "f1e8e98f36928cf9d497fda4bf4d0263edcb8ad9",
+      "date": "2026-12-05T16:34:26-05:00",
+      "subject": "Maintenance 788: Scam Defense Dashboard call list refreshed \u2014 Reddit-sourced entries replaced with a new curated list (Dec 5, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "453b4e528ee66ccf9e178069553c247cd3ac2616",
+      "date": "2026-12-05T16:32:56-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "3224ab945cbaf2e37cbfbb35ed16a75249a0ac4d",
+      "date": "2026-12-05T16:32:50-05:00",
+      "subject": "Update live Scam Defense telemetry: 554 calls, 353m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "547f793a81e267774ac8498e558f0ed996cf0c81",
+      "date": "2026-12-05T16:23:03-05:00",
+      "subject": "Password Studio follow-ups (Dec 5, 2026): paste-anything Custom characters and saved presets (AGY); signal-race shutdown error fixed",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "bb0ddcf677b2942c4084ef0576b8b3f7779680a7",
+      "date": "2026-12-05T15:59:06-05:00",
+      "subject": "Gemini pipeline follow-up: the cycle completes \u2014 143 tracks (Dec 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "af68555d1f14b48ccefed37c38dd4ea0f22a06b9",
+      "date": "2026-12-05T15:26:15-05:00",
+      "subject": "Slide Remote follow-up kicker: GV-Student is WPA2 Enterprise \u2014 the Watch could never have joined it; phone is the only campus remote",
+      "category": "Feature"
+    },
+    {
+      "sha": "c7c8662bca30cffac296a63c63611abb7497fb66",
+      "date": "2026-12-05T15:23:07-05:00",
+      "subject": "Slide Remote follow-up correction: the Watch had no Wi-Fi during the campus test \u2014 campus client isolation untested, not the cause; phone decision unchanged",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c8123ba2bf99be41cc3fec802dc402e12869dfa9",
+      "date": "2026-12-05T15:21:21-05:00",
+      "subject": "Slide Remote follow-up: Campus Test \u2014 the Phone Is the Remote (December 5, 2026) \u2014 phone/Tailscale path passed on GVSU Wi-Fi; Watch local path never reached the server, cause unproven; phone is the remote for Monday",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "87781b078c42d9b1a7ca1cd85606b353360d1c52",
+      "date": "2026-12-05T15:17:06-05:00",
+      "subject": "Maintenance 787: Email consolidation fix \u2014 a health portal's login codes stop landing in Trash; stale pre-consolidation delete filter removed, never-Spam safeguard added",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "133d8701c80433eae78b18a389ab654e2fd6ddec",
+      "date": "2026-12-05T15:10:13-05:00",
+      "subject": "Maintenance 786: Codex restores Andrew's vanished VMware Workstation VMs \u2014 hidden Library sidebar, both .vmx files reopened",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e148c6d2fdd490634e0466aa8c5dda6baa6419d8",
+      "date": "2026-12-05T13:56:48-05:00",
+      "subject": "Gemini Songs, Finished Videos: follow-up \u2014 the drain finishes, the stockpile grows (December 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aecfbcb4420efc1396dd1bcf0ed881439513ea12",
+      "date": "2026-12-05T11:42:48-05:00",
+      "subject": "A Repo for Everything: follow-up \u2014 nine repos in, the first push pass (December 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b4335ea6086e18ec6cc4500914914a22edf4884f",
+      "date": "2026-12-05T10:51:40-05:00",
+      "subject": "A Repo for Everything: follow-up \u2014 the app cannot create repos, troubleshooting the first push (December 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6d8bd0b4a4141900a3327280a0f621a4f6cb9135",
+      "date": "2026-12-05T10:33:33-05:00",
+      "subject": "Forensic Email Analysis Investigator: follow-up \u2014 five fixes from first contact with real evidence (December 5, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ee7e7b684b642fe068a9c409e57488bee1e7515d",
+      "date": "2026-12-05T10:24:00-05:00",
+      "subject": "Rebuild search index from worktree after VanEk-1.5B HF link",
+      "category": "Feature"
+    },
+    {
+      "sha": "af6e6b2bf56e3656f719bc80b6561a9119003afb",
+      "date": "2026-12-05T10:23:39-05:00",
+      "subject": "VanEk-1.5B entry: HF release published \u2014 add download link, drop pending wording",
+      "category": "Feature"
+    },
+    {
+      "sha": "e3658d48bde0ec41f575d50804621342033c912e",
+      "date": "2026-12-05T10:18:01-05:00",
+      "subject": "Add Spotlight Search project entry (July 10, 2026) with downloadable app zip",
+      "category": "Feature"
+    },
+    {
+      "sha": "1b3698979721c15f829a0bb2705e34677a63d493",
+      "date": "2026-12-05T10:17:37-05:00",
+      "subject": "Rebuild search index from worktree after GitHub repos entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "a0f7743f0ee4cae54b1a1d53855097eddbb53d97",
+      "date": "2026-12-05T10:17:37-05:00",
+      "subject": "New project entry: A Repo for Everything \u2014 GitHub, One Project at a Time (In Progress, started Dec 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "40299a2cd15f38e648213f7751df6490cd7c2362",
+      "date": "2026-12-05T10:03:36-05:00",
+      "subject": "Rebuild search index from worktree after Codex entries 784-785 and quotes 176",
+      "category": "Feature"
+    },
+    {
+      "sha": "fd74c5f38b80d3f3a3acd472c317f859e95b8439",
+      "date": "2026-12-05T10:03:24-05:00",
+      "subject": "Quotes & Wisdom grows 175 -> 176: Codex line \"I would also like Microsoft to change it back.\" (That's Weird... Collection); maintenance entry 785",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d232b19f4f9682a1c329adc534795b02fe418df6",
+      "date": "2026-12-05T10:02:41-05:00",
+      "subject": "Maintenance entry 784: Codex restores the macOS screenshot shortcut setup (December 5, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4d9aa2db60b15050719d88ee1219e34fa7a15a77",
+      "date": "2026-12-05T09:58:56-05:00",
+      "subject": "Forensic Email Analysis Investigator: entry completed (Dec 5, 2026) \u2014 finished-tool writeup, first-case results, gallery link",
+      "category": "Feature"
+    },
+    {
+      "sha": "a5b8aaa7b5604c17c4a69d4f0156e01a02f293c6",
+      "date": "2026-12-05T09:52:28-05:00",
+      "subject": "Rebuild search index from worktree after Email Forensics Lab gallery batch",
+      "category": "Feature"
+    },
+    {
+      "sha": "baa3f8e014f2d52eabbadefdcd3d6109ed1926fc",
+      "date": "2026-12-05T09:52:06-05:00",
+      "subject": "Gallery: Email Forensics Lab captures added as captures 297-298 (gallery 296 -> 298) + maintenance entry 783",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c0e27fd5531432d471f2078c8700fd2306e6eb4d",
+      "date": "2026-12-05T09:43:39-05:00",
+      "subject": "Rebuild search index from worktree after Forensic Email entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "46a5ed07bdb1ebcbe0fb0506563b0c1dbc004c7a",
+      "date": "2026-12-05T09:43:25-05:00",
+      "subject": "New project entry: Forensic Email Analysis Investigator (December 5, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cf77d58c2d6e00f663b8b1b71496db3fcf6def33",
+      "date": "2026-12-05T09:37:23-05:00",
+      "subject": "Rebuild search index from worktree after Harold held-draft follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "009bcfa1c52c1e4e1538da54ff2e13b2dca94207",
+      "date": "2026-12-05T09:37:20-05:00",
+      "subject": "Harold/Barbara entry: held-draft fix follow-up (December 5, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "229ca64cc9f46972570ad9b55f95914ae8a5fff4",
+      "date": "2026-12-04T23:05:48-05:00",
+      "subject": "Rebuild search index from worktree after VanEk interactive charts",
+      "category": "Feature"
+    },
+    {
+      "sha": "b2d674ec7e84a9813a26d9f16dd7330818bd883c",
+      "date": "2026-12-04T23:05:32-05:00",
+      "subject": "VanEk-1.5B entry: interactive exam + loss charts (hover on desktop, sticky tap readout on touch); static PNGs remain as no-JS fallback",
+      "category": "Feature"
+    },
+    {
+      "sha": "03e45bbbae68c29a7298270c63aac93fee31177d",
+      "date": "2026-12-04T22:58:21-05:00",
+      "subject": "Rebuild search index from worktree after VanEk cutover consolidation",
+      "category": "Feature"
+    },
+    {
+      "sha": "96c7ebcfd5aa5a4e4802d61ed8ea8f7d8f4fe5aa",
+      "date": "2026-12-04T22:58:03-05:00",
+      "subject": "VanEk-1.5B cutover: complete listing consolidated in project entry (visitor voice flip added); duplicate maintenance entries 783/784 removed, counter 782",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "861a1b669168f197e7b6129582a314855dc9f3d1",
+      "date": "2026-12-04T21:14:36-05:00",
+      "subject": "Rebuild search index from worktree after Scam Defense walk-test follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "c7d9ceb627cc73fa284c5928b5d70c7fdb241c0a",
+      "date": "2026-12-04T21:14:01-05:00",
+      "subject": "Scam Defense Dashboard: walk-test fix batch follow-up (December 4, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "96237c0e76a149b05a1595ff5195ed81eba11262",
+      "date": "2026-12-04T21:11:03-05:00",
+      "subject": "Rebuild search index from worktree after VanEk-1.5B ship",
+      "category": "Feature"
+    },
+    {
+      "sha": "d1099286ec81a5e74c995dbfbccc850361836cf3",
+      "date": "2026-12-04T21:10:49-05:00",
+      "subject": "VanEk-1.5B ships to the website chat: entry follow-up with exam results, pipeline diagram and loss curves; website-chat model labels updated (Nemo popup, Stats card, Lab fallbacks); maintenance entries 783-784",
+      "category": "Local AI"
+    },
+    {
+      "sha": "59ea09b3a47028d3b9f4cdcbd2537167979a400f",
+      "date": "2026-12-04T20:28:33-05:00",
+      "subject": "Rebuild search index from worktree after telemetry follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "5733d58bfbc9d3cf96ac683ba3e78e095458b313",
+      "date": "2026-12-04T20:28:06-05:00",
+      "subject": "Project follow-ups: telemetry syncs publish from a clean checkout (Dec 4, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2ad370f5f536785211dbf22facd29e90a4d72439",
+      "date": "2026-12-04T20:14:36-05:00",
+      "subject": "Rebuild search index after File Converter telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "e7a02ef7222764919656ad23c9ce035c29d90f81",
+      "date": "2026-12-04T20:14:29-05:00",
+      "subject": "Update live File Converter telemetry: 20 files converted, 3.4 MB output",
+      "category": "Feature"
+    },
+    {
+      "sha": "3b7d48fb9dc99ff24f89cf4cf9464102140c8dd4",
+      "date": "2026-12-04T20:14:17-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "00c758817a28b1a5c4ac8c2801b75dd61efc11ed",
+      "date": "2026-12-04T20:14:11-05:00",
+      "subject": "Update live Scam Defense telemetry: 554 calls, 349m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "e9b767d9f31e1500767bc14f6f08d319c8ff512a",
+      "date": "2026-12-04T19:56:20-05:00",
+      "subject": "Rebuild search index after Finder maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "77caee68231ab6df8e3e40c1d6f63af98c7b9f11",
+      "date": "2026-12-04T19:55:31-05:00",
+      "subject": "Maintenance 782: Finder new windows open in the Fall 2026 class folder",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "dca23672cbc9a28d4f0f295d4fed06efcdf8121f",
+      "date": "2026-12-04T19:23:33-05:00",
+      "subject": "Rebuild search index after Slide Remote dual-path follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "374d490b36cc21021cc738e3abfb75847f7b3257",
+      "date": "2026-12-04T19:22:49-05:00",
+      "subject": "Slide Remote follow-up: dual-path design, watch Bluetooth fix, and ONLYOFFICE focus verdict (Dec 4, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c9d57757096e4ceef8808b1fc22bc2f712086eb0",
+      "date": "2026-12-04T18:06:18-05:00",
+      "subject": "Rebuild search index after Slide Remote follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "ea1de4217ca31949fbdf1320b56d9171ffc8d3a4",
+      "date": "2026-12-04T18:06:07-05:00",
+      "subject": "Slide Remote follow-up: favicon deadlock, shutdown loop, and Tailscale-HTTPS-only fix (Dec 4, 2026)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "b10390f393d48cf7ef7c44e2f01b7f9c0e59c22f",
+      "date": "2026-12-04T17:13:36-05:00",
+      "subject": "Rebuild search index after Password Studio shutdown follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "b09942d018fb03f5afd034541255a18e4722e89e",
+      "date": "2026-12-04T17:13:12-05:00",
+      "subject": "Password Studio follow-up: one Ctrl+C shutdown fix (Dec 4, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "355de04b92770c317fac9fc989fb921666527a7e",
+      "date": "2026-12-04T16:02:55-05:00",
+      "subject": "Rebuild search index after Harold Bennet go-live follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "474d4f5507b839b7b7d62c1e74fc34dd7527e00a",
+      "date": "2026-12-04T16:02:32-05:00",
+      "subject": "Harold Bennet decoy: go-live follow-up (Barbara replies autonomously); entry marked Completed",
+      "category": "Feature"
+    },
+    {
+      "sha": "13ee1465d66c6c28ecbaba69832e3d17ce58295e",
+      "date": "2026-12-04T15:41:39-05:00",
+      "subject": "Rebuild search index after first-name-only decoy references",
+      "category": "Feature"
+    },
+    {
+      "sha": "4dd88de2d448a376df4fb5bd12f668e3aa7694ce",
+      "date": "2026-12-04T15:41:27-05:00",
+      "subject": "Decoy project pages: first-name-only references throughout; maintenance entry 781",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "743956de35033a7ae0740cdabab27866c58bf38f",
+      "date": "2026-12-04T15:27:23-05:00",
+      "subject": "Rebuild search index after Featured Exchange page launch",
+      "category": "Feature"
+    },
+    {
+      "sha": "191e2b341be40af994c01ab62c7a990824674798",
+      "date": "2026-12-04T15:27:12-05:00",
+      "subject": "Add Weekly Featured Exchange page, site-wide nav link, sitemap + search-index wiring; maintenance entry 780",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "eecdf8c248ca8e4796459bb23f3ca6190623bd5b",
+      "date": "2026-12-04T14:33:46-05:00",
+      "subject": "Rebuild search index after Gmail spam decoy-feeder follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "cdb243e7ba31067093dea6b04f0a8e2defd6e39d",
+      "date": "2026-12-04T14:33:11-05:00",
+      "subject": "Gmail spam entry: follow-up \u2014 two inboxes now feed the decoy (Dec 4, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "082ee86628a7e2d93baeb47ee24498c1fa096d31",
+      "date": "2026-12-04T14:27:51-05:00",
+      "subject": "Rebuild search index after homepage default-quote swap",
+      "category": "Feature"
+    },
+    {
+      "sha": "b2fb4338c969c3826a01c21c6d944a735bf707a1",
+      "date": "2026-12-04T14:27:30-05:00",
+      "subject": "Homepage default quote becomes \"I don't know... yet.\"; maintenance entry 779 (homepage-default-quote-yet)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a8e53f1a26da34673498a3e78ed8290d2910d1e8",
+      "date": "2026-12-04T14:20:28-05:00",
+      "subject": "Rebuild search index after yet-quotes batch",
+      "category": "Feature"
+    },
+    {
+      "sha": "73396631dc8c6ca9a25487fa484313c0f3ec9c62",
+      "date": "2026-12-04T14:20:05-05:00",
+      "subject": "Quotes & Wisdom grows 173 -> 175: Andrew's learning motto (\"I don't understand... yet.\" / \"I don't know... yet.\") added to Philosophy & Mindset; maintenance entry 778 (yet-quotes)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c26260507c2a18e10185092b28d2b6c71b9062db",
+      "date": "2026-12-04T14:08:48-05:00",
+      "subject": "Rebuild search index after Harold audit follow-up",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "498b9d85707b9c49be7bea6a5ae390d47e404c55",
+      "date": "2026-12-04T14:08:25-05:00",
+      "subject": "Projects: Harold Bennet follow-up \u2014 1,281 emails audited, 261 leads delivered",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8352039271a9b0c7cc2f1baf6ccffba7da2b459a",
+      "date": "2026-12-04T14:02:13-05:00",
+      "subject": "Rebuild search index after Gemini Drive-offload follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "deea0ead9585f036d3d910e4664e109e516a79ff",
+      "date": "2026-12-04T14:01:54-05:00",
+      "subject": "Projects: Gemini pipeline follow-up \u2014 finished videos offload to Google Drive",
+      "category": "Feature"
+    },
+    {
+      "sha": "94fcad9d609cb95263b834e2ef6acc8238db1eb7",
+      "date": "2026-12-04T13:41:22-05:00",
+      "subject": "Rebuild search index after featured-exchange follow-up correction",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c0d6b7bd7ed0fe1b20b79d567052cac0fc3962ba",
+      "date": "2026-12-04T13:41:11-05:00",
+      "subject": "Projects: correct Harold featured-exchange follow-up \u2014 automated curation, mechanical publish gate, SMS companion text",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fdf2c68d02488d674951a0524f816552b1721db5",
+      "date": "2026-12-04T13:38:37-05:00",
+      "subject": "Rebuild search index after Harold featured-exchange follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "0df95668da42832c83da973ef9d8d6d17c493565",
+      "date": "2026-12-04T13:38:24-05:00",
+      "subject": "Projects: Harold Bennet follow-up \u2014 a stage for Barb, the weekly featured exchange (plan)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0381286603a6cd6d9c3fda0e415703877c070c3e",
+      "date": "2026-12-04T13:32:57-05:00",
+      "subject": "Rebuild search index after gallery capture 296",
+      "category": "Feature"
+    },
+    {
+      "sha": "bf790522db202f8c51a871fad0b229e044fe7461",
+      "date": "2026-12-04T13:32:52-05:00",
+      "subject": "Gallery: new decoy inbox capture added as capture 296 (gallery 295 -> 296)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5755b1edc00a681a7330eb35cf48376eb4e5edd5",
+      "date": "2026-12-04T13:28:08-05:00",
+      "subject": "Rebuild search index after gallery batch 295 + maintenance 777",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "02e2b398434a49a55368975e99d1706437b624d1",
+      "date": "2026-12-04T13:27:56-05:00",
+      "subject": "Gallery: decoy-mailbox saga captures added as captures 291-295 (gallery 290 -> 295) + maintenance entry 777",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "58d4e85fc5d4a7b1b9279a5afb38648191f75670",
+      "date": "2026-12-04T13:20:02-05:00",
+      "subject": "Rebuild search index after Harold Bennet follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "3318db2e459dfd0ae6184b353ab6cb493781e212",
+      "date": "2026-12-04T13:19:52-05:00",
+      "subject": "Add December 4 follow-up to Harold Bennet entry: Microsoft said no, Barbara arrived",
+      "category": "Feature"
+    },
+    {
+      "sha": "02a5280fbfb83fc2541ee0047b475eacd81dfcdf",
+      "date": "2026-12-04T12:45:42-05:00",
+      "subject": "Rebuild search index after Safari-tabs follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "b2e33991159ed74704b464e7ffca49348c06ec1b",
+      "date": "2026-12-04T12:45:29-05:00",
+      "subject": "Add December 4 Safari-tabs follow-ups to MyApps and tool entries",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e7683d8468e1a653bde9fedaf27156f776d792d",
+      "date": "2026-12-04T12:44:54-05:00",
+      "subject": "Rebuild search index after maintenance 776",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1915ef03d7bba55104fcdbb09425c19fc24ed4c4",
+      "date": "2026-12-04T12:44:26-05:00",
+      "subject": "Maintenance 776: Gmail spam cleanup script re-authorized",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5ad23ca72a2ca42dc5c54f04e3de755f56b26fec",
+      "date": "2026-12-04T12:37:47-05:00",
+      "subject": "Rebuild search index after Gmail spam cleanup follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "a3122e8c25b76bf461fe66c5e5a257934fcf6014",
+      "date": "2026-12-04T12:37:37-05:00",
+      "subject": "Add December 4 follow-up to Gmail spam cleanup entry: authorization revocation and fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d4c80b943387e0eec1cabda383ea8144fb27fd2a",
+      "date": "2026-12-04T12:28:25-05:00",
+      "subject": "Rebuild search index after Gemini song-to-video pipeline project entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "83c669c934b9b65fe59a775891bdb79b64550398",
+      "date": "2026-12-04T12:28:15-05:00",
+      "subject": "Add Gemini song-to-video pipeline project entry (Completed)",
+      "category": "Feature"
+    },
+    {
+      "sha": "da3b30338989ac219b5894159b9b7836184d3c6e",
+      "date": "2026-12-04T12:24:28-05:00",
+      "subject": "Rebuild search index after Harold Bennet Decoy project entry",
+      "category": "Feature"
+    },
+    {
+      "sha": "0e0621e38cda763fb2a4eb0b08596ac0b4f812a0",
+      "date": "2026-12-04T12:24:19-05:00",
+      "subject": "Add Harold Bennet Decoy project entry \u2014 email scam-baiting persona (In Progress)",
+      "category": "Feature"
+    },
+    {
+      "sha": "74779572ec63fcd6e291e6b8aa74325014363529",
+      "date": "2026-12-04T12:17:05-05:00",
+      "subject": "Rebuild search index after contact email standardization (entry 775)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1a904a53d913b1791e06f344a0c390a6962d375a",
+      "date": "2026-12-04T12:16:53-05:00",
+      "subject": "Standardize public contact email on avanek737383@gmail.com (full-site audit: all contact points already current); maintenance entry 775",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "64b5dfc1d86a7d696d4e49f02fbfa15352f91411",
+      "date": "2026-12-04T09:59:36-05:00",
+      "subject": "Rebuild search index after Lab model fallback correction (entry 774)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "b207faba9019609288634bfc2ccd29db0c09600a",
+      "date": "2026-12-04T09:59:08-05:00",
+      "subject": "Correct Lab page AI-model fallback to the gateway-reported Liquid name (was Llama); refresh lab script cache version; maintenance entry 774",
+      "category": "Local AI"
+    },
+    {
+      "sha": "6d2e7d9093a379a3a28cde448e1df0e14af366bb",
+      "date": "2026-12-04T09:45:50-05:00",
+      "subject": "Rebuild search index after floating-button overlay fix (entry 773)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "406b37d1e9da51e5d46960354edc35bbaaef6205",
+      "date": "2026-12-04T09:45:41-05:00",
+      "subject": "Hide both floating buttons while either overlay is open (Ask Nemo no longer floats over the Voice AI Hotline popup); refresh script cache version; maintenance entry 773",
+      "category": "Local AI"
+    },
+    {
+      "sha": "d9646f5e22e80fa6504f3fdb3ef54cf2e0249eeb",
+      "date": "2026-12-04T09:43:53-05:00",
+      "subject": "Rebuild search index after hotline model-label correction (entry 772)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "5e23da87f3591f2cc5285f9b649afb55d2070fc7",
+      "date": "2026-12-04T09:43:29-05:00",
+      "subject": "Fix Voice AI Hotline model attribution: Liquid LFM2.5-1.2B, not Llama (popup subtitle, popup tutorial, Contact card); refresh script cache version; maintenance entry 772",
+      "category": "Local AI"
+    },
+    {
+      "sha": "5624553681da57a20f1c80470638ddccb456055b",
+      "date": "2026-12-04T08:15:20-05:00",
+      "subject": "Rebuild search index after Home Net Clock follow-up amendment",
+      "category": "Feature"
+    },
+    {
+      "sha": "98f7d39e563d9d8421349d6a9fd7532f2d119b40",
+      "date": "2026-12-04T08:14:53-05:00",
+      "subject": "Projects: Home Net Clock Dec 4 follow-up 2 \u2014 amend: manual Force Day/Force Night modes removed later Dec 4 at Andrew's direction; sun-following Auto is the only theme mode",
+      "category": "Feature"
+    },
+    {
+      "sha": "610b69420031a3f7eb860f566e8b9c43c50fa07e",
+      "date": "2026-12-04T08:09:31-05:00",
+      "subject": "Projects: Home Net Clock Dec 4 follow-up 2 \u2014 Auto theme now follows real Hudsonville sunrise/sunset instead of fixed hours",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9e3bf364a760eadd722632ebd5048c144c4e4681",
+      "date": "2026-12-04T08:06:58-05:00",
+      "subject": "Rebuild search index after Home Net Clock follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "ed8d9e6664a55eff7c84f3979818b2f1b669269f",
+      "date": "2026-12-04T08:06:18-05:00",
+      "subject": "Projects: Home Net Clock Dec 4 follow-up \u2014 stale NUC name/DNS-count fix, justified device pills, Wi-Fi watchdog + help overlay, guest-network move for the iPad display",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8b683659dfb44eb5ec18c698da134665137567d8",
+      "date": "2026-12-03T23:00:33-05:00",
+      "subject": "Projects: VanEk-100M run 1 complete \u2014 200M tokens, final losses 1.2824/1.2871, entry Completed, graphs embedded, HF download linked; maintenance entries 770-771",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ab3bd85a0d9fd4a279b7a01a9d90e16816268915",
+      "date": "2026-12-03T22:58:01-05:00",
+      "subject": "Merge origin/master (Twilio Dec 3 follow-up) into vanek-entry-20261203 for run-1 completion",
+      "category": "Feature"
+    },
+    {
+      "sha": "93e41a7a3d69cd8385029b2ef1a0bbdca9dd1c2c",
+      "date": "2026-12-03T21:42:56-05:00",
+      "subject": "Rebuild search index after master merge",
+      "category": "Feature"
+    },
+    {
+      "sha": "fa8c913eb3358fa2aa2f839fae3e8a5ddf3460bd",
+      "date": "2026-12-03T21:42:18-05:00",
+      "subject": "Merge master (telemetry a14122b) into vanek-entry-20261203 for the run-1 completion follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "1fe1f99a49132fc62ddb92c244f6bc12ac877646",
+      "date": "2026-12-03T20:29:04-05:00",
+      "subject": "Projects: Twilio SMS AI Dec 3 follow-up \u2014 digest owner-format debugging and status-alert pre-text",
+      "category": "Local AI"
+    },
+    {
+      "sha": "5fa00dc24f9a15189838e2af01eaf234d1ff97b4",
+      "date": "2026-12-03T18:36:45-05:00",
+      "subject": "Projects: new VanEk-1.5B entry (training my own language models) with run-vs-train explainer; maintenance entry 769",
+      "category": "Local AI"
+    },
+    {
+      "sha": "9dbf5985dc8d041de362f829fd628bf955e74e94",
+      "date": "2026-12-03T17:47:16-05:00",
+      "subject": "Rebuild search index for AGY services completion follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "2b6f732223b7357a89006bcf593081b43f877db3",
+      "date": "2026-12-03T17:46:49-05:00",
+      "subject": "Projects: PaceScope, GPS Speedometer, and Decibel Meter marked Completed Project with Dec 3 refinement follow-ups (AGY)",
+      "category": "Feature"
+    },
+    {
+      "sha": "60ced1f2b4c0d34f034b32be8a6bbce05f6c7b7f",
+      "date": "2026-12-03T17:45:35-05:00",
+      "subject": "Maintenance entry 768: Downloads .command launcher opens the CIS 430 presentation in a Chrome tab, Terminal self-closes",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9df1c21c0f14a8597b8566d7319eb7dcf3bf1bf8",
+      "date": "2026-12-03T17:44:52-05:00",
+      "subject": "Rebuild search index for maintenance entry 767",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d41722175bd4ac7b0442a7ea74ab51dc2acb2aa7",
+      "date": "2026-12-03T17:44:36-05:00",
+      "subject": "Maintenance entry 767: frozen Mac apps (ONLYOFFICE, VS Code, Messages) revived by recycling GPU helpers \u2014 AGY fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c17da6da261bc9aa9c497cf05d6f68f30b9ce064",
+      "date": "2026-12-03T17:44:24-05:00",
+      "subject": "File Converter follow-up: FPS readout now appears only on video jobs + rebuilt search index",
+      "category": "Feature"
+    },
+    {
+      "sha": "1ded9b8dcf8e1380b35802333c684cfd425a25a4",
+      "date": "2026-12-03T17:11:59-05:00",
+      "subject": "Repair Shop theme alignment: add the four missing seasonal palettes (halloween, stpatricks, patriotic, winter) so the game follows every seasonal theme + maintenance entry 766",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ef168d6ac325beebb5b2548b2afb15cb3b3194c0",
+      "date": "2026-12-03T17:10:15-05:00",
+      "subject": "Rebuild search index for the Local File Converter follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "e1fd67eea10a5f996428e7249866d00a4177ac6b",
+      "date": "2026-12-03T17:09:25-05:00",
+      "subject": "Local File Converter follow-up: Remove Background default-off added to the Dec 3 follow-up (three changes)",
+      "category": "Feature"
+    },
+    {
+      "sha": "272bac560a2fa67d2ba709e89a11ba86f050be25",
+      "date": "2026-12-03T17:07:00-05:00",
+      "subject": "Rebuild search index for the gallery/quotes additions",
+      "category": "Feature"
+    },
+    {
+      "sha": "cf557a2a9460dab0ebb7801716708aa0816ecaed",
+      "date": "2026-12-03T17:05:45-05:00",
+      "subject": "Maintenance entries 764-765: six staged captures published to the Visual Gallery (284 -> 290) and eight Copilot brochacho lines added to Quotes & Wisdom (165 -> 173)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "403e15f09c0eed345350794f96169ac0839607ff",
+      "date": "2026-12-03T17:03:37-05:00",
+      "subject": "Gallery + Quotes additions from the WebsiteAdditions staging folder: six captures published (gallery 284 -> 290, incl. privacy pixelation of a Tailscale address and a Chrome Remote Desktop session ID) and eight verbatim Copilot chat lines added to Quotes & Wisdom (165 -> 173)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "18e2b83f18080516556a20f90a46e067eb35442a",
+      "date": "2026-12-03T17:04:09-05:00",
+      "subject": "Local File Converter follow-up: output name shown up front before/during conversion + one-click cancel (no confirmation dialog) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "23ba524949c3bad327bc755d6e54fe5c9a90c1af",
+      "date": "2026-12-03T17:00:02-05:00",
+      "subject": "Themed favicon suite, themed logo-blast egg, theme-following clock dial branding + maintenance entry 763",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9a528fc1bda4641714634346ccbbadf9b4e274e0",
+      "date": "2026-12-03T17:02:25-05:00",
+      "subject": "Rebuild search index for the Contact page heading/grid update",
+      "category": "Feature"
+    },
+    {
+      "sha": "3b9e2f63a1debc36b5c268c782e3723bd7336004",
+      "date": "2026-12-03T16:58:15-05:00",
+      "subject": "Contact page: single Contact heading inside the card (replacing the Lets connect eyebrow, styled as the old page H1) and the four contact cards in a 2x2 grid on desktop, stacked on mobile + maintenance entry 762",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "95aa4eede8d842bf1d3659f6eb18a1265f4ac464",
+      "date": "2026-12-03T16:59:07-05:00",
+      "subject": "Chat page Corpus Mileage wired to live datastore counts + maintenance entry 761",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ed71a086c72b60400c3064214481fb326199108a",
+      "date": "2026-12-03T16:54:03-05:00",
+      "subject": "Remove redundant headers from SMS privacy, SMS terms, and privacy pages + maintenance entry 760",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c127d2764967b352fb8179c48741fea2678b1d03",
+      "date": "2026-12-03T16:55:27-05:00",
+      "subject": "Status page: center the summary banner text; Unavailable rows invert the Working colors (green border, red tint) + maintenance entry 759",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2f2f4922f40dc4009f528dc48aa64915e159e141",
+      "date": "2026-12-03T16:54:29-05:00",
+      "subject": "AI Hotline and Ask Nemo buttons load with the page: remove the availability-gated reveal (widgets were created hidden and only unhidden after the /website-chat/stats fetch settled); availability check now only drives the busy state inside the panels + maintenance entry 757",
+      "category": "Local AI"
+    },
+    {
+      "sha": "baf565893a1ae52eb2bb7eb6b02d376f658b1f1b",
+      "date": "2026-12-03T16:53:58-05:00",
+      "subject": "Changelog page: center the category filter pills on desktop and mobile, remove the VERSIONED SOURCE HISTORY eyebrow so the heading leads the page + maintenance entry 757",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "a14122b6b53e3cf48b57e68c080dc85e07e66772",
+      "date": "2026-12-03T16:53:36-05:00",
+      "subject": "Update live File Converter telemetry: 9 files converted, 1.2 MB output",
+      "category": "Feature"
+    },
+    {
+      "sha": "bd04590af8092b686d09a41ab14dd5c1c3c61209",
+      "date": "2026-12-03T16:53:35-05:00",
+      "subject": "Job page: remove duplicate in-card Professional Experience heading (page H1 remains, matching peer pages); maintenance entry job-page-duplicate-heading-removed already landed in 2601177 sweep",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "260117765ea768008eda3a6378c127c95fada3e9",
+      "date": "2026-12-03T16:52:28-05:00",
+      "subject": "Quotes page: center the featured-quote badge on desktop, tablet, and mobile + maintenance entry 755",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "a2913350edb257f2fc5309c5c272375d0483c3a3",
+      "date": "2026-12-03T16:43:40-05:00",
+      "subject": "Fleet page: merge view toggle into camera toolbar bar, center overview stat pills (stack on mobile) + maintenance entry 754",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "b66fc2d5fd9192684eede76e37f39b0a54c108fd",
+      "date": "2026-12-03T16:43:09-05:00",
+      "subject": "AI Labs dropdown: remove the Project Assistant and Robo-Karaoke Studio entries from all 33 pages (template edit landed in cca8a6e; this applies it site-wide) and teach the navigation test the two deliberate exclusions (karaoke.html, project-assistant.html - pages stay, menu entries go, per Andrew)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "92b3fd8b66c7dff7b78bb061fedb154de120cd38",
+      "date": "2026-12-03T16:41:29-05:00",
+      "subject": "Gallery privacy fix: pixelate Tailscale IP addresses in 16 published captures (full-size + thumbnails, 28 files) and redact 19 IP mentions in gallery entry text; gallery asset version 20261203-ip-blur",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "6bc1940b6f516d1df3b75078c0850508be08cc3d",
+      "date": "2026-12-03T16:41:06-05:00",
+      "subject": "Nav dropdown hover, round 2: close the gap structurally so diagonal/corner paths survive - menu border box now starts at the li bottom edge (top: 100%) with the old 4px visual offset as a 5px transparent top border (background clipped to padding box), making the full menu width the hover band; the round-1 li::after bridge spanned only the li width (menus are 235px vs 96-151px pills) and is removed; 0.25s close delay (0s on open) adds hover-intent grace. styles.css -> 20261203-navhit2",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "9158704b276e21fc62567d253cb8247fa3f239e3",
+      "date": "2026-12-03T16:40:13-05:00",
+      "subject": "Council page layout: model pills move to a left column beside the intro paragraph on desktop (paragraph spreads across the remaining card width, stacked single-column on mobile), and the MFA entry card is centered horizontally at every width",
+      "category": "Local AI"
+    },
+    {
+      "sha": "cca8a6e2ca7e7ea0838eeaf6f940c6c6877d87e2",
+      "date": "2026-12-03T16:39:14-05:00",
+      "subject": "Private palette QA aid: desktop-only, in-memory seasonal palette cycler in the shared script for appearance debugging; nothing stored, no visible control (maintenance 753)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6d7fa8fa39c0002659098578320019e01aaaeb28",
+      "date": "2026-12-03T16:38:32-05:00",
+      "subject": "Chat embed landscape + theme fix: /chat page drops its 820px wrapper and 600px iframe caps so the embed takes the standard site width in a frame following the seasonal --s-* tokens; Teams Chatbot entry gains a Dec 3 follow-up for the personal-chat-00029-7vr redeploy (responsive landscape layout, site-palette chrome; its maintenance entry 751 landed inside concurrent commit 874f764)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "874f7645d62008a942eb446339eb55709ea68d60",
+      "date": "2026-12-03T16:38:01-05:00",
+      "subject": "Maintenance 752: chat Corpus Mileage counter audit \u2014 nightly Drive sync verified healthy; page numbers are frozen snapshots",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "01df3cfd94e44aaa292afb997affe76177b82ef3",
+      "date": "2026-12-03T16:35:21-05:00",
+      "subject": "Maintenance 750: Live AI Lab DUCO holdings card theme contrast fix (entry re-applied after a concurrent commit swept the stylesheet change first)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "623d2ef4e2ebaf6bbf6b85a39958e496711dd775",
+      "date": "2026-12-03T16:34:47-05:00",
+      "subject": "Restore the lab-theme cache-buster lines on code-runner.html and maintenance.html (styles.css link + historical entry wording) that a concurrent checkout reverted before the previous commit swept the rest of that pass",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "f0fb5c8f1c63a13b46a430498b9e35408c310caa",
+      "date": "2026-12-03T16:33:37-05:00",
+      "subject": "Code Runner chrome themed: hero contents follow the seasonal on-dark accent tokens, toolbar and pane framing consume --s-* tokens like the map control shelf, badges re-tuned for >=4.5:1 contrast in all seven seasonal themes plus default (maintenance 749)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "81e4fbb8e838ae15a49d119cb1bab6a02c394dfe",
+      "date": "2026-12-03T16:30:06-05:00",
+      "subject": "Nav hit-area + dropdown hover-gap fixes: scope the blanket pointer-cursor rule to real controls only (nav containers keep the default cursor, so pointer/click area match the visible pill), and add an li-level hover bridge for dropdowns (the menu ::before bridge is clipped by the menu's overflow-y:auto on desktop)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7bb449db7f97cb2e832c59c0834c8e3354179cc8",
+      "date": "2026-12-03T16:27:37-05:00",
+      "subject": "Clock page: single holder at the standard site width \u2014 container 900px -> 1100px, generic main card shell removed from around the desk-clock card (maintenance 748)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f08d767f696917c4826ed0dcdea7c4afd7c62faa",
+      "date": "2026-12-03T16:26:53-05:00",
+      "subject": "Knowledge Map chrome themed: control shelf follows the seasonal theme via --s-* tokens, telemetry drawer shielded from theme leaks (maintenance 747)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "516ce38957d6f11b2b841b2e58466c5ec62e317d",
+      "date": "2026-12-03T16:23:52-05:00",
+      "subject": "Snowfall polish: bigger flakes (radius 3.5-9.5px, was 2.0-5.4), opacity floor raised to 0.85, faint deeper-blue rim for contrast on bright backgrounds",
+      "category": "Feature"
+    },
+    {
+      "sha": "a1daecd295cb86e3f9b06466eae09561a59bdc99",
+      "date": "2026-12-03T16:23:25-05:00",
+      "subject": "Status page: center the Last checked line on desktop viewports",
+      "category": "Feature"
+    },
+    {
+      "sha": "763fcf057fd6c38d50cda95e2b2cb0a1f4dadf59",
+      "date": "2026-12-03T16:20:52-05:00",
+      "subject": "Status page: full-width at every viewport; pill vocabulary Working / Unavailable (red), No data retired",
+      "category": "Feature"
+    },
+    {
+      "sha": "7bfcf74a8955f862ecbe583fdfc0b5a02a25d15f",
+      "date": "2026-12-03T16:19:02-05:00",
+      "subject": "Chat busy block restyled to match the hotline busy banner (peach tint, mustard text, bordered card)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "301ea83d394e837dc08d7d9b5ae2c650bab0bb35",
+      "date": "2026-12-03T16:18:11-05:00",
+      "subject": "ONEFIVE share restored: drive remounted after silent nofail miss, icloudpd restarted, 5-minute remount guard added (maintenance 746)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "938092c05a8e2980bcefc478fb46dbeb89dc91d2",
+      "date": "2026-12-03T16:17:21-05:00",
+      "subject": "Status page polish: Busy reads red (dot + warning banner tint), banner and rows full-width on large screens",
+      "category": "Feature"
+    },
+    {
+      "sha": "db047b194e0dd97abddee8c90a4e4e5a8919665d",
+      "date": "2026-12-03T16:10:49-05:00",
+      "subject": "Essential Services status page: plain-language service health + TL;DR banner (maintenance 745)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "71bda6e9a36ca22eba98922ad2eaf2119ce17b88",
+      "date": "2026-12-03T15:49:46-05:00",
+      "subject": "MyApps entry: correct the flyout follow-up \u2014 PPPC profile refused (MDM-only), permanence is the signing identity (Dec 3, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4ba58d36867465b765fbd733c36bcf485acd8380",
+      "date": "2026-12-03T15:49:43-05:00",
+      "subject": "Gallery: MyApps Accessibility profile MDM refusal capture added as capture 284 (media 36->37)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d1e3d6aaca78c731e0055f3d61cd533f219a1fd4",
+      "date": "2026-12-03T15:47:33-05:00",
+      "subject": "Local File Converter entry: tailnet HTTPS + mkcert backend follow-up (Dec 3, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "190c2354c3dd0393583c65aa18f343088684a1bc",
+      "date": "2026-12-03T15:46:10-05:00",
+      "subject": "Chatbot + AI hotline: busy signal during training instead of hiding (maintenance 743-744)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "6d9a54edf76a7ad41473dc419184a7794e51d2b2",
+      "date": "2026-12-03T15:39:13-05:00",
+      "subject": "Gallery: FREEHPGAMER Folding@Home resumption capture added as capture 283 (homelab 104->105)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4bbfcc265e039da2ce01e3468097c45dd2761348",
+      "date": "2026-12-03T15:37:02-05:00",
+      "subject": "Local File Converter entry: vision-based auto-naming follow-up \u2014 OCR, source name, vision description, date floor; LFM2.5-VL in LM Studio (Dec 3, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c0d8463427fab0bea21ad8f03302ae7f0c6553b7",
+      "date": "2026-12-03T15:36:46-05:00",
+      "subject": "MyApps entry: flyout offset follow-up \u2014 ad-hoc signing invalidated the Accessibility grant; anchor fix, re-signing, PPPC profile (Dec 3, 2026)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "65ff5d8f6e746e87ed028b0efe094c088d494554",
+      "date": "2026-12-03T15:21:43-05:00",
+      "subject": "Gallery: Codex BlueStacks Zoom session captures added as captures 281-282 (vms 24->26)",
+      "category": "Feature"
+    },
+    {
+      "sha": "11b3dbae61f35c5f51dc272af0d0a8ad1b7e92cf",
+      "date": "2026-12-03T15:21:40-05:00",
+      "subject": "New project: Zoom Workplace in a BlueStacks Android VM (Completed) \u2014 Dec 3, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "2e1349faa5ca54afb00f183a2d9bddeab21ba80e",
+      "date": "2026-12-03T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "7836126980f8a9ae3922508b786767e28b901412",
       "date": "2026-12-03T15:16:29-05:00",
