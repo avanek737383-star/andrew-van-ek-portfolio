@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 342 Workbench Captures across 6 Curated Categories
+ * - 343 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "donkey-color-rover-screenshot",
+        title: "Color at Last \u2014 VLC Maximized on XP, Clicked from the Dashboard \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/donkey-color-rover-screenshot.jpg",
+        thumb: "images/gallery/additions-2026-12-13/donkey-color-rover-screenshot-thumb.jpg",
+        downloadFilename: "donkey-color-rover-screenshot-2026-12-13.jpg",
+        tags: ["Tiny Packet Donkey", "Windows XP", "ESP32", "Serial", "Screenshot", "Receiver9", "VLC"],
+        summary: "December 13, 2026, 10:02 PM: the first color Mars-rover frame from the Windows XP machine, minutes after the grayscale debut. Receiver9 fixed the capture to color, Andrew clicked VLC maximized from the dashboard screenshot itself, and the next frame came back with the orange cone filling the XP screen \u2014 proof the rover loop works: see, click, see again. Auto-screenshot after every confirmed click is the next step, so each move saves a step.",
+        sandboxObservation: "The dashboard shows the completed color frame: VLC maximized on XP, its orange-and-white cone centered on black, menu bar across the top and playback controls along the bottom at 20:17 of 47:27. The XP taskbar below shows the Start button, the Receiver search box, and the clock reading 10:02 PM.",
+        technicalBreakdown: "Receiver9 changed screenshot capture from grayscale to color JPEG at XP native resolution, still streamed in chunks over the 115200-baud ESP32 serial link as a server-side job on the NUC and rendered progressively in the dashboard. Clicking the screenshot image injects the matching click on XP after a confirm step; Andrew used it to maximize VLC, then captured again. Right-click support and an automatic next screenshot after each confirmed click were requested from this very frame.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 10.02.05 PM.png.", "Original dimensions: 2574 \u00D7 1656 pixels.", "Captured December 13, 2026, when the first color rover screenshot completed.", "Checked before publication: no passwords or codes visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who asked for color rover screenshots, clicked VLC maximized from the dashboard, and supplied the capture. Muse (Meta) built the Receiver9 color capture and dashboard rendering, and authored the gallery and maintenance entries."
+    },
 {
         id: "donkey-first-rover-screenshot",
         title: "First Mars-Rover Frame \u2014 the XP Desktop, Streamed over Serial \u2014 December 13, 2026",
