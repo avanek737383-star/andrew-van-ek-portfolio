@@ -1,11 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T23:42:41+00:00",
-  "sourceHead": "8d403ec498417d1d48f0df2cd762498c62eb31ed",
-  "count": 1489,
+  "generatedAt": "2026-12-14T23:45:45+00:00",
+  "sourceHead": "feed43c0710494738c985e5e9ddb903ae6b92200",
+  "count": 1490,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "feed43c0710494738c985e5e9ddb903ae6b92200",
+      "date": "2026-12-14T18:42:41-05:00",
+      "subject": "[data] Refresh Git snapshot after digest pipeline repair [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "8d403ec498417d1d48f0df2cd762498c62eb31ed",
       "date": "2026-12-14T18:42:35-05:00",
