@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 343 Workbench Captures across 6 Curated Categories
+ * - 345 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "sms-ai-sunset-answer",
+        title: "Texting the Custom Number \u2014 Why Is the Sky Orange at Sunset? \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/sms-ai-sunset-answer.jpg",
+        thumb: "images/gallery/additions-2026-12-13/sms-ai-sunset-answer-thumb.jpg",
+        downloadFilename: "sms-ai-sunset-answer-2026-12-13.jpg",
+        tags: ["SMS AI", "Twilio", "Custom Phone Number", "Web Search", "Local AI", "NUC"],
+        summary: "December 13, 2026, 10:11 PM: Andrew texted his own custom SMS AI number from his whitelisted owner number, reset the conversation, and asked why the sky is orange at sunset on Earth. The reply came back with a Searching indicator, a clear scattering explanation, and two cited sources \u2014 the phone-number AI doing exactly what it is for, in plain text messages.",
+        sandboxObservation: "The cropped Messages thread shows two RESET exchanges clearing the SMS conversation history, Andrew\u2019s question in a green bubble, a Searching indicator from the AI, and the answer: sunlight scattering through more atmosphere at sunset, longer wavelengths, enhanced colors, with UCAR and Travel + Leisure sources linked below.",
+        technicalBreakdown: "The custom number runs on the NUC: Twilio delivers the text, the gateway recognizes Andrew\u2019s whitelisted owner number, and the local model answers with web search and citations when the question needs them. Owner numbers get plain answers with no subscriber prefix or footer, and RESET clears history on demand \u2014 both visible in this thread.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 10.13.16 PM.png.", "Original dimensions: 1446 \u00D7 1672 pixels; published copy cropped to the SMS thread.", "Captured December 13, 2026, after the sourced sunset answer arrived.", "Checked before publication: no phone numbers visible; contacts sidebar cropped out. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no phone numbers, passwords, or codes visible; the contacts sidebar was cropped out of the published copy. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who texted his whitelisted number\u2019s question to the custom SMS AI and supplied the capture. Muse (Meta) built and operates the SMS AI gateway with Andrew, and authored the gallery and maintenance entries."
+    },
 {
         id: "donkey-rover-rightclick-properties",
         title: "Right-Click from Orbit \u2014 Taskbar Properties on XP, via Rover Control \u2014 December 13, 2026",
