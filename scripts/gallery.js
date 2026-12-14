@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 345 Workbench Captures across 6 Curated Categories
+ * - 346 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "thinkpad-w500-motherboard-carpet-esd",
+        title: "The Naked Board on Carpet \u2014 and the ESD Lesson \u2014 December 13, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-14/thinkpad-w500-motherboard-carpet-esd.jpg",
+        thumb: "images/gallery/additions-2026-12-14/thinkpad-w500-motherboard-carpet-esd-thumb.jpg",
+        downloadFilename: "thinkpad-w500-motherboard-carpet-esd-2026-12-13.jpg",
+        tags: ["ThinkPad W500", "Motherboard", "Teardown", "Part-Out", "ESD", "Boot Test"],
+        summary: "December 13, 2026: the bare W500 motherboard on the carpet before its naked-board test. The lesson, stated plainly so future Andrew hears it: do not boot or test a bare motherboard on carpet. Carpet is a static generator, and one electrostatic discharge can finish a board that was only mostly dead. The test itself settled the diagnosis \u2014 same rapid clicking, fast-flashing light by the jack, no fan spin \u2014 so the board power fault stands and the part-out proceeded.",
+        sandboxObservation: "The bare W500 system board top side on beige carpet: exposed CPU, GPU and Intel chipset, empty RAM slots, yellow DC jack lead at upper left, antenna leads trailing upper right. MAC, serial, and barcode labels are blurred in the published copy.",
+        technicalBreakdown: "A naked-board bench test strips away chassis, keyboard, display, and battery suspects, but the bench surface matters: carpet builds static charge, and ESD damage can be instant or latent. The right surface is a grounded anti-static mat or, at minimum, bare wood or cardboard \u2014 never carpet. This board already had a confirmed power-delivery fault, so the risk was academic here; on a board you hope to save, it would not be.",
+        defensePlaybook: ["Original file: IMG_2148.jpg, 3072 \u00D7 4096 pixels.", "Captured December 13, 2026, during the W500 part-out.", "MAC address, serial, and barcode labels blurred in the published copy and thumbnail. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: MAC, serial, and barcode labels blurred in both the full image and thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original photograph by Andrew Van Ek, who performed the teardown and naked-board test. Muse (Meta) blurred the identifiers and authored the gallery and maintenance entries, including the ESD lesson."
+    },
 {
         id: "sms-ai-sunset-answer",
         title: "Texting the Custom Number \u2014 Why Is the Sky Orange at Sunset? \u2014 December 13, 2026",
