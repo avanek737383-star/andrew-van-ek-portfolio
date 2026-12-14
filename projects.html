@@ -120,6 +120,15 @@
 <h3 id="document-name-generator-https-20261212">Follow-up: HTTPS via mkcert, and Ctrl+C closes the tab (December 12, 2026)</h3>
 <p>Andrew, later the same day: &ldquo;have mkcert make that secure cause why not.&rdquo; So it does &mdash; the generator now serves <strong>https://127.0.0.1:8795/</strong> with the fleet&rsquo;s shared mkcert certificate (covering <code>localhost</code>, <code>127.0.0.1</code>, and <code>::1</code>, good to February 25, 2029), signed by the local mkcert CA already trusted on the Mac, so Safari opens it with no warning and the <strong>Copy name.docx</strong> clipboard button gets a proper secure context. Same port, same buttons; if the cert files ever go missing it falls back to plain HTTP and prints the one mkcert command that regenerates them. Andrew also flagged that Ctrl+C left the Terminal tab sitting there, so the launcher now closes its own tab on Ctrl+C &mdash; matched by tty, the same pattern as Blood Pressure Tracker and Hitster Replacement &mdash; while the server stops cleanly with no stack trace. Verified end-to-end in a PTY the same afternoon: HTTPS answering with system trust, page and name API working, Ctrl+C stopping cleanly, tab-close spawned, port closed, nothing left running. Project repo commit <code>80c506e</code>.</p>
 <p><em>Credit:</em> Andrew Van Ek directed both changes &mdash; mkcert HTTPS and the Ctrl+C tab-close. Muse (Meta) implemented, deployed, and tested them on the Mac and documented the follow-up here.</p>
+<h3 id="document-name-generator-name-only-reo-20261213">Follow-up: name only, no <code>.docx</code> &mdash; and type <code>reo</code> to reopen (December 13, 2026)</h3>
+<p>Two small refinements from actually living with the generator. The generated and copied names no longer include <code>.docx</code> &mdash; just the name itself &mdash; and the button now reads <strong>Copy name</strong> to match. The launcher also gained a way back to the page: type <strong>r-e-o</strong> in its Terminal window, no Enter needed, and <strong>https://127.0.0.1:8795/</strong> reopens in a new Safari tab.</p>
+<ul>
+<li><strong>Name only:</strong> generated and copied names drop the <code>.docx</code> extension; the button is now <strong>Copy name</strong></li>
+<li><strong>Type <code>reo</code> to reopen:</strong> typing r-e-o in the launcher Terminal (no Enter) reopens https://127.0.0.1:8795/ in a new Safari tab</li>
+<li><strong>Same visible model:</strong> the Terminal window is still the app, Ctrl+C still stops it cleanly and closes its tab, and the mkcert HTTPS setup is kept</li>
+</ul>
+<p>Tests pass 6/6. Project repo commit <code>05d991b</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek directed and reported both changes. Muse (Meta) built them, tested them, and documented this follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-app-password-title">
