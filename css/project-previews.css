@@ -1,0 +1,9 @@
+.project-previews{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.project-preview{border:0;padding:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;max-width:220px}
+.project-preview img{display:block;width:100%;height:auto}
+.project-preview:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.project-lightbox{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:20px}
+.project-lightbox[hidden]{display:none}
+.project-lightbox img{max-width:96vw;max-height:92vh;object-fit:contain}
+.project-lightbox__close{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;font-size:28px;cursor:pointer;background:#fff;color:#111}
+.project-lightbox__caption{position:absolute;bottom:14px;left:20px;right:20px;text-align:center;color:#fff}
