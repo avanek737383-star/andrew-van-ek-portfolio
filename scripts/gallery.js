@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 338 Workbench Captures across 6 Curated Categories
+ * - 340 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,50 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-98-se-www-project",
+        title: "The World Wide Web Project, in Internet Explorer on Windows 98 \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/windows-98-se-www-project.jpg",
+        thumb: "images/gallery/additions-2026-12-13/windows-98-se-www-project-thumb.jpg",
+        downloadFilename: "windows-98-se-www-project-2026-12-13.jpg",
+        tags: ["Windows 98 SE", "UTM", "Internet Explorer", "CERN", "World Wide Web", "Retro Computing"],
+        summary: "December 13, 2026, 8:37 PM: two minutes after reaching info.cern.ch, Internet Explorer in the Windows 98 SE UTM virtual machine is reading the restored World Wide Web project page \u2014 \u201CThe WorldWideWeb (W3) is a wide-area hypermedia information retrieval initiative\u201D \u2014 blue underlined links and all. The restored early site is a 1992 copy, not an exact launch-day snapshot, but a 1999 browser rendering it through an emulated network card is the whole point.",
+        sandboxObservation: "Internet Explorer fills the Windows 98 SE UTM window, address bar showing http://info.cern.ch/hypertext/WWW/TheProject.html. The page heading reads World Wide Web, followed by the W3 hypermedia description and links to an executive summary, mailing lists, policy, W3 news, frequently asked questions, and software products. The taskbar clock reads 8:37 PM.",
+        technicalBreakdown: "Getting here took an evening of period-correct troubleshooting with Codex: an IRQ mismatch on the emulated network adapter (moved from IRQ 3 to IRQ 9), UTM networking switched to Emulated VLAN, and Windows 98 configured for LAN access. After a restart the VM was online, and Andrew browsed from CERN\u2019s modern landing page into the restored early site. Mouse input was sorted in the same session: Codex enabled Capture Input in UTM, Windows responded to the click, and Control+Option releases capture back to the Mac.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 8.37.25 PM.png.", "Original dimensions: 1280 \u00D7 1040 pixels.", "Captured December 13, 2026, after the Windows 98 SE VM came online and browsed to the restored World Wide Web project page.", "No passwords, codes, or network identifiers visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or network identifiers visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who directed the session, handled the in-VM prompts and restart, and supplied the capture. Codex diagnosed the IRQ mismatch, made the networking changes, and enabled Capture Input for the mouse. Muse (Meta) authored the gallery, project, and maintenance entries."
+    },
+{
+        id: "windows-98-se-cern-home",
+        title: "Home of the First Website, in Internet Explorer on Windows 98 \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/windows-98-se-cern-home.jpg",
+        thumb: "images/gallery/additions-2026-12-13/windows-98-se-cern-home-thumb.jpg",
+        downloadFilename: "windows-98-se-cern-home-2026-12-13.jpg",
+        tags: ["Windows 98 SE", "UTM", "Internet Explorer", "CERN", "First Website", "Retro Computing"],
+        summary: "December 13, 2026, 8:35 PM: Internet Explorer in the Windows 98 SE UTM virtual machine has loaded http://info.cern.ch/ \u2014 \u201Chome of the first website\u201D \u2014 with the Welcome to Windows 98 window still open behind it. That address serves CERN\u2019s modern landing page today; the restored early site linked from it is a 1992 copy. A 1999 browser reaching the web\u2019s original address through an emulated network card is a very roundabout time machine.",
+        sandboxObservation: "The Windows 98 SE UTM window shows Internet Explorer in front, address bar at http://info.cern.ch/, page heading reading http://info.cern.ch - home of the first website, with Browse the first website links below. The Welcome to Windows 98 window peeks out behind it, Recycle Bin and Setup MSN Internet Access icons sit on the teal desktop, and the taskbar clock reads 8:35 PM.",
+        technicalBreakdown: "The VM had only reached its desktop that afternoon. In the evening session with Codex, an IRQ mismatch on the emulated network adapter was found and moved from IRQ 3 to IRQ 9, UTM networking was switched to Emulated VLAN, and Windows 98 was configured for LAN access. After a restart, this page loaded \u2014 proof the whole chain works, from emulated ISA-era hardware to plain HTTP. Mouse capture was also sorted in the session: Capture Input enabled in UTM, Windows responding to clicks, Control+Option to release back to the Mac.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 8.35.50 PM.png.", "Original dimensions: 1286 \u00D7 1052 pixels.", "Captured December 13, 2026, when Internet Explorer in the Windows 98 SE VM first loaded info.cern.ch.", "No passwords, codes, or network identifiers visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or network identifiers visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who directed the session, handled the in-VM prompts and restart, and supplied the capture. Codex diagnosed the IRQ mismatch, made the networking changes, and enabled Capture Input for the mouse. Muse (Meta) authored the gallery, project, and maintenance entries."
+    },
 {
         id: "windows-98-se-desktop",
         title: "Welcome to Windows 98 \u2014 The Desktop, At Last \u2014 December 13, 2026",
