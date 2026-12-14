@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T15:14:40+00:00",
+  "generatedAt": "2026-12-14T18:11:56+00:00",
   "stats": {
-    "totalProjects": 149,
-    "totalNodes": 489,
-    "totalLinks": 1006,
+    "totalProjects": 150,
+    "totalNodes": 494,
+    "totalLinks": 1012,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,91 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "us-mobile-dual-network-title",
+      "name": "US Mobile Dual-Network Plan \u2014 Two Networks, One Phone, No Dead Zones",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 14, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s phone plan is already a good deal: US Mobile Unlimited Starter on Dark Star (AT&T), paid annually at $270/year \u2014 about $22.50 a month \u2014 currently in cycle 5 of 12, renewing July 24, 2027, with typical usage of 22\u201338 GB a month. The one weakness of any single network i...",
+      "tech": [
+        "US Mobile",
+        "Dark Star (AT&T)",
+        "Warp (T-Mobile)"
+      ],
+      "tasks": [
+        {
+          "title": "Two networks, one device",
+          "desc": "the add-on is a second number on the same phone, sharing the main plan\u2019s data pool"
+        },
+        {
+          "title": "Auto-switching",
+          "desc": "when one network fades, the phone can fall over to the other \u2014 like carrying two different keys for the same town, so a dead zone for one is..."
+        },
+        {
+          "title": "Cheap trial",
+          "desc": "the first two cycles are free, then $10/month"
+        },
+        {
+          "title": "Timed around the annual renewal",
+          "desc": "start the add-on June 25, 2027, ahead of the July 24 renewal, and cancel around September 23, 2027 \u2014 roughly three months of dual-network co..."
+        }
+      ],
+      "url": "projects.html#us-mobile-dual-network-title"
+    },
+    {
+      "id": "task-us-mobile-dual-network-title-0",
+      "name": "Two networks, one device",
+      "type": "task",
+      "parentProject": "US Mobile Dual-Network Plan \u2014 Two Networks, One Phone, No Dead Zones",
+      "parentId": "us-mobile-dual-network-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the add-on is a second number on the same phone, sharing the main plan\u2019s data pool",
+      "url": "projects.html#us-mobile-dual-network-title"
+    },
+    {
+      "id": "task-us-mobile-dual-network-title-1",
+      "name": "Auto-switching",
+      "type": "task",
+      "parentProject": "US Mobile Dual-Network Plan \u2014 Two Networks, One Phone, No Dead Zones",
+      "parentId": "us-mobile-dual-network-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "when one network fades, the phone can fall over to the other \u2014 like carrying two different keys for the same town, so a dead zone for one is...",
+      "url": "projects.html#us-mobile-dual-network-title"
+    },
+    {
+      "id": "task-us-mobile-dual-network-title-2",
+      "name": "Cheap trial",
+      "type": "task",
+      "parentProject": "US Mobile Dual-Network Plan \u2014 Two Networks, One Phone, No Dead Zones",
+      "parentId": "us-mobile-dual-network-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the first two cycles are free, then $10/month",
+      "url": "projects.html#us-mobile-dual-network-title"
+    },
+    {
+      "id": "task-us-mobile-dual-network-title-3",
+      "name": "Timed around the annual renewal",
+      "type": "task",
+      "parentProject": "US Mobile Dual-Network Plan \u2014 Two Networks, One Phone, No Dead Zones",
+      "parentId": "us-mobile-dual-network-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "start the add-on June 25, 2027, ahead of the July 24 renewal, and cancel around September 23, 2027 \u2014 roughly three months of dual-network co...",
+      "url": "projects.html#us-mobile-dual-network-title"
     },
     {
       "id": "service-launcher-title",
@@ -8658,6 +8743,36 @@
   ],
   "links": [
     {
+      "source": "domain-homelab-infra",
+      "target": "us-mobile-dual-network-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "us-mobile-dual-network-title",
+      "target": "task-us-mobile-dual-network-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "us-mobile-dual-network-title",
+      "target": "task-us-mobile-dual-network-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "us-mobile-dual-network-title",
+      "target": "task-us-mobile-dual-network-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "us-mobile-dual-network-title",
+      "target": "task-us-mobile-dual-network-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
       "source": "domain-ai-agents",
       "target": "service-launcher-title",
       "type": "domain-project",
@@ -8810,6 +8925,12 @@
     {
       "source": "document-name-generator-title",
       "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "document-name-generator-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
