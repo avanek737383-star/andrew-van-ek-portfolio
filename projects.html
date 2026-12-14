@@ -166,6 +166,9 @@
 </ul>
 <p>Tests pass 6/6. Project repo commit <code>05d991b</code>.</p>
 <p><em>Credit:</em> Andrew Van Ek directed and reported both changes. Muse (Meta) built them, tested them, and documented this follow-up.</p>
+<h3 id="document-name-generator-ctrlc-fix-20261214">Follow-up: Ctrl+C actually stops it now (December 14, 2026)</h3>
+<p>Andrew caught it before his CIS 430 final: Ctrl+C was not stopping the generator or closing its Terminal tab. Think of it like a stop sign posted after the intersection &mdash; the launcher&rsquo;s key-watcher loop only checked the Ctrl+C flag after the loop returned, but the loop itself never returned, so the flag sat there unread. The loop now checks the flag every pass, the server exits cleanly on the launcher&rsquo;s stop signal with no stack trace, and the tab closes itself. Verified live on the Mac twice: launch, name API answering over HTTPS, Ctrl+C, process gone, port free, tab closed, relaunch clean. The <code>reo</code> reopen and name-only copying are unchanged, the launcher was edited in place so its custom icon survives, and the project now has a GitHub repo and version tracker (v1.0.1). Project repo commit <code>debbc05</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek reported the Ctrl+C failure. Muse (Meta) diagnosed the unread flag, fixed and live-tested it, and documented this follow-up.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="windows-app-password-title">
