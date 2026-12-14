@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T23:42:28+00:00",
-  "sourceHead": "b1ed61b9c35754767fbe099674d1757b66332571",
+  "generatedAt": "2026-12-14T23:42:41+00:00",
+  "sourceHead": "8d403ec498417d1d48f0df2cd762498c62eb31ed",
   "count": 1489,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
     {
-      "sha": "b1ed61b9c35754767fbe099674d1757b66332571",
-      "date": "2026-12-14T18:42:25-05:00",
+      "sha": "8d403ec498417d1d48f0df2cd762498c62eb31ed",
+      "date": "2026-12-14T18:42:35-05:00",
       "subject": "SMS digest follow-up: frozen changelog snapshot repaired, dedicated worktree refresh (e51871b) \u2014 Dec 14, 2026",
       "category": "Maintenance"
     },
