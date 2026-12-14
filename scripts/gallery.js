@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 340 Workbench Captures across 6 Curated Categories
+ * - 341 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "donkey-receiver8-remote-dir",
+        title: "Mars Rover Link Live \u2014 a Remote dir on the XP Box \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/donkey-receiver8-remote-dir.jpg",
+        thumb: "images/gallery/additions-2026-12-13/donkey-receiver8-remote-dir-thumb.jpg",
+        downloadFilename: "donkey-receiver8-remote-dir-2026-12-13.jpg",
+        tags: ["Tiny Packet Donkey", "Windows XP", "ESP32", "Serial", "Remote Shell", "Receiver8"],
+        summary: "December 13, 2026, 9:33 PM: the Tiny Packet Donkey dashboard\u2019s XP Command Prompt shows a real dir listing from the Windows XP machine, returned over the ESP32 serial link. Receiver8 had just been delivered and swapped in remotely \u2014 the first receiver upgrade with no in-person trip \u2014 and the listing proves the gated shell works end to end, movie partial and all, waiting to resume.",
+        sandboxObservation: "The dashboard panel is titled XP COMMAND PROMPT (Receiver8, gated), with a Screenshot button at top right. The black terminal shows the Directory of C:\\XP-Inbox listing: test text files, Receiver8.exe at 36,864 bytes, and the donkey partial files for the in-progress movie transfer, ending with [exit 0] and a fresh C:\\XP-Inbox> prompt. Below sits the receiver swap field with its Swap receiver button.",
+        technicalBreakdown: "Receiver6 added the gated full shell, Receiver7 the Mars-rover screenshot control, and Receiver8 priority preemption so commands can pause a transfer at a chunk boundary and auto-resume it. The dashboard is tailnet-only, every command needs a confirm step, and command plus output are audit-logged on the NUC. Receiver8 itself arrived through Receiver7 and self-swapped: the running receiver spawned its successor, exited, and the dashboard verified the new version answering \u2014 no walking over to the XP box.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 9.33.27 PM.png.", "Original dimensions: 2880 \u00D7 1800 pixels.", "Captured December 13, 2026, when a remote dir command first returned through Receiver8.", "Checked before publication: no passwords or codes visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who directed the Receiver6\u20138 design, tested the shell live, and supplied the capture. Muse (Meta) built the gated shell, rover control, and priority preemption, delivered and remotely swapped Receiver8, and authored the gallery and maintenance entries."
+    },
 {
         id: "windows-98-se-www-project",
         title: "The World Wide Web Project, in Internet Explorer on Windows 98 \u2014 December 13, 2026",
