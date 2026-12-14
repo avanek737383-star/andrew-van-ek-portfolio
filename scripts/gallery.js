@@ -26,17 +26,17 @@
         thumb: "images/gallery/additions-2026-12-14/codex-gemini-prompt-engineering-thumb.jpg",
         downloadFilename: "codex-gemini-prompt-engineering-2026-12-14.jpg",
         tags: ["Codex CLI", "Gemini", "Prompt Engineering", "Photo Editing", "AI Collaboration"],
-        summary: "December 14, 2026, 2:39 PM: Andrew used the ChatGPT Codex CLI as a prompt-engineering coach for a Gemini photo edit. The first suggested prompt only sort of worked \u2014 it toned down the graduate\u2019s gown, but his face and outline still looked separately lit. Codex\u2019s next iteration stops asking Gemini to blend generally and instead tells it to relight only the graduate to match the scene\u2019s diffuse overcast daylight, preserving identity, gown color, pose, placement, and background.",
+        summary: "December 14, 2026, 2:39 PM: Andrew asked the ChatGPT Codex CLI to write prompts he could paste into Gemini for a photo edit. The first prompt Codex gave him only sort of worked \u2014 it toned down the graduate\u2019s gown, but his face and outline still looked separately lit. Codex then gave him a revised prompt to use in Gemini: instead of asking Gemini to blend generally, it tells Gemini to relight only the graduate to match the scene\u2019s diffuse overcast daylight, preserving identity, gown color, pose, placement, and background.",
         sandboxObservation: "The Codex CLI window, titled Refine Gemini prompt, shows the iteration loop: an earlier suggestion to match the graduate\u2019s lighting to the overcast scene, Andrew\u2019s verdict that it sort of worked but not really, and Codex\u2019s focused follow-up prompt in the highlighted block. The status line reads GPT-6.1-Sol medium.",
-        technicalBreakdown: "The lesson is specificity over vibes. A vague instruction to blend leaves the image model guessing which properties may change; naming the exact target (lighting), the exact subject (only the graduate), and the exact invariants (identity, gown color, pose, placement, background) gives it a much smaller, safer edit to make. Using one AI to critique another AI\u2019s output and rewrite the prompt is the workflow on display.",
-        defensePlaybook: ["Original file: Screenshot 2026-12-14 at 2.39.03 PM.png.", "Original dimensions: 711 \u00D7 565 pixels.", "Captured December 14, 2026, during the Codex-assisted Gemini prompt refinement.", "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped."],
+        technicalBreakdown: "The lesson is specificity over vibes. A vague instruction to blend leaves the image model guessing which properties may change; naming the exact target (lighting), the exact subject (only the graduate), and the exact invariants (identity, gown color, pose, placement, background) gives it a much smaller, safer edit to make. The workflow on display is one AI writing the prompt for another: Codex supplied the wording, Andrew ran it in Gemini and judged the result, then Codex supplied a sharper prompt.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-14 at 2.39.03 PM.png.", "Original dimensions: 711 \u00D7 565 pixels.", "Captured December 14, 2026, while Codex was writing Gemini prompts for Andrew to use.", "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped."],
         playbookHeading: "Capture Details",
         outcomeHeading: "What This Capture Shows",
         containment: "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped from the published copy and thumbnail.",
         actionText: "View Capture &amp; Details &rarr;",
         observationHeading: "Visible in the Capture",
         technicalHeading: "Details &amp; Context",
-        credit: "Original capture by Andrew Van Ek, who directed the Gemini photo edit, judged the first result, and supplied the capture. ChatGPT Codex CLI (OpenAI) provided the prompt-engineering advice shown. Muse (Meta) authored the gallery and maintenance entries."
+        credit: "Original capture by Andrew Van Ek, who directed the Gemini photo edit, judged the first result, and supplied the capture. ChatGPT Codex CLI (OpenAI) wrote the Gemini prompts shown. Muse (Meta) authored the gallery and maintenance entries."
     },
 {
         id: "thinkpad-w500-motherboard-carpet-esd",
