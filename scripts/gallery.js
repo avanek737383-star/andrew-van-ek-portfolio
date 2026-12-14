@@ -17,6 +17,28 @@
 
     var galleryItems = [
 {
+        id: "donkey-rover-rightclick-properties",
+        title: "Right-Click from Orbit \u2014 Taskbar Properties on XP, via Rover Control \u2014 December 13, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-13/donkey-rover-rightclick-properties.jpg",
+        thumb: "images/gallery/additions-2026-12-13/donkey-rover-rightclick-properties-thumb.jpg",
+        downloadFilename: "donkey-rover-rightclick-properties-2026-12-13.jpg",
+        tags: ["Tiny Packet Donkey", "Windows XP", "ESP32", "Serial", "Screenshot", "Receiver9", "Right-Click"],
+        summary: "December 13, 2026, 10:03 PM: a color Mars-rover frame one minute after the first, and this one is a configuration usage example \u2014 Andrew right-clicked the XP taskbar from the dashboard screenshot, chose Properties, and the auto-screenshot after the confirmed click brought back the Taskbar and Start Menu Properties dialog, no extra Screenshot press needed. The rover loop is now see, right-click, configure, see again.",
+        sandboxObservation: "The dashboard shows the completed color frame: the Taskbar and Start Menu Properties dialog open over a maximized VLC cone, taskbar appearance and notification area options visible, Start button and taskbar along the bottom with the clock reading 10:03 PM. Below the frame, the dashboard swap field still reads Receiver8.exe, a leftover from the remote upgrades that got here.",
+        technicalBreakdown: "Receiver9 captures XP in color at native resolution and streams the frame in chunks over the 115200-baud ESP32 serial link as a server-side job on the NUC, rendered progressively in the dashboard. Click and right-click on the screenshot image inject at the matching XP coordinates after a confirm step, and the next screenshot starts automatically after each confirmed click \u2014 Andrew used exactly that to right-click the taskbar, open Properties, and get this frame back without touching the Screenshot button.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-13 at 10.03.16 PM.png.", "Original dimensions: 2746 \u00D7 1794 pixels.", "Captured December 13, 2026, when the auto-screenshot after the right-click completed.", "Checked before publication: no passwords or codes visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who asked for right-click and auto-screenshot rover control, right-clicked the taskbar into Properties from the dashboard, and supplied the capture. Muse (Meta) built the color capture, right-click injection, and auto-screenshot, and authored the gallery and maintenance entries."
+    },
+{
         id: "donkey-color-rover-screenshot",
         title: "Color at Last \u2014 VLC Maximized on XP, Clicked from the Dashboard \u2014 December 13, 2026",
         category: "homelab",
