@@ -1,11 +1,125 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T15:17:02+00:00",
-  "sourceHead": "3497192c6a7f357be99e7a7aff26310e5145bd7b",
-  "count": 1616,
+  "generatedAt": "2026-12-15T16:17:02+00:00",
+  "sourceHead": "c1ecad47ae11a63c7580c74fc0b179b610ea43f6",
+  "count": 1635,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c1ecad47ae11a63c7580c74fc0b179b610ea43f6",
+      "date": "2026-12-15T11:12:22-05:00",
+      "subject": "Service Launcher v1.0.13 follow-up: full-bleed bottom, home bar floats over app (77f08ed)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3f3240fcee9524a3a243bbacafe024b67468c72f",
+      "date": "2026-12-15T11:10:31-05:00",
+      "subject": "CellRadar v1.1.2 follow-up: header clears Awake/X, one-line OR/IN/DIN legend (7a4fbf6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "20093db930b75fa8def400840c0dfff4b6ee0085",
+      "date": "2026-12-15T11:09:33-05:00",
+      "subject": "CellRadar v1.1.1 + Service Launcher v1.0.12 follow-ups: compass permission inside the hub (5099bd0, 86928b2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "abfaf4c434ab048f03e33c0268be2f29bd4ee066",
+      "date": "2026-12-15T11:07:49-05:00",
+      "subject": "SatTrack 3D v1.4.0 follow-up: multiple trajectory arrows, 6 per half (96b6312)",
+      "category": "Feature"
+    },
+    {
+      "sha": "601bc10a977272a06fc827f0b00162243a1818ce",
+      "date": "2026-12-15T11:06:54-05:00",
+      "subject": "Decibel Meter v1.2.1 follow-up: readable status colours, no stale Tap to Resume (31ccebd)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cefbbc0e31e2551017c88179c65869f9c4c4444f",
+      "date": "2026-12-15T11:03:14-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 787 rendered (SCORE 517/341, EDM 524/446)",
+      "category": "Feature"
+    },
+    {
+      "sha": "119585cbe9a1082570f49ee518e63fd1bd20b8b0",
+      "date": "2026-12-15T11:02:09-05:00",
+      "subject": "Decibel Meter v1.2.0 follow-up: hub redesign, header clears launcher overlay, honest mic errors (c928d5b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5a2e38b1d729e2f3258c7b79f8244829a21f9dac",
+      "date": "2026-12-15T11:01:01-05:00",
+      "subject": "Scroll-fix sweep follow-ups: Package Tracker v1.0.1 (6d2008e), QR Studio v1.0.1 (80d4ce7), Cert Flashcards v1.0.2 (6150849), Voice Recorder v1.0.2 (84fd5bb), PDF Toolkit v2.0.1 (e447b0f)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f62a9de6617bca7e38e13040216fb5eedf4d3c40",
+      "date": "2026-12-15T11:00:10-05:00",
+      "subject": "SatTrack 3D v1.3.0 follow-up: wobbly arrows fixed, centered past+future trail (51daf2f)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "fee30a6fbee98bc2c452022edfca9c2e7c50e3ba",
+      "date": "2026-12-15T10:58:47-05:00",
+      "subject": "Cert Flashcard Trainer v1.0.1 follow-up: Study all centered under due/weak buttons, title clears launcher overlay (ea8d4b4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "55653c354d5b5b5b346beb5a01ae90ba55ed86b5",
+      "date": "2026-12-15T10:57:25-05:00",
+      "subject": "Private PDF & Image Toolkit v2.0.0 follow-up: epic redesign, job tiles, dropzones, sticky action bar (e3779e5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d0bb532afe619e161d2f89ae61a50b1d4561a6a2",
+      "date": "2026-12-15T10:55:32-05:00",
+      "subject": "Bird ID v1.0.1 follow-up: Sound/Photo/Life List tabs centered on one line (c6e3983)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dc3d5e11fb85da1fc7b066d784fb74dcd091280d",
+      "date": "2026-12-15T10:53:26-05:00",
+      "subject": "Voice Recorder + Service Launcher follow-up: viewer iframe delegates microphone (0340450, bf7449c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b10e1508b8c1fa340f9918b0965ccdc40e4f9156",
+      "date": "2026-12-15T10:53:51-05:00",
+      "subject": "Subscription Tracker v1.0.1 follow-up: own scroll container in launcher viewer",
+      "category": "Feature"
+    },
+    {
+      "sha": "df50c7c7575882acf73fad24ce5afc29238b2d4f",
+      "date": "2026-12-15T10:52:43-05:00",
+      "subject": "Globe v1.2.1 follow-up: Olympus fly-to sign fix, floating switcher on Awake row",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f5b3838a30ccf30075ba1826ed910499d18c93cd",
+      "date": "2026-12-15T10:46:27-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 786 rendered (SCORE 517/341, EDM 524/445)",
+      "category": "Feature"
+    },
+    {
+      "sha": "74e98f89a8d097e5b89579f38ecdb1761e351e8b",
+      "date": "2026-12-15T10:29:50-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: GaGP grandparents shelf gets its artists back (eeabd80)",
+      "category": "Feature"
+    },
+    {
+      "sha": "11b430506601851b2a64b2ffa812d0b1c1722e7c",
+      "date": "2026-12-15T10:20:26-05:00",
+      "subject": "Music Library follow-up: Mac in-house merged into VGM Not Full & EDM",
+      "category": "Feature"
+    },
+    {
+      "sha": "1979fcf6495409e3b390504fe91d46dd2ff239b7",
+      "date": "2026-12-15T10:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "3497192c6a7f357be99e7a7aff26310e5145bd7b",
       "date": "2026-12-15T10:16:22-05:00",
