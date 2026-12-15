@@ -1,11 +1,89 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T00:17:02+00:00",
-  "sourceHead": "c27d9870847258fb34bba32214e0ba4ac84791a7",
-  "count": 1504,
+  "generatedAt": "2026-12-15T01:17:02+00:00",
+  "sourceHead": "78e0d8bb26a229a24a055a62bf930f68cc1519d0",
+  "count": 1517,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "78e0d8bb26a229a24a055a62bf930f68cc1519d0",
+      "date": "2026-12-14T20:15:08-05:00",
+      "subject": "Update live Tiny Packet Donkey counters: {\"clicks_sent\": 8, \"images_returned\": 7, \"commands_sent\": 0}",
+      "category": "Feature"
+    },
+    {
+      "sha": "d96be2dab4cc71b214de2f89994fa4bf00379ed4",
+      "date": "2026-12-14T20:08:03-05:00",
+      "subject": "Update live Gemini song counts: 929 created, 740 rendered (SCORE 461/341, EDM 468/399)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f76b49cec4037dc709c2f2eabf8b67f2c2a95fbc",
+      "date": "2026-12-14T19:57:20-05:00",
+      "subject": "Phone AI visitor talk budget follow-up",
+      "category": "Local AI"
+    },
+    {
+      "sha": "30a2d8f1bb57fdd2885785c2439cf1df94d48776",
+      "date": "2026-12-14T19:52:03-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 739 rendered (SCORE 459/341, EDM 466/398)",
+      "category": "Feature"
+    },
+    {
+      "sha": "62c951f4f08f6038360230207ab7d8a666b2744c",
+      "date": "2026-12-14T19:46:51-05:00",
+      "subject": "Phone AI identity answers and three-strike cooldown follow-up",
+      "category": "Local AI"
+    },
+    {
+      "sha": "b9c2874300c8c6fa080b469890607b0a242bf4c5",
+      "date": "2026-12-14T19:36:14-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 738 rendered (SCORE 459/341, EDM 466/397)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3c91f5f6d300181f4a1a72fc726d8f4b151c0159",
+      "date": "2026-12-14T19:30:15-05:00",
+      "subject": "Decibel Meter GitHub canonical + live version line, move follow-up into entry (ee161aa)",
+      "category": "Feature"
+    },
+    {
+      "sha": "968116c4650844db80b2acc370ef61a78289744a",
+      "date": "2026-12-14T19:26:44-05:00",
+      "subject": "Decibel Meter follow-up: 60 dB scale, auto-calibration, scroll-back timeline, chronometer (80aaa27)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ea6b9179ab8ec5c7c0e39ab9efd331660dbe55a3",
+      "date": "2026-12-14T19:23:12-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "9253e10f86063812e572ece280d3a2ba34b80b50",
+      "date": "2026-12-14T19:23:06-05:00",
+      "subject": "Update live Scam Defense telemetry: 554 calls, 359m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "57879be846a4597e3c3cdc8b67fdef376aeb414b",
+      "date": "2026-12-14T19:21:27-05:00",
+      "subject": "Scam Defense follow-up Dec 14 evening: transcript SYSTEM slate-blue distinct from voicemail amber, persona voicemail message green-tinted, operator scroll lock (scroll up unlocks, bottom re-locks), Live transcript header no tap-to-collapse; dashboard commit 7918f60, tests 129/129; project-entry only, no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6401dbff314b3c2436b3a9f414ace26e710db626",
+      "date": "2026-12-14T19:20:22-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 737 rendered (SCORE 459/341, EDM 466/396)",
+      "category": "Feature"
+    },
+    {
+      "sha": "41dd88a8becdfd5898a3330ce05f9730449a9148",
+      "date": "2026-12-14T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "c27d9870847258fb34bba32214e0ba4ac84791a7",
       "date": "2026-12-14T19:15:55-05:00",
