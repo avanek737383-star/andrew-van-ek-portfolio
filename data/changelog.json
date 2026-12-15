@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T21:17:01+00:00",
-  "sourceHead": "55984e2adf95f8e54d54a4d4b8e7440ce5e0715f",
-  "count": 1671,
+  "generatedAt": "2026-12-15T22:17:01+00:00",
+  "sourceHead": "0ac0bf29221edf8a37bf4d67b2bf491aeff920b0",
+  "count": 1677,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "0ac0bf29221edf8a37bf4d67b2bf491aeff920b0",
+      "date": "2026-12-15T16:24:30-05:00",
+      "subject": "Windows Upgrade All uv/header follow-up (v1.1.3, 0b4ce08)",
+      "category": "Feature"
+    },
+    {
+      "sha": "990e9fb1f8d05cf3c4bde220369e20853eb431e1",
+      "date": "2026-12-15T16:22:57-05:00",
+      "subject": "ONEFIVE Jukebox compact header follow-up (v1.2.8, 9fa69d4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "656236000cd197fdd955ad46a537991a191863d4",
+      "date": "2026-12-15T16:21:03-05:00",
+      "subject": "ONEFIVE Jukebox folder dropdown follow-up (v1.2.7, aaff203)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d14850725055f28913720c20f08a8923ebf16bc5",
+      "date": "2026-12-15T16:19:15-05:00",
+      "subject": "ONEFIVE Jukebox iOS background playback follow-up (v1.2.6, 8bfee7d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "802e37b4d1070f86bd7855a01466b8e8d8dc9cd6",
+      "date": "2026-12-15T16:17:37-05:00",
+      "subject": "Add Touch ID sudo gallery item (350), maintenance 878",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1d83da30f34bbe31b0ef7a62dd9f62c3b96ea2db",
+      "date": "2026-12-15T16:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "55984e2adf95f8e54d54a4d4b8e7440ce5e0715f",
       "date": "2026-12-15T16:16:46-05:00",
