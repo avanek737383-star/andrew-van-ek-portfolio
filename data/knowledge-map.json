@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T01:44:36+00:00",
+  "generatedAt": "2026-12-15T02:01:15+00:00",
   "stats": {
     "totalProjects": 151,
     "totalNodes": 499,
-    "totalLinks": 1019,
+    "totalLinks": 1021,
     "domains": 6,
     "techBridges": 10
   },
@@ -609,15 +609,15 @@
         },
         {
           "title": "Tap to open, \u2715 to return",
-          "desc": "\u2014 services open in a viewer with an X in the upper-right; Open full is there when a site refuses framing"
+          "desc": "\u2014 services open in a viewer with an X in the upper-right; no Open full, the viewer window is enough"
+        },
+        {
+          "title": "Screen-awake toggle",
+          "desc": "\u2014 classic sun icon, upper-right on the hub and left of the viewer X; tap to keep the screen on across every service, tap again to let it sle..."
         },
         {
           "title": "Dynamic links",
           "desc": "\u2014 hostnames resolve live from Tailscale status, so renames heal themselves"
-        },
-        {
-          "title": "Online/offline at a glance",
-          "desc": "\u2014 server-side health checks; offline cards get a white sheen and tap-to-see start instructions for wherever that service lives (NUC, Mac, Wi..."
         }
       ],
       "url": "projects.html#service-launcher-title"
@@ -643,11 +643,23 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "\u2014 services open in a viewer with an X in the upper-right; Open full is there when a site refuses framing",
+      "summary": "\u2014 services open in a viewer with an X in the upper-right; no Open full, the viewer window is enough",
       "url": "projects.html#service-launcher-title"
     },
     {
       "id": "task-service-launcher-title-2",
+      "name": "Screen-awake toggle",
+      "type": "task",
+      "parentProject": "Service Launcher \u2014 Every Persistent Service, One Home Screen",
+      "parentId": "service-launcher-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "\u2014 classic sun icon, upper-right on the hub and left of the viewer X; tap to keep the screen on across every service, tap again to let it sle...",
+      "url": "projects.html#service-launcher-title"
+    },
+    {
+      "id": "task-service-launcher-title-3",
       "name": "Dynamic links",
       "type": "task",
       "parentProject": "Service Launcher \u2014 Every Persistent Service, One Home Screen",
@@ -656,18 +668,6 @@
       "val": 5,
       "color": "#10b981",
       "summary": "\u2014 hostnames resolve live from Tailscale status, so renames heal themselves",
-      "url": "projects.html#service-launcher-title"
-    },
-    {
-      "id": "task-service-launcher-title-3",
-      "name": "Online/offline at a glance",
-      "type": "task",
-      "parentProject": "Service Launcher \u2014 Every Persistent Service, One Home Screen",
-      "parentId": "service-launcher-title",
-      "status": "completed",
-      "val": 5,
-      "color": "#10b981",
-      "summary": "\u2014 server-side health checks; offline cards get a white sheen and tap-to-see start instructions for wherever that service lives (NUC, Mac, Wi...",
       "url": "projects.html#service-launcher-title"
     },
     {
@@ -8938,7 +8938,19 @@
     },
     {
       "source": "service-launcher-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "service-launcher-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "service-launcher-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
