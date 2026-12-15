@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 347 Workbench Captures across 6 Curated Categories
+ * - 348 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "donkey-screenshot-21pct-overlay",
+        title: "Sending Image Back\u2026 21% \u2014 The Donkey Screenshot Overlay \u2014 December 14, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-14/donkey-screenshot-21pct.jpg",
+        thumb: "images/gallery/additions-2026-12-14/donkey-screenshot-21pct-thumb.jpg",
+        downloadFilename: "donkey-screenshot-21pct-2026-12-14.jpg",
+        tags: ["Tiny Packet Donkey", "Windows XP", "ESP32", "Screenshot", "Progress Overlay", "NUC"],
+        summary: "December 14, 2026, 7:00 PM: the Tiny Packet Donkey dashboard mid-screenshot, the overlay reading Sending image back\u2026 21% while the new XP frame renders in underneath. Andrew caught the inconsistency this capture documents: click+refresh showed the big percentage overlay, but the Screenshot button only moved the thin bar at the top. The button now activates the same overlay, so every way of asking XP for a picture reports progress the same way.",
+        sandboxObservation: "The dashboard shows Send text to XP and Screenshot buttons above the XP frame, desktop icons and a VLC window visible at the top of the frame, and the centered overlay box: Sending image back\u2026 New frame rendering in underneath \u2014 hold on. 21%.",
+        technicalBreakdown: "The overlay only updates while it is active, and the click path activated it while the Screenshot button never did \u2014 so the percentage existed but had nowhere to show. The fix is small and exact: the button marks the rover busy and shows the overlay at 0% before starting, then the existing 300ms polling climbs it to 100% and clears it. The same batch hardened input against a transfer-in-progress refusal (pause, retry, resume so the movie keeps trotting) and made Task Manager show its last stored reading immediately on load instead of blank waiting.",
+        defensePlaybook: ["Original file: Screenshot 2026-12-14 at 7.00.30 PM.png.", "Original dimensions: 1261 \u00D7 1021 pixels.", "Captured December 14, 2026, during a live Donkey screenshot.", "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who spotted the Screenshot-button overlay gap and supplied the capture. Muse (Meta) fixed the overlay, input pause-retry, and Task Manager last-reading display, and authored the gallery and maintenance entries."
+    },
 {
         id: "codex-gemini-prompt-engineering",
         title: "Prompt Engineering by Committee \u2014 Codex Helps Refine a Gemini Photo Prompt \u2014 December 14, 2026",
