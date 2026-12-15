@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:38:48+00:00",
+  "generatedAt": "2026-12-15T14:40:32+00:00",
   "stats": {
-    "totalProjects": 156,
-    "totalNodes": 524,
-    "totalLinks": 1067,
+    "totalProjects": 162,
+    "totalNodes": 554,
+    "totalLinks": 1116,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,525 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "package-tracker-title",
+      "name": "Package Tracker \u2014 Every Order, One Countdown Board",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew chose a manual order board over another account-scraping tracker: he enters an order once, and the board keeps the countdown. Like a departures board for the front porch \u2014 what is coming, when it lands, what is overdue, and who owes whom for the shared orders.",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Order Tracking",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Manual by design",
+          "desc": "no retailer scraping, no mailbox mining, no third-party account \u2014 Andrew types the order in and the tracker does the date math"
+        },
+        {
+          "title": "Countdowns and overdue flags",
+          "desc": "days-to-arrival at a glance, with late orders called out instead of quietly rotting in an inbox"
+        },
+        {
+          "title": "Who-owes tracking",
+          "desc": "shared/family orders carry who paid and who still owes, so the Christmas-games arithmetic lives with the order"
+        },
+        {
+          "title": "Private and persistent",
+          "desc": "tailnet-only on the NUC as an OpenRC service (package-tracker), data staying on Andrew\u2019s own hardware"
+        }
+      ],
+      "url": "projects.html#package-tracker-title"
+    },
+    {
+      "id": "task-package-tracker-title-0",
+      "name": "Manual by design",
+      "type": "task",
+      "parentProject": "Package Tracker \u2014 Every Order, One Countdown Board",
+      "parentId": "package-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "no retailer scraping, no mailbox mining, no third-party account \u2014 Andrew types the order in and the tracker does the date math",
+      "url": "projects.html#package-tracker-title"
+    },
+    {
+      "id": "task-package-tracker-title-1",
+      "name": "Countdowns and overdue flags",
+      "type": "task",
+      "parentProject": "Package Tracker \u2014 Every Order, One Countdown Board",
+      "parentId": "package-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "days-to-arrival at a glance, with late orders called out instead of quietly rotting in an inbox",
+      "url": "projects.html#package-tracker-title"
+    },
+    {
+      "id": "task-package-tracker-title-2",
+      "name": "Who-owes tracking",
+      "type": "task",
+      "parentProject": "Package Tracker \u2014 Every Order, One Countdown Board",
+      "parentId": "package-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "shared/family orders carry who paid and who still owes, so the Christmas-games arithmetic lives with the order",
+      "url": "projects.html#package-tracker-title"
+    },
+    {
+      "id": "task-package-tracker-title-3",
+      "name": "Private and persistent",
+      "type": "task",
+      "parentProject": "Package Tracker \u2014 Every Order, One Countdown Board",
+      "parentId": "package-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tailnet-only on the NUC as an OpenRC service (package-tracker), data staying on Andrew\u2019s own hardware",
+      "url": "projects.html#package-tracker-title"
+    },
+    {
+      "id": "qr-studio-title",
+      "name": "QR Studio \u2014 QR Codes Without the Sketchy Website",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Every \u201cfree QR generator\u201d site wants an account, a watermark, or your Wi-Fi password uploaded to a stranger\u2019s server. Andrew\u2019s version runs entirely in the browser: type it, scan it, done \u2014 like a label maker that never phones home.",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "QR Generator",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Client-side only",
+          "desc": "codes are generated in the browser; nothing typed into it \u2014 Wi-Fi passwords included \u2014 leaves the device"
+        },
+        {
+          "title": "The useful kinds",
+          "desc": "link/text, Wi-Fi join, vCard contact, email, SMS, and phone-call codes"
+        },
+        {
+          "title": "No ads, no account, no watermark, no expiry",
+          "desc": "the code you make is the code that keeps working"
+        },
+        {
+          "title": "Private and persistent",
+          "desc": "tailnet-only on the NUC as an OpenRC service (qr-studio)"
+        }
+      ],
+      "url": "projects.html#qr-studio-title"
+    },
+    {
+      "id": "task-qr-studio-title-0",
+      "name": "Client-side only",
+      "type": "task",
+      "parentProject": "QR Studio \u2014 QR Codes Without the Sketchy Website",
+      "parentId": "qr-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "codes are generated in the browser; nothing typed into it \u2014 Wi-Fi passwords included \u2014 leaves the device",
+      "url": "projects.html#qr-studio-title"
+    },
+    {
+      "id": "task-qr-studio-title-1",
+      "name": "The useful kinds",
+      "type": "task",
+      "parentProject": "QR Studio \u2014 QR Codes Without the Sketchy Website",
+      "parentId": "qr-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "link/text, Wi-Fi join, vCard contact, email, SMS, and phone-call codes",
+      "url": "projects.html#qr-studio-title"
+    },
+    {
+      "id": "task-qr-studio-title-2",
+      "name": "No ads, no account, no watermark, no expiry",
+      "type": "task",
+      "parentProject": "QR Studio \u2014 QR Codes Without the Sketchy Website",
+      "parentId": "qr-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the code you make is the code that keeps working",
+      "url": "projects.html#qr-studio-title"
+    },
+    {
+      "id": "task-qr-studio-title-3",
+      "name": "Private and persistent",
+      "type": "task",
+      "parentProject": "QR Studio \u2014 QR Codes Without the Sketchy Website",
+      "parentId": "qr-studio-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tailnet-only on the NUC as an OpenRC service (qr-studio)",
+      "url": "projects.html#qr-studio-title"
+    },
+    {
+      "id": "subscription-tracker-title",
+      "name": "Subscription Tracker \u2014 Renewals That Can\u2019t Sneak Up",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Subscriptions renew quietly and charge loudly. Andrew\u2019s tracker puts every renewal on one sorted board with a countdown, so nothing auto-renews by ambush \u2014 like a calendar that only shows the days money leaves. The actual entries stay private on the tailnet; this listing delib...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Renewal Tracking",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Sorted renewals with countdowns",
+          "desc": "soonest first, days remaining at a glance"
+        },
+        {
+          "title": "7 / 30 / 90-day horizons",
+          "desc": "what renews this week, this month, and this quarter, grouped so planning ahead is one look"
+        },
+        {
+          "title": "Full CRUD, NUC-persisted",
+          "desc": "add, edit, and remove entries; the data lives on the NUC, not in a third-party finance app"
+        },
+        {
+          "title": "Private by construction",
+          "desc": "tailnet-only OpenRC service (subscription-tracker); seeded data is gitignored and never published"
+        }
+      ],
+      "url": "projects.html#subscription-tracker-title"
+    },
+    {
+      "id": "task-subscription-tracker-title-0",
+      "name": "Sorted renewals with countdowns",
+      "type": "task",
+      "parentProject": "Subscription Tracker \u2014 Renewals That Can\u2019t Sneak Up",
+      "parentId": "subscription-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "soonest first, days remaining at a glance",
+      "url": "projects.html#subscription-tracker-title"
+    },
+    {
+      "id": "task-subscription-tracker-title-1",
+      "name": "7 / 30 / 90-day horizons",
+      "type": "task",
+      "parentProject": "Subscription Tracker \u2014 Renewals That Can\u2019t Sneak Up",
+      "parentId": "subscription-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "what renews this week, this month, and this quarter, grouped so planning ahead is one look",
+      "url": "projects.html#subscription-tracker-title"
+    },
+    {
+      "id": "task-subscription-tracker-title-2",
+      "name": "Full CRUD, NUC-persisted",
+      "type": "task",
+      "parentProject": "Subscription Tracker \u2014 Renewals That Can\u2019t Sneak Up",
+      "parentId": "subscription-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "add, edit, and remove entries; the data lives on the NUC, not in a third-party finance app",
+      "url": "projects.html#subscription-tracker-title"
+    },
+    {
+      "id": "task-subscription-tracker-title-3",
+      "name": "Private by construction",
+      "type": "task",
+      "parentProject": "Subscription Tracker \u2014 Renewals That Can\u2019t Sneak Up",
+      "parentId": "subscription-tracker-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tailnet-only OpenRC service (subscription-tracker); seeded data is gitignored and never published",
+      "url": "projects.html#subscription-tracker-title"
+    },
+    {
+      "id": "cert-flashcard-trainer-title",
+      "name": "Cert Flashcard Trainer \u2014 Spaced Repetition for the Next Cert",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew is studying toward his next certification, and flashcards only work if the deck knows what you keep getting wrong. This trainer schedules reviews with an SM-2-lite algorithm \u2014 cards you miss come back sooner, cards you know stretch out \u2014 like a coach who drills your wea...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Study",
+        "Flashcards",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "SM-2-lite scheduling",
+          "desc": "spaced repetition that adapts to each answer instead of a fixed rotation"
+        },
+        {
+          "title": "Network+ starter deck",
+          "desc": "24 cards to begin, with decks and cards fully editable"
+        },
+        {
+          "title": "Weak-topic stats",
+          "desc": "see which topics keep tripping you up, not just a raw score"
+        },
+        {
+          "title": "Import/export",
+          "desc": "decks move in and out as files, so the study material is never trapped in the app"
+        }
+      ],
+      "url": "projects.html#cert-flashcard-trainer-title"
+    },
+    {
+      "id": "task-cert-flashcard-trainer-title-0",
+      "name": "SM-2-lite scheduling",
+      "type": "task",
+      "parentProject": "Cert Flashcard Trainer \u2014 Spaced Repetition for the Next Cert",
+      "parentId": "cert-flashcard-trainer-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "spaced repetition that adapts to each answer instead of a fixed rotation",
+      "url": "projects.html#cert-flashcard-trainer-title"
+    },
+    {
+      "id": "task-cert-flashcard-trainer-title-1",
+      "name": "Network+ starter deck",
+      "type": "task",
+      "parentProject": "Cert Flashcard Trainer \u2014 Spaced Repetition for the Next Cert",
+      "parentId": "cert-flashcard-trainer-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "24 cards to begin, with decks and cards fully editable",
+      "url": "projects.html#cert-flashcard-trainer-title"
+    },
+    {
+      "id": "task-cert-flashcard-trainer-title-2",
+      "name": "Weak-topic stats",
+      "type": "task",
+      "parentProject": "Cert Flashcard Trainer \u2014 Spaced Repetition for the Next Cert",
+      "parentId": "cert-flashcard-trainer-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "see which topics keep tripping you up, not just a raw score",
+      "url": "projects.html#cert-flashcard-trainer-title"
+    },
+    {
+      "id": "task-cert-flashcard-trainer-title-3",
+      "name": "Import/export",
+      "type": "task",
+      "parentProject": "Cert Flashcard Trainer \u2014 Spaced Repetition for the Next Cert",
+      "parentId": "cert-flashcard-trainer-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "decks move in and out as files, so the study material is never trapped in the app",
+      "url": "projects.html#cert-flashcard-trainer-title"
+    },
+    {
+      "id": "voice-recorder-title",
+      "name": "Voice Recorder & Transcriber \u2014 Whisper, On His Own Hardware",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Voice notes are easy to record and painful to search. Andrew\u2019s recorder transcribes them locally with whisper.cpp on the NUC \u2014 no cloud upload of his voice, no per-minute billing. Like a court reporter who lives in the homelab and works for free, just not instantly: transcript...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Recording",
+        "Transcription",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Record in the browser or upload",
+          "desc": "capture on the phone, or drop in an existing audio file"
+        },
+        {
+          "title": "Local whisper.cpp",
+          "desc": "tiny.en for speed, base.en for accuracy \u2014 both on the NUC, nothing sent to a transcription API"
+        },
+        {
+          "title": "Recordings library",
+          "desc": "past recordings and their transcripts kept together, searchable after the fact"
+        },
+        {
+          "title": "Honest timing",
+          "desc": "slower-than-realtime transcription is stated up front with visible job status, per the fleet rule that every action shows progress"
+        }
+      ],
+      "url": "projects.html#voice-recorder-title"
+    },
+    {
+      "id": "task-voice-recorder-title-0",
+      "name": "Record in the browser or upload",
+      "type": "task",
+      "parentProject": "Voice Recorder & Transcriber \u2014 Whisper, On His Own Hardware",
+      "parentId": "voice-recorder-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "capture on the phone, or drop in an existing audio file",
+      "url": "projects.html#voice-recorder-title"
+    },
+    {
+      "id": "task-voice-recorder-title-1",
+      "name": "Local whisper.cpp",
+      "type": "task",
+      "parentProject": "Voice Recorder & Transcriber \u2014 Whisper, On His Own Hardware",
+      "parentId": "voice-recorder-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tiny.en for speed, base.en for accuracy \u2014 both on the NUC, nothing sent to a transcription API",
+      "url": "projects.html#voice-recorder-title"
+    },
+    {
+      "id": "task-voice-recorder-title-2",
+      "name": "Recordings library",
+      "type": "task",
+      "parentProject": "Voice Recorder & Transcriber \u2014 Whisper, On His Own Hardware",
+      "parentId": "voice-recorder-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "past recordings and their transcripts kept together, searchable after the fact",
+      "url": "projects.html#voice-recorder-title"
+    },
+    {
+      "id": "task-voice-recorder-title-3",
+      "name": "Honest timing",
+      "type": "task",
+      "parentProject": "Voice Recorder & Transcriber \u2014 Whisper, On His Own Hardware",
+      "parentId": "voice-recorder-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "slower-than-realtime transcription is stated up front with visible job status, per the fleet rule that every action shows progress",
+      "url": "projects.html#voice-recorder-title"
+    },
+    {
+      "id": "private-pdf-image-toolkit-title",
+      "name": "Private PDF & Image Toolkit \u2014 The Sketchy Converter Sites, Minus the Sketchy",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Merge a PDF, convert a HEIC, OCR a scan \u2014 the internet\u2019s answer is always some upload-your-documents-to-us website. Andrew\u2019s toolkit does it all on the NUC and deletes the files afterward: a paper shredder\u2019s work ethic with a Swiss Army knife\u2019s tool list.",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "PDF",
+        "Image Tools",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "PDF tools",
+          "desc": "merge, split, rotate, and compress, locally"
+        },
+        {
+          "title": "Image conversion",
+          "desc": "format conversion including HEIC, the format iPhones love and everything else tolerates"
+        },
+        {
+          "title": "OCR",
+          "desc": "tesseract (English) turns scans and screenshots into text"
+        },
+        {
+          "title": "Files deleted after",
+          "desc": "uploads are working copies, not a growing archive on someone else\u2019s server"
+        }
+      ],
+      "url": "projects.html#private-pdf-image-toolkit-title"
+    },
+    {
+      "id": "task-private-pdf-image-toolkit-title-0",
+      "name": "PDF tools",
+      "type": "task",
+      "parentProject": "Private PDF & Image Toolkit \u2014 The Sketchy Converter Sites, Minus the Sketchy",
+      "parentId": "private-pdf-image-toolkit-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "merge, split, rotate, and compress, locally",
+      "url": "projects.html#private-pdf-image-toolkit-title"
+    },
+    {
+      "id": "task-private-pdf-image-toolkit-title-1",
+      "name": "Image conversion",
+      "type": "task",
+      "parentProject": "Private PDF & Image Toolkit \u2014 The Sketchy Converter Sites, Minus the Sketchy",
+      "parentId": "private-pdf-image-toolkit-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "format conversion including HEIC, the format iPhones love and everything else tolerates",
+      "url": "projects.html#private-pdf-image-toolkit-title"
+    },
+    {
+      "id": "task-private-pdf-image-toolkit-title-2",
+      "name": "OCR",
+      "type": "task",
+      "parentProject": "Private PDF & Image Toolkit \u2014 The Sketchy Converter Sites, Minus the Sketchy",
+      "parentId": "private-pdf-image-toolkit-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tesseract (English) turns scans and screenshots into text",
+      "url": "projects.html#private-pdf-image-toolkit-title"
+    },
+    {
+      "id": "task-private-pdf-image-toolkit-title-3",
+      "name": "Files deleted after",
+      "type": "task",
+      "parentProject": "Private PDF & Image Toolkit \u2014 The Sketchy Converter Sites, Minus the Sketchy",
+      "parentId": "private-pdf-image-toolkit-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "uploads are working copies, not a growing archive on someone else\u2019s server",
+      "url": "projects.html#private-pdf-image-toolkit-title"
     },
     {
       "id": "bird-id-title",
@@ -9256,6 +9775,300 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "package-tracker-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "task-package-tracker-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "task-package-tracker-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "task-package-tracker-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "task-package-tracker-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "qr-studio-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "task-qr-studio-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "task-qr-studio-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "task-qr-studio-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "task-qr-studio-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "subscription-tracker-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "task-subscription-tracker-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "task-subscription-tracker-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "task-subscription-tracker-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "task-subscription-tracker-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "cert-flashcard-trainer-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "task-cert-flashcard-trainer-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "task-cert-flashcard-trainer-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "task-cert-flashcard-trainer-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "task-cert-flashcard-trainer-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "voice-recorder-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "task-voice-recorder-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "task-voice-recorder-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "task-voice-recorder-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "task-voice-recorder-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "private-pdf-image-toolkit-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "task-private-pdf-image-toolkit-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "task-private-pdf-image-toolkit-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "task-private-pdf-image-toolkit-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "task-private-pdf-image-toolkit-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "bird-id-title",
