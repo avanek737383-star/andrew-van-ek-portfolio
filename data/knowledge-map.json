@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:37:58+00:00",
+  "generatedAt": "2026-12-15T14:38:48+00:00",
   "stats": {
     "totalProjects": 156,
     "totalNodes": 524,
-    "totalLinks": 1066,
+    "totalLinks": 1067,
     "domains": 6,
     "techBridges": 10
   },
@@ -9397,6 +9397,12 @@
     {
       "source": "onefive-jukebox-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "tech-python-fastapi",
       "type": "project-tech",
       "distance": 85
     },
