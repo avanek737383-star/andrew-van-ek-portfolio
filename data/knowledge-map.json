@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T02:01:15+00:00",
+  "generatedAt": "2026-12-15T02:09:33+00:00",
   "stats": {
     "totalProjects": 151,
     "totalNodes": 499,
-    "totalLinks": 1021,
+    "totalLinks": 1022,
     "domains": 6,
     "techBridges": 10
   },
@@ -11513,6 +11513,12 @@
     {
       "source": "fishdepth-marine-chartplotter-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "fishdepth-marine-chartplotter-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
