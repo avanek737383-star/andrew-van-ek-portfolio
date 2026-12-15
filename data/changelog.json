@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T20:17:02+00:00",
-  "sourceHead": "61aeab3c3009cf1cdd610899e2e4c93c70a41a6a",
-  "count": 1663,
+  "generatedAt": "2026-12-15T21:17:01+00:00",
+  "sourceHead": "55984e2adf95f8e54d54a4d4b8e7440ce5e0715f",
+  "count": 1671,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "55984e2adf95f8e54d54a4d4b8e7440ce5e0715f",
+      "date": "2026-12-15T16:16:46-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 804 rendered (SCORE 517/352, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3ba6d461497a20cac120a59001ea43d9bc42598",
+      "date": "2026-12-15T16:03:36-05:00",
+      "subject": "Upgrade All stamp bump both: Mac v1.1.1 (75372e3), Windows v1.1.2 (1560a4f), first-real-run follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "adfde5bdbdf2398bf78c4edf0f53763909b44c32",
+      "date": "2026-12-15T15:55:24-05:00",
+      "subject": "Mac Upgrade All v1.1.0 (41a0103) committed and pushed: bump live line",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c2bdd8815bd8a855c114cdf83c091025bb34978",
+      "date": "2026-12-15T15:49:25-05:00",
+      "subject": "Fold Windows Upgrade All (v1.0.0, f1232a0) into Mac entry, maintenance 877",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8bd11ab839f9df727f368fde24a505bc46930aa9",
+      "date": "2026-12-15T15:41:10-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 802 rendered (SCORE 517/350, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "715f69d223e6d4450d2e9272f021e139d739eb28",
+      "date": "2026-12-15T15:23:27-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 801 rendered (SCORE 517/349, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b72a7f77bc11a64c9d693531020c89769412c231",
+      "date": "2026-12-15T15:22:59-05:00",
+      "subject": "Add Mac Upgrade All project entry (v1.0.0, 85ba206), maintenance 876",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4180f4850239b4f795d6e4923dcb7e018b3a5a3d",
+      "date": "2026-12-15T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "61aeab3c3009cf1cdd610899e2e4c93c70a41a6a",
       "date": "2026-12-15T15:06:02-05:00",
