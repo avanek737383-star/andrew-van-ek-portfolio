@@ -1,11 +1,95 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T02:17:02+00:00",
-  "sourceHead": "9d9024a0021c0812ef42bcbae323e23400abfc51",
-  "count": 1529,
+  "generatedAt": "2026-12-15T03:17:01+00:00",
+  "sourceHead": "d93070a67ba4289aaa27306863661935b645ebb9",
+  "count": 1543,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d93070a67ba4289aaa27306863661935b645ebb9",
+      "date": "2026-12-14T22:01:07-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 747 rendered (SCORE 475/341, EDM 481/406)",
+      "category": "Feature"
+    },
+    {
+      "sha": "645cad00a1f504dc6700328349a56736536d24c8",
+      "date": "2026-12-14T21:45:02-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 746 rendered (SCORE 475/341, EDM 481/405)",
+      "category": "Feature"
+    },
+    {
+      "sha": "547454408c7ba78a0ac7c0da3bb78d625a02602c",
+      "date": "2026-12-14T21:40:50-05:00",
+      "subject": "Flappy correction follow-ups: native leg restored to renew-all.sh (3 legs), web service is backup",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "834b8587a7a0adec8b20f10d136c384a61ad6756",
+      "date": "2026-12-14T21:31:29-05:00",
+      "subject": "ClearCast v1.0.0 + Koi Pond v1.1.0 follow-ups (02317fb, 280f27e): aligned headers, top-view-only pond",
+      "category": "Feature"
+    },
+    {
+      "sha": "e8738148710fc2de8821456ed3aba8a025d8d1f1",
+      "date": "2026-12-14T21:31:14-05:00",
+      "subject": "Flappy Bird web service entry (f1c2b7c) + launcher 23 services v1.0.5 (d9dd32e) + sideloading graduation follow-up; maintenance 868",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3072d51a65a427c1a757513e09cc26e2cfd0c662",
+      "date": "2026-12-14T21:29:23-05:00",
+      "subject": "Slideshow v1.1.0 follow-up (24f2625): share and QR retire, Remove Photo centered, Start Music aligned",
+      "category": "Feature"
+    },
+    {
+      "sha": "7c6906d75e2e2fd82135bb8ad8cf6a066a28ad1c",
+      "date": "2026-12-14T21:28:21-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 745 rendered (SCORE 475/341, EDM 481/404)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cde89c061ebfb138197ae6ffd2bf3806134ae094",
+      "date": "2026-12-14T21:26:21-05:00",
+      "subject": "SatTrack 3D v1.2.0 follow-up (5d490d6): honest loading %, fat-finger satellites, aligned title, solid orbit with arrows",
+      "category": "Feature"
+    },
+    {
+      "sha": "bb3a54b8ab7ad2722b0c84ef233839a27db7de1a",
+      "date": "2026-12-14T21:21:51-05:00",
+      "subject": "CellRadar v1.1.0 + Duino webminer v1.0.0 follow-ups (37a1653, 7f4e37b); scrub exposed mining key",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c6fb5a939864c87915e7c30c97f8b28c5bcdbdf",
+      "date": "2026-12-14T21:20:40-05:00",
+      "subject": "Launcher scroll-lock + Bible Hub embedded header follow-ups (f7f3f8e, 080bf0a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f8075b5554b78db4413851b391c7db1a10b8b87b",
+      "date": "2026-12-14T21:19:21-05:00",
+      "subject": "Donkey mobile header follow-up (9845e6b)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "5a1e135f3e76789a8dd40a531acbb03f79bee680",
+      "date": "2026-12-14T21:18:35-05:00",
+      "subject": "SatTrack follow-up: reload/filters removed, header clears Awake overlay (v1.1.0, b21ae77)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5293c3a0f6422d3e5a50a9bbbd1cf709d939477a",
+      "date": "2026-12-14T21:17:35-05:00",
+      "subject": "SkyTrack follow-up: Scan/Reload removed, GitHub repo + v1.0.0 (88dad21)",
+      "category": "Feature"
+    },
+    {
+      "sha": "916f068ff1395819fb8d9b09b0704251b732810c",
+      "date": "2026-12-14T21:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "9d9024a0021c0812ef42bcbae323e23400abfc51",
       "date": "2026-12-14T21:14:19-05:00",
