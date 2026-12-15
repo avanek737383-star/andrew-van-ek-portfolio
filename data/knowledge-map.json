@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T02:22:13+00:00",
+  "generatedAt": "2026-12-15T02:30:58+00:00",
   "stats": {
-    "totalProjects": 151,
-    "totalNodes": 499,
-    "totalLinks": 1024,
+    "totalProjects": 152,
+    "totalNodes": 504,
+    "totalLinks": 1033,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "flappy-bird-web-title",
+      "name": "Flappy Bird Web Service \u2014 One Less App to Re-Sign Every Week",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 14, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew\u2019s idea, December 14, 2026, in his words: \u201csince that\u2019s github couldn\u2019t we just project-ize it and make it persistent app service for the new apps home page? one less app I\u2019d have to re-add.\u201d The sideloaded Flappy Bird recreation was living on the seven-day provisioning ...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Canvas",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Tap, click, or Space to flap",
+          "desc": "through the pipes; score on screen, best score kept in localStorage, medals for the runs worth bragging about"
+        },
+        {
+          "title": "All-original canvas art and code",
+          "desc": "\u2014 the bird, clouds, and hills are drawn in code, no ripped assets; the beeps are WebAudio, generated on the fly"
+        },
+        {
+          "title": "Born launcher-native",
+          "desc": "no fullscreen or keep-awake duplicates (the Service Launcher\u2019s master Awake toggle covers it), and the header clears the launcher\u2019s Awake/\u2715 ..."
+        },
+        {
+          "title": "Persistent and self-healing",
+          "desc": "an OpenRC service (flappy-bird-web) on the NUC with auto-restart, behind Tailscale Serve HTTPS \u2014 tailnet-only, no accounts, no ads"
+        }
+      ],
+      "url": "projects.html#flappy-bird-web-title"
+    },
+    {
+      "id": "task-flappy-bird-web-title-0",
+      "name": "Tap, click, or Space to flap",
+      "type": "task",
+      "parentProject": "Flappy Bird Web Service \u2014 One Less App to Re-Sign Every Week",
+      "parentId": "flappy-bird-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "through the pipes; score on screen, best score kept in localStorage, medals for the runs worth bragging about",
+      "url": "projects.html#flappy-bird-web-title"
+    },
+    {
+      "id": "task-flappy-bird-web-title-1",
+      "name": "All-original canvas art and code",
+      "type": "task",
+      "parentProject": "Flappy Bird Web Service \u2014 One Less App to Re-Sign Every Week",
+      "parentId": "flappy-bird-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "\u2014 the bird, clouds, and hills are drawn in code, no ripped assets; the beeps are WebAudio, generated on the fly",
+      "url": "projects.html#flappy-bird-web-title"
+    },
+    {
+      "id": "task-flappy-bird-web-title-2",
+      "name": "Born launcher-native",
+      "type": "task",
+      "parentProject": "Flappy Bird Web Service \u2014 One Less App to Re-Sign Every Week",
+      "parentId": "flappy-bird-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "no fullscreen or keep-awake duplicates (the Service Launcher\u2019s master Awake toggle covers it), and the header clears the launcher\u2019s Awake/\u2715 ...",
+      "url": "projects.html#flappy-bird-web-title"
+    },
+    {
+      "id": "task-flappy-bird-web-title-3",
+      "name": "Persistent and self-healing",
+      "type": "task",
+      "parentProject": "Flappy Bird Web Service \u2014 One Less App to Re-Sign Every Week",
+      "parentId": "flappy-bird-web-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "an OpenRC service (flappy-bird-web) on the NUC with auto-restart, behind Tailscale Serve HTTPS \u2014 tailnet-only, no accounts, no ads",
+      "url": "projects.html#flappy-bird-web-title"
     },
     {
       "id": "graduation-photo-creation-title",
@@ -8828,6 +8914,60 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "flappy-bird-web-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "task-flappy-bird-web-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "task-flappy-bird-web-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "task-flappy-bird-web-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "task-flappy-bird-web-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "flappy-bird-web-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "graduation-photo-creation-title",
