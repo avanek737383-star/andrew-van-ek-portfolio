@@ -1,11 +1,95 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T23:45:45+00:00",
-  "sourceHead": "feed43c0710494738c985e5e9ddb903ae6b92200",
-  "count": 1490,
+  "generatedAt": "2026-12-15T00:17:02+00:00",
+  "sourceHead": "c27d9870847258fb34bba32214e0ba4ac84791a7",
+  "count": 1504,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c27d9870847258fb34bba32214e0ba4ac84791a7",
+      "date": "2026-12-14T19:15:55-05:00",
+      "subject": "Phone AI follow-up Dec 14 evening: duplicate wait_for_response race fixed with idempotent replay, hold music generation-only, end-call variants + greeting, owner-only dual-channel recording",
+      "category": "Local AI"
+    },
+    {
+      "sha": "3f24e128bd5df4ee694dccdc5b294134aa4a104e",
+      "date": "2026-12-14T19:15:06-05:00",
+      "subject": "Update live Tiny Packet Donkey counters: {\"clicks_sent\": 4, \"images_returned\": 3, \"commands_sent\": 0}",
+      "category": "Feature"
+    },
+    {
+      "sha": "fd61425b09e29e71f8df1afcfe83ab0745e21b54",
+      "date": "2026-12-14T19:13:34-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "99bb57215d2789c8a2fbc06bb3f64cb55f469ad9",
+      "date": "2026-12-14T19:13:28-05:00",
+      "subject": "Update live Scam Defense telemetry: 586 calls, 378m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "d77d2cc4aa46ddb5c9d8f198b2103bda85117e7d",
+      "date": "2026-12-14T19:05:10-05:00",
+      "subject": "Donkey screenshot overlay gallery #348, maintenance 867 (ec3da18, 77ebebf)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7753aef7e7e145301094b5632ec7a93b3b85b226",
+      "date": "2026-12-14T19:04:33-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 736 rendered (SCORE 459/341, EDM 466/395)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4b3839a57bf4d7657ac16f464e56222c665f6d7d",
+      "date": "2026-12-14T19:02:20-05:00",
+      "subject": "Scam Defense follow-up: voicemail prompt loop, captions during beep wait, nonblocking empty bin (55eb61b) \u2014 Dec 14, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "d8d57038c07396966dd6689c7034cf0d37717a0c",
+      "date": "2026-12-14T19:00:07-05:00",
+      "subject": "Update live Tiny Packet Donkey counters: {\"clicks_sent\": 1, \"images_returned\": 1, \"commands_sent\": 0}",
+      "category": "Feature"
+    },
+    {
+      "sha": "3102a6864c16ef5041934ec1c21fe9720c9c5680",
+      "date": "2026-12-14T18:54:39-05:00",
+      "subject": "Rebuild search index after rebase",
+      "category": "Feature"
+    },
+    {
+      "sha": "d6379bd1816c35e3cac60fceabf559eb18b0ee22",
+      "date": "2026-12-14T18:54:36-05:00",
+      "subject": "Scam Defense follow-up: voicemail transcript labels, listen-first answer wait, Call Target unlock (f67b2fc, f1c0cd2) \u2014 Dec 14, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "4b16d6f129d795b13a52c2e0b6481c2f0566fdda",
+      "date": "2026-12-14T18:52:29-05:00",
+      "subject": "Scam Defense follow-up: one-shot carousel swipe, smooth motion, +50% test/call volume, disconnected auto-bin (4a2ec6f) \u2014 Dec 14, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "5eb39ceee25b3111cd2c96ac5eeff2c837aa083e",
+      "date": "2026-12-14T18:48:31-05:00",
+      "subject": "Scam Defense follow-up: longer quiet breaths + silent-answer classification (613769a, 1f0169c) \u2014 Dec 14, 2026",
+      "category": "Feature"
+    },
+    {
+      "sha": "4925187350406a36d5af03970fff2db58144e790",
+      "date": "2026-12-14T18:48:45-05:00",
+      "subject": "Update live Gemini song counts: 925 created, 735 rendered (SCORE 459/341, EDM 466/394)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dd43e6ffba9e5b1dd1dd018aa769b52d99ce0fd8",
+      "date": "2026-12-14T18:45:45-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "feed43c0710494738c985e5e9ddb903ae6b92200",
       "date": "2026-12-14T18:42:41-05:00",
