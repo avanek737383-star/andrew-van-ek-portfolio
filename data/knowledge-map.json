@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:14:50+00:00",
+  "generatedAt": "2026-12-15T02:19:04+00:00",
   "stats": {
     "totalProjects": 151,
     "totalNodes": 499,
@@ -4802,7 +4802,7 @@
         },
         {
           "title": "Ergonomic Earth Controls",
-          "desc": "Features gentle inertial auto-rotation that gracefully pauses upon user touch or mouse interaction, a touch-friendly satellite roster drawer..."
+          "desc": "Features gentle inertial auto-rotation that gracefully pauses upon user touch or mouse interaction and a touch-friendly satellite roster dra..."
         }
       ],
       "url": "projects.html#sattrack-3d-globe-title"
@@ -4852,7 +4852,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Features gentle inertial auto-rotation that gracefully pauses upon user touch or mouse interaction, a touch-friendly satellite roster drawer...",
+      "summary": "Features gentle inertial auto-rotation that gracefully pauses upon user touch or mouse interaction and a touch-friendly satellite roster dra...",
       "url": "projects.html#sattrack-3d-globe-title"
     },
     {
