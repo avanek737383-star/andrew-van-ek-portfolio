@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:23:10+00:00",
+  "generatedAt": "2026-12-15T14:27:05+00:00",
   "stats": {
-    "totalProjects": 154,
-    "totalNodes": 514,
-    "totalLinks": 1049,
+    "totalProjects": 155,
+    "totalNodes": 519,
+    "totalLinks": 1057,
     "domains": 6,
     "techBridges": 10
   },
@@ -498,6 +498,92 @@
       "color": "#facc15",
       "summary": "an OpenRC service (speed-check) on the NUC with auto-restart, behind Tailscale Serve HTTPS \u2014 tailnet-only",
       "url": "projects.html#speed-check-title"
+    },
+    {
+      "id": "onefive-jukebox-title",
+      "name": "ONEFIVE Jukebox \u2014 The Whole Library, Streamed, No Phone Copies",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew\u2019s library is 5,000+ songs living on ONEFIVE, and getting any of it onto his phone meant copying files over by hand, one batch at a time. His verdict on the fix, December 15, 2026: \u201cTHIS COULD BE PERFECT SO I STOP HAVING TO COPY EVERY SINGLE FILE TO MY PHONE MANUALLY.\u201d S...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Music Streaming",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "5,233 songs, 19 shelves",
+          "desc": "the top folders are the browsing shelves (Study Music, Purchased Songs, VGM, Workout\u2026) \u2014 the same folders Andrew mirrored into the Genre tag..."
+        },
+        {
+          "title": "Search, shuffle, favorites",
+          "desc": "search title/artist/folder, shuffle a shelf or the whole library, heart favorites, sleep timer, repeat modes \u2014 the everyday streaming-app mo..."
+        },
+        {
+          "title": "Real streaming",
+          "desc": "HTTP Range support so iOS Safari can seek and resume; lock-screen controls via Media Session; installable to the Home Screen for background ..."
+        },
+        {
+          "title": "Tags without the wait",
+          "desc": "title/artist/album/duration/cover art are read in a background indexer with honest progress in the header, because a full tag scan of 5,000 ..."
+        }
+      ],
+      "url": "projects.html#onefive-jukebox-title"
+    },
+    {
+      "id": "task-onefive-jukebox-title-0",
+      "name": "5,233 songs, 19 shelves",
+      "type": "task",
+      "parentProject": "ONEFIVE Jukebox \u2014 The Whole Library, Streamed, No Phone Copies",
+      "parentId": "onefive-jukebox-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the top folders are the browsing shelves (Study Music, Purchased Songs, VGM, Workout\u2026) \u2014 the same folders Andrew mirrored into the Genre tag...",
+      "url": "projects.html#onefive-jukebox-title"
+    },
+    {
+      "id": "task-onefive-jukebox-title-1",
+      "name": "Search, shuffle, favorites",
+      "type": "task",
+      "parentProject": "ONEFIVE Jukebox \u2014 The Whole Library, Streamed, No Phone Copies",
+      "parentId": "onefive-jukebox-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "search title/artist/folder, shuffle a shelf or the whole library, heart favorites, sleep timer, repeat modes \u2014 the everyday streaming-app mo...",
+      "url": "projects.html#onefive-jukebox-title"
+    },
+    {
+      "id": "task-onefive-jukebox-title-2",
+      "name": "Real streaming",
+      "type": "task",
+      "parentProject": "ONEFIVE Jukebox \u2014 The Whole Library, Streamed, No Phone Copies",
+      "parentId": "onefive-jukebox-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "HTTP Range support so iOS Safari can seek and resume; lock-screen controls via Media Session; installable to the Home Screen for background ...",
+      "url": "projects.html#onefive-jukebox-title"
+    },
+    {
+      "id": "task-onefive-jukebox-title-3",
+      "name": "Tags without the wait",
+      "type": "task",
+      "parentProject": "ONEFIVE Jukebox \u2014 The Whole Library, Streamed, No Phone Copies",
+      "parentId": "onefive-jukebox-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "title/artist/album/duration/cover art are read in a background indexer with honest progress in the header, because a full tag scan of 5,000 ...",
+      "url": "projects.html#onefive-jukebox-title"
     },
     {
       "id": "watch-wake-title",
@@ -9128,6 +9214,54 @@
     },
     {
       "source": "speed-check-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "onefive-jukebox-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "task-onefive-jukebox-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "task-onefive-jukebox-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "task-onefive-jukebox-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "task-onefive-jukebox-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
       "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
