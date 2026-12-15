@@ -1,11 +1,137 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T14:17:01+00:00",
-  "sourceHead": "6f1b02867d36f6ac1a73862a92d5759c2637c469",
-  "count": 1595,
+  "generatedAt": "2026-12-15T15:17:02+00:00",
+  "sourceHead": "3497192c6a7f357be99e7a7aff26310e5145bd7b",
+  "count": 1616,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "3497192c6a7f357be99e7a7aff26310e5145bd7b",
+      "date": "2026-12-15T10:16:22-05:00",
+      "subject": "Music Library follow-up: Heyboer 2_0 folded into core shelves (1b16b35)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3402774be902402cbe58d6ee9f1011de743c33a7",
+      "date": "2026-12-15T10:12:38-05:00",
+      "subject": "Music Library follow-up: VGM shelf loses Google Drive suffix (dda61ea)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "54c3ffdedea7c25562aba08e656c2a3478b852be",
+      "date": "2026-12-15T10:05:02-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 785 rendered (SCORE 517/341, EDM 524/444)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5a0834591afef5e232d13ab3abdfc41b9b1e8d3b",
+      "date": "2026-12-15T09:56:43-05:00",
+      "subject": "ONEFIVE Jukebox Study Music metadata follow-up (v1.2.2-v1.2.3 810a91e/46b5a1a/2e5b3a7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f4ede9b870e8ab0b49b84d0550cfc29e625d930f",
+      "date": "2026-12-15T09:55:10-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Load more (2 of 2) button hidden fix (jukebox c7aec3b, v1.2.3)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "418ffce4f15978e535ca8858d6f8f192b2858571",
+      "date": "2026-12-15T09:54:26-05:00",
+      "subject": "ONEFIVE Jukebox favicon follow-up (v1.2.1 5a89adb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d161ed6217ecae6ab4b37b869ea87adf816c7d5f",
+      "date": "2026-12-15T09:53:22-05:00",
+      "subject": "ONEFIVE follow-up: Study Music shelf for Gemini songs, Tahoe ISO deleted",
+      "category": "Feature"
+    },
+    {
+      "sha": "3deebb874215c211b85922edc4d131bb07aaed83",
+      "date": "2026-12-15T09:48:07-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 784 rendered (SCORE 517/341, EDM 524/443)",
+      "category": "Feature"
+    },
+    {
+      "sha": "86455a5fcce23f9a530a27ae94c1c8f3348f8487",
+      "date": "2026-12-15T09:47:02-05:00",
+      "subject": "Scam Defense Dashboard follow-up: ten-second hangups, callback message waits for quiet (dashboard e5b47de)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e37b0b00ca16f3fe2900b7fe2b483e38422f7043",
+      "date": "2026-12-15T09:46:08-05:00",
+      "subject": "Scam Defense Dashboard follow-up: full-mailbox purge had already worked, banner now names the case (dashboard 8b687de)",
+      "category": "Feature"
+    },
+    {
+      "sha": "789cd1eca7bde1bbe810be65ea19faa7447a6a55",
+      "date": "2026-12-15T09:40:21-05:00",
+      "subject": "ONEFIVE Jukebox album art filler follow-up (v1.2.0 8fc86ea)",
+      "category": "Feature"
+    },
+    {
+      "sha": "18a9a0e70292966c932f007c8edfa78469ae1671",
+      "date": "2026-12-15T09:38:37-05:00",
+      "subject": "Six tailnet tools launch: Package/QR/Subscription/Cert/Voice/PDF entries, launcher 33 services v1.0.10 (99838d0); maintenance 875",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b402225f3a5131479747de803b38c761242b275b",
+      "date": "2026-12-15T09:38:52-05:00",
+      "subject": "ONEFIVE Jukebox Christmas metadata follow-up (4aa613a, v1.1.0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7912e054cbc232efc980fd39851291722be1fdf1",
+      "date": "2026-12-15T09:37:50-05:00",
+      "subject": "Bird ID launch: unlimited sound + photo identification, launcher at 27 services (maintenance 874)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7fbc3933c5d9a2f7332389d834d7c638ec9eade7",
+      "date": "2026-12-15T09:36:47-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "b89f3cdcab8b6214ce07371eb85667792ef96beb",
+      "date": "2026-12-15T09:36:38-05:00",
+      "subject": "Update live Scam Defense telemetry: 554 calls, 360m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "0a6d5427b2ced26e293ce10606b1bc591fea750e",
+      "date": "2026-12-15T09:36:01-05:00",
+      "subject": "SMS follow-ups answer directly: bare question asked, topic context-only (Dec 15)",
+      "category": "Feature"
+    },
+    {
+      "sha": "872c1f108194463dc55511be5d4bacc69019ca05",
+      "date": "2026-12-15T09:31:17-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 783 rendered (SCORE 517/341, EDM 524/442)",
+      "category": "Feature"
+    },
+    {
+      "sha": "35d5936d1464d6b3a796c450f0e9e9c2d88fbd6f",
+      "date": "2026-12-15T09:26:26-05:00",
+      "subject": "ONEFIVE Jukebox launch: stream the library, launcher at 26 services (maintenance 873)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "19aed597a1ca88ad6407287eaf3a8ed9e0eb1f03",
+      "date": "2026-12-15T09:24:10-05:00",
+      "subject": "Speed Check web service entry (2bc8286) + launcher 25 services v1.0.7 (1305ce8); maintenance 872",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c2ef1066b12d97e4bb8d642573837bcf60dfb787",
+      "date": "2026-12-15T09:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "6f1b02867d36f6ac1a73862a92d5759c2637c469",
       "date": "2026-12-15T09:16:04-05:00",
