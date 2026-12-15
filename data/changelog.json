@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T13:17:01+00:00",
-  "sourceHead": "f82de23a979a2142570a5f26c69354d0ea610e90",
-  "count": 1583,
+  "generatedAt": "2026-12-15T14:17:01+00:00",
+  "sourceHead": "6f1b02867d36f6ac1a73862a92d5759c2637c469",
+  "count": 1595,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "6f1b02867d36f6ac1a73862a92d5759c2637c469",
+      "date": "2026-12-15T09:16:04-05:00",
+      "subject": "SMS ignore-links follow-up: text yourself a link, AI looks the other way",
+      "category": "Local AI"
+    },
+    {
+      "sha": "96ca3d92abd741de8ff3038b840f20463accafa1",
+      "date": "2026-12-15T09:14:21-05:00",
+      "subject": "Watch Wake correction: gold sun, screen still sleeps on Watch (v1.0.1 c989f89)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3f899e3b65dd5207546ec95f528c46178187d861",
+      "date": "2026-12-15T09:14:28-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 782 rendered (SCORE 517/341, EDM 524/441)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4ffdae3fbfcd9c16454d9c3ab7c3e90196d89709",
+      "date": "2026-12-15T09:12:45-05:00",
+      "subject": "Watch Wake completed: works on the Watch, stays tailnet-only",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3979c0669c5a16ecbabc15ad7f419d3a05619e6",
+      "date": "2026-12-15T09:02:01-05:00",
+      "subject": "Watch Wake web service entry (9d7dbc3) + launcher 24 services v1.0.6 (61bdc89); maintenance 871",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "12426680401cb31dc06fa94fbb037e4ecbd1d9ff",
+      "date": "2026-12-15T08:54:48-05:00",
+      "subject": "Gallery: WatchMouse developer-trust prompt, email/team ID blurred; sideloading follow-up; maintenance 870",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4364776670dc5630a4cd2774b8e0b9e08885fc6a",
+      "date": "2026-12-15T08:57:46-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 781 rendered (SCORE 517/341, EDM 524/440)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8a9392b5f3a78fa24a293ba2e6c570318fadf9c6",
+      "date": "2026-12-15T08:52:04-05:00",
+      "subject": "SMS privacy page: AI context window updated 24-hour to 90 days; maintenance 869",
+      "category": "Local AI"
+    },
+    {
+      "sha": "a4b2e02265c334414c5e52891d7a18186289cb8a",
+      "date": "2026-12-15T08:45:39-05:00",
+      "subject": "SMS AI follow-up: context retention extended to 90 days at Andrews request - Dec 15, 2026",
+      "category": "Local AI"
+    },
+    {
+      "sha": "5ca8f714857d7057bda9277015b3d8ceed8a4151",
+      "date": "2026-12-15T08:24:55-05:00",
+      "subject": "SMS AI follow-up: multi-day context retained 30 days, elliptical follow-ups inherit topic \u2014 Dec 15, 2026",
+      "category": "Local AI"
+    },
+    {
+      "sha": "9c97bb1b35276cf22626fcaf1ef211f8b5adc23a",
+      "date": "2026-12-15T08:22:19-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 779 rendered (SCORE 517/341, EDM 524/438)",
+      "category": "Feature"
+    },
+    {
+      "sha": "be612a6b08ee09d2f137bb3eda33593923474945",
+      "date": "2026-12-15T08:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "f82de23a979a2142570a5f26c69354d0ea610e90",
       "date": "2026-12-15T08:05:37-05:00",
