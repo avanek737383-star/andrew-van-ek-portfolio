@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T17:17:02+00:00",
-  "sourceHead": "bf06afa3ac0b2b555c45268ee3b91d5e6e4bfd14",
-  "count": 1647,
+  "generatedAt": "2026-12-15T18:17:02+00:00",
+  "sourceHead": "60d1949a08dadcf5e4c9c9587c5f9341302f6044",
+  "count": 1654,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "60d1949a08dadcf5e4c9c9587c5f9341302f6044",
+      "date": "2026-12-15T13:04:46-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 793 rendered (SCORE 517/341, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f41a2ac83e2cc2c77ad23a62f97b2d830d3d8e06",
+      "date": "2026-12-15T12:48:06-05:00",
+      "subject": "Service Launcher + Speed Check follow-ups: alphabetical hub (3beb752), honest tachometer v2 (429df50)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b0778534181f278f6d762fd3a2f08da64fec009d",
+      "date": "2026-12-15T12:48:00-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 792 rendered (SCORE 517/341, EDM 524/451)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e32f16e67d2899207a57cb16ab5d5e561c058578",
+      "date": "2026-12-15T12:31:17-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 791 rendered (SCORE 517/341, EDM 524/450)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e3589aa0498faefe5444554736a4d102e872599b",
+      "date": "2026-12-15T12:31:05-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "8e9771f3fd94875c89d1eec75f0043def6a587a3",
+      "date": "2026-12-15T12:30:58-05:00",
+      "subject": "Update live Scam Defense telemetry: 557 calls, 360m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "57c4c58542517d5c649a7b84032fe6066fbf60e5",
+      "date": "2026-12-15T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "bf06afa3ac0b2b555c45268ee3b91d5e6e4bfd14",
       "date": "2026-12-15T12:14:37-05:00",
