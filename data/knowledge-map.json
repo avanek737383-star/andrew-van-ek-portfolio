@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:51:36+00:00",
+  "generatedAt": "2026-12-15T20:22:37+00:00",
   "stats": {
-    "totalProjects": 162,
-    "totalNodes": 554,
-    "totalLinks": 1117,
+    "totalProjects": 163,
+    "totalNodes": 559,
+    "totalLinks": 1152,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,91 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "mac-upgrade-all-title",
+      "name": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "type": "project",
+      "domain": "embedded-hardware",
+      "domainName": "Embedded Hardware & Mobile",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "On Windows, Andrew can type one command \u2014 winget upgrade --all --include-unknown \u2014 and walk away while everything updates. On his Mac there was no single equivalent: Homebrew formulae, Homebrew casks, Mac App Store apps, macOS itself, and a long tail of self-updating apps each...",
+      "tech": [
+        "Shell Script",
+        "Homebrew",
+        "Mac App Store"
+      ],
+      "tasks": [
+        {
+          "title": "Every channel, in order",
+          "desc": "brew update, brew upgrade --formula, brew upgrade --cask --greedy (the --greedy flag is the --include-unknown analog \u2014 it also upgrades cask..."
+        },
+        {
+          "title": "macOS updates are listed, never sprung on him",
+          "desc": "softwareupdate --list shows what Apple is offering; installing asks first, --yes alone never installs a macOS update, and only an explicit -..."
+        },
+        {
+          "title": "Self-updating apps inventoried honestly",
+          "desc": "apps that update through Sparkle feeds (SUFeedURL) or vendor updaters are listed by name, because no CLI can force those updates \u2014 the scrip..."
+        },
+        {
+          "title": "Visible, forgiving, logged",
+          "desc": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, press Enter and the ..."
+        }
+      ],
+      "url": "projects.html#mac-upgrade-all-title"
+    },
+    {
+      "id": "task-mac-upgrade-all-title-0",
+      "name": "Every channel, in order",
+      "type": "task",
+      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentId": "mac-upgrade-all-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "brew update, brew upgrade --formula, brew upgrade --cask --greedy (the --greedy flag is the --include-unknown analog \u2014 it also upgrades cask...",
+      "url": "projects.html#mac-upgrade-all-title"
+    },
+    {
+      "id": "task-mac-upgrade-all-title-1",
+      "name": "macOS updates are listed, never sprung on him",
+      "type": "task",
+      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentId": "mac-upgrade-all-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "softwareupdate --list shows what Apple is offering; installing asks first, --yes alone never installs a macOS update, and only an explicit -...",
+      "url": "projects.html#mac-upgrade-all-title"
+    },
+    {
+      "id": "task-mac-upgrade-all-title-2",
+      "name": "Self-updating apps inventoried honestly",
+      "type": "task",
+      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentId": "mac-upgrade-all-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "apps that update through Sparkle feeds (SUFeedURL) or vendor updaters are listed by name, because no CLI can force those updates \u2014 the scrip...",
+      "url": "projects.html#mac-upgrade-all-title"
+    },
+    {
+      "id": "task-mac-upgrade-all-title-3",
+      "name": "Visible, forgiving, logged",
+      "type": "task",
+      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentId": "mac-upgrade-all-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, press Enter and the ...",
+      "url": "projects.html#mac-upgrade-all-title"
     },
     {
       "id": "package-tracker-title",
@@ -9776,6 +9861,54 @@
   ],
   "links": [
     {
+      "source": "domain-embedded-hardware",
+      "target": "mac-upgrade-all-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "task-mac-upgrade-all-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "task-mac-upgrade-all-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "task-mac-upgrade-all-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "task-mac-upgrade-all-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-ai-agents",
       "target": "package-tracker-title",
       "type": "domain-project",
@@ -9814,6 +9947,18 @@
     {
       "source": "package-tracker-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "package-tracker-title",
+      "target": "tech-docker-containers",
       "type": "project-tech",
       "distance": 85
     },
@@ -9867,6 +10012,18 @@
     },
     {
       "source": "qr-studio-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "qr-studio-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "qr-studio-title",
       "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
@@ -9915,7 +10072,25 @@
     },
     {
       "source": "subscription-tracker-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "subscription-tracker-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "subscription-tracker-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -9963,7 +10138,25 @@
     },
     {
       "source": "cert-flashcard-trainer-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cert-flashcard-trainer-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -10011,7 +10204,31 @@
     },
     {
       "source": "voice-recorder-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "voice-recorder-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -10060,6 +10277,18 @@
     {
       "source": "private-pdf-image-toolkit-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "private-pdf-image-toolkit-title",
+      "target": "tech-docker-containers",
       "type": "project-tech",
       "distance": 85
     },
@@ -10119,6 +10348,12 @@
     },
     {
       "source": "bird-id-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "bird-id-title",
       "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
@@ -10167,7 +10402,25 @@
     },
     {
       "source": "speed-check-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -10227,7 +10480,19 @@
     },
     {
       "source": "onefive-jukebox-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -10444,6 +10709,12 @@
     {
       "source": "service-launcher-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "service-launcher-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
@@ -10774,6 +11045,12 @@
     {
       "source": "music-reorganization-overhaul-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "music-reorganization-overhaul-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
@@ -11416,6 +11693,18 @@
     {
       "source": "ad-free-decibel-meter-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-docker-containers",
       "type": "project-tech",
       "distance": 85
     },
@@ -13090,6 +13379,12 @@
     {
       "source": "cellradar-directional-hunter-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cellradar-directional-hunter-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
