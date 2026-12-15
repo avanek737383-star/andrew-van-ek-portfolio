@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T00:15:38+00:00",
+  "generatedAt": "2026-12-15T01:44:36+00:00",
   "stats": {
     "totalProjects": 151,
     "totalNodes": 499,
-    "totalLinks": 1017,
+    "totalLinks": 1019,
     "domains": 6,
     "techBridges": 10
   },
@@ -8590,7 +8590,7 @@
       "domainName": "AI & Agentic Systems",
       "status": "completed",
       "statusLabel": "Live Prototype Hotline",
-      "date": "November 26, 2026",
+      "date": "December 14, 2026",
       "val": 24,
       "color": "#c084fc",
       "summary": "I built a dedicated personal telephone gateway that connects real cellular and landline telephone calls directly to local artificial intelligence models running inside my homelab. Originally conceived as a multi-tier menu requiring PIN authentication to route calls to either G...",
@@ -9892,7 +9892,19 @@
     },
     {
       "source": "ad-free-decibel-meter-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
     },
