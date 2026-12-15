@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T02:20:57+00:00",
+  "generatedAt": "2026-12-15T02:22:13+00:00",
   "stats": {
     "totalProjects": 151,
     "totalNodes": 499,
-    "totalLinks": 1023,
+    "totalLinks": 1024,
     "domains": 6,
     "techBridges": 10
   },
@@ -12329,6 +12329,12 @@
     {
       "source": "samsung-s4mini-duco-miner-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "samsung-s4mini-duco-miner-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
