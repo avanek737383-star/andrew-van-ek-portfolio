@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 349 Workbench Captures across 6 Curated Categories
+ * - 350 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "touch-id-sudo",
+        title: "One Fingerprint Instead of a Password \u2014 Touch ID sudo Goes Live \u2014 December 15, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-15/touch-id-sudo.jpg",
+        thumb: "images/gallery/additions-2026-12-15/touch-id-sudo-thumb.jpg",
+        downloadFilename: "touch-id-sudo-2026-12-15.jpg",
+        tags: ["macOS", "Touch ID", "sudo", "PAM", "Terminal", "Mac Updater"],
+        summary: "December 15, 2026, 4:11 PM: the moment sudo stopped asking for a typed password. During the first real Mac Updater run, the App Store step prompted for the admin password, which raised the obvious question \u2014 can the script just store it? No: a stored sudo password is readable by anything running as Andrew. The secure answer was already half-installed. Copying Apple\u2019s own sudo_local template into place and uncommenting its pam_tid line turned every future sudo prompt into a fingerprint tap, proven seconds later by sudo whoami popping this Touch ID dialog. The username and device name in the Terminal title and prompts are blurred in the published copy.",
+        sandboxObservation: "A Terminal window shows the three setup commands \u2014 copy the sudo_local template, uncomment the auth line with sed, clear cached credentials with sudo -k \u2014 followed by sudo whoami. Over it sits the system dialog: a fingerprint icon and the text \u201Csudo is trying to execute a command as administrator. Touch ID or enter your password to continue with sudo.\u201D Username and device name are blurred wherever they appear.",
+        technicalBreakdown: "macOS ships the pieces for Touch ID sudo but leaves them off: /etc/pam.d/sudo already includes a sudo_local file that does not exist until you create it from Apple\u2019s template, specifically so the setting survives macOS updates. Uncommenting its auth sufficient pam_tid.so line adds fingerprint authentication ahead of the password prompt, with password fallback if Touch ID fails. It deliberately does not work over SSH \u2014 no fingerprint reader on that path \u2014 so remote sudo still requires the password, which is a feature. Compared with storing the password for a script or granting passwordless sudo, this keeps a real authentication gate while removing the typing friction from every Mac Updater run.",
+        defensePlaybook: ["Original screenshot captured December 15, 2026, 4:11 PM EST, immediately after enabling Touch ID sudo.", "Original dimensions: 2142 \u00D7 1782 pixels.", "Username and device name blurred in the published copy and thumbnail at Andrew\u2019s request.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: username and device name blurred in the Terminal title and all four prompt prefixes; no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who asked whether the sudo password could be stored for the updater, ran the three setup commands at the Mac, and supplied the capture with the blur request. Muse (Meta) recommended Touch ID over a stored password, blurred the username and device name, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "watchmouse-developer-trust",
         title: "Trusting the Developer \u2014 WatchMouse Verified, One Tap From Running \u2014 December 15, 2026",
