@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T16:17:02+00:00",
-  "sourceHead": "c1ecad47ae11a63c7580c74fc0b179b610ea43f6",
-  "count": 1635,
+  "generatedAt": "2026-12-15T17:17:02+00:00",
+  "sourceHead": "bf06afa3ac0b2b555c45268ee3b91d5e6e4bfd14",
+  "count": 1647,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bf06afa3ac0b2b555c45268ee3b91d5e6e4bfd14",
+      "date": "2026-12-15T12:14:37-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 790 rendered (SCORE 517/341, EDM 524/449)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ecf45a91ff74bcf9382f03676b75d9280166b894",
+      "date": "2026-12-15T11:36:51-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 789 rendered (SCORE 517/341, EDM 524/448)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5fb6e815bdf636c2d0fcfa4e592c4b4c47830e52",
+      "date": "2026-12-15T11:30:07-05:00",
+      "subject": "Subscription Tracker v1.0.2 follow-up: auto light/dark theme (22bfe8a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "857842933972456844639ad5b9389ee75ecf957c",
+      "date": "2026-12-15T11:29:41-05:00",
+      "subject": "CellRadar v1.2.2 follow-up: locked disk turns green (1191206)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a4eeed5f2fdc330532a85b05ac9cb21bf9ab92e4",
+      "date": "2026-12-15T11:28:06-05:00",
+      "subject": "Service Launcher v1.0.16 follow-up: Printer percentage waits for EWS content (03ab85f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "13399b65aabf2c2d022609528816299120977af2",
+      "date": "2026-12-15T11:25:27-05:00",
+      "subject": "Service Launcher v1.0.15 follow-up: Router percentage waits for password field (479755f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a5425543e3262a0bc1d1c3429230e76251c9d0bb",
+      "date": "2026-12-15T11:24:59-05:00",
+      "subject": "CellRadar v1.2.1 follow-up: legend tactical-map only (a74bd6b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "58f14ee06a4a04cfc244351192f8ce23ce4a7ec6",
+      "date": "2026-12-15T11:23:07-05:00",
+      "subject": "CellRadar v1.2.0 follow-up: compass auto-asks on first tap, title beside Awake (526389e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3505bf43a84ca684ab3b902a79d9eca2a9643b1a",
+      "date": "2026-12-15T11:20:06-05:00",
+      "subject": "Bible Hub v1.0.3 follow-up: compact header, RO beside Awake (f8ae57a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8fece3b525f58e25fe498081afab522486affa2d",
+      "date": "2026-12-15T11:19:57-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 788 rendered (SCORE 517/341, EDM 524/447)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2d102caa7f08088b386dadbd733a0cb0f82f769d",
+      "date": "2026-12-15T11:19:19-05:00",
+      "subject": "Service Launcher v1.0.14 follow-up: launcher no longer lists itself (819ebeb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4578bae62557ff56e38013f0a24cd214a8d3fcf0",
+      "date": "2026-12-15T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "c1ecad47ae11a63c7580c74fc0b179b610ea43f6",
       "date": "2026-12-15T11:12:22-05:00",
