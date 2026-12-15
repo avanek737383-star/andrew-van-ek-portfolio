@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 348 Workbench Captures across 6 Curated Categories
+ * - 349 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "watchmouse-developer-trust",
+        title: "Trusting the Developer \u2014 WatchMouse Verified, One Tap From Running \u2014 December 15, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-15/watchmouse-developer-trust.jpg",
+        thumb: "images/gallery/additions-2026-12-15/watchmouse-developer-trust-thumb.jpg",
+        downloadFilename: "watchmouse-developer-trust-2026-12-15.jpg",
+        tags: ["WatchMouse", "iOS", "Sideloading", "Developer Trust", "Provisioning", "Apple Watch"],
+        summary: "December 15, 2026, 8:51 AM: mid-renewal, iOS asks the question every free Personal Team sideload eventually asks \u2014 do you trust this developer? The Trusting screen shows WatchMouse listed as Verified underneath the Allow Apps confirmation, with Allow in red and Don\u2019t Allow in blue, because Apple really wants you to think about it. This is the on-device half of the weekly seven-day renewal: Xcode can re-sign and install, but the iPhone will not run the app until Andrew trusts his own developer account in Settings. The developer email and team ID are blurred in the published copy.",
+        sandboxObservation: "The iPhone Trusting screen at 8:51 AM: an explanation that apps from this developer are not trusted yet, a Trust button, and the Allow Apps confirmation dialog over it \u2014 Allow in red, Don\u2019t Allow in blue. Below the dialog, WatchMouse is listed as Verified. The developer email and team ID are blurred wherever they appear.",
+        technicalBreakdown: "Free Personal Team provisioning profiles expire after seven days, so WatchMouse, Flappy Bird, and Infinity Blade I get re-signed and reinstalled weekly by the renewal script. Installing is only half the gate: iOS separately requires the developer to be trusted on the device (Settings, General, VPN & Device Management) before any app from that team will launch. When the signing identity is refreshed \u2014 as it was this morning, after Xcode\u2019s stored credentials expired and Andrew signed in again \u2014 iOS asks for that trust again, which is the prompt captured here. WatchMouse showing Verified underneath means the app itself passed signature checks; the Allow tap is what lets it run.",
+        defensePlaybook: ["Original screenshot captured December 15, 2026, 8:51 AM EST, during the weekly sideload renewal.", "Original dimensions: 1170 \u00D7 2532 pixels.", "Developer email and team ID blurred in the published copy and thumbnail at Andrew\u2019s request.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: developer email and team ID blurred in all three places they appear; no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who ran the renewal, refreshed the expired Xcode credentials, handled the on-device trust step, and supplied the capture with the blur request. Muse (Meta) blurred the email and team ID, stripped EXIF, and authored the gallery, project, and maintenance entries."
+    },
 {
         id: "donkey-screenshot-21pct-overlay",
         title: "Sending Image Back\u2026 21% \u2014 The Donkey Screenshot Overlay \u2014 December 14, 2026",
