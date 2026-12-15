@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T20:22:37+00:00",
+  "generatedAt": "2026-12-15T20:48:53+00:00",
   "stats": {
     "totalProjects": 163,
     "totalNodes": 559,
-    "totalLinks": 1152,
+    "totalLinks": 1154,
     "domains": 6,
     "techBridges": 10
   },
@@ -416,7 +416,7 @@
     },
     {
       "id": "mac-upgrade-all-title",
-      "name": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "name": "Mac & Windows Upgrade All \u2014 one double-click updates everything, on both machines",
       "type": "project",
       "domain": "embedded-hardware",
       "domainName": "Embedded Hardware & Mobile",
@@ -427,9 +427,10 @@
       "color": "#f59e0b",
       "summary": "On Windows, Andrew can type one command \u2014 winget upgrade --all --include-unknown \u2014 and walk away while everything updates. On his Mac there was no single equivalent: Homebrew formulae, Homebrew casks, Mac App Store apps, macOS itself, and a long tail of self-updating apps each...",
       "tech": [
-        "Shell Script",
+        "Shell & PowerShell",
         "Homebrew",
-        "Mac App Store"
+        "winget",
+        "WSL"
       ],
       "tasks": [
         {
@@ -455,7 +456,7 @@
       "id": "task-mac-upgrade-all-title-0",
       "name": "Every channel, in order",
       "type": "task",
-      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentProject": "Mac & Windows Upgrade All \u2014 one double-click updates everything, on both machines",
       "parentId": "mac-upgrade-all-title",
       "status": "in-progress",
       "val": 5,
@@ -467,7 +468,7 @@
       "id": "task-mac-upgrade-all-title-1",
       "name": "macOS updates are listed, never sprung on him",
       "type": "task",
-      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentProject": "Mac & Windows Upgrade All \u2014 one double-click updates everything, on both machines",
       "parentId": "mac-upgrade-all-title",
       "status": "in-progress",
       "val": 5,
@@ -479,7 +480,7 @@
       "id": "task-mac-upgrade-all-title-2",
       "name": "Self-updating apps inventoried honestly",
       "type": "task",
-      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentProject": "Mac & Windows Upgrade All \u2014 one double-click updates everything, on both machines",
       "parentId": "mac-upgrade-all-title",
       "status": "in-progress",
       "val": 5,
@@ -491,7 +492,7 @@
       "id": "task-mac-upgrade-all-title-3",
       "name": "Visible, forgiving, logged",
       "type": "task",
-      "parentProject": "Mac Upgrade All \u2014 winget upgrade --all, but for macOS",
+      "parentProject": "Mac & Windows Upgrade All \u2014 one double-click updates everything, on both machines",
       "parentId": "mac-upgrade-all-title",
       "status": "in-progress",
       "val": 5,
@@ -9893,6 +9894,18 @@
     {
       "source": "mac-upgrade-all-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
