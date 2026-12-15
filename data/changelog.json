@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T22:17:01+00:00",
-  "sourceHead": "0ac0bf29221edf8a37bf4d67b2bf491aeff920b0",
-  "count": 1677,
+  "generatedAt": "2026-12-15T23:17:02+00:00",
+  "sourceHead": "9861be1526fb6125cab79babbbc4960318eda397",
+  "count": 1680,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "9861be1526fb6125cab79babbbc4960318eda397",
+      "date": "2026-12-15T18:05:38-05:00",
+      "subject": "ONEFIVE Jukebox iOS background playback round 2 (v1.2.10, a133c85)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ad6a614e254ae3d4f3c7baa6e33926fa764b76de",
+      "date": "2026-12-15T18:04:00-05:00",
+      "subject": "ONEFIVE Jukebox control feedback (v1.2.9, ea0c452) + Service Launcher Awake toast (v1.0.18, 3e6ab04)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c5d800720d531f7a43f649989abe77a6901c22b7",
+      "date": "2026-12-15T17:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "0ac0bf29221edf8a37bf4d67b2bf491aeff920b0",
       "date": "2026-12-15T16:24:30-05:00",
