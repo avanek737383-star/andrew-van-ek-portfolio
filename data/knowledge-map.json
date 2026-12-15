@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T13:45:06+00:00",
+  "generatedAt": "2026-12-15T14:01:39+00:00",
   "stats": {
-    "totalProjects": 152,
-    "totalNodes": 504,
-    "totalLinks": 1033,
+    "totalProjects": 153,
+    "totalNodes": 509,
+    "totalLinks": 1041,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "watch-wake-title",
+      "name": "Watch Wake \u2014 One Sun to Tap While the Watch Redeploys",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew asked for this one on December 15, 2026, and it does exactly one job: while his Apple Watch SE is redeploying, tap the sun and the screen showing the page stays awake; tap it again and it can sleep. Like propping a door open with one finger \u2014 no settings spelunking, no ...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Screen Wake Lock",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Tap the sun, hold the wake",
+          "desc": "one tap requests a Screen Wake Lock (navigator.wakeLock) and the sun shows it is holding; tap again to release it"
+        },
+        {
+          "title": "Honest unsupported detection",
+          "desc": "if the browser has no Wake Lock API, the page says so plainly instead of pretending a dead button worked \u2014 a watchOS viewer may lack the API..."
+        },
+        {
+          "title": "The Watch itself cannot open this page",
+          "desc": "watchOS has no Tailscale client, so the tailnet address will not resolve on the Watch. The page works in iPhone and Mac Safari; on the Watch..."
+        },
+        {
+          "title": "Persistent and self-healing",
+          "desc": "an OpenRC service (watch-wake) on the NUC behind Tailscale Serve HTTPS \u2014 tailnet-only, no accounts, no ads"
+        }
+      ],
+      "url": "projects.html#watch-wake-title"
+    },
+    {
+      "id": "task-watch-wake-title-0",
+      "name": "Tap the sun, hold the wake",
+      "type": "task",
+      "parentProject": "Watch Wake \u2014 One Sun to Tap While the Watch Redeploys",
+      "parentId": "watch-wake-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "one tap requests a Screen Wake Lock (navigator.wakeLock) and the sun shows it is holding; tap again to release it",
+      "url": "projects.html#watch-wake-title"
+    },
+    {
+      "id": "task-watch-wake-title-1",
+      "name": "Honest unsupported detection",
+      "type": "task",
+      "parentProject": "Watch Wake \u2014 One Sun to Tap While the Watch Redeploys",
+      "parentId": "watch-wake-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "if the browser has no Wake Lock API, the page says so plainly instead of pretending a dead button worked \u2014 a watchOS viewer may lack the API...",
+      "url": "projects.html#watch-wake-title"
+    },
+    {
+      "id": "task-watch-wake-title-2",
+      "name": "The Watch itself cannot open this page",
+      "type": "task",
+      "parentProject": "Watch Wake \u2014 One Sun to Tap While the Watch Redeploys",
+      "parentId": "watch-wake-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "watchOS has no Tailscale client, so the tailnet address will not resolve on the Watch. The page works in iPhone and Mac Safari; on the Watch...",
+      "url": "projects.html#watch-wake-title"
+    },
+    {
+      "id": "task-watch-wake-title-3",
+      "name": "Persistent and self-healing",
+      "type": "task",
+      "parentProject": "Watch Wake \u2014 One Sun to Tap While the Watch Redeploys",
+      "parentId": "watch-wake-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "an OpenRC service (watch-wake) on the NUC behind Tailscale Serve HTTPS \u2014 tailnet-only, no accounts, no ads",
+      "url": "projects.html#watch-wake-title"
     },
     {
       "id": "flappy-bird-web-title",
@@ -8914,6 +9000,54 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "watch-wake-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "task-watch-wake-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "task-watch-wake-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "task-watch-wake-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "task-watch-wake-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "watch-wake-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "flappy-bird-web-title",
