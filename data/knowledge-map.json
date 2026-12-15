@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:35:40+00:00",
+  "generatedAt": "2026-12-15T14:37:58+00:00",
   "stats": {
-    "totalProjects": 155,
-    "totalNodes": 519,
-    "totalLinks": 1057,
+    "totalProjects": 156,
+    "totalNodes": 524,
+    "totalLinks": 1066,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "bird-id-title",
+      "name": "Bird ID \u2014 Unlimited Bird Sound and Photo Identification, No Paywall",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s grandpa told him about Merlin Bird ID on December 15, 2026, and the paid tiers behind it got Andrew thinking: his own service would be great \u2014 an unlimited bird sound identifier, plus a tab to send a bird photo for identification. No account, no subscription, no per-i...",
+      "tech": [
+        "BirdNET",
+        "WingCLIP",
+        "NUC + Windows PC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Sound tab",
+          "desc": "record from the phone microphone or upload audio, and BirdNET+ V3.0 (acoustic model, ONNX FP16, 11,725 classes, run through the official bir..."
+        },
+        {
+          "title": "Photo tab",
+          "desc": "snap or upload a picture and WingCLIP-0.3 (int8 ONNX, 11,167 species, 86.9% on the NABirds benchmark) returns its best visual matches \u2014 Andr..."
+        },
+        {
+          "title": "Life List tab",
+          "desc": "every identification Andrew keeps is stored on the NUC, with CSV export \u2014 his own birding record, on his own hardware"
+        },
+        {
+          "title": "Spillover architecture",
+          "desc": "the NUC serves the page and keeps the Life List (persistent OpenRC service bird-id, 127.0.0.1:8129 behind Tailscale Serve), while the heavy ..."
+        }
+      ],
+      "url": "projects.html#bird-id-title"
+    },
+    {
+      "id": "task-bird-id-title-0",
+      "name": "Sound tab",
+      "type": "task",
+      "parentProject": "Bird ID \u2014 Unlimited Bird Sound and Photo Identification, No Paywall",
+      "parentId": "bird-id-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "record from the phone microphone or upload audio, and BirdNET+ V3.0 (acoustic model, ONNX FP16, 11,725 classes, run through the official bir...",
+      "url": "projects.html#bird-id-title"
+    },
+    {
+      "id": "task-bird-id-title-1",
+      "name": "Photo tab",
+      "type": "task",
+      "parentProject": "Bird ID \u2014 Unlimited Bird Sound and Photo Identification, No Paywall",
+      "parentId": "bird-id-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "snap or upload a picture and WingCLIP-0.3 (int8 ONNX, 11,167 species, 86.9% on the NABirds benchmark) returns its best visual matches \u2014 Andr...",
+      "url": "projects.html#bird-id-title"
+    },
+    {
+      "id": "task-bird-id-title-2",
+      "name": "Life List tab",
+      "type": "task",
+      "parentProject": "Bird ID \u2014 Unlimited Bird Sound and Photo Identification, No Paywall",
+      "parentId": "bird-id-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "every identification Andrew keeps is stored on the NUC, with CSV export \u2014 his own birding record, on his own hardware",
+      "url": "projects.html#bird-id-title"
+    },
+    {
+      "id": "task-bird-id-title-3",
+      "name": "Spillover architecture",
+      "type": "task",
+      "parentProject": "Bird ID \u2014 Unlimited Bird Sound and Photo Identification, No Paywall",
+      "parentId": "bird-id-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the NUC serves the page and keeps the Life List (persistent OpenRC service bird-id, 127.0.0.1:8129 behind Tailscale Serve), while the heavy ...",
+      "url": "projects.html#bird-id-title"
     },
     {
       "id": "speed-check-title",
@@ -9170,6 +9256,60 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "bird-id-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "bird-id-title",
+      "target": "task-bird-id-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "bird-id-title",
+      "target": "task-bird-id-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "bird-id-title",
+      "target": "task-bird-id-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "bird-id-title",
+      "target": "task-bird-id-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "bird-id-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "bird-id-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "bird-id-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "bird-id-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "speed-check-title",
