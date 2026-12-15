@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T01:17:02+00:00",
-  "sourceHead": "78e0d8bb26a229a24a055a62bf930f68cc1519d0",
-  "count": 1517,
+  "generatedAt": "2026-12-15T02:17:02+00:00",
+  "sourceHead": "9d9024a0021c0812ef42bcbae323e23400abfc51",
+  "count": 1529,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "9d9024a0021c0812ef42bcbae323e23400abfc51",
+      "date": "2026-12-14T21:14:19-05:00",
+      "subject": "Slideshow + launcher follow-ups: wake/fullscreen dedupe fleet-wide (slideshow d89e567)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "304cbe1a46f2f93058c53f41a0b99348ecf89d6a",
+      "date": "2026-12-14T21:13:47-05:00",
+      "subject": "Service Launcher follow-up: loading overlay with percentage (v1.0.3, 1b0f88f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "da7ec2f3e9c9bfc90300d45a40002933eb48b098",
+      "date": "2026-12-14T21:12:00-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 744 rendered (SCORE 475/341, EDM 481/403)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6051d499ba9e909a2743ae4d618c64c17469c325",
+      "date": "2026-12-14T21:09:57-05:00",
+      "subject": "Globe v1.2.0 and FishDepth v2.1.0 follow-ups (globe 08e5000, fishdepth 9176b0c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "780c976ebd00c159145ddb3b3e9fcad8652d8382",
+      "date": "2026-12-14T21:01:47-05:00",
+      "subject": "Service Launcher follow-up: no Open full, screen-awake toggle (launcher 35bc99f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1ccdf2dbcac2a1c0a251dbe1c10d8526e7bbcec0",
+      "date": "2026-12-14T20:55:54-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 743 rendered (SCORE 475/341, EDM 481/402)",
+      "category": "Feature"
+    },
+    {
+      "sha": "22433eb65309496e8cc3c9d3c2148f0a9d7a0618",
+      "date": "2026-12-14T20:47:51-05:00",
+      "subject": "Service Launcher follow-up: relay health, viewer X/Back, login zoom (launcher 6fd9a12)",
+      "category": "Feature"
+    },
+    {
+      "sha": "14bbf30d1f944e652102408ba62a55b548a5fae5",
+      "date": "2026-12-14T20:45:00-05:00",
+      "subject": "Phone AI follow-up: cousin-proof guardrails, owner can pause",
+      "category": "Local AI"
+    },
+    {
+      "sha": "1fe0daac035500c4d6bc4a49fa3ad58de9ec5d98",
+      "date": "2026-12-14T20:39:49-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 742 rendered (SCORE 475/341, EDM 481/401)",
+      "category": "Feature"
+    },
+    {
+      "sha": "66ae90587e49481a7d3e10f1179aaecdf5a10f12",
+      "date": "2026-12-14T20:38:30-05:00",
+      "subject": "Tiny Packet Donkey follow-up: 100% means 100% (donkey 121b81b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "16630a876d32ede9aa793f18428032940784877a",
+      "date": "2026-12-14T20:23:57-05:00",
+      "subject": "Update live Gemini song counts: 956 created, 741 rendered (SCORE 475/341, EDM 481/400)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c056216ae5b110e30e16ed6f9163d248f85318c8",
+      "date": "2026-12-14T20:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "78e0d8bb26a229a24a055a62bf930f68cc1519d0",
       "date": "2026-12-14T20:15:08-05:00",
