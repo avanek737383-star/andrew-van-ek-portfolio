@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:13:55+00:00",
+  "generatedAt": "2026-12-15T14:23:10+00:00",
   "stats": {
-    "totalProjects": 153,
-    "totalNodes": 509,
-    "totalLinks": 1041,
+    "totalProjects": 154,
+    "totalNodes": 514,
+    "totalLinks": 1049,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,91 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "speed-check-title",
+      "name": "Speed Check \u2014 The Speed Test Without the Ads",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew asked for this one on December 15, 2026, as an ad-free replacement for the Ookla Speedtest app \u2014 in his words, \u201cthat app works great but it\u2019s another app AND no pro version = ads.\u201d So the speed test moved into the fleet instead: one page, one big GO button, a live gauge...",
+      "tech": [
+        "Speed Test",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Internet mode",
+          "desc": "measures this device\u2019s current connection against Cloudflare\u2019s nearest edge, entirely in the browser \u2014 ping, jitter, download, and upload wi..."
+        },
+        {
+          "title": "Home NUC mode",
+          "desc": "measures the device\u2194NUC link itself through the service\u2019s /api/ping, /api/down, and /api/up endpoints \u2014 the LAN at home, the Tailscale path ..."
+        },
+        {
+          "title": "History stays on the device",
+          "desc": "past runs are kept in localStorage on the phone or computer that ran them \u2014 nothing is uploaded, no account, no tracking"
+        },
+        {
+          "title": "Persistent and self-healing",
+          "desc": "an OpenRC service (speed-check) on the NUC with auto-restart, behind Tailscale Serve HTTPS \u2014 tailnet-only"
+        }
+      ],
+      "url": "projects.html#speed-check-title"
+    },
+    {
+      "id": "task-speed-check-title-0",
+      "name": "Internet mode",
+      "type": "task",
+      "parentProject": "Speed Check \u2014 The Speed Test Without the Ads",
+      "parentId": "speed-check-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "measures this device\u2019s current connection against Cloudflare\u2019s nearest edge, entirely in the browser \u2014 ping, jitter, download, and upload wi...",
+      "url": "projects.html#speed-check-title"
+    },
+    {
+      "id": "task-speed-check-title-1",
+      "name": "Home NUC mode",
+      "type": "task",
+      "parentProject": "Speed Check \u2014 The Speed Test Without the Ads",
+      "parentId": "speed-check-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "measures the device\u2194NUC link itself through the service\u2019s /api/ping, /api/down, and /api/up endpoints \u2014 the LAN at home, the Tailscale path ...",
+      "url": "projects.html#speed-check-title"
+    },
+    {
+      "id": "task-speed-check-title-2",
+      "name": "History stays on the device",
+      "type": "task",
+      "parentProject": "Speed Check \u2014 The Speed Test Without the Ads",
+      "parentId": "speed-check-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "past runs are kept in localStorage on the phone or computer that ran them \u2014 nothing is uploaded, no account, no tracking",
+      "url": "projects.html#speed-check-title"
+    },
+    {
+      "id": "task-speed-check-title-3",
+      "name": "Persistent and self-healing",
+      "type": "task",
+      "parentProject": "Speed Check \u2014 The Speed Test Without the Ads",
+      "parentId": "speed-check-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "an OpenRC service (speed-check) on the NUC with auto-restart, behind Tailscale Serve HTTPS \u2014 tailnet-only",
+      "url": "projects.html#speed-check-title"
     },
     {
       "id": "watch-wake-title",
@@ -8999,6 +9084,54 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "speed-check-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "speed-check-title",
+      "target": "task-speed-check-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "speed-check-title",
+      "target": "task-speed-check-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "speed-check-title",
+      "target": "task-speed-check-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "speed-check-title",
+      "target": "task-speed-check-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "watch-wake-title",
