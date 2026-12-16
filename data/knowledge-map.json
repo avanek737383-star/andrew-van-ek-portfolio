@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:12:46+00:00",
+  "generatedAt": "2026-12-16T19:26:01+00:00",
   "stats": {
     "totalProjects": 168,
     "totalNodes": 584,
@@ -443,7 +443,7 @@
         },
         {
           "title": "Add on demand, not by algorithm",
-          "desc": "search the podcast directory or paste an RSS feed URL to add a show deliberately \u2014 the shelf grows only when Andrew puts something on it"
+          "desc": "search the podcast directory and tap Add to put a show on the shelf deliberately \u2014 no paste-a-link path, because minimalism is the goal"
         },
         {
           "title": "Stream or download through the NUC",
@@ -485,7 +485,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "search the podcast directory or paste an RSS feed URL to add a show deliberately \u2014 the shelf grows only when Andrew puts something on it",
+      "summary": "search the podcast directory and tap Add to put a show on the shelf deliberately \u2014 no paste-a-link path, because minimalism is the goal",
       "url": "projects.html#podcast-queue-title"
     },
     {
