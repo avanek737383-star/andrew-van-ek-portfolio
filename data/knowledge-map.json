@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T19:11:31+00:00",
+  "generatedAt": "2026-12-16T19:12:46+00:00",
   "stats": {
-    "totalProjects": 167,
-    "totalNodes": 579,
-    "totalLinks": 1189,
+    "totalProjects": 168,
+    "totalNodes": 584,
+    "totalLinks": 1198,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "podcast-queue-title",
+      "name": "Podcast Queue \u2014 Only the Shows You Actually Listen To",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 16, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Every podcast app wants to be YouTube: an infinite feed of strangers shouting for attention, recommendations breeding recommendations. Andrew wanted the opposite \u2014 a library card catalog that only lists his own shelf. Podcast Queue is exactly that shelf: the handful of shows h...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Podcast Player",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Curated seeds, his list only",
+          "desc": "Stuff You Should Know, Fox Across America with Jimmy Failla, Dave & Chuck the Freak (full show), and the tech picks \u2014 2.5 Admins, Practical ..."
+        },
+        {
+          "title": "Fox, filtered by whitelist",
+          "desc": "only full Jimmy-hosted episodes make the shelf. Monologues, Game Ball segments, and guest-host episodes are hidden by a whitelist filter, so..."
+        },
+        {
+          "title": "Add on demand, not by algorithm",
+          "desc": "search the podcast directory or paste an RSS feed URL to add a show deliberately \u2014 the shelf grows only when Andrew puts something on it"
+        },
+        {
+          "title": "Stream or download through the NUC",
+          "desc": "episodes stream through his own hardware or download into a NUC cache, so listening does not depend on a third-party app\u2019s mood"
+        }
+      ],
+      "url": "projects.html#podcast-queue-title"
+    },
+    {
+      "id": "task-podcast-queue-title-0",
+      "name": "Curated seeds, his list only",
+      "type": "task",
+      "parentProject": "Podcast Queue \u2014 Only the Shows You Actually Listen To",
+      "parentId": "podcast-queue-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Stuff You Should Know, Fox Across America with Jimmy Failla, Dave & Chuck the Freak (full show), and the tech picks \u2014 2.5 Admins, Practical ...",
+      "url": "projects.html#podcast-queue-title"
+    },
+    {
+      "id": "task-podcast-queue-title-1",
+      "name": "Fox, filtered by whitelist",
+      "type": "task",
+      "parentProject": "Podcast Queue \u2014 Only the Shows You Actually Listen To",
+      "parentId": "podcast-queue-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "only full Jimmy-hosted episodes make the shelf. Monologues, Game Ball segments, and guest-host episodes are hidden by a whitelist filter, so...",
+      "url": "projects.html#podcast-queue-title"
+    },
+    {
+      "id": "task-podcast-queue-title-2",
+      "name": "Add on demand, not by algorithm",
+      "type": "task",
+      "parentProject": "Podcast Queue \u2014 Only the Shows You Actually Listen To",
+      "parentId": "podcast-queue-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "search the podcast directory or paste an RSS feed URL to add a show deliberately \u2014 the shelf grows only when Andrew puts something on it",
+      "url": "projects.html#podcast-queue-title"
+    },
+    {
+      "id": "task-podcast-queue-title-3",
+      "name": "Stream or download through the NUC",
+      "type": "task",
+      "parentProject": "Podcast Queue \u2014 Only the Shows You Actually Listen To",
+      "parentId": "podcast-queue-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "episodes stream through his own hardware or download into a NUC cache, so listening does not depend on a third-party app\u2019s mood",
+      "url": "projects.html#podcast-queue-title"
     },
     {
       "id": "custom-charades-title",
@@ -10205,6 +10291,60 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "podcast-queue-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "task-podcast-queue-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "task-podcast-queue-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "task-podcast-queue-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "task-podcast-queue-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "podcast-queue-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "custom-charades-title",
