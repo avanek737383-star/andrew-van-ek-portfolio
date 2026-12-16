@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T12:46:12+00:00",
+  "generatedAt": "2026-12-16T16:28:21+00:00",
   "stats": {
-    "totalProjects": 166,
-    "totalNodes": 574,
-    "totalLinks": 1180,
+    "totalProjects": 167,
+    "totalNodes": 579,
+    "totalLinks": 1189,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "custom-charades-title",
+      "name": "Custom Charades \u2014 Heads-Up, But the Decks Are Unlimited",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Live & Deployed",
+      "date": "Started December 16, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew wanted the Ellen-style heads-up game \u2014 phone on your forehead, friends shouting clues, tilt down when you get it, tilt up when you give up \u2014 without the part where the deck runs out or the good categories cost money. Like a label maker for party games: if you can type i...",
+      "tech": [
+        "Live & Deployed Self-Hosted Web App",
+        "Party Game",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "28 built-in decks, 1,405 cards",
+          "desc": "Animals, Movies, TV, Food, Jobs, Sports, Actions, Christmas, Halloween, Thanksgiving, Easter & Spring, Summer, Winter, the 1980s, 1990s, 200..."
+        },
+        {
+          "title": "Unlimited custom decks",
+          "desc": "name it, paste cards one per line, save \u2014 family inside jokes, class vocabulary, decades, holidays, anything. Decks live in the browser on t..."
+        },
+        {
+          "title": "Mix and match",
+          "desc": "tap several decks to combine them into one shuffled round, deduped, no repeats until the queue runs out"
+        },
+        {
+          "title": "Tilt down = correct, tilt up = pass, shake = pass",
+          "desc": "\u2014 the nod is read from the out-of-screen gravity component, so it works whichever landscape direction the phone is rotated, with hysteresis ..."
+        }
+      ],
+      "url": "projects.html#custom-charades-title"
+    },
+    {
+      "id": "task-custom-charades-title-0",
+      "name": "28 built-in decks, 1,405 cards",
+      "type": "task",
+      "parentProject": "Custom Charades \u2014 Heads-Up, But the Decks Are Unlimited",
+      "parentId": "custom-charades-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Animals, Movies, TV, Food, Jobs, Sports, Actions, Christmas, Halloween, Thanksgiving, Easter & Spring, Summer, Winter, the 1980s, 1990s, 200...",
+      "url": "projects.html#custom-charades-title"
+    },
+    {
+      "id": "task-custom-charades-title-1",
+      "name": "Unlimited custom decks",
+      "type": "task",
+      "parentProject": "Custom Charades \u2014 Heads-Up, But the Decks Are Unlimited",
+      "parentId": "custom-charades-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "name it, paste cards one per line, save \u2014 family inside jokes, class vocabulary, decades, holidays, anything. Decks live in the browser on t...",
+      "url": "projects.html#custom-charades-title"
+    },
+    {
+      "id": "task-custom-charades-title-2",
+      "name": "Mix and match",
+      "type": "task",
+      "parentProject": "Custom Charades \u2014 Heads-Up, But the Decks Are Unlimited",
+      "parentId": "custom-charades-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "tap several decks to combine them into one shuffled round, deduped, no repeats until the queue runs out",
+      "url": "projects.html#custom-charades-title"
+    },
+    {
+      "id": "task-custom-charades-title-3",
+      "name": "Tilt down = correct, tilt up = pass, shake = pass",
+      "type": "task",
+      "parentProject": "Custom Charades \u2014 Heads-Up, But the Decks Are Unlimited",
+      "parentId": "custom-charades-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "\u2014 the nod is read from the out-of-screen gravity component, so it works whichever landscape direction the phone is rotated, with hysteresis ...",
+      "url": "projects.html#custom-charades-title"
     },
     {
       "id": "cloud-gaming-fleet-title",
@@ -10121,6 +10207,54 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "custom-charades-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "task-custom-charades-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "task-custom-charades-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "task-custom-charades-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "task-custom-charades-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "cloud-gaming-fleet-title",
       "type": "domain-project",
       "distance": 65
@@ -10908,6 +11042,12 @@
     {
       "source": "onefive-jukebox-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onefive-jukebox-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
