@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T00:17:04+00:00",
-  "sourceHead": "99a751f45e0582c5f5386233c08af464099e0e6a",
-  "count": 1688,
+  "generatedAt": "2026-12-16T01:17:02+00:00",
+  "sourceHead": "245b7dbc01d074a47c37ff28f84bf08d64fe86e9",
+  "count": 1696,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "245b7dbc01d074a47c37ff28f84bf08d64fe86e9",
+      "date": "2026-12-15T20:16:29-05:00",
+      "subject": "ONEFIVE Jukebox search apostrophe + sticky row follow-up (v1.2.14, 677f41d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6538c59b172f2fd2263c7d1c473ee01509b12ea0",
+      "date": "2026-12-15T20:12:18-05:00",
+      "subject": "ONEFIVE Jukebox search autoplay follow-up (v1.2.13, 7ae5a2a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5f3c8a09e1f3f752d10711180cd992d0217fa5ce",
+      "date": "2026-12-15T20:07:27-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 810 rendered (SCORE 517/358, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "551dae9ec0d299fa6db56c6f074afa041a9e219f",
+      "date": "2026-12-15T20:01:50-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "45b2fb28b5035aeb956e8a27b28af47b03572d02",
+      "date": "2026-12-15T20:01:43-05:00",
+      "subject": "Update live Scam Defense telemetry: 564 calls, 361m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "044e22e759f2b0d309a4cafc5c5808a44b040cc6",
+      "date": "2026-12-15T19:50:07-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 809 rendered (SCORE 517/357, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "abc05e1b3cfb2c5759c670697426fc2abfdab835",
+      "date": "2026-12-15T19:32:53-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 808 rendered (SCORE 517/356, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "975abb78530bbe349f6c0deb0c0ea010c0bf16a4",
+      "date": "2026-12-15T19:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "99a751f45e0582c5f5386233c08af464099e0e6a",
       "date": "2026-12-15T19:15:39-05:00",
