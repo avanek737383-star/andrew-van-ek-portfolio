@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T13:17:03+00:00",
-  "sourceHead": "81996487eee1cd07be97e7cbe6f8efb9e61ad049",
-  "count": 1725,
+  "generatedAt": "2026-12-16T14:17:02+00:00",
+  "sourceHead": "4159fed7fcc6a71836d2a2186fff8802ee235708",
+  "count": 1732,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "4159fed7fcc6a71836d2a2186fff8802ee235708",
+      "date": "2026-12-16T08:56:17-05:00",
+      "subject": "Cloud Gaming follow-up: legacy Android from archived ISO, stream loading percent (v1.0.8, 6edbe24)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9b65dade6fb703fd59ca7ae5b03ff9209df8c798",
+      "date": "2026-12-16T08:49:37-05:00",
+      "subject": "Rebuild search index (pre-commit hook staged stale 1233-item index)",
+      "category": "Feature"
+    },
+    {
+      "sha": "166af2fe54ea3a09d293cd24791eba33cfa84d72",
+      "date": "2026-12-16T08:49:22-05:00",
+      "subject": "Service Launcher follow-up: Busy middle status (v1.0.19, d8f9604)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b454e71d82634effccd9354800ba684ad2ae5e16",
+      "date": "2026-12-16T08:44:29-05:00",
+      "subject": "Cloud Gaming follow-up: one tap into the stream, no PIN (v1.0.7, 2f34cc5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ba9a4dbb19ab7be933fd9a0a6e495d159499b926",
+      "date": "2026-12-16T08:31:51-05:00",
+      "subject": "Cloud Gaming follow-up: BlueStacks option removed completely (v1.0.6, 86bced0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "02325b2e2ecb84449d2dd663f362d2fb18d72757",
+      "date": "2026-12-16T08:22:06-05:00",
+      "subject": "Cloud Gaming follow-ups: stream blank-page fix (v1.0.4) and real Android 16 image (v1.0.5)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8932b07badad8982776a715faa7d70a2e71acf04",
+      "date": "2026-12-16T08:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "81996487eee1cd07be97e7cbe6f8efb9e61ad049",
       "date": "2026-12-16T08:11:49-05:00",
