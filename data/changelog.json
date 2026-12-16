@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T20:17:03+00:00",
-  "sourceHead": "a8633f32c67b4ecd175e4fdef356ac0a5d3781bf",
-  "count": 1785,
+  "generatedAt": "2026-12-16T21:17:02+00:00",
+  "sourceHead": "0b9b4770e4b2923f71e59270dc425d2597993cda",
+  "count": 1790,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "0b9b4770e4b2923f71e59270dc425d2597993cda",
+      "date": "2026-12-16T15:25:23-05:00",
+      "subject": "Rebuild search index (1469 items) after loudness follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "a9206a700ad8f66a97ac30cf49fb106137473e48",
+      "date": "2026-12-16T15:24:46-05:00",
+      "subject": "Jukebox follow-up: loudness matched to MercyMe reference, stream cache-busting v1.2.72",
+      "category": "Feature"
+    },
+    {
+      "sha": "f5ab9f3da30ad1deeeec20f67aea66a0f4544830",
+      "date": "2026-12-16T15:21:45-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "cf1a4c2ce93887cb61ba67fbc291f4c65fa078a9",
+      "date": "2026-12-16T15:21:31-05:00",
+      "subject": "Update live Scam Defense telemetry: 564 calls, 365m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "a80370108220f1b1b63f8caba38e3bb64b9edf06",
+      "date": "2026-12-16T15:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "a8633f32c67b4ecd175e4fdef356ac0a5d3781bf",
       "date": "2026-12-16T14:49:46-05:00",
