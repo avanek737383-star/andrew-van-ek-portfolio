@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T17:17:03+00:00",
-  "sourceHead": "2dafac00b2b47a0e5b57800136917c840f42c407",
-  "count": 1774,
+  "generatedAt": "2026-12-16T18:17:02+00:00",
+  "sourceHead": "2b52f804ac713a62ac4a5cb209cc88cb5d33b69f",
+  "count": 1776,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2b52f804ac713a62ac4a5cb209cc88cb5d33b69f",
+      "date": "2026-12-16T13:13:34-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Breath of the Wild OST completed and re-shelved (v1.2.69, 146c6ee)",
+      "category": "Feature"
+    },
+    {
+      "sha": "32c8ccc32c7677175760f20580065c1361a609b4",
+      "date": "2026-12-16T12:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "2dafac00b2b47a0e5b57800136917c840f42c407",
       "date": "2026-12-16T11:53:29-05:00",
