@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T03:32:11+00:00",
+  "generatedAt": "2026-12-16T03:33:51+00:00",
   "stats": {
-    "totalProjects": 170,
-    "totalNodes": 588,
-    "totalLinks": 1189,
+    "totalProjects": 172,
+    "totalNodes": 598,
+    "totalLinks": 1205,
     "domains": 6,
     "techBridges": 10
   },
@@ -909,6 +909,176 @@
       "color": "#facc15",
       "summary": "boot it, verify the version, then wire it into the hub beside the modern Android seat so old and new sit one tap apart",
       "url": "projects.html#cloud-gaming-legacy-android-title"
+    },
+    {
+      "id": "windows-vm-stream-title",
+      "name": "Cloud Gaming: Windows VM \u2014 a whole Windows desktop on his iPhone",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s same-evening addition to the Cloud Gaming Fleet \u2014 \u201cthen we can do the same thing for the Windows VM and macOS one too on the Windows PC, then my iPhone is really next level\u201d \u2014 turned out to be literally true: a Windows 11 virtual machine already lived on FREEHPGAMER i...",
+      "tech": [
+        "VMware Workstation",
+        "noVNC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "The stream",
+          "desc": "VMware\u2019s own hypervisor-level VNC console, bound to the PC\u2019s Tailscale address only and firewalled so only the NUC can reach it, bridged to ..."
+        },
+        {
+          "title": "Power from the phone",
+          "desc": "Start, Suspend, and Shut down buttons drive vmrun on the PC over a dedicated SSH key whose forced command can only run whitelisted VM verbs ..."
+        },
+        {
+          "title": "Launcher-native",
+          "desc": "registered in the Service Launcher as \u201cWindows VM\u201d (health-checked online through the launcher API), beside its macOS sibling; tapping it au..."
+        },
+        {
+          "title": "The honest blocker",
+          "desc": "this VM is encrypted (vTPM partial encryption, the Windows 11 way), and no password is saved on the PC \u2014 vmrun over SSH hangs on a prompt no..."
+        }
+      ],
+      "url": "projects.html#windows-vm-stream-title"
+    },
+    {
+      "id": "task-windows-vm-stream-title-0",
+      "name": "The stream",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Windows VM \u2014 a whole Windows desktop on his iPhone",
+      "parentId": "windows-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "VMware\u2019s own hypervisor-level VNC console, bound to the PC\u2019s Tailscale address only and firewalled so only the NUC can reach it, bridged to ...",
+      "url": "projects.html#windows-vm-stream-title"
+    },
+    {
+      "id": "task-windows-vm-stream-title-1",
+      "name": "Power from the phone",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Windows VM \u2014 a whole Windows desktop on his iPhone",
+      "parentId": "windows-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Start, Suspend, and Shut down buttons drive vmrun on the PC over a dedicated SSH key whose forced command can only run whitelisted VM verbs ...",
+      "url": "projects.html#windows-vm-stream-title"
+    },
+    {
+      "id": "task-windows-vm-stream-title-2",
+      "name": "Launcher-native",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Windows VM \u2014 a whole Windows desktop on his iPhone",
+      "parentId": "windows-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "registered in the Service Launcher as \u201cWindows VM\u201d (health-checked online through the launcher API), beside its macOS sibling; tapping it au...",
+      "url": "projects.html#windows-vm-stream-title"
+    },
+    {
+      "id": "task-windows-vm-stream-title-3",
+      "name": "The honest blocker",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Windows VM \u2014 a whole Windows desktop on his iPhone",
+      "parentId": "windows-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "this VM is encrypted (vTPM partial encryption, the Windows 11 way), and no password is saved on the PC \u2014 vmrun over SSH hangs on a prompt no...",
+      "url": "projects.html#windows-vm-stream-title"
+    },
+    {
+      "id": "macos-vm-stream-title",
+      "name": "Cloud Gaming: macOS VM \u2014 macOS 26 on the Windows PC, tapped from an iPhone",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "The other same-evening seat in Andrew\u2019s Cloud Gaming Fleet: a macOS 26 virtual machine (6 vCPU, 8 GB RAM) already living on FREEHPGAMER in VMware Workstation, now streamed to his iPhone through the same VM Stream service as its Windows sibling \u2014 an Apple desktop, rendered by a...",
+      "tech": [
+        "VMware Workstation",
+        "noVNC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Proven live the same evening",
+          "desc": "the VM was started headless from the webpage\u2019s control channel (WMI-detached, so it survives SSH disconnects), its VNC console verified boun..."
+        },
+        {
+          "title": "Same controls, Mac-flavored",
+          "desc": "touch mouse, software-keyboard capture, fullscreen, Esc/Tab, and a Command-key button, plus Start/Suspend/Shut down from the phone over the ..."
+        },
+        {
+          "title": "Launcher-native",
+          "desc": "registered in the Service Launcher as \u201cmacOS VM\u201d, health-checked online; the registry reached 35 services with the two VM seats"
+        },
+        {
+          "title": "Security shape",
+          "desc": "VNC firewalled to the NUC only, an 8-character RFB password served only over the tailnet, and the control key restricted to whitelisted VM v..."
+        }
+      ],
+      "url": "projects.html#macos-vm-stream-title"
+    },
+    {
+      "id": "task-macos-vm-stream-title-0",
+      "name": "Proven live the same evening",
+      "type": "task",
+      "parentProject": "Cloud Gaming: macOS VM \u2014 macOS 26 on the Windows PC, tapped from an iPhone",
+      "parentId": "macos-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the VM was started headless from the webpage\u2019s control channel (WMI-detached, so it survives SSH disconnects), its VNC console verified boun...",
+      "url": "projects.html#macos-vm-stream-title"
+    },
+    {
+      "id": "task-macos-vm-stream-title-1",
+      "name": "Same controls, Mac-flavored",
+      "type": "task",
+      "parentProject": "Cloud Gaming: macOS VM \u2014 macOS 26 on the Windows PC, tapped from an iPhone",
+      "parentId": "macos-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "touch mouse, software-keyboard capture, fullscreen, Esc/Tab, and a Command-key button, plus Start/Suspend/Shut down from the phone over the ...",
+      "url": "projects.html#macos-vm-stream-title"
+    },
+    {
+      "id": "task-macos-vm-stream-title-2",
+      "name": "Launcher-native",
+      "type": "task",
+      "parentProject": "Cloud Gaming: macOS VM \u2014 macOS 26 on the Windows PC, tapped from an iPhone",
+      "parentId": "macos-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "registered in the Service Launcher as \u201cmacOS VM\u201d, health-checked online; the registry reached 35 services with the two VM seats",
+      "url": "projects.html#macos-vm-stream-title"
+    },
+    {
+      "id": "task-macos-vm-stream-title-3",
+      "name": "Security shape",
+      "type": "task",
+      "parentProject": "Cloud Gaming: macOS VM \u2014 macOS 26 on the Windows PC, tapped from an iPhone",
+      "parentId": "macos-vm-stream-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "VNC firewalled to the NUC only, an 8-character RFB password served only over the tailnet, and the control key restricted to whitelisted VM v...",
+      "url": "projects.html#macos-vm-stream-title"
     },
     {
       "id": "mac-upgrade-all-title",
@@ -10407,6 +10577,12 @@
     },
     {
       "source": "cloud-gaming-fleet-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
       "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
@@ -10566,6 +10742,96 @@
       "target": "task-cloud-gaming-legacy-android-title-2",
       "type": "project-task",
       "distance": 26
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "windows-vm-stream-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "task-windows-vm-stream-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "task-windows-vm-stream-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "task-windows-vm-stream-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "task-windows-vm-stream-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "windows-vm-stream-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "macos-vm-stream-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "task-macos-vm-stream-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "task-macos-vm-stream-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "task-macos-vm-stream-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "task-macos-vm-stream-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "macos-vm-stream-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
     },
     {
       "source": "domain-embedded-hardware",
