@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T21:17:02+00:00",
-  "sourceHead": "0b9b4770e4b2923f71e59270dc425d2597993cda",
-  "count": 1790,
+  "generatedAt": "2026-12-16T23:17:02+00:00",
+  "sourceHead": "c64ec94adb56f19619ac61c59ef17fdecc2d4703",
+  "count": 1792,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c64ec94adb56f19619ac61c59ef17fdecc2d4703",
+      "date": "2026-12-16T18:03:08-05:00",
+      "subject": "SMS follow-up: contextual definitions, topic anchor, notice cap, answer-quality guard",
+      "category": "Feature"
+    },
+    {
+      "sha": "1aff8ee8d82e52016217b2b20a8cdfa4f4e21a6a",
+      "date": "2026-12-16T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "0b9b4770e4b2923f71e59270dc425d2597993cda",
       "date": "2026-12-16T15:25:23-05:00",
