@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T20:24:06+00:00",
+  "generatedAt": "2026-12-16T23:02:48+00:00",
   "stats": {
     "totalProjects": 168,
     "totalNodes": 584,
-    "totalLinks": 1198,
+    "totalLinks": 1199,
     "domains": 6,
     "techBridges": 10
   },
@@ -13090,6 +13090,12 @@
     {
       "source": "sms-local-ai-digests-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sms-local-ai-digests-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
