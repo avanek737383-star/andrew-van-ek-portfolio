@@ -1,11 +1,89 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T01:17:02+00:00",
-  "sourceHead": "245b7dbc01d074a47c37ff28f84bf08d64fe86e9",
-  "count": 1696,
+  "generatedAt": "2026-12-16T02:17:02+00:00",
+  "sourceHead": "ec6ffa981db29d4151c9b31745e6c250c6bfcfd5",
+  "count": 1709,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ec6ffa981db29d4151c9b31745e6c250c6bfcfd5",
+      "date": "2026-12-15T21:16:41-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 814 rendered (SCORE 517/362, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5e53b23f0ce919a909660c6e942adb50bfa4ccfe",
+      "date": "2026-12-15T21:10:17-05:00",
+      "subject": "ONEFIVE Jukebox torrero fuzzy-search follow-up (v1.2.21, 8a05c0e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ac503973e3c488964fd39189ee0c293a485dc66a",
+      "date": "2026-12-15T20:59:25-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 813 rendered (SCORE 517/361, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "552c72e8ffefaaa365c16bd9a1e62608ab5c972e",
+      "date": "2026-12-15T20:43:13-05:00",
+      "subject": "ONEFIVE Jukebox Watch previous/next controls follow-up (v1.2.20, ff9af72)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a6c3848747d08565cbbe8b6d6dd4d77857cb84b4",
+      "date": "2026-12-15T20:42:01-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 812 rendered (SCORE 517/360, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a99b8644dfe676d181d0a2edbcde9711fef54e65",
+      "date": "2026-12-15T20:29:55-05:00",
+      "subject": "ONEFIVE Jukebox PVIII rename follow-up (v1.2.19, 554c431)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1bbd97eedc97e4dff8f191ad7c271a68969f7499",
+      "date": "2026-12-15T20:26:35-05:00",
+      "subject": "Gallery: Jukebox lock-screen MercyMe capture, gallery at 351, maintenance 879",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "91a00bcbcbf3d183176817d70ba6bac0dbe37841",
+      "date": "2026-12-15T20:26:20-05:00",
+      "subject": "ONEFIVE Jukebox VGM NF & EDM rename follow-up (v1.2.18, f6d2289)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7ebeb5af92e05b2d89b3baaac0891a262b75eab6",
+      "date": "2026-12-15T20:25:16-05:00",
+      "subject": "ONEFIVE Jukebox Study eagle sweep follow-up (v1.2.17, bea9fbb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dd61e3f147d00a60c2fbdb341133b0e023accab1",
+      "date": "2026-12-15T20:24:41-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 811 rendered (SCORE 517/359, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f28d8a6e2ee91978133f8352847f76d2b3f45c7e",
+      "date": "2026-12-15T20:18:22-05:00",
+      "subject": "ONEFIVE Jukebox search-clear follow-up (v1.2.16, a546428)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ed2dd1685d940745300b7f8bb74dd4a3159b94da",
+      "date": "2026-12-15T20:16:53-05:00",
+      "subject": "ONEFIVE Jukebox Snowman eagle art follow-up (v1.2.15, 6b96cb9)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c317e92781b474ad1c6c4028ab7d92781a854da7",
+      "date": "2026-12-15T20:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "245b7dbc01d074a47c37ff28f84bf08d64fe86e9",
       "date": "2026-12-15T20:16:29-05:00",
