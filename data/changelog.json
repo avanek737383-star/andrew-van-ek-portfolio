@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T04:17:02+00:00",
-  "sourceHead": "cb74c248b7d562d8ea2698bc866999b903a3d931",
-  "count": 1717,
+  "generatedAt": "2026-12-16T13:17:03+00:00",
+  "sourceHead": "81996487eee1cd07be97e7cbe6f8efb9e61ad049",
+  "count": 1725,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "81996487eee1cd07be97e7cbe6f8efb9e61ad049",
+      "date": "2026-12-16T08:11:49-05:00",
+      "subject": "ONEFIVE Jukebox search relevance follow-up (v1.2.24, fae9300)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f05d382c12995b3fda167cea3fe4251be440465a",
+      "date": "2026-12-16T08:08:19-05:00",
+      "subject": "ONEFIVE Jukebox one-result loop follow-up (v1.2.23, 61d863e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a44f0c70c0784f4bfcdcd397476ec618dc76ef76",
+      "date": "2026-12-16T08:05:11-05:00",
+      "subject": "ONEFIVE Jukebox duration/restart follow-up (v1.2.22, 2e52de3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b7240e459e5b06a86a35b3ff369207b6e0476bcf",
+      "date": "2026-12-16T07:51:11-05:00",
+      "subject": "Cloud Gaming Mario Kart 8 hub button follow-up (v1.0.3, c490ae7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "778d24cb4f3665da9b98b1659aed84b1b3e49483",
+      "date": "2026-12-16T07:47:45-05:00",
+      "subject": "Cloud Gaming hub game buttons centered full-width, auto light/dark (v1.0.2, c70fbb8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9dc8fc64d0b75fe78504c34049e008ff346deac2",
+      "date": "2026-12-16T07:46:23-05:00",
+      "subject": "Consolidate Cloud Gaming Fleet into one giant project entry",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "1fa41d3064bd8ae614580590e5e7bb4b25783995",
+      "date": "2026-12-16T07:45:29-05:00",
+      "subject": "Cloud Gaming hub buttons full-width portrait, 2x2 landscape (v1.0.1, ae722b7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "94553fcb81cbef45df5979551a145ec35a065cff",
+      "date": "2026-12-15T23:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cb74c248b7d562d8ea2698bc866999b903a3d931",
       "date": "2026-12-15T22:34:19-05:00",
