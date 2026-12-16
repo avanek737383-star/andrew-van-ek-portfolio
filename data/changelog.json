@@ -1,11 +1,197 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T15:17:02+00:00",
-  "sourceHead": "7d50a967d131b0ea66830d512ed962f942fc0953",
-  "count": 1736,
+  "generatedAt": "2026-12-16T16:17:01+00:00",
+  "sourceHead": "d75bb064bf2581e91e7289c51fd76519aeb844a2",
+  "count": 1767,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d75bb064bf2581e91e7289c51fd76519aeb844a2",
+      "date": "2026-12-16T11:14:54-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Super Mario 3D World cover (v1.2.63, 7bdfcab)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d41cefbc186fb7b6734c79dc2cca819ce6a71d0d",
+      "date": "2026-12-16T11:14:07-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Bowser's Fury box-art cover (v1.2.62, dfab135)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6481607892366f68fa3622da88be9eae7900d130",
+      "date": "2026-12-16T11:13:50-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Tears of the Kingdom cover staged (v1.2.61, ee78b52)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0800b4a7f8044981834e24e3bddc838846b78088",
+      "date": "2026-12-16T11:12:50-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Breath of the Wild cover staged (v1.2.60, 7361c65)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fad100c757dd7d837d1e8ac4a4d3505e3b672060",
+      "date": "2026-12-16T11:11:49-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Super Mario Odyssey box-art cover (v1.2.59, aedfedf)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4eafd41f581e5946c7cb71ad51cb9eeaa80f5f44",
+      "date": "2026-12-16T11:10:38-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Punch-Out!! cover staged (v1.2.58, bfaf810)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0d454299d3074278148ea2ffcc19625fcec86630",
+      "date": "2026-12-16T11:08:26-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: FlingSmash box-art cover (v1.2.57, 6f57dee)",
+      "category": "Feature"
+    },
+    {
+      "sha": "59a8e3f96da6e3a6af14b513489870a00cc2e0f2",
+      "date": "2026-12-16T11:08:57-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Mario Kart Wii box-art cover (v1.2.56, 47fc30c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fedac882deffeea0306ff7ba306c78b0092168ad",
+      "date": "2026-12-16T11:07:21-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Smash Ultimate cover (v1.2.54, d14acd5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "78c2a88ad027a08a27d93d52d0e0df3d74c110a8",
+      "date": "2026-12-16T11:07:40-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: NSMBU Deluxe box-art cover (v1.2.55, 0e48e67)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f24dfb7feb57931ec4312a5b23231769aba52b51",
+      "date": "2026-12-16T11:05:28-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Mario Kart 8 Deluxe box-art cover (v1.2.53, 117384d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a7434698addcf4397d26366f1f2005f8b4353c7b",
+      "date": "2026-12-16T11:05:18-05:00",
+      "subject": "ONEFIVE Jukebox follow-ups: Hero/generic-art/double-click and Brawl cover (v1.2.52, dac7d37)",
+      "category": "Feature"
+    },
+    {
+      "sha": "185dfd7da76308973f74856794392b660cb54575",
+      "date": "2026-12-16T11:03:44-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Wii Sports title theme into VGM NF & EDM with box art (v1.2.50, 8cd5a56)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6ce25b9ed6ac2b48d7c9983d2eda9f6f3655e766",
+      "date": "2026-12-16T11:02:35-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Nintendo Switch Sports box-art cover (v1.2.49, 0df775c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8cdbd21e182ab89040f4700cb8e89f22e3730109",
+      "date": "2026-12-16T11:02:29-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: VGM box art fetched by game (v1.2.39/1.2.46, 20df838/b108629)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0f9589b284726f57d4ec46acbf2e8fdfc08cb092",
+      "date": "2026-12-16T11:00:02-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Wipeout box-art cover (v1.2.45, 0b49ca5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8dfebffa1da07a586d213d7070f2b916c91603e9",
+      "date": "2026-12-16T10:58:47-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Super Mario Galaxy cover (v1.2.43, 39663d7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5195d8da455089f37ddd9ec87fddf3bac4df7e9b",
+      "date": "2026-12-16T11:00:06-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Galaxy 2 OST cover art (v1.2.42, 849f188)",
+      "category": "Feature"
+    },
+    {
+      "sha": "63055042fdf66e816f46ddee4ca2316cd313f2f5",
+      "date": "2026-12-16T10:59:15-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Go Vacation cover staged (v1.2.44, 721d796)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b0e50d5c48bc5d432dcdcd3cd110f9e3019c5525",
+      "date": "2026-12-16T10:58:04-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Wii Sports Resort Wuhu Island cover (v1.2.41, b8c0166)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a0b260e3355cdea868c32ba795ce5300420ac60f",
+      "date": "2026-12-16T10:55:57-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Wonder OST box-art cover (v1.2.38, 370eadb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "01affbc4d4ffae811fe634a48498c1ae743a4c24",
+      "date": "2026-12-16T10:53:21-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Wonder OST dedupe canonical (v1.2.37, f194dfa)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cea1355abb8bcd5f8dc7f0d67d1ef2e84be76d41",
+      "date": "2026-12-16T10:52:05-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: AI cover palette variants (v1.2.36, 8fa4f8b)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "c61faeb84ac0c791336af1fd4091f7f67cc59ec8",
+      "date": "2026-12-16T10:50:08-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: unique generated cover per AI song (v1.2.33-1.2.35, f38d1c1/7a8dc61)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "0b5a89ae7c12ee8a4b3f6098cf8c180c3ec6a0a4",
+      "date": "2026-12-16T10:44:08-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: sunrise/sunset auto light/dark theme (v1.2.34, b90399e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2fc63b31687679e554c7cfbc5d1f9005ffdf7419",
+      "date": "2026-12-16T10:43:13-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: logo home on mobile too, All Songs (v1.2.32, 338077d)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "795f4bd4df36414a9c167c9ed1fc74d0b979d420",
+      "date": "2026-12-16T10:40:15-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: logo home button, back to All songs (v1.2.31, deefae3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1feefd0691a76a84df94dce3c53f7b088177f1b6",
+      "date": "2026-12-16T10:37:27-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: canonical shelves drop sort prefixes, GGPS III (v1.2.29, 4699456)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "90497c494228bdadccf52f90ab04e6475f8fb61a",
+      "date": "2026-12-16T10:32:29-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: empty Favorites message (v1.2.28, 567aa4c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6e88c597e615a09b132e6fb387ea51cc61959906",
+      "date": "2026-12-16T10:31:12-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: loading percent never truncates, pointer cursor (v1.2.27, 515c8f0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "98ebe052644842e33c42e7ba142b14bdde35a737",
+      "date": "2026-12-16T10:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "7d50a967d131b0ea66830d512ed962f942fc0953",
       "date": "2026-12-16T10:14:19-05:00",
