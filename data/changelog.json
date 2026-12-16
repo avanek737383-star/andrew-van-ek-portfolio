@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T23:17:02+00:00",
-  "sourceHead": "9861be1526fb6125cab79babbbc4960318eda397",
-  "count": 1680,
+  "generatedAt": "2026-12-16T00:17:04+00:00",
+  "sourceHead": "99a751f45e0582c5f5386233c08af464099e0e6a",
+  "count": 1688,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "99a751f45e0582c5f5386233c08af464099e0e6a",
+      "date": "2026-12-15T19:15:39-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 807 rendered (SCORE 517/355, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1be212867d9cd83f5e2e1f88a658bf375cb909a1",
+      "date": "2026-12-15T18:58:11-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 806 rendered (SCORE 517/354, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "132d64b1fe62503b05830c18637f74ea7009cad6",
+      "date": "2026-12-15T18:50:36-05:00",
+      "subject": "Scam Defense follow-up: barge-in rudeness, persona holds the floor (268f997)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c72592e6e64e2ae884b849b2e8a23060d4a46441",
+      "date": "2026-12-15T18:45:01-05:00",
+      "subject": "Mac Upgrade All v1.1.2 follow-up: mas No bag entry recovery (669e4db)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7da67784c4322c5cc6ac90e32cbb73b30571659b",
+      "date": "2026-12-15T18:40:39-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 805 rendered (SCORE 517/353, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "473c406673aa6c24ef2518fc10de91fdcd5bd3d4",
+      "date": "2026-12-15T18:32:14-05:00",
+      "subject": "Bible Hub toast fade follow-up (v1.0.4, 11abb14)",
+      "category": "Feature"
+    },
+    {
+      "sha": "65cf9bc7f2e1f58d5abcf3ef210973bc4878204b",
+      "date": "2026-12-15T18:18:52-05:00",
+      "subject": "ONEFIVE Jukebox stamp leak, Black Dog ID, alphabetical lists (v1.2.11-1.2.12, 07bb044, 58ad34b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "07441765d9641ffaf54675cfd411b011d747d0c2",
+      "date": "2026-12-15T18:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "9861be1526fb6125cab79babbbc4960318eda397",
       "date": "2026-12-15T18:05:38-05:00",
