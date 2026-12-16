@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T19:17:03+00:00",
-  "sourceHead": "2f1a152b08196f6739c1f57f352cb9ab98968e1b",
-  "count": 1781,
+  "generatedAt": "2026-12-16T20:17:03+00:00",
+  "sourceHead": "a8633f32c67b4ecd175e4fdef356ac0a5d3781bf",
+  "count": 1785,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "a8633f32c67b4ecd175e4fdef356ac0a5d3781bf",
+      "date": "2026-12-16T14:49:46-05:00",
+      "subject": "SMS follow-up: deictic follow-ups route direct, RESET boundary hardened",
+      "category": "Feature"
+    },
+    {
+      "sha": "51c8347e2b6674e62460a1ee70b0a4dac31bd9c5",
+      "date": "2026-12-16T14:31:51-05:00",
+      "subject": "SMS follow-up: recall questions answered from history, sources never end on bare URL",
+      "category": "Feature"
+    },
+    {
+      "sha": "87e097270b0246f9c7fee3aa880480e914a97626",
+      "date": "2026-12-16T14:26:36-05:00",
+      "subject": "Podcast Queue follow-up: paste-a-link removed, search-only add (v1.0.1 b5287af)",
+      "category": "Feature"
+    },
+    {
+      "sha": "02812d4971edbe589912b1d56f5c2f5e57e9148f",
+      "date": "2026-12-16T14:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "2f1a152b08196f6739c1f57f352cb9ab98968e1b",
       "date": "2026-12-16T14:12:59-05:00",
