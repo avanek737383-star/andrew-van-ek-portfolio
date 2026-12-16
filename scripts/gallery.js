@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 350 Workbench Captures across 6 Curated Categories
+ * - 351 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "jukebox-lock-screen-mercyme",
+        title: "You\u2019re to Blame on the Lock Screen \u2014 The Jukebox Plays in the Background \u2014 December 15, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-15/jukebox-lock-screen-mercyme.jpg",
+        thumb: "images/gallery/additions-2026-12-15/jukebox-lock-screen-mercyme-thumb.jpg",
+        downloadFilename: "jukebox-lock-screen-mercyme-2026-12-15.jpg",
+        tags: ["ONEFIVE Jukebox", "iOS", "Lock Screen", "Media Session", "Background Audio", "MercyMe"],
+        summary: "December 15, 2026, 8:24 PM: MercyMe\u2019s \u201CYou\u2019re to Blame\u201D playing from the ONEFIVE Jukebox on the iPhone lock screen, 58 seconds in with real album art and working pause controls \u2014 the proof shot after a day of background-playback bugs. Earlier, songs stopped when the phone locked or Andrew switched to Apple Maps, while the lock screen still claimed they were playing; even search could not find this track, because his phone typed a curly apostrophe and the tag uses a straight one. The fixes preload the next song\u2019s bytes so the track change needs no network load in the background, keep play intent alive when iOS refuses a background start, and fold apostrophe spellings together in search. Andrew found the song, locked the phone, and it just kept playing.",
+        sandboxObservation: "The iPhone lock screen at 8:24 PM on Tuesday, December 15: the Now Playing card shows the MercyMe Coming Up to Breathe cover, \u201CYou\u2019re to Blame\u201D by MercyMe, progress at 0:58 of 4:14, skip-back and skip-forward 10-second buttons around a pause button, and a Bluetooth audio indicator. A winter weather widget sits dimmed below.",
+        technicalBreakdown: "iOS only grants background audio to a page that keeps one media element playing; the Jukebox originally loaded the next track over the network at song end, which iOS refuses for a backgrounded page, so playback died silently while the lock screen kept showing the old track. The fix fetches the next song into a blob while the current one plays and swaps it onto the same element synchronously at track end, with a stall watchdog and truthful Media Session playback state. The song itself was hiding behind an apostrophe: the phone\u2019s curly \u2019, the tag\u2019s straight ', and the filename\u2019s underscore are now folded into one search key, so every spelling finds it. The track streams in place from ONEFIVE over Tailscale \u2014 nothing was copied to the phone.",
+        defensePlaybook: ["Original screenshot captured December 15, 2026, 8:24 PM EST, during Andrew\u2019s live background-playback retest.", "Original dimensions: 1170 \u00D7 2532 pixels.", "Checked before publication: no passwords, codes, phone numbers, or personal details visible. EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: carrier name, time, and weather widget only; no passwords, codes, or personal details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original capture by Andrew Van Ek, who reported the background-playback failures from Apple Maps and his brother\u2019s screen-off test, asked for this MercyMe track, live-tested the fixes, and supplied the lock-screen capture. Muse (Meta) diagnosed and fixed the background handoff and apostrophe search, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "touch-id-sudo",
         title: "One Fingerprint Instead of a Password \u2014 Touch ID sudo Goes Live \u2014 December 15, 2026",
