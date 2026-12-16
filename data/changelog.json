@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T18:17:02+00:00",
-  "sourceHead": "2b52f804ac713a62ac4a5cb209cc88cb5d33b69f",
-  "count": 1776,
+  "generatedAt": "2026-12-16T19:17:03+00:00",
+  "sourceHead": "2f1a152b08196f6739c1f57f352cb9ab98968e1b",
+  "count": 1781,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2f1a152b08196f6739c1f57f352cb9ab98968e1b",
+      "date": "2026-12-16T14:12:59-05:00",
+      "subject": "Podcast Queue project entry + Service Launcher follow-up: service 37 (launcher v1.0.22, fa16ab7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ab0c6bd8a63669c8a38db739e0ce1378fae25a50",
+      "date": "2026-12-16T14:11:55-05:00",
+      "subject": "Mark MyApps, Scam Defense Dashboard, and macOS VM complete (Andrew, Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "33507392e46b507d9e369aeb3dc336e0fba5b38e",
+      "date": "2026-12-16T14:07:00-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Tears of the Kingdom OST shelved complete (v1.2.71, 0b025ed)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3c208436806517222c40d0607ca4b48b580bad9a",
+      "date": "2026-12-16T13:37:57-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Smash Ultimate OST shelved complete (v1.2.70, b868dbb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "810973dae80ee200fa7a058ffde150b5e43848df",
+      "date": "2026-12-16T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "2b52f804ac713a62ac4a5cb209cc88cb5d33b69f",
       "date": "2026-12-16T13:13:34-05:00",
