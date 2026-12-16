@@ -103,6 +103,100 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="cloud-gaming-fleet-title">
+<h2 id="cloud-gaming-fleet-title">Cloud Gaming Fleet &mdash; cloud gaming, but the cloud is his own PC downstairs</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Cloud Gaming &middot; Tailscale &middot; MoonlightWeb &middot; WebRTC &middot; NUC + Windows PC &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>Andrew&rsquo;s idea, in his shape: a Tailscale webpage on his phone, the heavy lifting done by his own Windows PC (FREEHPGAMER, RTX A2000 4GB), touch controls and phone gyro as the controller &mdash; like Samsung&rsquo;s Try Galaxy demo, except the &ldquo;cloud&rdquo; is a PC he owns, in his own house, and nothing leaves his tailnet. One hub launches a whole fleet of systems, and each system below got its own project entry, the way Andrew asked: <a href="#cloud-gaming-wii-gamecube-title">Wii &amp; GameCube</a>, <a href="#cloud-gaming-wii-u-title">Wii U</a>, <a href="#cloud-gaming-3ds-title">Nintendo 3DS</a>, <a href="#cloud-gaming-rocket-league-title">Rocket League &amp; Epic</a>, <a href="#cloud-gaming-modern-android-title">modern Android</a>, and <a href="#cloud-gaming-legacy-android-title">legacy Android 2.3.6</a>.</p>
+<ul>
+<li><strong>The hub:</strong> a tailnet-only webpage on the NUC (OpenRC service <code>cloud-gaming-hub</code>), live at <a href="https://nucwol3-ssd.taile72a68.ts.net:8490/">nucwol3-ssd.taile72a68.ts.net:8490</a> and registered in the <a href="#service-launcher-title">Service Launcher</a> as &ldquo;Cloud Gaming&rdquo; &mdash; 33 services in the registry now</li>
+<li><strong>The stream:</strong> MoonlightWeb 0.5.0 on the PC does native capture, NVENC encoding, and WebRTC delivery with a built-in on-screen touch controller, reached over Tailscale Serve at <a href="https://freehpgamer.taile72a68.ts.net:8490/">freehpgamer.taile72a68.ts.net:8490</a>; the public-internet link is off, tailnet only. Sunshine plus ViGEmBus 1.22.0 (a virtual Xbox pad) are installed as the fallback path</li>
+<li><strong>The PC agent:</strong> a small Python agent on the PC (scheduled tasks <code>CloudGamingAgent</code> at startup and <code>CloudGamingLaunch</code> for interactive launches, served over Tailscale) answers status, launch, and stop requests from the hub</li>
+<li><strong>Gyro bridge:</strong> the phone&rsquo;s motion sensors stream over a WebSocket to the agent, which re-emits them as DSU/Cemuhook motion data (UDP 26760) for emulators, with a calibrate step &mdash; so tilting the phone can steer like a Wii Remote or a 3DS</li>
+</ul>
+<p>Built the evening of December 15, 2026, and proven end to end as far as the PC: the hub API launched New Super Mario Bros. Wii into a live Dolphin session, screenshot-verified at the wrist-strap screen (details in the <a href="#cloud-gaming-wii-gamecube-title">Wii &amp; GameCube entry</a>). Honest limit: Andrew has not played it from his iPhone yet &mdash; the one-time pairing PIN tap on his phone is still his to do, and his phone test is the verdict, which is why every fleet entry reads In Progress. Source: <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0, tests 3/3. Project repo commit <code>f456853</code>.</p>
+<p class="live-version">Live from GitHub: version <span id="cloud-gaming-fleet-version">1.0.0</span> &middot; latest commit <span id="cloud-gaming-fleet-commit"><code>f456853</code></span> <span id="cloud-gaming-fleet-commit-msg"></span> &middot; <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">repository</a></p>
+<script>fetch("https://api.github.com/repos/avanek737383-star/cloud-gaming-fleet/commits/master").then(r=>r.json()).then(d=>{document.getElementById("cloud-gaming-fleet-commit").innerHTML="<code>"+d.sha.slice(0,7)+"</code>";document.getElementById("cloud-gaming-fleet-commit-msg").textContent="\u2014 "+d.commit.message.split("\n")[0]}).catch(()=>{});fetch("https://raw.githubusercontent.com/avanek737383-star/cloud-gaming-fleet/master/VERSION").then(r=>r.text()).then(v=>document.getElementById("cloud-gaming-fleet-version").textContent=v.trim()).catch(()=>{});</script>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet &mdash; the Tailscale webpage, PC-side processing, touch-plus-gyro controls, and the Android VMs for service-desk testing &mdash; and called &ldquo;build it.&rdquo; Muse (Meta) built and installed the hub, stream, PC agent, and gyro bridge that evening, verified the Dolphin launch, and documented the fleet here; Andrew&rsquo;s iPhone pairing and play test are the remaining proof.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-wii-gamecube-title">
+<h2 id="cloud-gaming-wii-gamecube-title">Cloud Gaming: Wii &amp; GameCube &mdash; Dolphin on the PC, Wii Remote in his pocket</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; Dolphin &middot; Emulation &middot; Gyro Controls &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The first system in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a> to actually boot a game: Dolphin 2609b on the Windows PC renders Wii and GameCube titles, MoonlightWeb streams them to his phone with touch controls, and the fleet&rsquo;s gyro bridge feeds his phone&rsquo;s motion in as controller motion &mdash; the Wii Remote&rsquo;s tilt, borrowed from the phone already in his hand.</p>
+<ul>
+<li><strong>Live proof:</strong> New Super Mario Bros. Wii was launched from the hub API straight into an interactive Dolphin session on December 15, 2026, screenshot-verified sitting at the wrist-strap screen &mdash; the full chain from webpage tap to running game, minus only Andrew&rsquo;s phone</li>
+<li><strong>Controls configured:</strong> XInput pad mappings and fullscreen are set up in Dolphin, with backups kept beside the configs so a bad tweak is one copy away from undone</li>
+<li><strong>Starter library:</strong> games from Andrew&rsquo;s own library on ONEFIVE are copying to the PC&rsquo;s cloud-gaming shelf &mdash; Mario Kart Wii (MKW-Fun) and New Super Mario Bros. Wii already across, Wii Sports, Wii Sports Resort, Super Smash Bros. Brawl, and Skyward Sword in the starter set</li>
+</ul>
+<p>Honest limit: nobody has steered Mario Kart with a phone yet &mdash; the pairing PIN and first play session on Andrew&rsquo;s iPhone are still pending, so this reads In Progress despite the verified launch. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and picked the starter library. Muse (Meta) configured Dolphin, wired the hub launch, and verified the New Super Mario Bros. Wii boot; Andrew&rsquo;s phone test is the remaining proof.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-wii-u-title">
+<h2 id="cloud-gaming-wii-u-title">Cloud Gaming: Wii U &mdash; Breath of the Wild, streamed to a phone</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; Cemu &middot; Emulation &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The Wii U seat in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a>: Cemu 2.6 was already living on the PC&rsquo;s desktop, so this system is mostly about feeding it games and folding it into the hub &mdash; the console whose whole pitch was a second screen in your hands, now with the phone as that screen.</p>
+<ul>
+<li><strong>Emulator ready:</strong> Cemu 2.6 already installed on FREEHPGAMER before the fleet existed; the fleet adds hub launching, streaming, and controls around it</li>
+<li><strong>Games copying:</strong> Breath of the Wild and Super Smash Bros. for Wii U (about 28 GB between them) are copying from Andrew&rsquo;s own library on ONEFIVE to the PC</li>
+<li><strong>Planned:</strong> the Wii U GamePad&rsquo;s second screen and gyro aiming, using the phone&rsquo;s display and the fleet&rsquo;s gyro bridge &mdash; designed, not yet built or tested</li>
+</ul>
+<p>Honest limit: nothing Wii U has launched through the hub yet, and Andrew&rsquo;s iPhone test (pairing PIN included) is still ahead &mdash; In Progress. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and chose the Wii U titles. Muse (Meta) wired Cemu into the fleet plan and started the library copy; the GamePad screen, gyro, and Andrew&rsquo;s phone test remain.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-3ds-title">
+<h2 id="cloud-gaming-3ds-title">Cloud Gaming: Nintendo 3DS &mdash; two screens, one phone</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; Azahar &middot; Emulation &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The handheld seat in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a>: Azahar 2127.1.1, installed on the PC the same evening the fleet was built, emulates the Nintendo 3DS while the phone supplies the touch screen and the tilt &mdash; a 3DS whose bottom screen you can actually tap, because it is your phone.</p>
+<ul>
+<li><strong>Installed fresh:</strong> Azahar 2127.1.1 went onto FREEHPGAMER via winget on December 15, 2026, as part of the fleet build</li>
+<li><strong>Starter library:</strong> seven games from Andrew&rsquo;s own library on ONEFIVE are copying over, including Mario Kart 7, Ocarina of Time 3D, A Link Between Worlds, Super Mario 3D Land, New Super Mario Bros. 2, and Super Smash Bros. for Nintendo 3DS</li>
+<li><strong>Controls:</strong> MoonlightWeb&rsquo;s on-screen touch controller plus the fleet gyro bridge cover the 3DS&rsquo;s touch and motion inputs</li>
+</ul>
+<p>Honest limit: Azahar is installed and the games are copying, but no 3DS title has launched through the hub or been played from Andrew&rsquo;s iPhone yet &mdash; In Progress. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and picked the 3DS starter set. Muse (Meta) installed Azahar and started the library copy; the first hub launch and Andrew&rsquo;s phone test remain.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-rocket-league-title">
+<h2 id="cloud-gaming-rocket-league-title">Cloud Gaming: Rocket League &amp; Epic &mdash; the empty-shell blocker, named honestly</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; Epic Games &middot; PC Gaming &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The native-PC seat in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a>: no emulator at all, just Rocket League running on FREEHPGAMER&rsquo;s RTX A2000 and streamed to his phone like the rest of the fleet &mdash; the one system where the PC is not pretending to be another console.</p>
+<ul>
+<li><strong>Epic Launcher present:</strong> the Epic Games Launcher is already on the PC, so the storefront half of this system exists</li>
+<li><strong>The honest blocker:</strong> Rocket League itself is <strong>not installed</strong> &mdash; its folder on the PC is an empty shell with no game inside, found during the December 15, 2026 fleet build. Installing it through Epic is the next step, and it has not happened yet</li>
+<li><strong>Controls ready when it is:</strong> MoonlightWeb&rsquo;s touch controller and the virtual Xbox pad (ViGEmBus) are already in place for a pad-first game like this</li>
+</ul>
+<p>Honest limit: until Rocket League is actually installed and launched through the hub &mdash; and played from Andrew&rsquo;s iPhone &mdash; this entry is a plan with a named blocker, hence In Progress. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and put Rocket League on the list. Muse (Meta) audited the PC during the build and found the empty install shell instead of assuming the game was there; the install and Andrew&rsquo;s phone test remain.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-modern-android-title">
+<h2 id="cloud-gaming-modern-android-title">Cloud Gaming: Modern Android &mdash; an Android phone on his iPhone, for work</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; BlueStacks &middot; Android &middot; Service Desk &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The work seat in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a>: BlueStacks 5 (Tiramisu64) was already installed on the PC, and streaming it to his iPhone gives him, in his words, an &ldquo;Android phone on my iPhone&rdquo; &mdash; handy at the campus IT service desk, where half the walk-ins carry the other platform and reproducing their screens beats guessing at them.</p>
+<ul>
+<li><strong>Already installed:</strong> BlueStacks 5 with a Tiramisu64 (Android 13) instance was on FREEHPGAMER before the fleet; the fleet adds the hub launch and the stream to his phone</li>
+<li><strong>Why it earns its seat:</strong> service-desk testing &mdash; check how an app or a setting actually looks on modern Android without carrying a second phone</li>
+<li><strong>Touch-native:</strong> of every fleet system, this is the one the phone&rsquo;s touchscreen was born for; MoonlightWeb&rsquo;s touch layer passes taps straight through</li>
+</ul>
+<p>Honest limit: BlueStacks has not been launched through the hub or driven from Andrew&rsquo;s iPhone yet &mdash; pairing PIN and phone test pending, so In Progress. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and the service-desk use case. Muse (Meta) folded the existing BlueStacks install into the fleet; the first streamed session from Andrew&rsquo;s iPhone is the remaining proof.</p>
+</section>
+
+<section class="project-entry" aria-labelledby="cloud-gaming-legacy-android-title">
+<h2 id="cloud-gaming-legacy-android-title">Cloud Gaming: Legacy Android 2.3.6 &mdash; Gingerbread, streamed from a VM</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; VirtualBox &middot; Legacy Android &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p>The time-capsule seat in Andrew&rsquo;s <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a>: a VirtualBox VM running legacy Android 2.3.6 (Gingerbread), streamed to his iPhone like every other fleet system &mdash; fifteen-year-old Android, rendered by a modern PC, tapped on a modern phone.</p>
+<ul>
+<li><strong>A VM already exists:</strong> an <code>Android_X86_64</code> VirtualBox machine was found on the PC during the December 15, 2026 fleet build, powered off</li>
+<li><strong>Version unverified:</strong> nobody has booted that VM yet to confirm it is really Android 2.3.6 inside &mdash; the name is a promise, not a measurement, and this entry says so</li>
+<li><strong>Planned:</strong> boot it, verify the version, then wire it into the hub beside the <a href="#cloud-gaming-modern-android-title">modern Android</a> seat so old and new sit one tap apart</li>
+</ul>
+<p>Honest limit: this is the least-built seat in the fleet &mdash; a powered-off VM and a plan &mdash; so it reads In Progress until it boots, verifies, and streams to Andrew&rsquo;s iPhone. Part of <a href="https://github.com/avanek737383-star/cloud-gaming-fleet">github.com/avanek737383-star/cloud-gaming-fleet</a>, version 1.0.0. Project repo commit <code>f456853</code>.</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the fleet and the legacy-Android seat. Muse (Meta) found and inventoried the existing VM during the build; booting, version verification, and Andrew&rsquo;s phone test remain.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="mac-upgrade-all-title">
 <h2 id="mac-upgrade-all-title">Mac &amp; Windows Upgrade All &mdash; one double-click updates everything, on both machines</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Local Mac &amp; Windows Tools &middot; Shell &amp; PowerShell &middot; Homebrew &middot; winget &middot; WSL &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T21:19:07+00:00",
+  "generatedAt": "2026-12-16T03:32:11+00:00",
   "stats": {
-    "totalProjects": 163,
-    "totalNodes": 559,
-    "totalLinks": 1154,
+    "totalProjects": 170,
+    "totalNodes": 588,
+    "totalLinks": 1189,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,502 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "cloud-gaming-fleet-title",
+      "name": "Cloud Gaming Fleet \u2014 cloud gaming, but the cloud is his own PC downstairs",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s idea, in his shape: a Tailscale webpage on his phone, the heavy lifting done by his own Windows PC (FREEHPGAMER, RTX A2000 4GB), touch controls and phone gyro as the controller \u2014 like Samsung\u2019s Try Galaxy demo, except the \u201ccloud\u201d is a PC he owns, in his own house, and...",
+      "tech": [
+        "Tailscale",
+        "MoonlightWeb",
+        "WebRTC",
+        "NUC + Windows PC"
+      ],
+      "tasks": [
+        {
+          "title": "The hub",
+          "desc": "a tailnet-only webpage on the NUC (OpenRC service cloud-gaming-hub), live at nucwol3-ssd.taile72a68.ts.net:8490 and registered in the Servic..."
+        },
+        {
+          "title": "The stream",
+          "desc": "MoonlightWeb 0.5.0 on the PC does native capture, NVENC encoding, and WebRTC delivery with a built-in on-screen touch controller, reached ov..."
+        },
+        {
+          "title": "The PC agent",
+          "desc": "a small Python agent on the PC (scheduled tasks CloudGamingAgent at startup and CloudGamingLaunch for interactive launches, served over Tail..."
+        },
+        {
+          "title": "Gyro bridge",
+          "desc": "the phone\u2019s motion sensors stream over a WebSocket to the agent, which re-emits them as DSU/Cemuhook motion data (UDP 26760) for emulators, ..."
+        }
+      ],
+      "url": "projects.html#cloud-gaming-fleet-title"
+    },
+    {
+      "id": "task-cloud-gaming-fleet-title-0",
+      "name": "The hub",
+      "type": "task",
+      "parentProject": "Cloud Gaming Fleet \u2014 cloud gaming, but the cloud is his own PC downstairs",
+      "parentId": "cloud-gaming-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a tailnet-only webpage on the NUC (OpenRC service cloud-gaming-hub), live at nucwol3-ssd.taile72a68.ts.net:8490 and registered in the Servic...",
+      "url": "projects.html#cloud-gaming-fleet-title"
+    },
+    {
+      "id": "task-cloud-gaming-fleet-title-1",
+      "name": "The stream",
+      "type": "task",
+      "parentProject": "Cloud Gaming Fleet \u2014 cloud gaming, but the cloud is his own PC downstairs",
+      "parentId": "cloud-gaming-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "MoonlightWeb 0.5.0 on the PC does native capture, NVENC encoding, and WebRTC delivery with a built-in on-screen touch controller, reached ov...",
+      "url": "projects.html#cloud-gaming-fleet-title"
+    },
+    {
+      "id": "task-cloud-gaming-fleet-title-2",
+      "name": "The PC agent",
+      "type": "task",
+      "parentProject": "Cloud Gaming Fleet \u2014 cloud gaming, but the cloud is his own PC downstairs",
+      "parentId": "cloud-gaming-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a small Python agent on the PC (scheduled tasks CloudGamingAgent at startup and CloudGamingLaunch for interactive launches, served over Tail...",
+      "url": "projects.html#cloud-gaming-fleet-title"
+    },
+    {
+      "id": "task-cloud-gaming-fleet-title-3",
+      "name": "Gyro bridge",
+      "type": "task",
+      "parentProject": "Cloud Gaming Fleet \u2014 cloud gaming, but the cloud is his own PC downstairs",
+      "parentId": "cloud-gaming-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the phone\u2019s motion sensors stream over a WebSocket to the agent, which re-emits them as DSU/Cemuhook motion data (UDP 26760) for emulators, ...",
+      "url": "projects.html#cloud-gaming-fleet-title"
+    },
+    {
+      "id": "cloud-gaming-wii-gamecube-title",
+      "name": "Cloud Gaming: Wii & GameCube \u2014 Dolphin on the PC, Wii Remote in his pocket",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The first system in Andrew\u2019s Cloud Gaming Fleet to actually boot a game: Dolphin 2609b on the Windows PC renders Wii and GameCube titles, MoonlightWeb streams them to his phone with touch controls, and the fleet\u2019s gyro bridge feeds his phone\u2019s motion in as controller motion \u2014 ...",
+      "tech": [
+        "Dolphin",
+        "Emulation",
+        "Gyro Controls"
+      ],
+      "tasks": [
+        {
+          "title": "Live proof",
+          "desc": "New Super Mario Bros. Wii was launched from the hub API straight into an interactive Dolphin session on December 15, 2026, screenshot-verifi..."
+        },
+        {
+          "title": "Controls configured",
+          "desc": "XInput pad mappings and fullscreen are set up in Dolphin, with backups kept beside the configs so a bad tweak is one copy away from undone"
+        },
+        {
+          "title": "Starter library",
+          "desc": "games from Andrew\u2019s own library on ONEFIVE are copying to the PC\u2019s cloud-gaming shelf \u2014 Mario Kart Wii (MKW-Fun) and New Super Mario Bros. W..."
+        }
+      ],
+      "url": "projects.html#cloud-gaming-wii-gamecube-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-gamecube-title-0",
+      "name": "Live proof",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii & GameCube \u2014 Dolphin on the PC, Wii Remote in his pocket",
+      "parentId": "cloud-gaming-wii-gamecube-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "New Super Mario Bros. Wii was launched from the hub API straight into an interactive Dolphin session on December 15, 2026, screenshot-verifi...",
+      "url": "projects.html#cloud-gaming-wii-gamecube-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-gamecube-title-1",
+      "name": "Controls configured",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii & GameCube \u2014 Dolphin on the PC, Wii Remote in his pocket",
+      "parentId": "cloud-gaming-wii-gamecube-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "XInput pad mappings and fullscreen are set up in Dolphin, with backups kept beside the configs so a bad tweak is one copy away from undone",
+      "url": "projects.html#cloud-gaming-wii-gamecube-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-gamecube-title-2",
+      "name": "Starter library",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii & GameCube \u2014 Dolphin on the PC, Wii Remote in his pocket",
+      "parentId": "cloud-gaming-wii-gamecube-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "games from Andrew\u2019s own library on ONEFIVE are copying to the PC\u2019s cloud-gaming shelf \u2014 Mario Kart Wii (MKW-Fun) and New Super Mario Bros. W...",
+      "url": "projects.html#cloud-gaming-wii-gamecube-title"
+    },
+    {
+      "id": "cloud-gaming-wii-u-title",
+      "name": "Cloud Gaming: Wii U \u2014 Breath of the Wild, streamed to a phone",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The Wii U seat in Andrew\u2019s Cloud Gaming Fleet: Cemu 2.6 was already living on the PC\u2019s desktop, so this system is mostly about feeding it games and folding it into the hub \u2014 the console whose whole pitch was a second screen in your hands, now with the phone as that screen.",
+      "tech": [
+        "Cemu",
+        "Emulation"
+      ],
+      "tasks": [
+        {
+          "title": "Emulator ready",
+          "desc": "Cemu 2.6 already installed on FREEHPGAMER before the fleet existed; the fleet adds hub launching, streaming, and controls around it"
+        },
+        {
+          "title": "Games copying",
+          "desc": "Breath of the Wild and Super Smash Bros. for Wii U (about 28 GB between them) are copying from Andrew\u2019s own library on ONEFIVE to the PC"
+        },
+        {
+          "title": "Planned",
+          "desc": "the Wii U GamePad\u2019s second screen and gyro aiming, using the phone\u2019s display and the fleet\u2019s gyro bridge \u2014 designed, not yet built or tested"
+        }
+      ],
+      "url": "projects.html#cloud-gaming-wii-u-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-u-title-0",
+      "name": "Emulator ready",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii U \u2014 Breath of the Wild, streamed to a phone",
+      "parentId": "cloud-gaming-wii-u-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Cemu 2.6 already installed on FREEHPGAMER before the fleet existed; the fleet adds hub launching, streaming, and controls around it",
+      "url": "projects.html#cloud-gaming-wii-u-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-u-title-1",
+      "name": "Games copying",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii U \u2014 Breath of the Wild, streamed to a phone",
+      "parentId": "cloud-gaming-wii-u-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Breath of the Wild and Super Smash Bros. for Wii U (about 28 GB between them) are copying from Andrew\u2019s own library on ONEFIVE to the PC",
+      "url": "projects.html#cloud-gaming-wii-u-title"
+    },
+    {
+      "id": "task-cloud-gaming-wii-u-title-2",
+      "name": "Planned",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Wii U \u2014 Breath of the Wild, streamed to a phone",
+      "parentId": "cloud-gaming-wii-u-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the Wii U GamePad\u2019s second screen and gyro aiming, using the phone\u2019s display and the fleet\u2019s gyro bridge \u2014 designed, not yet built or tested",
+      "url": "projects.html#cloud-gaming-wii-u-title"
+    },
+    {
+      "id": "cloud-gaming-3ds-title",
+      "name": "Cloud Gaming: Nintendo 3DS \u2014 two screens, one phone",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The handheld seat in Andrew\u2019s Cloud Gaming Fleet: Azahar 2127.1.1, installed on the PC the same evening the fleet was built, emulates the Nintendo 3DS while the phone supplies the touch screen and the tilt \u2014 a 3DS whose bottom screen you can actually tap, because it is your ph...",
+      "tech": [
+        "Azahar",
+        "Emulation"
+      ],
+      "tasks": [
+        {
+          "title": "Installed fresh",
+          "desc": "Azahar 2127.1.1 went onto FREEHPGAMER via winget on December 15, 2026, as part of the fleet build"
+        },
+        {
+          "title": "Starter library",
+          "desc": "seven games from Andrew\u2019s own library on ONEFIVE are copying over, including Mario Kart 7, Ocarina of Time 3D, A Link Between Worlds, Super ..."
+        },
+        {
+          "title": "Controls",
+          "desc": "MoonlightWeb\u2019s on-screen touch controller plus the fleet gyro bridge cover the 3DS\u2019s touch and motion inputs"
+        }
+      ],
+      "url": "projects.html#cloud-gaming-3ds-title"
+    },
+    {
+      "id": "task-cloud-gaming-3ds-title-0",
+      "name": "Installed fresh",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Nintendo 3DS \u2014 two screens, one phone",
+      "parentId": "cloud-gaming-3ds-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Azahar 2127.1.1 went onto FREEHPGAMER via winget on December 15, 2026, as part of the fleet build",
+      "url": "projects.html#cloud-gaming-3ds-title"
+    },
+    {
+      "id": "task-cloud-gaming-3ds-title-1",
+      "name": "Starter library",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Nintendo 3DS \u2014 two screens, one phone",
+      "parentId": "cloud-gaming-3ds-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "seven games from Andrew\u2019s own library on ONEFIVE are copying over, including Mario Kart 7, Ocarina of Time 3D, A Link Between Worlds, Super ...",
+      "url": "projects.html#cloud-gaming-3ds-title"
+    },
+    {
+      "id": "task-cloud-gaming-3ds-title-2",
+      "name": "Controls",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Nintendo 3DS \u2014 two screens, one phone",
+      "parentId": "cloud-gaming-3ds-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "MoonlightWeb\u2019s on-screen touch controller plus the fleet gyro bridge cover the 3DS\u2019s touch and motion inputs",
+      "url": "projects.html#cloud-gaming-3ds-title"
+    },
+    {
+      "id": "cloud-gaming-rocket-league-title",
+      "name": "Cloud Gaming: Rocket League & Epic \u2014 the empty-shell blocker, named honestly",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The native-PC seat in Andrew\u2019s Cloud Gaming Fleet: no emulator at all, just Rocket League running on FREEHPGAMER\u2019s RTX A2000 and streamed to his phone like the rest of the fleet \u2014 the one system where the PC is not pretending to be another console.",
+      "tech": [
+        "Epic Games",
+        "PC Gaming"
+      ],
+      "tasks": [
+        {
+          "title": "Epic Launcher present",
+          "desc": "the Epic Games Launcher is already on the PC, so the storefront half of this system exists"
+        },
+        {
+          "title": "The honest blocker",
+          "desc": "Rocket League itself is not installed \u2014 its folder on the PC is an empty shell with no game inside, found during the December 15, 2026 fleet..."
+        },
+        {
+          "title": "Controls ready when it is",
+          "desc": "MoonlightWeb\u2019s touch controller and the virtual Xbox pad (ViGEmBus) are already in place for a pad-first game like this"
+        }
+      ],
+      "url": "projects.html#cloud-gaming-rocket-league-title"
+    },
+    {
+      "id": "task-cloud-gaming-rocket-league-title-0",
+      "name": "Epic Launcher present",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Rocket League & Epic \u2014 the empty-shell blocker, named honestly",
+      "parentId": "cloud-gaming-rocket-league-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the Epic Games Launcher is already on the PC, so the storefront half of this system exists",
+      "url": "projects.html#cloud-gaming-rocket-league-title"
+    },
+    {
+      "id": "task-cloud-gaming-rocket-league-title-1",
+      "name": "The honest blocker",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Rocket League & Epic \u2014 the empty-shell blocker, named honestly",
+      "parentId": "cloud-gaming-rocket-league-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Rocket League itself is not installed \u2014 its folder on the PC is an empty shell with no game inside, found during the December 15, 2026 fleet...",
+      "url": "projects.html#cloud-gaming-rocket-league-title"
+    },
+    {
+      "id": "task-cloud-gaming-rocket-league-title-2",
+      "name": "Controls ready when it is",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Rocket League & Epic \u2014 the empty-shell blocker, named honestly",
+      "parentId": "cloud-gaming-rocket-league-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "MoonlightWeb\u2019s touch controller and the virtual Xbox pad (ViGEmBus) are already in place for a pad-first game like this",
+      "url": "projects.html#cloud-gaming-rocket-league-title"
+    },
+    {
+      "id": "cloud-gaming-modern-android-title",
+      "name": "Cloud Gaming: Modern Android \u2014 an Android phone on his iPhone, for work",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The work seat in Andrew\u2019s Cloud Gaming Fleet: BlueStacks 5 (Tiramisu64) was already installed on the PC, and streaming it to his iPhone gives him, in his words, an \u201cAndroid phone on my iPhone\u201d \u2014 handy at the campus IT service desk, where half the walk-ins carry the other platf...",
+      "tech": [
+        "BlueStacks",
+        "Android",
+        "Service Desk"
+      ],
+      "tasks": [
+        {
+          "title": "Already installed",
+          "desc": "BlueStacks 5 with a Tiramisu64 (Android 13) instance was on FREEHPGAMER before the fleet; the fleet adds the hub launch and the stream to hi..."
+        },
+        {
+          "title": "Why it earns its seat",
+          "desc": "service-desk testing \u2014 check how an app or a setting actually looks on modern Android without carrying a second phone"
+        },
+        {
+          "title": "Touch-native",
+          "desc": "of every fleet system, this is the one the phone\u2019s touchscreen was born for; MoonlightWeb\u2019s touch layer passes taps straight through"
+        }
+      ],
+      "url": "projects.html#cloud-gaming-modern-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-modern-android-title-0",
+      "name": "Already installed",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Modern Android \u2014 an Android phone on his iPhone, for work",
+      "parentId": "cloud-gaming-modern-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "BlueStacks 5 with a Tiramisu64 (Android 13) instance was on FREEHPGAMER before the fleet; the fleet adds the hub launch and the stream to hi...",
+      "url": "projects.html#cloud-gaming-modern-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-modern-android-title-1",
+      "name": "Why it earns its seat",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Modern Android \u2014 an Android phone on his iPhone, for work",
+      "parentId": "cloud-gaming-modern-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "service-desk testing \u2014 check how an app or a setting actually looks on modern Android without carrying a second phone",
+      "url": "projects.html#cloud-gaming-modern-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-modern-android-title-2",
+      "name": "Touch-native",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Modern Android \u2014 an Android phone on his iPhone, for work",
+      "parentId": "cloud-gaming-modern-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "of every fleet system, this is the one the phone\u2019s touchscreen was born for; MoonlightWeb\u2019s touch layer passes taps straight through",
+      "url": "projects.html#cloud-gaming-modern-android-title"
+    },
+    {
+      "id": "cloud-gaming-legacy-android-title",
+      "name": "Cloud Gaming: Legacy Android 2.3.6 \u2014 Gingerbread, streamed from a VM",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 15, 2026",
+      "val": 22,
+      "color": "#f59e0b",
+      "summary": "The time-capsule seat in Andrew\u2019s Cloud Gaming Fleet: a VirtualBox VM running legacy Android 2.3.6 (Gingerbread), streamed to his iPhone like every other fleet system \u2014 fifteen-year-old Android, rendered by a modern PC, tapped on a modern phone.",
+      "tech": [
+        "VirtualBox",
+        "Legacy Android"
+      ],
+      "tasks": [
+        {
+          "title": "A VM already exists",
+          "desc": "an Android_X86_64 VirtualBox machine was found on the PC during the December 15, 2026 fleet build, powered off"
+        },
+        {
+          "title": "Version unverified",
+          "desc": "nobody has booted that VM yet to confirm it is really Android 2.3.6 inside \u2014 the name is a promise, not a measurement, and this entry says s..."
+        },
+        {
+          "title": "Planned",
+          "desc": "boot it, verify the version, then wire it into the hub beside the modern Android seat so old and new sit one tap apart"
+        }
+      ],
+      "url": "projects.html#cloud-gaming-legacy-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-legacy-android-title-0",
+      "name": "A VM already exists",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Legacy Android 2.3.6 \u2014 Gingerbread, streamed from a VM",
+      "parentId": "cloud-gaming-legacy-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "an Android_X86_64 VirtualBox machine was found on the PC during the December 15, 2026 fleet build, powered off",
+      "url": "projects.html#cloud-gaming-legacy-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-legacy-android-title-1",
+      "name": "Version unverified",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Legacy Android 2.3.6 \u2014 Gingerbread, streamed from a VM",
+      "parentId": "cloud-gaming-legacy-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "nobody has booted that VM yet to confirm it is really Android 2.3.6 inside \u2014 the name is a promise, not a measurement, and this entry says s...",
+      "url": "projects.html#cloud-gaming-legacy-android-title"
+    },
+    {
+      "id": "task-cloud-gaming-legacy-android-title-2",
+      "name": "Planned",
+      "type": "task",
+      "parentProject": "Cloud Gaming: Legacy Android 2.3.6 \u2014 Gingerbread, streamed from a VM",
+      "parentId": "cloud-gaming-legacy-android-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "boot it, verify the version, then wire it into the hub beside the modern Android seat so old and new sit one tap apart",
+      "url": "projects.html#cloud-gaming-legacy-android-title"
     },
     {
       "id": "mac-upgrade-all-title",
@@ -9861,6 +10357,216 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "cloud-gaming-fleet-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "task-cloud-gaming-fleet-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "task-cloud-gaming-fleet-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "task-cloud-gaming-fleet-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "task-cloud-gaming-fleet-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-wii-gamecube-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-wii-gamecube-title",
+      "target": "task-cloud-gaming-wii-gamecube-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-wii-gamecube-title",
+      "target": "task-cloud-gaming-wii-gamecube-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-wii-gamecube-title",
+      "target": "task-cloud-gaming-wii-gamecube-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-wii-u-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-wii-u-title",
+      "target": "task-cloud-gaming-wii-u-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-wii-u-title",
+      "target": "task-cloud-gaming-wii-u-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-wii-u-title",
+      "target": "task-cloud-gaming-wii-u-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-3ds-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-3ds-title",
+      "target": "task-cloud-gaming-3ds-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-3ds-title",
+      "target": "task-cloud-gaming-3ds-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-3ds-title",
+      "target": "task-cloud-gaming-3ds-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-rocket-league-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-rocket-league-title",
+      "target": "task-cloud-gaming-rocket-league-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-rocket-league-title",
+      "target": "task-cloud-gaming-rocket-league-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-rocket-league-title",
+      "target": "task-cloud-gaming-rocket-league-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-modern-android-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-modern-android-title",
+      "target": "task-cloud-gaming-modern-android-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-modern-android-title",
+      "target": "task-cloud-gaming-modern-android-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-modern-android-title",
+      "target": "task-cloud-gaming-modern-android-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-modern-android-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "cloud-gaming-legacy-android-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "cloud-gaming-legacy-android-title",
+      "target": "task-cloud-gaming-legacy-android-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-legacy-android-title",
+      "target": "task-cloud-gaming-legacy-android-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "cloud-gaming-legacy-android-title",
+      "target": "task-cloud-gaming-legacy-android-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
     {
       "source": "domain-embedded-hardware",
       "target": "mac-upgrade-all-title",
