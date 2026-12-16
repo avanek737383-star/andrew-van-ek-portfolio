@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T16:17:01+00:00",
-  "sourceHead": "d75bb064bf2581e91e7289c51fd76519aeb844a2",
-  "count": 1767,
+  "generatedAt": "2026-12-16T17:17:03+00:00",
+  "sourceHead": "2dafac00b2b47a0e5b57800136917c840f42c407",
+  "count": 1774,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2dafac00b2b47a0e5b57800136917c840f42c407",
+      "date": "2026-12-16T11:53:29-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: five giant OSTs shelved (v1.2.67-1.2.68, 0e549af/57bf00a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0cf84816cc0dd93c2098b80332db6a9f0dd7a792",
+      "date": "2026-12-16T11:34:32-05:00",
+      "subject": "Custom Charades follow-up: flat 60-second rounds (v1.0.1, 208c4c8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "543fc8655770e6e5a94894e13db85af185ee3cf0",
+      "date": "2026-12-16T11:28:45-05:00",
+      "subject": "Custom Charades: new project entry (v1.0.0, ca29a09) + Service Launcher follow-up (v1.0.21, a706d40), 36 services",
+      "category": "Feature"
+    },
+    {
+      "sha": "cddf3c4f2acf8c289acd2ddfedca04f07bcd7dcb",
+      "date": "2026-12-16T11:20:09-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Mario Kart 7 box-art cover (v1.2.64, 21de360)",
+      "category": "Feature"
+    },
+    {
+      "sha": "88b8aa4ddc036c4261fd9f265bb4f90cdfe46183",
+      "date": "2026-12-16T11:18:23-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Sonic the Hedgehog 2 title-screen cover (v1.2.66, a58ef1a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a21f88645f1ad1c9770cd18ccb19cc081b3948e4",
+      "date": "2026-12-16T11:16:41-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: Nintendo mixes fun cover (v1.2.65, ef2b2e5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "81274d1b6e7bd33f609afc86bcf9c9854efae302",
+      "date": "2026-12-16T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "d75bb064bf2581e91e7289c51fd76519aeb844a2",
       "date": "2026-12-16T11:14:54-05:00",
