@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T14:17:02+00:00",
-  "sourceHead": "4159fed7fcc6a71836d2a2186fff8802ee235708",
-  "count": 1732,
+  "generatedAt": "2026-12-16T15:17:02+00:00",
+  "sourceHead": "7d50a967d131b0ea66830d512ed962f942fc0953",
+  "count": 1736,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7d50a967d131b0ea66830d512ed962f942fc0953",
+      "date": "2026-12-16T10:14:19-05:00",
+      "subject": "ONEFIVE Jukebox follow-up: next-song loading percent (v1.2.26, b264289)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bd2bdadf5daf3de9caff1ae3463f5393999eb590",
+      "date": "2026-12-16T10:11:29-05:00",
+      "subject": "Service Launcher follow-up: Busy cards hazed and unclickable (v1.0.20, 7f3c488)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3b202f18c803d997829859d6e9a9abf3a289bad7",
+      "date": "2026-12-16T09:52:04-05:00",
+      "subject": "Jukebox follow-up: scrub bar previews target time live (v1.2.25, 80148d8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "eaab7747bda8f063205cd820e43ad599671051de",
+      "date": "2026-12-16T09:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "4159fed7fcc6a71836d2a2186fff8802ee235708",
       "date": "2026-12-16T08:56:17-05:00",
