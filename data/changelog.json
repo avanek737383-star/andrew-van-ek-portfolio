@@ -1,11 +1,65 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T21:17:02+00:00",
-  "sourceHead": "14c43aa2cd3b3ad451114a1e303e946408ebae6f",
-  "count": 1895,
+  "generatedAt": "2026-12-17T22:17:03+00:00",
+  "sourceHead": "78181ffe126afb55a1526b53972d0c04d6736a00",
+  "count": 1904,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "78181ffe126afb55a1526b53972d0c04d6736a00",
+      "date": "2026-12-17T17:13:16-05:00",
+      "subject": "Cloud Gaming follow-up: white screen display sleep fix (e77acac)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f081e8fc479f9e92ca597fdd0715bbf82a372292",
+      "date": "2026-12-17T17:07:23-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 860 rendered (SCORE 602/367, EDM 609/493)",
+      "category": "Feature"
+    },
+    {
+      "sha": "36c4feb566677dd64c8160c9e70a01656742864c",
+      "date": "2026-12-17T16:58:55-05:00",
+      "subject": "Rebuild search index from worktree (pre-commit hook built from main tree)",
+      "category": "Feature"
+    },
+    {
+      "sha": "508b15356352ec557606e64100eae3a42702176c",
+      "date": "2026-12-17T16:58:22-05:00",
+      "subject": "SMS follow-up: verification-route standalone topics (402760f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2017b0c858042cb8ab2ea57bd406219dde8fe744",
+      "date": "2026-12-17T16:50:33-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 859 rendered (SCORE 602/367, EDM 609/492)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f6d4ba92f355b499b0035bf3dc8178ebddb8406b",
+      "date": "2026-12-17T16:45:45-05:00",
+      "subject": "Gallery: AI middle management \u2014 Muse relays Andrew tasks to Codex + maintenance 883",
+      "category": "Local AI"
+    },
+    {
+      "sha": "0957cf1aec14ecbcf8f925023c7057168d045290",
+      "date": "2026-12-17T16:33:43-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 858 rendered (SCORE 602/367, EDM 609/491)",
+      "category": "Feature"
+    },
+    {
+      "sha": "90b9ca608c68164e8a36c202a28fcfbe8c622446",
+      "date": "2026-12-17T16:23:40-05:00",
+      "subject": "Koi Pond follow-up: orthographic straight top-down v1.2.1 (b4d7302)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b5f2c9b07f2b716abc7260d3ff0a453dd0744b38",
+      "date": "2026-12-17T16:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "14c43aa2cd3b3ad451114a1e303e946408ebae6f",
       "date": "2026-12-17T16:16:48-05:00",
