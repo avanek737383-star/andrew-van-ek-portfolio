@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T16:30:33+00:00",
+  "generatedAt": "2026-12-17T19:04:06+00:00",
   "stats": {
-    "totalProjects": 168,
-    "totalNodes": 584,
-    "totalLinks": 1199,
+    "totalProjects": 169,
+    "totalNodes": 589,
+    "totalLinks": 1205,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,91 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "independent-search-index-title",
+      "name": "Independent Search Index \u2014 his own web index, because the search engines said no",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 17, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "On December 17, 2026, Andrew\u2019s SMS chatbot kept answering \u201cI couldn\u2019t find useful search results\u201d \u2014 not because the answers did not exist, but because both upstream search engines behind his self-hosted SearXNG were blocked at the same time: Brave suspended for too many reques...",
+      "tech": [
+        "SQLite FTS5",
+        "Web Index",
+        "NUC"
+      ],
+      "tasks": [
+        {
+          "title": "Prototype v0.1.0",
+          "desc": "a local SQLite FTS5 full-text index with a robots-respecting, rate-limited fetcher and provenance on every document \u2014 source URL, fetch date..."
+        },
+        {
+          "title": "Seeded and proven",
+          "desc": "condensation, expansion joints, fermentation, and dew point ingested via the Wikipedia API; \u201cwhy do bridges have expansion joints\u201d and the c..."
+        },
+        {
+          "title": "Honest math",
+          "desc": "roughly 38 KB per indexed page, so even a million pages fits the NUC\u2019s free disk; coverage is the real limit \u2014 the index only answers what i..."
+        },
+        {
+          "title": "Discovery is the hard part",
+          "desc": "a growing cache alone does not eliminate upstream dependence, because something must supply candidate URLs for unseen topics. The plan layer..."
+        }
+      ],
+      "url": "projects.html#independent-search-index-title"
+    },
+    {
+      "id": "task-independent-search-index-title-0",
+      "name": "Prototype v0.1.0",
+      "type": "task",
+      "parentProject": "Independent Search Index \u2014 his own web index, because the search engines said no",
+      "parentId": "independent-search-index-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a local SQLite FTS5 full-text index with a robots-respecting, rate-limited fetcher and provenance on every document \u2014 source URL, fetch date...",
+      "url": "projects.html#independent-search-index-title"
+    },
+    {
+      "id": "task-independent-search-index-title-1",
+      "name": "Seeded and proven",
+      "type": "task",
+      "parentProject": "Independent Search Index \u2014 his own web index, because the search engines said no",
+      "parentId": "independent-search-index-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "condensation, expansion joints, fermentation, and dew point ingested via the Wikipedia API; \u201cwhy do bridges have expansion joints\u201d and the c...",
+      "url": "projects.html#independent-search-index-title"
+    },
+    {
+      "id": "task-independent-search-index-title-2",
+      "name": "Honest math",
+      "type": "task",
+      "parentProject": "Independent Search Index \u2014 his own web index, because the search engines said no",
+      "parentId": "independent-search-index-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "roughly 38 KB per indexed page, so even a million pages fits the NUC\u2019s free disk; coverage is the real limit \u2014 the index only answers what i...",
+      "url": "projects.html#independent-search-index-title"
+    },
+    {
+      "id": "task-independent-search-index-title-3",
+      "name": "Discovery is the hard part",
+      "type": "task",
+      "parentProject": "Independent Search Index \u2014 his own web index, because the search engines said no",
+      "parentId": "independent-search-index-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a growing cache alone does not eliminate upstream dependence, because something must supply candidate URLs for unseen topics. The plan layer...",
+      "url": "projects.html#independent-search-index-title"
     },
     {
       "id": "podcast-queue-title",
@@ -10291,6 +10376,42 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "independent-search-index-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "independent-search-index-title",
+      "target": "task-independent-search-index-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "independent-search-index-title",
+      "target": "task-independent-search-index-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "independent-search-index-title",
+      "target": "task-independent-search-index-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "independent-search-index-title",
+      "target": "task-independent-search-index-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "independent-search-index-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "podcast-queue-title",
