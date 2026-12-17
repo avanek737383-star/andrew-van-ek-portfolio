@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:35:09+00:00",
+  "generatedAt": "2026-12-17T22:43:41+00:00",
   "stats": {
-    "totalProjects": 170,
-    "totalNodes": 594,
-    "totalLinks": 1213,
+    "totalProjects": 171,
+    "totalNodes": 599,
+    "totalLinks": 1220,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "compass-title",
+      "name": "Compass \u2014 \u201ccompass and calibration?\u201d becomes a pocket instrument",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 17, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "On a bus ride on December 17, 2026, Andrew asked a short question \u2014 \u201ccompass and calibration?\u201d \u2014 and the fleet gained another instrument. Think of a ship\u2019s compass card: the rose floats and turns underneath a fixed mark, so north is always where the world says it is and the nu...",
+      "tech": [
+        "Magnetometer",
+        "GPS",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "A heading dial with a rotating rose",
+          "desc": "the compass rose rotates under a fixed lubber mark as the phone turns, with the heading readout in degrees and cardinal points, so facing re..."
+        },
+        {
+          "title": "iOS heading, with its accuracy attached",
+          "desc": "on iPhone it reads webkitCompassHeading together with webkitCompassAccuracy, so the page can show not just which way is north but how much t..."
+        },
+        {
+          "title": "Figure-8 calibration",
+          "desc": "when accuracy sags, the page walks through the classic figure-8 wave \u2014 the same motion native compass apps ask for \u2014 so the magnetometer can..."
+        },
+        {
+          "title": "Magnetic and true, honestly estimated",
+          "desc": "a magnetic/true toggle applies an estimated declination for the continental US, labeled as an estimate rather than survey-grade truth, becau..."
+        }
+      ],
+      "url": "projects.html#compass-title"
+    },
+    {
+      "id": "task-compass-title-0",
+      "name": "A heading dial with a rotating rose",
+      "type": "task",
+      "parentProject": "Compass \u2014 \u201ccompass and calibration?\u201d becomes a pocket instrument",
+      "parentId": "compass-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the compass rose rotates under a fixed lubber mark as the phone turns, with the heading readout in degrees and cardinal points, so facing re...",
+      "url": "projects.html#compass-title"
+    },
+    {
+      "id": "task-compass-title-1",
+      "name": "iOS heading, with its accuracy attached",
+      "type": "task",
+      "parentProject": "Compass \u2014 \u201ccompass and calibration?\u201d becomes a pocket instrument",
+      "parentId": "compass-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "on iPhone it reads webkitCompassHeading together with webkitCompassAccuracy, so the page can show not just which way is north but how much t...",
+      "url": "projects.html#compass-title"
+    },
+    {
+      "id": "task-compass-title-2",
+      "name": "Figure-8 calibration",
+      "type": "task",
+      "parentProject": "Compass \u2014 \u201ccompass and calibration?\u201d becomes a pocket instrument",
+      "parentId": "compass-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "when accuracy sags, the page walks through the classic figure-8 wave \u2014 the same motion native compass apps ask for \u2014 so the magnetometer can...",
+      "url": "projects.html#compass-title"
+    },
+    {
+      "id": "task-compass-title-3",
+      "name": "Magnetic and true, honestly estimated",
+      "type": "task",
+      "parentProject": "Compass \u2014 \u201ccompass and calibration?\u201d becomes a pocket instrument",
+      "parentId": "compass-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a magnetic/true toggle applies an estimated declination for the continental US, labeled as an estimate rather than survey-grade truth, becau...",
+      "url": "projects.html#compass-title"
     },
     {
       "id": "onetb-onefive-sync-title",
@@ -10462,6 +10548,48 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "compass-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "compass-title",
+      "target": "task-compass-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "compass-title",
+      "target": "task-compass-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "compass-title",
+      "target": "task-compass-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "compass-title",
+      "target": "task-compass-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "compass-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "compass-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "onetb-onefive-sync-title",
