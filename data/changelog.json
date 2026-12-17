@@ -1,11 +1,89 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T18:17:02+00:00",
-  "sourceHead": "c2474cbdd9e9f287d0aab9f9b7dd695bee3b47d8",
-  "count": 1874,
+  "generatedAt": "2026-12-17T19:17:02+00:00",
+  "sourceHead": "96df2379d019d90bdb47214ddc610d719d6f86e4",
+  "count": 1887,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "96df2379d019d90bdb47214ddc610d719d6f86e4",
+      "date": "2026-12-17T14:14:48-05:00",
+      "subject": "Independent Search Index v0.2.0 follow-up: hybrid local-first (e8c0254)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f3ade4b5468a14cf0adb2f086eb455a9cc7f5719",
+      "date": "2026-12-17T14:10:04-05:00",
+      "subject": "Cloud Gaming v1.0.32 follow-up: same-origin autopair mint (a2220c0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c4500dc4c1ea2166cc60cee13e3ee5f703fce00",
+      "date": "2026-12-17T14:03:42-05:00",
+      "subject": "New project: Independent Search Index v0.1.0 (repo e93ce33)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6057cc891463960e7eb73546afda4725de0cc027",
+      "date": "2026-12-17T13:58:35-05:00",
+      "subject": "Rebuild search index (1471) after hook clobber",
+      "category": "Feature"
+    },
+    {
+      "sha": "6a33533b1e7c86519a93cbfc78e343af84191862",
+      "date": "2026-12-17T13:58:17-05:00",
+      "subject": "SMS wrong-topic referent follow-up (gateway 0d8763a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0720ecdad3e24e86ef9c8248510c1d9d15e648e8",
+      "date": "2026-12-17T13:53:38-05:00",
+      "subject": "Cloud Gaming hub desktop/PIN follow-up (fleet aeaccef)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "323912b02bc0dafd6954d0b97f82ccf7786c3d48",
+      "date": "2026-12-17T13:48:48-05:00",
+      "subject": "SMS reasoning-route regression + engine-down follow-up (gateway 097a894)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2fdfb4bf574deb3637005eed780f25b0a8869d33",
+      "date": "2026-12-17T13:42:27-05:00",
+      "subject": "Cloud Gaming standalone launch fix follow-up (fleet be82038)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "3e3b528f07d4a4d2899f47d7c302c7fbdeed314a",
+      "date": "2026-12-17T13:36:53-05:00",
+      "subject": "SMS contextual-reasoning + sticky-revisited follow-up (gateway 0272514)",
+      "category": "Feature"
+    },
+    {
+      "sha": "be5fcd619f81a76ac5b4dc260c27313ffd520eec",
+      "date": "2026-12-17T13:29:31-05:00",
+      "subject": "Rebuild search index (1471) after hook clobber",
+      "category": "Feature"
+    },
+    {
+      "sha": "eae4f0d0c771e11a1baf487e9dc0d56af4277faa",
+      "date": "2026-12-17T13:29:14-05:00",
+      "subject": "Cloud Gaming v1.0.29 follow-up: dynamic Android resolution (fleet 88db1da)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "c35ce51ef6056267daa8850dbfe6a0dda6dc0b96",
+      "date": "2026-12-17T13:21:55-05:00",
+      "subject": "SMS follow-up: fragment matching, weak-evidence uncertainty, definition routing (gateway f8b189c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fda02dc2fd3dc51050c2824b2b7c88633786d182",
+      "date": "2026-12-17T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "c2474cbdd9e9f287d0aab9f9b7dd695bee3b47d8",
       "date": "2026-12-17T12:57:46-05:00",
