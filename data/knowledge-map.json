@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T23:41:11+00:00",
+  "generatedAt": "2026-12-17T23:56:31+00:00",
   "stats": {
     "totalProjects": 171,
     "totalNodes": 599,
-    "totalLinks": 1221,
+    "totalLinks": 1222,
     "domains": 6,
     "techBridges": 10
   },
@@ -11481,6 +11481,12 @@
     {
       "source": "speed-check-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "speed-check-title",
+      "target": "tech-python-fastapi",
       "type": "project-tech",
       "distance": 85
     },
