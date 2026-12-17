@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:43:41+00:00",
+  "generatedAt": "2026-12-17T23:04:06+00:00",
   "stats": {
     "totalProjects": 171,
     "totalNodes": 599,
-    "totalLinks": 1220,
+    "totalLinks": 1221,
     "domains": 6,
     "techBridges": 10
   },
@@ -12789,6 +12789,12 @@
     {
       "source": "ad-free-decibel-meter-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-decibel-meter-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
