@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T17:17:02+00:00",
-  "sourceHead": "44ceebd870db3f8028ab2eb92fab8c90e908279a",
-  "count": 1869,
+  "generatedAt": "2026-12-17T18:17:02+00:00",
+  "sourceHead": "c2474cbdd9e9f287d0aab9f9b7dd695bee3b47d8",
+  "count": 1874,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c2474cbdd9e9f287d0aab9f9b7dd695bee3b47d8",
+      "date": "2026-12-17T12:57:46-05:00",
+      "subject": "Jukebox follow-up: first-tap autoplay on iOS (v1.2.75 9160d54)",
+      "category": "Feature"
+    },
+    {
+      "sha": "839966d5e346a4ac7c8adb1b92b4536f8593ed37",
+      "date": "2026-12-17T12:57:49-05:00",
+      "subject": "Cloud Gaming follow-up: 100% fullscreen Android, only X/Awake (v1.0.28 130dc72)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e9a13fd77173f222c87a191565b88aa38c286f7c",
+      "date": "2026-12-17T12:56:57-05:00",
+      "subject": "Gallery: Jukebox Project M on Apple Watch photo (352) + maintenance 882",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f4d5ccfca0c4ac21525429bd3788f504fd2e1526",
+      "date": "2026-12-17T12:34:35-05:00",
+      "subject": "Cloud Gaming follow-up: VD gate + Android real drag (v1.0.27 747a5fe)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d99da3c4fbce39838cb1bc318986023af85f22ff",
+      "date": "2026-12-17T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "44ceebd870db3f8028ab2eb92fab8c90e908279a",
       "date": "2026-12-17T11:38:14-05:00",
