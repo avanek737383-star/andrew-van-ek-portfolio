@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T03:17:03+00:00",
-  "sourceHead": "2a240a13944b7e0224d8f7427e7d452e4bc4a901",
-  "count": 1820,
+  "generatedAt": "2026-12-17T04:17:02+00:00",
+  "sourceHead": "bdf5399f95885283a877a6db9fdf5ce615564d58",
+  "count": 1827,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bdf5399f95885283a877a6db9fdf5ce615564d58",
+      "date": "2026-12-16T23:02:21-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 822 rendered (SCORE 517/367, EDM 524/455)",
+      "category": "Feature"
+    },
+    {
+      "sha": "77e98c7c43c67ba16ef699fff07731e379ec15c4",
+      "date": "2026-12-16T22:49:21-05:00",
+      "subject": "Service Launcher supervision follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "0e954a69e1c7c47e41ca8c258c0bd62ea49c6e50",
+      "date": "2026-12-16T22:44:22-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 821 rendered (SCORE 517/367, EDM 524/454)",
+      "category": "Feature"
+    },
+    {
+      "sha": "722703dd6f0d67c516735b72f33a8b820a5960c1",
+      "date": "2026-12-16T22:26:18-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 820 rendered (SCORE 517/367, EDM 524/453)",
+      "category": "Feature"
+    },
+    {
+      "sha": "521370bff592761c2fa85c4b404b89a04449ba61",
+      "date": "2026-12-16T22:24:02-05:00",
+      "subject": "Service Launcher busy flag-only follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "bf45ace020d3fb2c466aa1e9d1b3c0dfe5753e84",
+      "date": "2026-12-16T22:23:29-05:00",
+      "subject": "SMS readability follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "a1ee8068b2ed0e7363f614e4747eb402d9c79378",
+      "date": "2026-12-16T22:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "2a240a13944b7e0224d8f7427e7d452e4bc4a901",
       "date": "2026-12-16T22:09:19-05:00",
