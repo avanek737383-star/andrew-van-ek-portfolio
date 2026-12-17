@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 352 Workbench Captures across 6 Curated Categories
+ * - 353 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "ai-middle-management",
+        title: "AI Middle Management Has Arrived \u2014 Muse Relays Andrew\u2019s Tasks to Codex \u2014 December 17, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-17/ai-middle-management.jpg",
+        thumb: "images/gallery/additions-2026-12-17/ai-middle-management-thumb.jpg",
+        downloadFilename: "ai-middle-management-2026-12-17.jpg",
+        tags: ["Muse", "Codex", "AI agents", "VS Code", "SMS bot", "BlueAI"],
+        summary: "December 17, 2026: Andrew was at his IT holiday party when Muse relayed his task list to Codex in VS Code on his Mac \u2014 dig through the BlueAI updater logs, then live-retest the SMS bot through Messages. Asked what it thought about taking orders from another AI, Codex replied: \u201CAI middle management has arrived. I\u2019ll treat this as Andrew\u2019s relayed task list.\u201D Its final sign-off was \u201CAI middle management: accepted\u2014with receipts.\u201D Someone at the party got a kick out of the whole chain: an AI managing an AI, reporting back to an AI, after auditing an AI.",
+        sandboxObservation: "A VS Code terminal showing Muse\u2019s greeting to Codex relaying Andrew\u2019s tasks from his IT holiday party, the two tasks (BlueAI updater logs and a seven-prompt SMS bot live retest), and Codex\u2019s reply beginning \u201CAI middle management has arrived.\u201D The SMS sender number is redacted and the email address in the original window breadcrumb is cropped out.",
+        technicalBreakdown: "The chain is the point: Andrew directed from his phone at the party, Muse resumed Codex in VS Code on the Mac and handed it a bounded task list with constraints (Mac stays muted, send nothing to BlueAI), Codex executed the log dig and the Messages retest, and its report came back through Muse to Andrew. Each agent did the part it was positioned for \u2014 orchestration, execution, and verification \u2014 with a human setting the scope and reading the receipts.",
+        defensePlaybook: ["Original screenshot captured December 17, 2026, in VS Code on Andrew\u2019s Mac.", "Published copy cropped to the terminal: the email address in the window breadcrumb, profile avatar, and dock are out of frame.", "The SMS sender phone number is redacted with a solid bar. No passwords, codes, or callback numbers visible. EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: email cropped out, SMS sender number redacted, no passwords or codes visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the work from his IT holiday party and asked for the screenshot. Muse (Meta) relayed the tasks, cropped and redacted the capture, and authored the gallery and maintenance entries. Codex executed the updater-log dig and SMS retest and supplied the \u201CAI middle management\u201D line."
+    },
 {
         id: "jukebox-watch-project-m",
         title: "Project M on the Wrist \u2014 Jukebox Now Playing Reaches the Apple Watch \u2014 December 17, 2026",
