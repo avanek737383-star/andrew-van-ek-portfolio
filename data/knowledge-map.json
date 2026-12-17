@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:17:19+00:00",
+  "generatedAt": "2026-12-17T22:24:05+00:00",
   "stats": {
-    "totalProjects": 169,
-    "totalNodes": 589,
-    "totalLinks": 1205,
+    "totalProjects": 170,
+    "totalNodes": 594,
+    "totalLinks": 1213,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "onetb-onefive-sync-title",
+      "name": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 17, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s library already lives on ONEFIVE, the 500 GB drive on his NUC \u2014 music consolidated there, games and media served from it. What it does not have is a twin. The plan, in his shape: plug the 1 TB ONETB HDD into the NUC, inventory both drives, make them identical on a sch...",
+      "tech": [
+        "Scheduled Mirror",
+        "Jellyfin",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Hardware step, dated",
+          "desc": "the Sabrent USB 3.1 to 2.5in SATA adapter arrives December 18, 2026; Andrew asked for a 7:00 PM reminder that night to plug the drive into t..."
+        },
+        {
+          "title": "Inventory first, read-only",
+          "desc": "version 0.1.0 ships a tested inventory/diff tool that compares both trees by file count, size, and optional SHA-256 \u2014 and never writes. Iden..."
+        },
+        {
+          "title": "Scheduled mirror",
+          "desc": "once scope and direction are decided with Andrew, a weekly mirror runs Sundays at 3:00 AM America/Detroit, so the twin stays a twin without ..."
+        },
+        {
+          "title": "Movie service",
+          "desc": "Jellyfin on the NUC serving his own library, tailnet-only and never Funnel-exposed, joining the Service Launcher fleet like the other servic..."
+        }
+      ],
+      "url": "projects.html#onetb-onefive-sync-title"
+    },
+    {
+      "id": "task-onetb-onefive-sync-title-0",
+      "name": "Hardware step, dated",
+      "type": "task",
+      "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
+      "parentId": "onetb-onefive-sync-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the Sabrent USB 3.1 to 2.5in SATA adapter arrives December 18, 2026; Andrew asked for a 7:00 PM reminder that night to plug the drive into t...",
+      "url": "projects.html#onetb-onefive-sync-title"
+    },
+    {
+      "id": "task-onetb-onefive-sync-title-1",
+      "name": "Inventory first, read-only",
+      "type": "task",
+      "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
+      "parentId": "onetb-onefive-sync-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "version 0.1.0 ships a tested inventory/diff tool that compares both trees by file count, size, and optional SHA-256 \u2014 and never writes. Iden...",
+      "url": "projects.html#onetb-onefive-sync-title"
+    },
+    {
+      "id": "task-onetb-onefive-sync-title-2",
+      "name": "Scheduled mirror",
+      "type": "task",
+      "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
+      "parentId": "onetb-onefive-sync-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "once scope and direction are decided with Andrew, a weekly mirror runs Sundays at 3:00 AM America/Detroit, so the twin stays a twin without ...",
+      "url": "projects.html#onetb-onefive-sync-title"
+    },
+    {
+      "id": "task-onetb-onefive-sync-title-3",
+      "name": "Movie service",
+      "type": "task",
+      "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
+      "parentId": "onetb-onefive-sync-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Jellyfin on the NUC serving his own library, tailnet-only and never Funnel-exposed, joining the Service Launcher fleet like the other servic...",
+      "url": "projects.html#onetb-onefive-sync-title"
     },
     {
       "id": "independent-search-index-title",
@@ -10378,6 +10464,48 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "onetb-onefive-sync-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "task-onetb-onefive-sync-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "task-onetb-onefive-sync-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "task-onetb-onefive-sync-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "task-onetb-onefive-sync-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "independent-search-index-title",
       "type": "domain-project",
       "distance": 65
@@ -10511,6 +10639,12 @@
     {
       "source": "custom-charades-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "custom-charades-title",
+      "target": "tech-docker-containers",
       "type": "project-tech",
       "distance": 85
     },
