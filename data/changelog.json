@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T01:17:01+00:00",
-  "sourceHead": "905bdf107c87621a42aead6a5075a4d9557cbf2a",
-  "count": 1803,
+  "generatedAt": "2026-12-17T02:17:02+00:00",
+  "sourceHead": "cc61dd5ddf3a35d9706c4c07a84f116e79fc363e",
+  "count": 1811,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cc61dd5ddf3a35d9706c4c07a84f116e79fc363e",
+      "date": "2026-12-16T21:11:04-05:00",
+      "subject": "Phone AI: short visitor greeting follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "81d54309e890341cf04f754371c4b5e0218f81eb",
+      "date": "2026-12-16T21:05:02-05:00",
+      "subject": "Twilio SMS: topic-guard follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "922960bb90d852fc58b5697df385f56b41d59d58",
+      "date": "2026-12-16T20:50:23-05:00",
+      "subject": "Cloud Gaming: hub triple-column grid follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b785c81752b51fae976cf670c2823ac805e18b3e",
+      "date": "2026-12-16T20:43:10-05:00",
+      "subject": "ONEFIVE Jukebox: spacebar, media keys, fullscreen player follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "13a861f3c4f1961932206bee546e268290350439",
+      "date": "2026-12-16T20:41:18-05:00",
+      "subject": "Cloud Gaming: Steam library move discovery fix follow-up (Dec 16)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8e45cbcc103b02b2803156928cda884afaecae72",
+      "date": "2026-12-16T20:33:38-05:00",
+      "subject": "Cloud Gaming: phone rotation follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4380b267d45193948675b506823f50623b83ed4a",
+      "date": "2026-12-16T20:24:37-05:00",
+      "subject": "Cloud Gaming: stream auto-launch follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "daadffc60550aa1b32a85cb418c5468e0fba6a79",
+      "date": "2026-12-16T20:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "905bdf107c87621a42aead6a5075a4d9557cbf2a",
       "date": "2026-12-16T20:09:02-05:00",
