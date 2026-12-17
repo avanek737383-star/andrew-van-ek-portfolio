@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 351 Workbench Captures across 6 Curated Categories
+ * - 352 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "jukebox-watch-project-m",
+        title: "Project M on the Wrist \u2014 Jukebox Now Playing Reaches the Apple Watch \u2014 December 17, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-17/jukebox-watch-project-m.jpg",
+        thumb: "images/gallery/additions-2026-12-17/jukebox-watch-project-m-thumb.jpg",
+        downloadFilename: "jukebox-watch-project-m-2026-12-17.jpg",
+        tags: ["ONEFIVE Jukebox", "Apple Watch", "Now Playing", "Media Session", "Pixel Buds", "Project M"],
+        summary: "December 17, 2026, 12:54 PM: the Project M Full Custom Soundtrack playing from the ONEFIVE Jukebox, shown on the Apple Watch Now Playing screen with its album art and pause and skip controls. The song started first and the artwork arrived a moment later \u2014 a small, honest delay worth noting \u2014 and by the time of this photo the art was in place. Andrew also confirmed that Pixel Buds play/pause controls the Jukebox on iOS, the right app answering the earbuds. A web page streaming from a home drive, behaving like a native music app on the wrist and in the ears.",
+        sandboxObservation: "An Apple Watch on Andrew\u2019s wrist at 12:54 PM showing Now Playing: the Super Smash Bros. Project M cover art, the track title ending in \u201Cstom Soundtrack\u201D and artist \u201Cment Team / Various\u201D scrolling at the edges, a Bluetooth audio indicator, and skip-back, pause, and skip-forward buttons over a blue background.",
+        technicalBreakdown: "The Jukebox is a web app streaming from the ONEFIVE drive over Tailscale, so nothing about it is native \u2014 yet iOS treats it like a music app because the page publishes Media Session metadata: title, artist, album artwork, and playback state, plus handlers for play, pause, and skip. iOS forwards that Now Playing session to the paired Apple Watch and routes earbud button presses back to the page, which is why the Pixel Buds control the Jukebox instead of some other app. The artwork lag Andrew noticed is the metadata path catching up: audio starts as soon as the stream buffers, while the cover image is fetched and handed to the system separately, so the song can beat its own picture by a few seconds.",
+        defensePlaybook: ["Original photo captured December 17, 2026, 12:54 PM EST, during Andrew\u2019s live Jukebox test after finals.", "Original dimensions: 1170 \u00D7 1560 pixels.", "Checked before publication: watch face, track title, and controls only; no passwords, codes, phone numbers, or personal details visible. EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or personal details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Original photo by Andrew Van Ek, who live-tested the Jukebox on iPhone, confirmed Pixel Buds play/pause controls it on iOS, checked the Apple Watch Now Playing screen, noticed the album art arriving after the song started, and supplied the photo. Muse (Meta) stripped EXIF and authored the gallery and maintenance entries."
+    },
 {
         id: "jukebox-lock-screen-mercyme",
         title: "You\u2019re to Blame on the Lock Screen \u2014 The Jukebox Plays in the Background \u2014 December 15, 2026",
