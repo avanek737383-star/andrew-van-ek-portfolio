@@ -1,11 +1,161 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T22:17:03+00:00",
-  "sourceHead": "78181ffe126afb55a1526b53972d0c04d6736a00",
-  "count": 1904,
+  "generatedAt": "2026-12-17T23:17:02+00:00",
+  "sourceHead": "93c633c2a31dbdcd663b64a731515a9edc7dee70",
+  "count": 1929,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "93c633c2a31dbdcd663b64a731515a9edc7dee70",
+      "date": "2026-12-17T18:16:14-05:00",
+      "subject": "Cloud Gaming white-shell beacon follow-up v1.0.36 (aec9aee)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4a77a6e3981abc9bc1a9a4a30a109072e3ca33a9",
+      "date": "2026-12-17T18:16:26-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 864 rendered (SCORE 602/367, EDM 609/497)",
+      "category": "Feature"
+    },
+    {
+      "sha": "771567a12c078fd7f5d13bbc14b0a44906fe12f7",
+      "date": "2026-12-17T18:06:52-05:00",
+      "subject": "Koi Pond pad ghost + fish surface follow-up (d361985, 79a19c0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "329210d830e57f2818f6bfa4b0ded93402788e09",
+      "date": "2026-12-17T18:06:17-05:00",
+      "subject": "QR Studio paste-from-clipboard follow-up (33b63d2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4d5d94fc06df51a295af80c088d65daeec1442cb",
+      "date": "2026-12-17T18:04:32-05:00",
+      "subject": "Decibel Meter 0-40 follow-up (cfe890c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5b3d0a53fda33ffc6c01c0ba7f425fe3a585f531",
+      "date": "2026-12-17T18:01:07-05:00",
+      "subject": "QR Studio centered link/caption follow-up (4b49ab4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "07343cad81d654c5a44985f1adf0990cebd0a206",
+      "date": "2026-12-17T17:58:46-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 863 rendered (SCORE 602/367, EDM 609/496)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d4b8ef144e0190981e4f891c495c494fce14309c",
+      "date": "2026-12-17T17:54:39-05:00",
+      "subject": "FishDepth heading-up compass follow-up (26c53b3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "45aefc3f9218b8242c6c7b3ec06c8244fb3566fa",
+      "date": "2026-12-17T17:53:24-05:00",
+      "subject": "Twilio SMS round4 significance/anchor follow-up (10b0266)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c8ce68c1b67fcce1ab59920bb6d73d1c52c5eb3",
+      "date": "2026-12-17T17:51:09-05:00",
+      "subject": "Cloud Gaming Android crash-dialog follow-up (8ca7a00)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7caac318576d1fa902d9553d3094f05ae5933813",
+      "date": "2026-12-17T17:50:26-05:00",
+      "subject": "Decibel Meter follow-up: 0-50 dB zero-based dial v1.2.3 (a7eef6a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cbb2505b11c59b8cd44dcd155524bf6ffe884b46",
+      "date": "2026-12-17T17:48:16-05:00",
+      "subject": "Jukebox one truthful loader follow-ups (7cf06a1, ad14744)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ec601c6bd80ccb4c64645f6bcff5131bc4b13ccc",
+      "date": "2026-12-17T17:44:26-05:00",
+      "subject": "New project: Compass v1.0.0 In Progress (63897a5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b5b841a73056206f8a6df2d94233d6aba353ebbd",
+      "date": "2026-12-17T17:42:17-05:00",
+      "subject": "Speed Check follow-up: steady needle, phase banner v2.1.0 (9dce1f4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "60fcb5314aa8228b91e99a9db6e7eb9783c05691",
+      "date": "2026-12-17T17:41:42-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 862 rendered (SCORE 602/367, EDM 609/495)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2d5e18ae9beee5b80ae994754521d121f6be62a1",
+      "date": "2026-12-17T17:36:11-05:00",
+      "subject": "GPS Speedometer follow-up: menu overlap, pill units, 90mph dial, stale dimming (e2583c3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9b4218dda35a2f238667cdf5ac0e44ef7240aa05",
+      "date": "2026-12-17T17:35:29-05:00",
+      "subject": "Koi Pond follow-up: v1.2.2 blank-pond ortho fov fix (df9f3a3)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d9dd613fc5df26024ac39079444b6d5e9452041a",
+      "date": "2026-12-17T17:27:38-05:00",
+      "subject": "Tiny Packet Donkey follow-up: mobile cleanup, activation pending restart (5fa8c42)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "5285b7099fa4a4a5956d2e0155048b0a4b59aa48",
+      "date": "2026-12-17T17:25:25-05:00",
+      "subject": "Service Launcher follow-up: Mac health probe via tailnet IP+SNI, Scam Dashboard false-offline (v1.0.27 a152cb8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "35d2533c0993fd8371f96337dcefcaf56ed82a61",
+      "date": "2026-12-17T17:24:43-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 861 rendered (SCORE 602/367, EDM 609/494)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f049d1ec49af9d1b2c23e0cf6aba03df5b66bfaf",
+      "date": "2026-12-17T17:23:37-05:00",
+      "subject": "New project: ONETB/ONEFIVE Sync + Movie Service In Progress (0b74727)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e406f3b102f377836c789f73c611a5a14953617",
+      "date": "2026-12-17T17:23:17-05:00",
+      "subject": "Cloud Gaming follow-up: curtain pixel variance, session-scoped display wake v1.0.34 (132ff1d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7793ffe897a59e52f8e686dc71204df1db00311b",
+      "date": "2026-12-17T17:22:00-05:00",
+      "subject": "Charades follow-up: setup page scroll fix v1.0.2 (213daf1)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "93dabf84b286db8df8a71d7a7272bc80305ad4f3",
+      "date": "2026-12-17T17:17:47-05:00",
+      "subject": "SMS follow-up: round-three fragment gate and labeled sources (77bf9e3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "72d3c8dd6b84c57ee00d6a4be4e8414926d8bf56",
+      "date": "2026-12-17T17:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "78181ffe126afb55a1526b53972d0c04d6736a00",
       "date": "2026-12-17T17:13:16-05:00",
