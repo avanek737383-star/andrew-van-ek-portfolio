@@ -1,11 +1,65 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T02:17:02+00:00",
-  "sourceHead": "cc61dd5ddf3a35d9706c4c07a84f116e79fc363e",
-  "count": 1811,
+  "generatedAt": "2026-12-17T03:17:03+00:00",
+  "sourceHead": "2a240a13944b7e0224d8f7427e7d452e4bc4a901",
+  "count": 1820,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2a240a13944b7e0224d8f7427e7d452e4bc4a901",
+      "date": "2026-12-16T22:09:19-05:00",
+      "subject": "SMS feedback replay follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "345e9f25d3bcabff81e4df046e2122cae19fc649",
+      "date": "2026-12-16T22:07:15-05:00",
+      "subject": "Update live Gemini song counts: 1041 created, 819 rendered (SCORE 517/367, EDM 524/452)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6832ca04542762fbb14727f3ae18a66c977f24e4",
+      "date": "2026-12-16T21:46:11-05:00",
+      "subject": "Cloud Gaming virtual display follow-up (Dec 16 2026): driver enabled, iPhone modes, v1.0.19 a9ced5c",
+      "category": "Feature"
+    },
+    {
+      "sha": "7c7e62a03b411a34a3b861caccc46729220c0093",
+      "date": "2026-12-16T21:43:36-05:00",
+      "subject": "Cloud Gaming lifecycle/confinement follow-up (Dec 16 2026): single session, input confined, v1.0.18 62cd056",
+      "category": "Feature"
+    },
+    {
+      "sha": "0899ab43b3cb43dd317fa2273178fd0addb79e14",
+      "date": "2026-12-16T21:41:59-05:00",
+      "subject": "Koi Pond vegetation follow-up (Dec 16 2026 evening): lots more vegetation, v1.2.0 ae90de9",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb18bd45d099202c20a3ac559b824a07bf0f524e",
+      "date": "2026-12-16T21:26:07-05:00",
+      "subject": "Rebuild search index (pre-commit hook clobbered it to 1233)",
+      "category": "Feature"
+    },
+    {
+      "sha": "49078db1e168e2e1a56839d0766c284718de7730",
+      "date": "2026-12-16T21:25:46-05:00",
+      "subject": "Cloud Gaming: RDP-disconnect stream recovery watchdog + virtual-display gate (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f0085c7513c78ab2d590888dbc659ee58c61f97d",
+      "date": "2026-12-16T21:17:52-05:00",
+      "subject": "Cloud Gaming: Android centered/focused, readiness-gated reveal (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e2625982196e11bae19763ce435079cb04bddb58",
+      "date": "2026-12-16T21:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "cc61dd5ddf3a35d9706c4c07a84f116e79fc363e",
       "date": "2026-12-16T21:11:04-05:00",
