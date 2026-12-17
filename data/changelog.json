@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T12:17:02+00:00",
-  "sourceHead": "0dbd19cdd261e98be07e179e19dd5716ff675dc6",
-  "count": 1863,
+  "generatedAt": "2026-12-17T17:17:02+00:00",
+  "sourceHead": "44ceebd870db3f8028ab2eb92fab8c90e908279a",
+  "count": 1869,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "44ceebd870db3f8028ab2eb92fab8c90e908279a",
+      "date": "2026-12-17T11:38:14-05:00",
+      "subject": "Rebuild search index (1469) after hook clobber",
+      "category": "Feature"
+    },
+    {
+      "sha": "f23fd0a35827666f0d1a434ac852a26eed9c28a6",
+      "date": "2026-12-17T11:34:40-05:00",
+      "subject": "Cloud Gaming follow-up: Android portrait fill + direct touch + percent pacing (v1.0.26 a0b34fc)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0fcd1db530f7202272d7529294428947aa8b0789",
+      "date": "2026-12-17T11:30:52-05:00",
+      "subject": "Cloud Gaming follow-up: no PIN anywhere, auto-pair behind loading curtain (v1.0.24 2b995b2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6b7d4b17854e1cba22147c580da6daa66d619f07",
+      "date": "2026-12-17T11:28:20-05:00",
+      "subject": "Service Launcher follow-up: own running session is a resume door, not Busy (v1.0.26 a5644e0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aa3ac2d939c61fd4aa3cfb0a3a1f1abadc0ad413",
+      "date": "2026-12-17T11:25:54-05:00",
+      "subject": "Cloud Gaming follow-up: per-browser pairing, overlay surfaces refusal (v1.0.23 d8dd11f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c04bc8a5acc90d4e00bd33ef1e7e9f16f55659ad",
+      "date": "2026-12-17T07:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "0dbd19cdd261e98be07e179e19dd5716ff675dc6",
       "date": "2026-12-17T07:02:35-05:00",
