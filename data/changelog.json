@@ -1,11 +1,65 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T00:17:03+00:00",
-  "sourceHead": "b77d06fc96c4241f835a60654df616d243e23d33",
-  "count": 1794,
+  "generatedAt": "2026-12-17T01:17:01+00:00",
+  "sourceHead": "905bdf107c87621a42aead6a5075a4d9557cbf2a",
+  "count": 1803,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "905bdf107c87621a42aead6a5075a4d9557cbf2a",
+      "date": "2026-12-16T20:09:02-05:00",
+      "subject": "Cloud Gaming: Steam per-game buttons follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5265c16b251104e929bb68ea2dc8574ea0842452",
+      "date": "2026-12-16T20:07:30-05:00",
+      "subject": "Cloud Gaming macOS VM: entry cleanup follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9b1b38f6637e0067a8e533157f3aa63c8ae52c2a",
+      "date": "2026-12-16T20:03:37-05:00",
+      "subject": "Twilio SMS: topic-stack follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bd902bcc397bd493c1590fa5a7a8ad13dca19656",
+      "date": "2026-12-16T20:01:12-05:00",
+      "subject": "Cloud Gaming: macOS VM deleted follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aa1d51c5117b315360ed0ed006403989da6ab179",
+      "date": "2026-12-16T19:57:38-05:00",
+      "subject": "Cloud Gaming: static assets served by Caddy follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "64a656ec4e8116efb54d08bda84e75b07d455e5e",
+      "date": "2026-12-16T19:52:36-05:00",
+      "subject": "Twilio SMS: sources-format and typo-retest follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "42d15e895cfc218858a3392f6e2980ff29b23d99",
+      "date": "2026-12-16T19:43:37-05:00",
+      "subject": "ONEFIVE Jukebox: folder queues wrap follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "45006f609c229bce73aaff29b7f4d936d8086ed7",
+      "date": "2026-12-16T19:40:09-05:00",
+      "subject": "Twilio SMS: anchor hygiene and evidence-verification follow-up (Dec 16)",
+      "category": "Feature"
+    },
+    {
+      "sha": "570e8d6be67efffd095b738e297f54c021f80771",
+      "date": "2026-12-16T19:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "b77d06fc96c4241f835a60654df616d243e23d33",
       "date": "2026-12-16T18:29:19-05:00",
