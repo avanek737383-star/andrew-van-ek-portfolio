@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T17:43:20+00:00",
+  "generatedAt": "2026-12-18T23:46:28+00:00",
   "stats": {
-    "totalProjects": 172,
-    "totalNodes": 604,
-    "totalLinks": 1229,
+    "totalProjects": 173,
+    "totalNodes": 609,
+    "totalLinks": 1240,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,93 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "pxe-fleet-title",
+      "name": "PXE Fleet Boot \u2014 the OS lives on the NUC, runs on the 3668",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 18, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "On December 18, 2026, the OptiPlex greeted Andrew with \u201cSelected boot device failed\u201d \u2014 extra USB sticks had confused the Dell boot order, and the Slax USB itself was innocent. But the scare surfaced the real problem: the Inspiron 3668 still boots from a worn SanDisk USB with k...",
+      "tech": [
+        "PXE",
+        "iPXE",
+        "Alpine Linux",
+        "NUC",
+        "Inspiron 3668"
+      ],
+      "tasks": [
+        {
+          "title": "Proxy-DHCP, no DHCP fight",
+          "desc": "the home router stays the only DHCP server handing out addresses; dnsmasq on the NUC runs in proxy mode, adding only the PXE boot informatio..."
+        },
+        {
+          "title": "iPXE menu, per-machine defaults",
+          "desc": "BIOS and UEFI iPXE binaries chain to an HTTP boot menu; the Inspiron 3668 defaults to its own Alpine diskless entry after an 8-second countd..."
+        },
+        {
+          "title": "Alpine diskless with an overlay",
+          "desc": "the kernel, initramfs, and module loop download over LAN-only HTTP, and a per-machine apkovl overlay carries hostname, networking, SSH keys,..."
+        },
+        {
+          "title": "Honest limits",
+          "desc": "diskless means a RAM root, so Tailscale and Docker state reset on reboot until a persistent volume exists, mining secrets deliberately stay ..."
+        }
+      ],
+      "url": "projects.html#pxe-fleet-title"
+    },
+    {
+      "id": "task-pxe-fleet-title-0",
+      "name": "Proxy-DHCP, no DHCP fight",
+      "type": "task",
+      "parentProject": "PXE Fleet Boot \u2014 the OS lives on the NUC, runs on the 3668",
+      "parentId": "pxe-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the home router stays the only DHCP server handing out addresses; dnsmasq on the NUC runs in proxy mode, adding only the PXE boot informatio...",
+      "url": "projects.html#pxe-fleet-title"
+    },
+    {
+      "id": "task-pxe-fleet-title-1",
+      "name": "iPXE menu, per-machine defaults",
+      "type": "task",
+      "parentProject": "PXE Fleet Boot \u2014 the OS lives on the NUC, runs on the 3668",
+      "parentId": "pxe-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "BIOS and UEFI iPXE binaries chain to an HTTP boot menu; the Inspiron 3668 defaults to its own Alpine diskless entry after an 8-second countd...",
+      "url": "projects.html#pxe-fleet-title"
+    },
+    {
+      "id": "task-pxe-fleet-title-2",
+      "name": "Alpine diskless with an overlay",
+      "type": "task",
+      "parentProject": "PXE Fleet Boot \u2014 the OS lives on the NUC, runs on the 3668",
+      "parentId": "pxe-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the kernel, initramfs, and module loop download over LAN-only HTTP, and a per-machine apkovl overlay carries hostname, networking, SSH keys,...",
+      "url": "projects.html#pxe-fleet-title"
+    },
+    {
+      "id": "task-pxe-fleet-title-3",
+      "name": "Honest limits",
+      "type": "task",
+      "parentProject": "PXE Fleet Boot \u2014 the OS lives on the NUC, runs on the 3668",
+      "parentId": "pxe-fleet-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "diskless means a RAM root, so Tailscale and Docker state reset on reboot until a persistent volume exists, mining secrets deliberately stay ...",
+      "url": "projects.html#pxe-fleet-title"
     },
     {
       "id": "optiplex-9020-title",
@@ -10637,6 +10724,72 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "pxe-fleet-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "task-pxe-fleet-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "task-pxe-fleet-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "task-pxe-fleet-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "task-pxe-fleet-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pxe-fleet-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-homelab-infra",
       "target": "optiplex-9020-title",
