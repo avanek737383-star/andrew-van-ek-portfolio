@@ -17,17 +17,33 @@ except Exception:
 # Capacitive touch pads (A1-A6, TX), sampled alongside the onboard sensors.
 # Sampling is best-effort: a pad that cannot be created or read reports raw 0
 # and must never stop hashing.
+touch_pins = []
 touch_pads = []
 try:
     import board
     import touchio
-    for _pin in (board.A1, board.A2, board.A3, board.A4, board.A5, board.A6, board.TX):
-        try:
-            touch_pads.append(touchio.TouchIn(_pin))
-        except Exception:
-            touch_pads.append(None)
+    touch_pins = [board.A1, board.A2, board.A3, board.A4,
+                  board.A5, board.A6, board.TX]
 except Exception:
-    touch_pads = []
+    touch_pins = []
+
+
+def make_touch_pad(pin):
+    # Creation calibrates against whatever is clipped on; a big noisy
+    # conductor (a PC chassis, a headphone jack) can make the first
+    # attempt fail. Retry a few times, and emit_sensors retries again
+    # on later frames, so one bad calibration never sticks at raw 0
+    # until the next replug (seen on A2, December 18, 2026).
+    for _attempt in range(3):
+        try:
+            return touchio.TouchIn(pin)
+        except Exception:
+            time.sleep(0.05)
+    return None
+
+
+for _pin in touch_pins:
+    touch_pads.append(make_touch_pad(_pin))
 while len(touch_pads) < 7:
     touch_pads.append(None)
 
@@ -140,7 +156,10 @@ def emit_sensors():
         ram_total = ram_used + gc.mem_free()
 
         touch_fields = []
-        for pad in touch_pads:
+        for index, pad in enumerate(touch_pads):
+            if pad is None and index < len(touch_pins):
+                pad = make_touch_pad(touch_pins[index])
+                touch_pads[index] = pad
             if pad is None:
                 touch_fields.append('0,0')
             else:

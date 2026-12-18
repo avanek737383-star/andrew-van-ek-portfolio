@@ -9,14 +9,37 @@ forced-command SSH key. Neither the browser nor public HTTP API can control mini
 
 ## Current deployment
 
-Live collection, pool acceptance, SSH publishing, and HTTPS readback have been
-verified. Server startup is enabled. The owner ran the Windows administrator
-installer on November 14, 2026 at 4:21 PM EST; both installed tasks started.
-The installed host passed its board self-test and submitted accepted shares near
-2.4 kH/s, while the installed publisher delivered fresh readings to the public
-cards. The old sign-in launcher was removed from Startup and preserved in the
-installation backup, and development workers stopped. A full Windows reboot
-test remains pending; the portfolio records this distinction explicitly.
+**December 18, 2026: the board moved from the Windows PC to the NUC.**
+`board_host.py` (v2.0.0) is the Linux equivalent of the Windows
+MinerHost + Publisher pair: it finds the board by USB VID:PID
+(239a:8046, any `/dev/ttyACM*`), loads the same `windows/board_worker.py`
+into RAM over the CircuitPython raw REPL on every connection (flash
+untouched), runs the Duino mining loop, and writes the validated snapshot
+atomically where `server.py` already reads it. It runs under OpenRC as
+`portfolio-room-sensors-host` (see `portfolio-room-sensors-host.openrc`),
+respawns on failure, and reconnects on replug; while the board is absent
+it keeps the last sample marked disconnected instead of inventing data.
+The host user must be in the `dialout` group for `/dev/ttyACM*` access.
+Mining credentials are read in place from the NUC's existing Duino PC
+miner config (`~/duino-pc-miner/Settings.cfg`) and are never printed or
+copied; without them the host publishes sensors only and reports mining
+as retrying. The accepted-share count is seeded from the previous
+snapshot/state so it never regresses across the move. The old Windows
+tasks can be stopped and disabled; `ingest.py` also rejects any snapshot
+older than the one already stored, so a leftover publisher cannot move
+the public reading backwards.
+
+Touch-pad mapping since the move (Andrew's clips): A1 = stylus,
+A2 = Dan's PC (OptiPlex), A5 = keychain USB-C to Lightning adapter,
+A6 = Windows PC headphone jack; A3/A4/TX are bare. Presence thresholds
+and labels live in `snapshot.py`; raw counts stay visible on the homepage
+and status page.
+
+Previously (November 14 - December 18, 2026) the board was hosted on the
+Windows PC: live collection, pool acceptance, SSH publishing, and HTTPS
+readback were verified, and the installed host submitted accepted shares
+near 2.4 kH/s. The Windows boot installation below is retained for
+rollback/reference.
 
 ## Windows boot installation
 
@@ -109,6 +132,7 @@ the owner's computer. The Cloudflare edge uses public DNS and Funnel instead.
 ```
 python3 -m unittest discover -s services/room-sensors -p 'test_*.py'
 node --check scripts/room-sensors.js
+node --check scripts/status.js
 ```
 
 Tests cover unit conversion, stale/disconnected sources, malformed/range/nonfinite

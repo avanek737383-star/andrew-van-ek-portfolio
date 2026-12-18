@@ -12,8 +12,8 @@
     'room-sound-value', 'room-sound-description', 'room-sound-meter',
     'room-accel-value', 'room-accel-description', 'room-accel-meter',
     'room-ram-value', 'room-ram-description', 'room-ram-meter', 'room-ram-badge',
-    'room-presence-a4', 'room-presence-a4-state', 'room-presence-a2', 'room-presence-a2-state',
-    'room-presence-a1', 'room-presence-a1-state',
+    'room-presence-a1', 'room-presence-a1-state', 'room-presence-a2', 'room-presence-a2-state',
+    'room-presence-a5', 'room-presence-a5-state', 'room-presence-a6', 'room-presence-a6-state',
     'room-sensors-updated', 'room-mining-status', 'stat-edge-hashrate'
   ].map(id => [id, document.getElementById(id)]));
 
@@ -47,7 +47,7 @@
       text('room-neopixel-badge', 'RGB LEDs: —');
       text('room-sensors-status', 'Offline');
       text('room-sensors-updated', 'Waiting for the board');
-      for (const pad of ['a4', 'a2', 'a1']) {
+      for (const pad of ['a1', 'a2', 'a5', 'a6']) {
         if (ids['room-presence-' + pad]) ids['room-presence-' + pad].dataset.presence = 'unknown';
         text('room-presence-' + pad + '-state', 'Unavailable');
       }
@@ -152,13 +152,19 @@
       if (accelBarEl) accelBarEl.style.width = `${clamp((g / 2.0) * 100)}%`;
     }
 
-    // 6. Desk item presence (touch pads interpreted in the API as present/absent)
+    // 6. Desk item presence (touch pads interpreted in the API as
+    // present/absent; raw capacitance count stays visible beside it).
+    // Mapping since the Dec 18, 2026 move to the NUC: a1 stylus,
+    // a2 Dan's PC, a5 keychain adapter, a6 Windows headphone jack.
     const presence = latest.presence;
-    for (const pad of ['a4', 'a2', 'a1']) {
+    for (const pad of ['a1', 'a2', 'a5', 'a6']) {
       const item = ids['room-presence-' + pad];
       const present = presence && typeof presence === 'object' ? presence[pad] : null;
       if (item) item.dataset.presence = present === true ? 'present' : present === false ? 'absent' : 'unknown';
-      text('room-presence-' + pad + '-state', present === true ? 'In place' : present === false ? 'Not detected' : 'Checking');
+      const raw = latest.touch && latest.touch[pad] && Number.isFinite(latest.touch[pad].raw)
+        ? latest.touch[pad].raw : null;
+      const stateLabel = present === true ? 'In place' : present === false ? 'Not detected' : 'Checking';
+      text('room-presence-' + pad + '-state', raw === null ? stateLabel : `${stateLabel} \u00b7 raw ${raw}`);
     }
 
     // Updated and Mining

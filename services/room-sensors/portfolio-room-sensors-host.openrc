@@ -1,0 +1,22 @@
+#!/sbin/openrc-run
+description="Circuit Playground Bluefruit board host (sensors + Duino mining) on the NUC"
+supervisor="supervise-daemon"
+command="/usr/bin/python3"
+command_args="-u /home/avanek/agy-work/portfolio/services/room-sensors/board_host.py"
+command_user="avanek:avanek"
+directory="/home/avanek/agy-work/portfolio/services/room-sensors"
+respawn_delay=5
+respawn_max=0
+output_log="/var/log/portfolio-room-sensors-host.log"
+error_log="/var/log/portfolio-room-sensors-host-error.log"
+
+depend() {
+    need net
+    after tailscale portfolio-room-sensors
+}
+
+start_pre() {
+    checkpath --file --owner avanek:avanek --mode 0640 "$output_log" "$error_log"
+    # The board enumerates as /dev/ttyACM* owned by root:dialout; the host
+    # user must be in the dialout group (addgroup avanek dialout).
+}

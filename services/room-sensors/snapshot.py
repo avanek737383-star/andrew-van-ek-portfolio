@@ -107,15 +107,23 @@ def sound_db(rms):
     return round(_sound_db_exact(rms), 1)
 
 
-# Presence interpretation: three touch pads carry alligator clips attached to
-# desk items (Andrew's mapping: a1 = keychain kit, a2 = stylus, a4 = cooling
-# grid). The clips were attached when TouchIn calibrated, so the `touched`
-# flag never trips; presence is read from the raw capacitance instead. Bare
-# pads idle at roughly 80-120 counts, while attached baselines measured
-# a1 ~336-436, a4 ~241-254, and a2 ~169-209 (its low end was a poorly seated
-# clip, re-attached December 7, 2026). Each threshold sits between the bare
-# cluster and that pad's weakest attached reading, with margin on both sides.
-PRESENCE_THRESHOLDS = {'a1': 200, 'a2': 150, 'a4': 180}
+# Presence interpretation: four touch pads carry alligator clips attached to
+# desk items. Andrew moved the board from the Windows PC to the NUC on
+# December 18, 2026 and re-clipped the pads: a1 = stylus, a2 = Dan's PC
+# (the OptiPlex), a5 = keychain with a USB-C to Lightning adapter, and
+# a6 = the Windows PC headphone jack (red clip on the 3.5mm plug). a3, a4,
+# and tx are bare. The clips were attached when TouchIn calibrated, so the
+# `touched` flag never trips reliably; presence is read from the raw
+# capacitance instead. Bare pads idle at roughly 80-120 counts, while the
+# attached baselines measured on the NUC on December 18, 2026 were
+# a1 ~252-476, a2 ~248-910 (a whole PC chassis is a noisy conductor),
+# a5 ~231-318, and a6 ~289-10000 (the headphone jack swings hard and can
+# saturate the count). Each threshold sits between the bare cluster and
+# that pad's weakest attached reading, with margin on both sides.
+PRESENCE_THRESHOLDS = {'a1': 170, 'a2': 170, 'a5': 170, 'a6': 180}
+TOUCH_LABELS = {'a1': 'Stylus', 'a2': "Dan's PC (OptiPlex)",
+                'a5': 'Keychain USB-C\u2192Lightning adapter',
+                'a6': 'Windows PC headphone jack'}
 
 
 def presence_view(touch):
@@ -157,6 +165,7 @@ def public_view(data, now=None):
     view['touch'] = data.get('touch')
     view['presence'] = presence_view(data.get('touch'))
     view['presence_thresholds'] = dict(PRESENCE_THRESHOLDS)
+    view['touch_labels'] = dict(TOUCH_LABELS)
 
     if ('ram_used_bytes' in data and 'ram_total_bytes' in data and
             data['ram_used_bytes'] is not None and data['ram_total_bytes'] is not None):

@@ -184,11 +184,12 @@
 		if (typeof data.sound_db === "number") detail += " \u00B7 Sound " + Math.round(data.sound_db) + " dB";
 		else if (typeof data.sound_level === "number") detail += " \u00B7 Sound " + Math.round(data.sound_level);
 		if (data.presence && typeof data.presence === "object") {
-			var deskItems = [["a4", "cooling grid"], ["a2", "stylus"], ["a1", "keychain kit"]];
+			var deskItems = [["a1", "stylus"], ["a2", "Dan\u2019s PC"], ["a5", "keychain USB-C\u2192Lightning adapter"], ["a6", "Windows PC headphone jack"]];
 			var inPlace = [], notDetected = [];
 			for (var i = 0; i < deskItems.length; i++) {
-				if (data.presence[deskItems[i][0]] === true) inPlace.push(deskItems[i][1]);
-				else if (data.presence[deskItems[i][0]] === false) notDetected.push(deskItems[i][1]);
+				var raw = data.touch && data.touch[deskItems[i][0]] && typeof data.touch[deskItems[i][0]].raw === "number" ? " (raw " + data.touch[deskItems[i][0]].raw + ")" : "";
+				if (data.presence[deskItems[i][0]] === true) inPlace.push(deskItems[i][1] + raw);
+				else if (data.presence[deskItems[i][0]] === false) notDetected.push(deskItems[i][1] + raw);
 			}
 			if (inPlace.length) detail += " \u00B7 In place: " + inPlace.join(", ");
 			if (notDetected.length) detail += " \u00B7 Not detected: " + notDetected.join(", ");
