@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 353 Workbench Captures across 6 Curated Categories
+ * - 354 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "optiplex-it-lives",
+        title: "IT LIVES! \u2014 The $70 OptiPlex 9020 Boots Into BIOS \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/optiplex-it-lives.jpg",
+        thumb: "images/gallery/additions-2026-12-18/optiplex-it-lives-thumb.jpg",
+        downloadFilename: "optiplex-it-lives-2026-12-18.jpg",
+        tags: ["OptiPlex 9020", "Dell", "BIOS", "homelab fleet", "Marketplace find", "first boot"],
+        summary: "December 18, 2026: the $70 Facebook Marketplace OptiPlex 9020 (Core i7-4770, 12 GB RAM, GTX 1050, no drive) came home and, in Andrew\u2019s words, \u201CIT LIVES!\u201D It POSTed straight into Dell BIOS setup with no password prompt \u2014 answering the one question the seller never replied to \u2014 with the Boot Sequence open and USB Storage Device ready for the custom Slax stick. Next stop: boot Slax on the ThinkPad\u2019s old Ethernet drop, check temperatures, and stress-test it before the Christmas SSD arrives.",
+        sandboxObservation: "A Dell OptiPlex 9020 BIOS setup screen on a desk monitor, Boot Sequence selected, showing Diskette Drive, Internal HDD, USB Storage Device, CD/DVD drive, and Onboard NIC with Legacy boot mode chosen. A backlit keyboard, mouse, and small desk fan sit in front of the monitor.",
+        technicalBreakdown: "The first-boot checks that mattered all passed at once: the machine POSTs (CPU, RAM, board, and power supply alive), BIOS setup opens without a password, and USB boot is available for the Slax stick \u2014 so it can join the fleet on the existing Ethernet drop and be worked on remotely before any SSD is installed. Temperature baseline and a stress test come next; a CPU repaste is likely someday on a 2013-era chip, but only if the temps say so.",
+        defensePlaybook: ["Photo taken December 18, 2026, after bringing the OptiPlex home.", "No passwords, codes, addresses, or account details visible in the frame.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, codes, or addresses visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek found, negotiated, picked up, and first-booted the OptiPlex and took the photo. Muse (Meta) helped with the seller messages and pickup planning, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "ai-middle-management",
         title: "AI Middle Management Has Arrived \u2014 Muse Relays Andrew\u2019s Tasks to Codex \u2014 December 17, 2026",
