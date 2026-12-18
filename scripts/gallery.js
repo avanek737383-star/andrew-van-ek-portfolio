@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 357 Workbench Captures across 6 Curated Categories
+ * - 359 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,50 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "fleet-shelf-tower-what-a-beauty",
+        title: "What a Beauty \u2014 The Full Fleet Shelf Tower, OptiPlex on Top \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/fleet-shelf-tower-what-a-beauty.jpg",
+        thumb: "images/gallery/additions-2026-12-18/fleet-shelf-tower-what-a-beauty-thumb.jpg",
+        downloadFilename: "fleet-shelf-tower-what-a-beauty-2026-12-18.jpg",
+        tags: ["homelab fleet", "OptiPlex 9020", "Dell Inspiron", "HP ZBook", "shelf tower", "cable nest"],
+        summary: "December 18, 2026, after the OptiPlex pickup and stress test, the Bluefruit move to the NUC, and the ONETB sync: Andrew stepped back, looked at the whole shelf tower, and said it plainly \u2014 \u201cWhat a beauty lol.\u201d The new OptiPlex crowns the top shelf; laptops and snap-cube drive cradles fill the middle, the Dell Inspiron sits below them, and the ZBook anchors the bottom, with the cable nest spilling out the side and a plant supervising.",
+        sandboxObservation: "A tall wooden shelf tower against the wall: the black OptiPlex on top with snap cubes and a small fan, an open laptop and snap-cube hard-drive cradles on the next shelf, the Dell Inspiron beside a silver laptop below that, and the ZBook on the bottom shelf. Ethernet and power cables pour down the right side into a nest on the carpet, and a leafy plant stands guard at the right edge.",
+        technicalBreakdown: "This is the fleet as furniture: every shelf is a working node, not storage. The day\u2019s newest member \u2014 the $70 OptiPlex 9020, already stress-tested, on Tailscale, and SSH-reachable from its Slax USB \u2014 took the top spot, while the Bluefruit\u2019s move to the NUC and the ONETB/ONEFIVE sync happened around it. The cable nest is honest homelab: power bricks, Ethernet, and USB leads all finding their way home.",
+        defensePlaybook: ["Photo taken December 18, 2026, after the OptiPlex stress test, Bluefruit move, and ONETB sync.", "Hard-drive labels on the middle shelf blurred before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: hard-drive labels blurred; no passwords, addresses, keys, or account details remain visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek picked up and stress-tested the OptiPlex, moved the Bluefruit, ran the ONETB sync, and took the photo. Muse (Meta) blurred the drive labels, stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
+{
+        id: "monitor-desk-tablet-clock",
+        title: "The Quiet Side of the Fleet \u2014 Monitor Desk and Tablet Clock on the Ledge \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/monitor-desk-tablet-clock.jpg",
+        thumb: "images/gallery/additions-2026-12-18/monitor-desk-tablet-clock-thumb.jpg",
+        downloadFilename: "monitor-desk-tablet-clock-2026-12-18.jpg",
+        tags: ["homelab fleet", "monitor desk", "tablet clock", "shelf ledge", "desk setup"],
+        summary: "December 18, 2026: the calm half of the fleet corner. The HP monitor sits dark on its small wooden desk \u2014 keyboard and mouse at rest after the OptiPlex stress-test session \u2014 while the tablet on the wall ledge keeps time beside a framed sunset photo, a spool of filament, and a row of handhelds. Andrew\u2019s verdict on the whole corner that day: \u201cWhat a beauty lol.\u201d",
+        sandboxObservation: "A dark widescreen monitor on a small dark-wood desk, keyboard and mouse in front, with the wooden fleet shelf just visible at the right edge. On the ledge behind it: a tablet showing an analog clock and a small graph, a framed silhouette photo at sunset, a filament spool, a couple of handheld game devices, and a cream-colored retro handheld.",
+        technicalBreakdown: "Not every fleet photo is a terminal. This desk is where the OptiPlex got its first boot, its hand-typed SSH key, and its fullscreen Slax session earlier the same day; with the stress test passed and the machine reachable over Tailscale, the monitor can go dark and the tablet clock takes over as the room\u2019s always-on display.",
+        defensePlaybook: ["Photo taken December 18, 2026, the same afternoon as the fleet shelf tower photo.", "The Wi-Fi QR card beside the tablet blurred before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the Wi-Fi QR card blurred; no passwords, addresses, keys, or account details remain visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek set up the desk, ran the OptiPlex session on it, and took the photo. Muse (Meta) blurred the QR card, stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
 {
         id: "circuit-playground-a6-headphone-plug-clip",
         title: "A6 Reaches the Windows PC \u2014 Red Alligator Clip on a 3.5mm Headphone Plug \u2014 December 18, 2026",
