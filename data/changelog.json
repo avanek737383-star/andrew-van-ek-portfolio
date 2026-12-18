@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T15:17:02+00:00",
-  "sourceHead": "2743d86e0599e2ce29a6f16f7119a1c0c5bec93d",
-  "count": 2008,
+  "generatedAt": "2026-12-18T17:17:02+00:00",
+  "sourceHead": "d1692f8f38ef49d1db330b5911a26d2e14dd2ec5",
+  "count": 2011,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d1692f8f38ef49d1db330b5911a26d2e14dd2ec5",
+      "date": "2026-12-18T12:11:45-05:00",
+      "subject": "Gallery: OptiPlex 9020 Slax fullscreen + Tailscale + stress test (item 355) + maintenance 886",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "4802e0abcfbd8367a40ee2336fbfbcb6fd327560",
+      "date": "2026-12-18T11:32:24-05:00",
+      "subject": "Gallery: OptiPlex 9020 IT LIVES first boot (item 354) + maintenance 885",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8d38f92b57bfdb56183d8814adb6641f48cf7a26",
+      "date": "2026-12-18T10:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "2743d86e0599e2ce29a6f16f7119a1c0c5bec93d",
       "date": "2026-12-18T10:12:44-05:00",
