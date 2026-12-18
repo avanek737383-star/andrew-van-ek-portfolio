@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 355 Workbench Captures across 6 Curated Categories
+ * - 357 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,50 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "circuit-playground-a6-headphone-plug-clip",
+        title: "A6 Reaches the Windows PC \u2014 Red Alligator Clip on a 3.5mm Headphone Plug \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/circuit-playground-a6-headphone-plug-clip.jpg",
+        thumb: "images/gallery/additions-2026-12-18/circuit-playground-a6-headphone-plug-clip-thumb.jpg",
+        downloadFilename: "circuit-playground-a6-headphone-plug-clip-2026-12-18.jpg",
+        tags: ["Circuit Playground Bluefruit", "alligator clip", "3.5mm headphone plug", "A6", "Windows PC"],
+        summary: "December 18, 2026: the far end of the red A6 lead from the Circuit Playground Bluefruit, clipped straight onto a 3.5mm headphone plug for the Windows PC headphone jack. Andrew\u2019s pin mapping for the board: A1 = stylus, A2 = Dan\u2019s PC, A5 = keychain with USB-C to Lightning adapter, and A6 (the red clip) = Windows PC headphone jack.",
+        sandboxObservation: "A red alligator clip grips the metal barrel of a gold-tipped 3.5mm headphone plug beside the wooden edge of the desk, with yellow, black, and braided cables running past it. This is the other end of the red lead seen on pin A6 in the companion board photo.",
+        technicalBreakdown: "The board itself moved from the Windows PC to the NUC, but its alligator-clip leads still reach out to the rest of the desk: A1 to the stylus, A2 to Dan\u2019s PC, A5 to the keychain with its USB-C to Lightning adapter, and A6 \u2014 this red clip \u2014 onto the 3.5mm plug for the Windows PC headphone jack. No connector was harmed; the clip just bites the plug.",
+        defensePlaybook: ["Photo taken December 18, 2026, showing the red A6 clip on the 3.5mm headphone plug.", "Pin mapping supplied by Andrew: A1 = stylus, A2 = Dan\u2019s PC, A5 = keychain with USB-C to Lightning adapter, A6 = Windows PC headphone jack.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the clip, plug, cables, and desk edge are visible \u2014 no passwords, addresses, screens, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek wired the alligator clips, moved the board to the NUC, and took the photo. Muse (Meta) stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
+{
+        id: "circuit-playground-bluefruit-on-nuc",
+        title: "The Circuit Playground Bluefruit Moves to the NUC \u2014 Alligator Clips and All \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/circuit-playground-bluefruit-on-nuc.jpg",
+        thumb: "images/gallery/additions-2026-12-18/circuit-playground-bluefruit-on-nuc-thumb.jpg",
+        downloadFilename: "circuit-playground-bluefruit-on-nuc-2026-12-18.jpg",
+        tags: ["Circuit Playground Bluefruit", "NeoPixel", "alligator clips", "Intel NUC", "homelab fleet"],
+        summary: "December 18, 2026: the Circuit Playground Bluefruit, lit up in its snap-cube cradle, is now plugged into the NUC instead of the Windows PC. Andrew\u2019s pin mapping: A1 = stylus, A2 = Dan\u2019s PC, A5 = keychain with USB-C to Lightning adapter, and A6 (the red clip) = Windows PC headphone jack.",
+        sandboxObservation: "The round Bluefruit board glows with its NeoPixel ring inside the colorful snap-cube frame, USB cable plugged in on the left. The clips are all on: green on A2 at the top, the white stylus lead on A1, blue on A5 at the bottom, and the red clip on A6 at the lower right.",
+        technicalBreakdown: "Moving the board\u2019s USB connection from the Windows PC to the NUC puts it on the always-on fleet host, while the alligator-clip leads keep their desk-wide reach: A1 = stylus, A2 = Dan\u2019s PC, A5 = keychain with USB-C to Lightning adapter, A6 (red) = Windows PC headphone jack \u2014 the far end of that red lead is clipped onto a 3.5mm plug in the companion photo.",
+        defensePlaybook: ["Photo taken December 18, 2026, after the board moved from the Windows PC to the NUC.", "Pin mapping supplied by Andrew: A1 = stylus, A2 = Dan\u2019s PC, A5 = keychain with USB-C to Lightning adapter, A6 = Windows PC headphone jack.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the board, clips, snap cubes, and desk are visible \u2014 no passwords, addresses, screens, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek wired the alligator clips, moved the board to the NUC, and took the photo. Muse (Meta) stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
 {
         id: "optiplex-slax-fullscreen",
         title: "Fullscreen at Last \u2014 The OptiPlex 9020 Runs Slax, Joins Tailscale, and Passes Its Stress Test \u2014 December 18, 2026",
