@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 361 Workbench Captures across 6 Curated Categories
+ * - 362 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "optiplex-slax-persistence-partial",
+        title: "Unit Not Found \u2014 Dan PC Boots Slax, Persistence Only Partly Home \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/optiplex-slax-persistence-partial.jpg",
+        thumb: "images/gallery/additions-2026-12-18/optiplex-slax-persistence-partial-thumb.jpg",
+        downloadFilename: "optiplex-slax-persistence-partial-2026-12-18.jpg",
+        tags: ["OptiPlex 9020", "Dan PC", "Slax", "persistence", "Tailscale", "Jellyfin", "systemd"],
+        summary: "December 18, 2026, evening: Dan PC is back at a Slax desktop after the afternoon boot scare \u2014 extra USB sticks plugged in had sent the Dell BIOS to the wrong boot device. But the terminal tells the next chapter: systemctl cannot find tailscaled.service or jellyfin.service, the Desktop holds only the mining folder, and while the tailscale binaries exist in /usr/local/bin, jellyfin is not installed in this boot at all. The changes overlay is mounted, so persistence is only partly home.",
+        sandboxObservation: "An xterm window on the HP monitor over Slax\u2019s blue topographic wallpaper. Red errors read \u201cUnit tailscaled.service not found\u201d and \u201cUnit jellyfin.service not found\u201d; ls /root/Desktop/ shows only mining; which finds tailscale and tailscaled under /usr/local/bin while jellyfin returns command not found; df shows the 7.2G USB at /media/sda1 and the changes overlay mounted under /run/initramfs/memory/changes.",
+        technicalBreakdown: "The afternoon offline mystery had a mundane culprit: extra USB devices confused the Dell boot order, so the machine tried to boot the wrong stick and reported a failed boot device. With that sorted, Slax booted and answered on the LAN \u2014 but Tailscale and Jellyfin did not autostart, and this terminal shows why: their systemd units are absent in this boot, Jellyfin itself is missing, and the copied mining launchers are not on the Desktop. The tailscale binaries survived and the changes overlay is mounted, so the fix is making autostart and SSH persistence stick across reboots instead of relying on a keyboard ritual each time.",
+        defensePlaybook: ["Photo taken December 18, 2026, after Andrew got Dan PC booted back into Slax.", "Root cause of the boot failure: extra USB sticks confused the Dell boot order.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only terminal commands, service names, and filesystem paths are visible \u2014 no passwords, keys, addresses, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek diagnosed the extra-USB boot-order mix-up, booted Dan PC back into Slax, ran the terminal checks, and took the photo. Muse (Meta) verified the LAN return, stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
 {
         id: "esp32-donkey-led-flashing",
         title: "The Donkey Blinks Again \u2014 ESP32 LED Flashing After the Power Cycle \u2014 December 18, 2026",
