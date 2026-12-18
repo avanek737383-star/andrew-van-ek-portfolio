@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 360 Workbench Captures across 6 Curated Categories
+ * - 361 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "esp32-donkey-led-flashing",
+        title: "The Donkey Blinks Again \u2014 ESP32 LED Flashing After the Power Cycle \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/esp32-donkey-led-flashing.jpg",
+        thumb: "images/gallery/additions-2026-12-18/esp32-donkey-led-flashing-thumb.jpg",
+        downloadFilename: "esp32-donkey-led-flashing-2026-12-18.jpg",
+        tags: ["Tiny Packet Donkey", "ESP32", "Windows XP", "serial bridge", "LED", "homelab fleet"],
+        summary: "December 18, 2026: the Tiny Packet Donkey\u2019s ESP32 bridge in its orange case, LED glowing red and blue again after Andrew power-cycled it. The movie transfer to the XP machine had stalled at 53.5% with the ESP32 off the network entirely; after the replug and a Receiver12 restart, the flashing blue light looked normal to Andrew \u2014 whereas before, it hadn\u2019t \u2014 and at 1:02 PM the receiver printed its resuming line, picking the transfer back up from the saved offset.",
+        sandboxObservation: "A close-up of the orange ESP32 case on the wooden shelf, its LED shining red with a blue-violet streak across the top, USB cable plugged into the right side. A black device and a mouse sit in front, braided cables cross the frame, and the corner of a Nintendo Switch game case peeks in at the right edge.",
+        technicalBreakdown: "The ESP32 is the Donkey\u2019s bridge: Wi-Fi on one side, USB serial to the XP machine on the other, moving a 2.36 GB movie a few KiB at a time. When it dropped off the network, the transfer froze at 53.5% with its resume offset saved. Andrew\u2019s unplug killed the old Receiver12 with an unhandled serial IOException \u2014 expected, since the port vanished mid-read \u2014 and after the power cycle the new receiver instance re-grabbed COM4, answered the counters query, and eventually ACKed the resume handshake. The flashing LED was Andrew\u2019s first sign of life before the log line confirmed it.",
+        defensePlaybook: ["Photo taken December 18, 2026, right after the ESP32 power cycle, before Andrew headed out for lunch.", "Transfer state at the time: resuming from 53.5% after the 1:02 PM handshake; no data lost.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the ESP32 case, cables, shelf, and a game-case corner are visible \u2014 no passwords, addresses, screens, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek power-cycled the ESP32, restarted Receiver12, spotted the healthy flashing LED, and took the photo. Muse (Meta) diagnosed the bridge outage, fired the retry, stripped EXIF, made the thumbnail, and authored the gallery and maintenance entries."
+    },
 {
         id: "side-shelf-switches-printer",
         title: "The Side Shelf \u2014 Two Stacked Switches Over the HP Printer \u2014 December 18, 2026",
