@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 354 Workbench Captures across 6 Curated Categories
+ * - 355 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "optiplex-slax-fullscreen",
+        title: "Fullscreen at Last \u2014 The OptiPlex 9020 Runs Slax, Joins Tailscale, and Passes Its Stress Test \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/optiplex-slax-fullscreen.jpg",
+        thumb: "images/gallery/additions-2026-12-18/optiplex-slax-fullscreen-thumb.jpg",
+        downloadFilename: "optiplex-slax-fullscreen-2026-12-18.jpg",
+        tags: ["OptiPlex 9020", "Slax", "Tailscale", "SSH", "stress test", "homelab fleet"],
+        summary: "December 18, 2026, hours after the $70 Marketplace pickup: the OptiPlex 9020 booted the custom Slax USB, pinged out, logged into Tailscale, and took an SSH public key Andrew hand-typed at the keyboard \u2014 one extra character, found and fixed with sed. The stress test passed clean: 21\u201323\u00b0C idle, a 69\u00b0C load peak, 3.69 GHz turbo, no throttling. After some phantom-screen weirdness, the xterm finally fills the whole HP monitor, exactly as photographed here.",
+        sandboxObservation: "A fullscreen xterm on an HP monitor atop a small wooden desk, keyboard and mouse in front. The terminal session \u2014 ping results, the Tailscale login, and the hand-typed SSH key commands \u2014 is blurred in the published copy; only the root@slax prompt remains readable.",
+        technicalBreakdown: "This is the moment a $70 no-drive Marketplace box became a fleet member: Slax from USB, network up, Tailscale authenticated, and SSH key access installed by hand so it can be administered remotely before the Christmas SSD arrives. The thermal numbers say the 2013-era i7-4770 is healthy \u2014 cool at idle, 69\u00b0C peak under load, full turbo, no throttle \u2014 so no repaste is urgent. The display fight (a phantom screen confusing the layout) ended with a true fullscreen terminal.",
+        defensePlaybook: ["Photo taken December 18, 2026, after the Slax boot, Tailscale login, and stress test.", "Terminal text blurred before publication: it contained a one-time Tailscale login link and an SSH public key.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: terminal text (one-time login link and public key) blurred; no passwords, addresses, or account details remain visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek picked up and first-booted the OptiPlex, hand-typed the SSH key, and took the photo. Muse (Meta) ran the stress test, diagnosed the phantom-screen display issue, blurred the terminal text, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "optiplex-it-lives",
         title: "IT LIVES! \u2014 The $70 OptiPlex 9020 Boots Into BIOS \u2014 December 18, 2026",
