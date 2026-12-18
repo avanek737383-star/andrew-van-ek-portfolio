@@ -76,7 +76,7 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['presence'],
                          {'a1': True, 'a2': True, 'a5': True, 'a6': True})
         self.assertEqual(result['presence_thresholds'],
-                         {'a1': 170, 'a2': 170, 'a5': 170, 'a6': 180})
+                         {'a1': 170, 'a2': 170, 'a5': 140, 'a6': 180})
         # Bare-pad readings: every mapped item reads absent.
         data['touch'] = {'a1': {'raw': 119, 'touched': False},
                          'a2': {'raw': 92, 'touched': False},
@@ -96,7 +96,7 @@ class SnapshotTests(unittest.TestCase):
         # One count below each threshold: absent.
         data['touch'] = {'a1': {'raw': 169, 'touched': False},
                          'a2': {'raw': 169, 'touched': False},
-                         'a5': {'raw': 169, 'touched': False},
+                         'a5': {'raw': 139, 'touched': False},
                          'a6': {'raw': 179, 'touched': False}}
         result = public_view(validate(data, self.now), self.now)
         self.assertEqual(result['presence'],

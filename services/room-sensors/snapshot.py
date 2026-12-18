@@ -117,10 +117,10 @@ def sound_db(rms):
 # capacitance instead. Bare pads idle at roughly 80-120 counts, while the
 # attached baselines measured on the NUC on December 18, 2026 were
 # a1 ~252-476, a2 ~248-910 (a whole PC chassis is a noisy conductor),
-# a5 ~231-318, and a6 ~289-10000 (the headphone jack swings hard and can
+# a5 ~154-318, and a6 ~289-10000 (the headphone jack swings hard and can
 # saturate the count). Each threshold sits between the bare cluster and
 # that pad's weakest attached reading, with margin on both sides.
-PRESENCE_THRESHOLDS = {'a1': 170, 'a2': 170, 'a5': 170, 'a6': 180}
+PRESENCE_THRESHOLDS = {'a1': 170, 'a2': 170, 'a5': 140, 'a6': 180}
 TOUCH_LABELS = {'a1': 'Stylus', 'a2': "Dan's PC (OptiPlex)",
                 'a5': 'Keychain USB-C\u2192Lightning adapter',
                 'a6': 'Windows PC headphone jack'}
