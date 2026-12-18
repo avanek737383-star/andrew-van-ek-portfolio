@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T17:17:02+00:00",
-  "sourceHead": "d1692f8f38ef49d1db330b5911a26d2e14dd2ec5",
-  "count": 2011,
+  "generatedAt": "2026-12-18T18:17:02+00:00",
+  "sourceHead": "c6febfeffd8d421a83ce780dfff3c7044cb334f4",
+  "count": 2022,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c6febfeffd8d421a83ce780dfff3c7044cb334f4",
+      "date": "2026-12-18T13:03:45-05:00",
+      "subject": "Gallery: ESP32 Donkey LED flashing after power cycle (item 361) + maintenance 890",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "10c2147430ce577f9fcbda3c4ce43a27117a3075",
+      "date": "2026-12-18T12:45:13-05:00",
+      "subject": "Rebuild search index after Donkey counters sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "c270d7fd13b18022352aa1af1199ff046f4c5a6a",
+      "date": "2026-12-18T12:45:09-05:00",
+      "subject": "Update live Tiny Packet Donkey counters: {\"clicks_sent\": 8, \"images_returned\": 7, \"commands_sent\": 1}",
+      "category": "Feature"
+    },
+    {
+      "sha": "0f7361ab2069f5fbb8f771c04b1a1982db07e2ed",
+      "date": "2026-12-18T12:42:42-05:00",
+      "subject": "3D knowledge map + fleet diagrams catch up to Dec 18: OptiPlex entry, ONETB, Bluefruit NUC pins, FREEHPGAMER bottom shelf, stacked switches + printer gallery 360, maintenance 889",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "2a3df9a4533bc992f5cea34a5e1f03bd814ae858",
+      "date": "2026-12-18T12:41:41-05:00",
+      "subject": "Gallery: fleet shelf tower + monitor desk, what a beauty (items 358-359) + maintenance 888",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "58b4a26309d238b9e1c4a9cd3f2a4da1396336d9",
+      "date": "2026-12-18T12:29:22-05:00",
+      "subject": "Bluefruit follow-up stamp: 6e02d10 (A5 threshold calibration)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6e02d1062ea7fc82809f5e642636999f5b16b22e",
+      "date": "2026-12-18T12:29:14-05:00",
+      "subject": "Room sensors: A5 keychain presence threshold 170 -> 140 (live dip to raw 154)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f4087183ce7ca13679d29e29b3e04b0f3f289817",
+      "date": "2026-12-18T12:25:22-05:00",
+      "subject": "Bluefruit entry follow-up: board moves to the NUC (Dec 18, 2026), stamped 609269c",
+      "category": "Feature"
+    },
+    {
+      "sha": "609269cd8298ac960d6d914150a7354ce510cc1a",
+      "date": "2026-12-18T12:24:46-05:00",
+      "subject": "Bluefruit board moves to the NUC: Linux board host v2.0.0, new touch-pad labels",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "8cecf7c4381525cc50f54bc3e580c1b125da8cdd",
+      "date": "2026-12-18T12:17:53-05:00",
+      "subject": "Gallery: Circuit Playground Bluefruit moves to NUC + A6 headphone-plug clip (items 356-357) + maintenance 887",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "82655ca74f9415ca470f5b74c091338d3291f58b",
+      "date": "2026-12-18T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "d1692f8f38ef49d1db330b5911a26d2e14dd2ec5",
       "date": "2026-12-18T12:11:45-05:00",
