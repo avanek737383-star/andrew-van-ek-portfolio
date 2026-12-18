@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T14:17:03+00:00",
-  "sourceHead": "871b11887cc359517206916fe6513c59b14f7bdd",
-  "count": 2003,
+  "generatedAt": "2026-12-18T15:17:02+00:00",
+  "sourceHead": "2743d86e0599e2ce29a6f16f7119a1c0c5bec93d",
+  "count": 2008,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2743d86e0599e2ce29a6f16f7119a1c0c5bec93d",
+      "date": "2026-12-18T10:12:44-05:00",
+      "subject": "Update live Gemini song counts: 1295 created, 912 rendered (SCORE 644/367, EDM 651/545)",
+      "category": "Feature"
+    },
+    {
+      "sha": "08bf2313fae952336686e7defba7413aa008131d",
+      "date": "2026-12-18T09:55:56-05:00",
+      "subject": "Update live Gemini song counts: 1295 created, 911 rendered (SCORE 644/367, EDM 651/544)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1bc010eee51fafd2fce4fa52d15fd949e6875168",
+      "date": "2026-12-18T09:39:14-05:00",
+      "subject": "Update live Gemini song counts: 1295 created, 910 rendered (SCORE 644/367, EDM 651/543)",
+      "category": "Feature"
+    },
+    {
+      "sha": "99901ab0438a2615c17ac9f4e47963315b2f2bbd",
+      "date": "2026-12-18T09:22:29-05:00",
+      "subject": "Update live Gemini song counts: 1295 created, 909 rendered (SCORE 644/367, EDM 651/542)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c0aea6bd280cb63595f3148dad08dc1378ec22fb",
+      "date": "2026-12-18T09:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "871b11887cc359517206916fe6513c59b14f7bdd",
       "date": "2026-12-18T09:05:41-05:00",
