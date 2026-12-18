@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T00:17:04+00:00",
-  "sourceHead": "87d39de7dabf625cff36ab92e5f411374e3aa1a4",
-  "count": 1946,
+  "generatedAt": "2026-12-18T01:17:02+00:00",
+  "sourceHead": "ed667ccdf01f5414cb8dde6b43643bfb333f6eb4",
+  "count": 1951,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ed667ccdf01f5414cb8dde6b43643bfb333f6eb4",
+      "date": "2026-12-17T20:15:49-05:00",
+      "subject": "Jukebox v1.2.77 (b4a277f) + Service Launcher v1.0.34 (2ab34e4) follow-ups: circle play button, buffering pill, overlay handoff",
+      "category": "Feature"
+    },
+    {
+      "sha": "2ed1bf445390281edb01428910b213307d5445c7",
+      "date": "2026-12-17T19:35:16-05:00",
+      "subject": "SMS round7 passage-subject follow-up (bad9f55)",
+      "category": "Feature"
+    },
+    {
+      "sha": "03f1cb73a935bcb1f83d0967fb90410a8fac8f4c",
+      "date": "2026-12-17T19:24:32-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 868 rendered (SCORE 602/367, EDM 609/501)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4f20b873363c658626c373f9632586b11d5f6133",
+      "date": "2026-12-17T19:19:42-05:00",
+      "subject": "Cloud Gaming v1.0.40+v1.0.41 and PDF Toolkit v2.0.2 follow-ups: ?_fresh fleet sweep, title level with Awake/X",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "7b002bbad3c9e310a84855e6d44a14483cb3fc0b",
+      "date": "2026-12-17T19:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "87d39de7dabf625cff36ab92e5f411374e3aa1a4",
       "date": "2026-12-17T19:07:12-05:00",
