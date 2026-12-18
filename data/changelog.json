@@ -1,11 +1,113 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T23:17:02+00:00",
-  "sourceHead": "93c633c2a31dbdcd663b64a731515a9edc7dee70",
-  "count": 1929,
+  "generatedAt": "2026-12-18T00:17:04+00:00",
+  "sourceHead": "87d39de7dabf625cff36ab92e5f411374e3aa1a4",
+  "count": 1946,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "87d39de7dabf625cff36ab92e5f411374e3aa1a4",
+      "date": "2026-12-17T19:07:12-05:00",
+      "subject": "Custom Charades v1.0.3 + v1.1.0 follow-ups: scroll container restored, single-deck Ready redesign",
+      "category": "Feature"
+    },
+    {
+      "sha": "6337e6d489a772412cd945569da92d28e31714e0",
+      "date": "2026-12-17T19:08:04-05:00",
+      "subject": "Cloud Gaming v1.0.39 follow-up: white screen was frame-deny headers in launcher iframe",
+      "category": "Feature"
+    },
+    {
+      "sha": "ac94ba0fc64230e5efa7b9bab5525c0f59db215d",
+      "date": "2026-12-17T19:07:50-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 867 rendered (SCORE 602/367, EDM 609/500)",
+      "category": "Feature"
+    },
+    {
+      "sha": "12cc467141a93cd8e149f5ce9ddf84a400d162fa",
+      "date": "2026-12-17T19:05:10-05:00",
+      "subject": "Decibel Meter v1.2.5-1.2.7 + Launcher v1.0.33 follow-ups: Enable-only prompt, exit stops mic, teardown cancels pending prompt",
+      "category": "Feature"
+    },
+    {
+      "sha": "d4d30da96e04a9101b4f4918ce64a9fd757849cc",
+      "date": "2026-12-17T19:02:23-05:00",
+      "subject": "Speed Check v2.3.0 + Service Launcher v1.0.32 follow-ups: title level, Internet-only, Wi-Fi emoji",
+      "category": "Feature"
+    },
+    {
+      "sha": "f3f93fa74f27e2fa784c7ebe5be6da514d4d2a8f",
+      "date": "2026-12-17T18:57:31-05:00",
+      "subject": "Speed Check v2.2.3 follow-up: scroll unbroken, page fits phone",
+      "category": "Feature"
+    },
+    {
+      "sha": "26388bb9cd4cfdc0af9cc8ee351c00802b5132b8",
+      "date": "2026-12-17T18:56:53-05:00",
+      "subject": "Service Launcher v1.0.31 follow-up: centered Got it button, Scam card honest offline",
+      "category": "Feature"
+    },
+    {
+      "sha": "98a342e87ca7c66883b228a01f723a02d21e2bd8",
+      "date": "2026-12-17T18:55:36-05:00",
+      "subject": "Speed Check v2.2.2 + Service Launcher v1.0.30 follow-ups: cache revalidation strategy",
+      "category": "Feature"
+    },
+    {
+      "sha": "5b210ec94628eac114238ba8d1f85ce9d24f54de",
+      "date": "2026-12-17T18:51:01-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 866 rendered (SCORE 602/367, EDM 609/499)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b554251b60330e2ae9095af0ad908c5540a287f6",
+      "date": "2026-12-17T18:48:31-05:00",
+      "subject": "Cloud Gaming v1.0.38 follow-up: pairing mint-storm fixed (sticky backoff)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5473afbcb3111c4d21903a661f5e7e2d531163e3",
+      "date": "2026-12-17T18:42:21-05:00",
+      "subject": "Speed Check v2.2.1: slow needle reset to zero",
+      "category": "Feature"
+    },
+    {
+      "sha": "317d99de98f39448211d8b6d281aca5bf678e7a7",
+      "date": "2026-12-17T18:41:33-05:00",
+      "subject": "Cloud Gaming v1.0.37 follow-up: PC Desktop card removed",
+      "category": "Feature"
+    },
+    {
+      "sha": "d707b9fb21d56dff7021ce8f5fd35766bd9a4c97",
+      "date": "2026-12-17T18:39:03-05:00",
+      "subject": "Speed Check v2.2.0 follow-up: cleanup, needle rest/colors, longer upload",
+      "category": "Feature"
+    },
+    {
+      "sha": "5e9137dd50be3edd675bcf163987316e92093b94",
+      "date": "2026-12-17T18:36:49-05:00",
+      "subject": "Maintenance 884: Folding@home Banano identity fix",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b10c4c474395381d55f0decba7848b9ede6ac025",
+      "date": "2026-12-17T18:33:46-05:00",
+      "subject": "Update live Gemini song counts: 1211 created, 865 rendered (SCORE 602/367, EDM 609/498)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1e2a4aea8c81d01f4842bc640646a96753d0c54b",
+      "date": "2026-12-17T18:21:54-05:00",
+      "subject": "SMS round5 significance direct follow-up (f546390)",
+      "category": "Feature"
+    },
+    {
+      "sha": "174db0f50b30491f76f8a8305b3ab932e79efea7",
+      "date": "2026-12-17T18:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "93c633c2a31dbdcd663b64a731515a9edc7dee70",
       "date": "2026-12-17T18:16:14-05:00",
