@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T20:17:02+00:00",
-  "sourceHead": "f257f16c9ec639f401a7339429e90637acde658c",
-  "count": 2026,
+  "generatedAt": "2026-12-18T21:17:02+00:00",
+  "sourceHead": "496a8f6d555f197764cb55f95754c6970ee049eb",
+  "count": 2037,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "496a8f6d555f197764cb55f95754c6970ee049eb",
+      "date": "2026-12-18T16:11:12-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 919 rendered (SCORE 696/367, EDM 702/552)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c65dbde1d483e6a7e7c4185d6d8ecc8550f2402",
+      "date": "2026-12-18T16:06:46-05:00",
+      "subject": "SMS round8 mechanism-gates follow-up (cf68495)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7ca0b42d0d944afa2852a1e9e5469d7d74062251",
+      "date": "2026-12-18T15:56:25-05:00",
+      "subject": "ONETB/ONEFIVE sync follow-up: Smash MP3 exclusion recorded, v0.1.1 (aaf8589)",
+      "category": "Feature"
+    },
+    {
+      "sha": "37c81097791622032fd266741783b429addb0983",
+      "date": "2026-12-18T15:54:12-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 918 rendered (SCORE 696/367, EDM 702/551)",
+      "category": "Feature"
+    },
+    {
+      "sha": "972ba1fe5a7419722b89ffd89870ea97785c29b8",
+      "date": "2026-12-18T15:37:28-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 917 rendered (SCORE 696/367, EDM 702/550)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f382afcda17c6bcbffa262a816dc99af075d7f83",
+      "date": "2026-12-18T15:34:01-05:00",
+      "subject": "Windows Upgrade All follow-up: detached soft-retry after Tailscale self-update, v1.2.0 (ea78564)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "2e0462655cc879338b9836c6d66a4f6e44832c72",
+      "date": "2026-12-18T15:28:52-05:00",
+      "subject": "Mac Upgrade All follow-up: manual apps adopted into Homebrew casks, v1.2.0 (4d0d80e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4578e85b5cd35ada6a5f25e3a009e29f62d4f16e",
+      "date": "2026-12-18T15:25:57-05:00",
+      "subject": "Redact scam-system callback number from public pages + maintenance entry 891",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "de39524cf84293978039f76bc28ec9e9d35ec0ee",
+      "date": "2026-12-18T15:21:56-05:00",
+      "subject": "Scam Defense Dashboard follow-up: hub white-screen fix (08772f3)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c45a0f8a5c8602c90ecd213338754a6c5782474f",
+      "date": "2026-12-18T15:20:15-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 916 rendered (SCORE 696/367, EDM 702/549)",
+      "category": "Feature"
+    },
+    {
+      "sha": "caaef998e9a21c1ff483311adf89ff7b41900f50",
+      "date": "2026-12-18T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "f257f16c9ec639f401a7339429e90637acde658c",
       "date": "2026-12-18T15:03:28-05:00",
