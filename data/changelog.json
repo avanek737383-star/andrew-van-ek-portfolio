@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T21:17:02+00:00",
-  "sourceHead": "496a8f6d555f197764cb55f95754c6970ee049eb",
-  "count": 2037,
+  "generatedAt": "2026-12-18T22:17:02+00:00",
+  "sourceHead": "d4de7ce6cd19625b84b9aa0194e013d385905a1c",
+  "count": 2042,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d4de7ce6cd19625b84b9aa0194e013d385905a1c",
+      "date": "2026-12-18T17:02:33-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 922 rendered (SCORE 696/367, EDM 702/555)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4ccb3ce05e6d44f5feaef6225d9ce3c1ec3db768",
+      "date": "2026-12-18T16:50:05-05:00",
+      "subject": "Class & Service Desk Bot follow-up: Winter corpus purge, Fall archived (kb-sync-drive-hxh6j)",
+      "category": "Feature"
+    },
+    {
+      "sha": "263a6b837f458c6028383613d9f9e68ac0b5c921",
+      "date": "2026-12-18T16:45:44-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 921 rendered (SCORE 696/367, EDM 702/554)",
+      "category": "Feature"
+    },
+    {
+      "sha": "aa554b0251e06a8343a09030d359842feb4aa404",
+      "date": "2026-12-18T16:28:07-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 920 rendered (SCORE 696/367, EDM 702/553)",
+      "category": "Feature"
+    },
+    {
+      "sha": "54d099c2384241554071b3dc5c174f109368c990",
+      "date": "2026-12-18T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "496a8f6d555f197764cb55f95754c6970ee049eb",
       "date": "2026-12-18T16:11:12-05:00",
