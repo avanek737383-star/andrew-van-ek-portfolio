@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 359 Workbench Captures across 6 Curated Categories
+ * - 360 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "side-shelf-switches-printer",
+        title: "The Side Shelf \u2014 Two Stacked Switches Over the HP Printer \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/side-shelf-switches-printer.jpg",
+        thumb: "images/gallery/additions-2026-12-18/side-shelf-switches-printer-thumb.jpg",
+        downloadFilename: "side-shelf-switches-printer-2026-12-18.jpg",
+        tags: ["homelab fleet", "network switch", "TP-Link", "HP printer", "side shelf", "ethernet"],
+        summary: "December 18, 2026: the fleet corner\u2019s side shelf, photographed while the diagrams were being brought up to date. Two TP-Link switches stacked on the wooden shelf \u2014 yellow patch cables plugged in, link lights green \u2014 with the black HP printer on the tier below. The fleet diagram now shows the same stack.",
+        sandboxObservation: "A dark wooden side shelf: two stacked network switches with yellow and white Ethernet cables and green link lights on the upper tier, a small parts box beside them, and a black HP printer with its output tray out on the lower tier, carpet below.",
+        technicalBreakdown: "The switches are the fleet\u2019s wired backbone \u2014 every shelf node\u2019s yellow cable lands here \u2014 and the printer shares the side shelf because it only needs Wi-Fi and occasional paper. Photographed December 18, 2026 so the 3D fleet diagram could match reality: two switches, not one.",
+        defensePlaybook: ["Photo taken December 18, 2026, during the fleet diagram update.", "Mail/shipping label at the top right blurred before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: mail label blurred; no passwords, addresses, keys, or account details remain visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek took the photo and flagged the diagram update. Muse (Meta) blurred the mail label, stripped EXIF, made the thumbnail, updated the fleet diagram, and authored the gallery and maintenance entries."
+    },
 {
         id: "fleet-shelf-tower-what-a-beauty",
         title: "What a Beauty \u2014 The Full Fleet Shelf Tower, OptiPlex on Top \u2014 December 18, 2026",

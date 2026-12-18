@@ -3,10 +3,12 @@
  * Author: Andrew Van Ek & Antigravity AI
  * Physical Workbench Configuration:
  * - Main 4-Shelf Rack: Upright poles terminate flush with Shelf 1 (zero extension above top shelf)
- *   - Shelf 1 (Top): FREEHPGAMER from Fishbeck, ONEFIVE Storage, Modular NUC Tower & Bluefruit
+ *   - Shelf 1 (Top): Dell OptiPlex 9020 (the $70 Dan PC, joined Dec 18, 2026), ONEFIVE + ONETB
+ *     drive stack, Modular NUC Tower & Bluefruit (NUC-hosted since Dec 18, 2026)
  *   - Shelf 2 (Upper-Middle): HP Laptop 15 Workhorse, 3.5" USB Floppy & Optical Drive
  *   - Shelf 3 (Lower-Middle): HOMEDELL 2 (Dell Inspiron 3668 horizontal), Navy Blue USB-C Hub
- *   - Shelf 4 (Bottom): Debian Mid-2011 Mac, Lenovo Yoga 2 11 Bare-Board Rig, 5V USB Fan, Samsung S4 Mini
+ *   - Shelf 4 (Bottom): FREEHPGAMER ZBook (moved Dec 18, 2026) + Samsung SSD on trio blocks,
+ *     Debian Mid-2011 Mac, Lenovo Yoga 2 11 Bare-Board Rig, 5V USB Fan, Samsung S4 Mini
  * - Secondary Rotated Shelf Unit (To the Right of Main Rack):
  *   - Dedicated side shelf unit rotated 90° holding the 8-Port Gigabit Managed Switch Backbone
  * - Built-in Wall Ledge (To the Left of Main Rack):
@@ -320,7 +322,7 @@
 
 	function buildFreestandingRack() {
 		const woodMat = new THREE.MeshStandardMaterial({
-			color: 0xdcb68a,
+			color: 0x7c4a2d,
 			roughness: 0.75,
 			metalness: 0.08
 		});
@@ -391,7 +393,7 @@
 		const sideUnitGroup = new THREE.Group();
 
 		const woodMat = new THREE.MeshStandardMaterial({
-			color: 0xdcb68a,
+			color: 0x7c4a2d,
 			roughness: 0.75,
 			metalness: 0.08
 		});
@@ -455,8 +457,29 @@
 			portLed.position.set(-1.21, 0.18, -1.4 + p * 0.4);
 			ethSwitch.add(portLed);
 		}
-		registerNode(ethSwitch, 'switch', '8-Port Gigabit Managed Switch Backbone (Secondary Shelf · Middle Tier)');
+		registerNode(ethSwitch, 'switch', 'Two Stacked TP-Link Switches (Yellow Patch Cables · Side Shelf)');
 		sideUnitGroup.add(ethSwitch);
+		// Second switch stacked on top (Dec 18, 2026 photo: two TP-Link units)
+		const ethSwitch2 = new THREE.Mesh(switchGeo, switchMat);
+		ethSwitch2.position.set(13.4, 5.62, 4.9);
+		ethSwitch2.castShadow = true;
+		for (let p = 0; p < 8; p++) {
+			const jack2 = new THREE.Mesh(
+				new THREE.BoxGeometry(0.1, 0.2, 0.28),
+				new THREE.MeshBasicMaterial({ color: 0x09090b })
+			);
+			jack2.position.set(-1.21, -0.08, -1.4 + p * 0.4);
+			ethSwitch2.add(jack2);
+			const led2 = new THREE.Mesh(
+				new THREE.BoxGeometry(0.05, 0.08, 0.1),
+				new THREE.MeshBasicMaterial({ color: p % 3 === 0 ? 0x22c55e : 0xeab308 })
+			);
+			led2.position.set(-1.21, 0.18, -1.4 + p * 0.4);
+			ethSwitch2.add(led2);
+		}
+		registerNode(ethSwitch2, 'switch', 'Two Stacked TP-Link Switches (Yellow Patch Cables · Side Shelf)');
+		sideUnitGroup.add(ethSwitch2);
+
 
 		// --- HP Network Multifunction Printer (Bottom Shelf y = 1.6) ---
 		// Note: Connected via LAN Wi-Fi (No physical Ethernet cable per user instruction)
@@ -465,7 +488,7 @@
 
 		// Main Printer Body
 		const printerBodyGeo = new THREE.BoxGeometry(3.6, 1.35, 3.4);
-		const printerBodyMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.45 });
+		const printerBodyMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.45 });
 		const printerBody = new THREE.Mesh(printerBodyGeo, printerBodyMat);
 		printerBody.position.set(13.5, 2.52, 4.9);
 		printerBody.castShadow = true;
@@ -474,7 +497,7 @@
 
 		// Top Scanner Flatbed Lid
 		const lidGeo = new THREE.BoxGeometry(3.7, 0.15, 3.5);
-		const lidMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.35 });
+		const lidMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.35 });
 		const lid = new THREE.Mesh(lidGeo, lidMat);
 		lid.position.set(13.5, 3.27, 4.9);
 		lid.castShadow = true;
@@ -509,7 +532,7 @@
 		screen.rotation.x = -Math.PI / 6;
 		printerGroup.add(screen);
 
-		registerNode(printerBody, 'printer', 'HP Salvage Network Multifunction Printer (Secondary Shelf · Bottom Tier · Wi-Fi)');
+		registerNode(printerBody, 'printer', 'Black HP Printer (Side Shelf · Below the Switches · Wi-Fi)');
 		sideUnitGroup.add(printerGroup);
 
 		scene.add(sideUnitGroup);
@@ -538,40 +561,47 @@
 	function buildShelf1Hardware() {
 		// --- Shelf 1 (Top Shelf, y = 16.2) ---
 
-		// 1. FREEHPGAMER from Fishbeck (Silver HP Workstation on wire mesh riser)
-		const hpGroup = new THREE.Group();
-		hpGroup.userData.nodeId = 'winws';
+		// 1. Dell OptiPlex 9020 — the $70 Dan PC (joined Dec 18, 2026, top shelf)
+		const optiGroup = new THREE.Group();
+		optiGroup.userData.nodeId = 'optiplex';
 
-		const riserGeo = new THREE.BoxGeometry(7.0, 0.6, 5.0);
-		const riserMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.3 });
-		const riser = new THREE.Mesh(riserGeo, riserMat);
-		riser.position.set(-5.0, 16.78, 0.3);
-		riser.castShadow = true;
-		hpGroup.add(riser);
+		const towerGeo = new THREE.BoxGeometry(3.6, 5.4, 5.2);
+		const towerMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.45, metalness: 0.35 });
+		const tower = new THREE.Mesh(towerGeo, towerMat);
+		tower.position.set(-5.0, 19.15, 0.3);
+		tower.castShadow = true;
+		tower.receiveShadow = true;
+		optiGroup.add(tower);
 
-		const baseGeo = new THREE.BoxGeometry(6.6, 0.28, 4.4);
-		const silverMat = new THREE.MeshStandardMaterial({ color: 0xd8dde4, metalness: 0.7, roughness: 0.3 });
-		const base = new THREE.Mesh(baseGeo, silverMat);
-		base.position.set(-5.0, 17.22, 0.3);
-		base.castShadow = true;
-		hpGroup.add(base);
+		// Front bezel + Dell badge + power LED
+		const bezelGeo = new THREE.BoxGeometry(3.3, 5.0, 0.12);
+		const bezelMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.35, metalness: 0.4 });
+		const bezel = new THREE.Mesh(bezelGeo, bezelMat);
+		bezel.position.set(-5.0, 19.15, 2.95);
+		optiGroup.add(bezel);
 
-		const screenGeo = new THREE.BoxGeometry(6.6, 4.4, 0.18);
-		const screen = new THREE.Mesh(screenGeo, silverMat);
-		screen.position.set(-5.0, 19.2, -1.8);
-		screen.rotation.x = 0.25;
-		screen.castShadow = true;
-		hpGroup.add(screen);
+		const badgeGeo2 = new THREE.CylinderGeometry(0.42, 0.42, 0.08, 24);
+		const badgeMat2 = new THREE.MeshBasicMaterial({ color: 0x38bdf8 });
+		const badge2 = new THREE.Mesh(badgeGeo2, badgeMat2);
+		badge2.rotation.x = Math.PI / 2;
+		badge2.position.set(-5.0, 20.4, 3.05);
+		optiGroup.add(badge2);
 
-		const displayGeo = new THREE.PlaneGeometry(6.1, 3.8);
-		const displayMat = new THREE.MeshBasicMaterial({ color: 0x0284c7 });
-		const display = new THREE.Mesh(displayGeo, displayMat);
-		display.position.set(-5.0, 19.2, -1.69);
-		display.rotation.x = 0.25;
-		hpGroup.add(display);
+		const pwrGeo = new THREE.BoxGeometry(0.18, 0.18, 0.08);
+		const pwrMat = new THREE.MeshBasicMaterial({ color: 0x22c55e });
+		const pwr = new THREE.Mesh(pwrGeo, pwrMat);
+		pwr.position.set(-3.6, 21.5, 3.05);
+		optiGroup.add(pwr);
 
-		registerNode(base, 'winws', 'FREEHPGAMER from Fishbeck (Windows 11 Workstation · Shelf 1)');
-		scene.add(hpGroup);
+		// Slax USB stick in the front port (its boot drive until the Christmas SSD)
+		const stickGeo = new THREE.BoxGeometry(0.35, 0.9, 0.18);
+		const stickMat = new THREE.MeshStandardMaterial({ color: 0x7c3aed, roughness: 0.4 });
+		const stick = new THREE.Mesh(stickGeo, stickMat);
+		stick.position.set(-6.2, 18.2, 3.1);
+		optiGroup.add(stick);
+
+		registerNode(tower, 'optiplex', 'Dell OptiPlex 9020 — the $70 Dan PC (i7-4770 · GTX 1050 · Slax USB · Shelf 1)');
+		scene.add(optiGroup);
 
 		// 2. ONEFIVE Network Storage (Sabrent USB 3.0 SATA Enclosure)
 		// User requirement: Rotated 90 degrees in front of NUC area so the non-gray LED dot lines up
@@ -594,8 +624,18 @@
 		const led = new THREE.Mesh(ledGeo, ledMat);
 		led.position.set(6.9, 17.2, 2.65);
 		sabrentGroup.add(led);
-		registerNode(sabrent, 'onefive', 'ONEFIVE Network Storage (Sabrent USB 3.0 · In Front of NUC · Shelf 1)');
+		registerNode(sabrent, 'onefive', 'ONEFIVE 500 GB Library Drive (NUC USB · Shelf 1)');
 		scene.add(sabrentGroup);
+		// 2b. ONETB 1 TB Mirror Drive (joined Dec 18, 2026, stacked with ONEFIVE)
+		const onetbGeo = new THREE.BoxGeometry(4.4, 0.7, 2.4);
+		const onetbMat = new THREE.MeshStandardMaterial({ color: 0x0f2a43, roughness: 0.4, metalness: 0.5 });
+		const onetb = new THREE.Mesh(onetbGeo, onetbMat);
+		onetb.position.set(4.9, 17.55, 1.6);
+		onetb.castShadow = true;
+		onetb.receiveShadow = true;
+		registerNode(onetb, 'onetb', 'ONETB 1 TB Mirror Drive (Additive Sync Verified Dec 18 · Shelf 1)');
+		scene.add(onetb);
+
 
 		// 3. Samsung 870 EVO 500GB SSD (Mounted directly on top of the ONEFIVE enclosure)
 		// User requirement: Stores macOS VM files & VirtualBox cloning projects, plugged into FREEHPGAMER via USB.
@@ -606,7 +646,7 @@
 		const evoGeo = new THREE.BoxGeometry(2.8, 0.22, 2.0);
 		const evoMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.4, metalness: 0.6 });
 		const evo = new THREE.Mesh(evoGeo, evoMat);
-		evo.position.set(4.9, 17.3, 1.6);
+		evo.position.set(1.8, 2.05, 1.9);
 		evo.castShadow = true;
 		evoGroup.add(evo);
 
@@ -614,18 +654,18 @@
 		const badgeGeo = new THREE.BoxGeometry(0.4, 0.05, 0.4);
 		const badgeMat = new THREE.MeshBasicMaterial({ color: 0xef4444 });
 		const badge = new THREE.Mesh(badgeGeo, badgeMat);
-		badge.position.set(5.8, 17.42, 2.1);
+		badge.position.set(2.7, 2.17, 2.4);
 		evoGroup.add(badge);
 
 		// Label plate
 		const labelGeo = new THREE.PlaneGeometry(1.8, 0.9);
 		const labelMat = new THREE.MeshBasicMaterial({ color: 0xf1f5f9 });
 		const label = new THREE.Mesh(labelGeo, labelMat);
-		label.position.set(4.7, 17.42, 1.6);
+		label.position.set(1.6, 2.17, 1.9);
 		label.rotation.x = -Math.PI / 2;
 		evoGroup.add(label);
 
-		registerNode(evo, 'evo870', 'Samsung 870 EVO 500GB SSD (VirtualBox VM & Mac Cloning Store · Shelf 1)');
+		registerNode(evo, 'evo870', 'Samsung SSD (Waiting on Trio Blocks Beside FREEHPGAMER · Shelf 4)');
 		scene.add(evoGroup);
 
 		// 4. Modular Snap-Cube Frame + Intel NUC + Adafruit Bluefruit
@@ -679,7 +719,7 @@
 			bluefruit.add(ledPart);
 			neoPixelMeshes.push(ledPart);
 		}
-		registerNode(bluefruit, 'bluefruit', 'Adafruit Circuit Playground Bluefruit (Nordic nRF52840 · Shelf 1)');
+		registerNode(bluefruit, 'bluefruit', 'Circuit Playground Bluefruit (NUC-Hosted · Presence Pins A1/A2/A5/A6 · Shelf 1)');
 		scene.add(bluefruit);
 
 		scene.add(modularTower);
@@ -796,6 +836,30 @@
 	}
 
 	function buildShelf4Hardware() {
+		// 0. FREEHPGAMER ZBook (moved to the bottom shelf Dec 18, 2026; folding)
+		const zbookGroup = new THREE.Group();
+		zbookGroup.userData.nodeId = 'winws';
+		const zBaseGeo = new THREE.BoxGeometry(5.6, 0.3, 3.9);
+		const zMat = new THREE.MeshStandardMaterial({ color: 0x3f4756, metalness: 0.6, roughness: 0.35 });
+		const zBase = new THREE.Mesh(zBaseGeo, zMat);
+		zBase.position.set(0.2, 1.95, 0.6);
+		zBase.castShadow = true;
+		zbookGroup.add(zBase);
+		const zScreenGeo = new THREE.BoxGeometry(5.6, 3.7, 0.16);
+		const zScreen = new THREE.Mesh(zScreenGeo, zMat);
+		zScreen.position.set(0.2, 3.75, -1.25);
+		zScreen.rotation.x = 0.22;
+		zScreen.castShadow = true;
+		zbookGroup.add(zScreen);
+		const zDispGeo = new THREE.PlaneGeometry(5.15, 3.25);
+		const zDispMat = new THREE.MeshBasicMaterial({ color: 0x14532d });
+		const zDisp = new THREE.Mesh(zDispGeo, zDispMat);
+		zDisp.position.set(0.2, 3.75, -1.14);
+		zDisp.rotation.x = 0.22;
+		zbookGroup.add(zDisp);
+		registerNode(zBase, 'winws', 'FREEHPGAMER ZBook (Windows 11 · Folding@home · Shelf 4)');
+		scene.add(zbookGroup);
+
 		// --- Shelf 4 (Bottom Shelf, y = 1.6) ---
 
 		// 1. Debian 2011 Mac (A1278 Unibody) - Battery proactively removed

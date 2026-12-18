@@ -174,6 +174,8 @@ def classify_domain(title, text, tech_list):
         return "media-creative"
     if any(k in blob for k in ["fishbeck", "mission design", "tanium", "invgate", "onedrive to google drive", "blackboard", "parts database", "plc & hmi", "vba"]):
         return "enterprise-workflow"
+    if any(k in blob for k in ["optiplex", "homelab fleet", "fleet node"]):
+        return "homelab-infra"
     if any(k in blob for k in ["forensic", "malware", "ram-disk", "ftk", "failing hard drive", "mac os x tiger", "powerpc", "tahoe", "slax", "storage recovery", "battery removal", "drive c forensics", "takeout"]):
         return "forensics-recovery"
     if any(k in blob for k in ["samsung", "duco", "duino", "bluefruit", "vx5600", "ipod", "sch-u460", "sch-i435", "cdma", "brew"]):

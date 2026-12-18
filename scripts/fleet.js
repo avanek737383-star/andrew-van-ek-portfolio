@@ -7,14 +7,14 @@ document.addEventListener('DOMContentLoaded', () => {
 	initRoiCalculator();
 });
 
-// Telemetry & Hardware Node Dictionary (9 Nodes)
+// Telemetry & Hardware Node Dictionary (11 Nodes, updated Dec 18, 2026)
 const FLEET_DATA = {
 	'printer': {
 		tag: 'HL-PERIPH-01-HPPRINT',
-		title: 'HP Network Multifunction Printer (Domestic / Homelab)',
+		title: 'Black HP Printer (Side Shelf, Below the Switches)',
 		os: 'Embedded RTOS / IPP Everywhere / CUPS v2.4.x',
 		power: '~3.2 W (Sleep) / ~28 W (Active)',
-		uptime: 'Secondary Right Shelf · Bottom Tier',
+		uptime: 'Side Shelf · Lower Tier, Below Switches',
 		status: 'ONLINE',
 		workloads: 'Automated physical log sheet printing, diagnostic telemetry summary dumps, QR-code asset tag generation, local network printing for all subnet VLANs via CUPS.',
 		salvage: 'Active domestic multifunction printer residing on the bottom tier of the secondary shelf unit; fully networked and operational for homelab and personal print jobs via CUPS.',
@@ -29,19 +29,19 @@ const FLEET_DATA = {
 	},
 	'switch': {
 		tag: 'HL-NET-01-SWITCH',
-		title: '8-Port Gigabit Managed Switch Backbone',
+		title: 'Two Stacked TP-Link Switches (Side Shelf)',
 		os: 'SwitchOS / Layer 2 Managed VLAN Firmware',
 		power: '~6.5 W',
 		uptime: 'Secondary Right Shelf Tier (Rotated)',
 		status: 'ONLINE',
-		workloads: 'Central LAN distribution backbone, isolated homelab VLAN routing, 8-port gigabit switching connecting NUC, Dell, Mac, and FREEHPGAMER.',
-		salvage: 'Dedicated network distribution hub positioned on the separate rotated side shelf unit to the right of the main rack, anchoring all patch cabling away from compute thermals.',
+		workloads: 'Wired backbone for the whole rack: two stacked TP-Link switches with yellow patch cables (photographed Dec 18, 2026) connecting the OptiPlex, NUC, Dell, Mac, and FREEHPGAMER.',
+		salvage: 'Stacked pair on the dark-wood side shelf above the HP printer, anchoring all patch cabling away from compute thermals.',
 		glpi: {
 			tag: 'HL-NET-01-SWITCH',
 			cat: 'Network Backbone / Managed Switch',
 			state: 'In Production / Mission Critical',
 			depr: 'Enterprise Infrastructure Asset',
-			service: '2026-11-21 (VLAN Tagging & Link Audit)',
+			service: '2026-12-18 (Stack Photographed, Diagram Updated)',
 			net: '8x Gigabit RJ45 Ports (VLAN 10/20)'
 		}
 	},
@@ -194,9 +194,9 @@ const FLEET_DATA = {
 		title: 'Samsung 870 EVO 500GB SSD (VirtualBox VM & Cloning Store)',
 		os: 'NTFS / VirtualBox VDI Disk Image Store',
 		power: '~2.2 W (USB 3.0 Bus Powered)',
-		uptime: 'Shelf 1 (Top Shelf · Atop ONEFIVE Enclosure)',
+		uptime: 'Shelf 4 (Bottom Shelf) · Waiting on Trio Blocks',
 		status: 'ONLINE',
-		workloads: 'Dedicated high-speed storage array connected directly to FREEHPGAMER via USB 3.0 SATA bridge. Houses macOS VirtualBox virtual machine images, academic cloning project templates, and high-IOPS sandbox environments.',
+		workloads: 'Samsung SSD waiting patiently on the trio blocks beside FREEHPGAMER (Dec 18, 2026); Y: Steam/Cloud Gaming content returns when it is plugged back in.',
 		salvage: 'High-endurance 2.5" solid-state drive mounted directly on top of the ONEFIVE enclosure to offload high-throughput random I/O virtualization loads from primary desktop drives.',
 		glpi: {
 			tag: 'HL-STOR-02-EVO870',
@@ -210,7 +210,7 @@ const FLEET_DATA = {
 	'onefive': {
 		tag: 'HL-STOR-01-ONEFIVE',
 		title: 'ONEFIVE Network Storage & Mac VM Target',
-		os: 'Sabrent USB 3.0 SATA Enclosure / ext4',
+		os: '500 GB Toshiba HDD / exFAT / NUC USB',
 		power: '~4.5 W',
 		uptime: 'Shelf 1 (Top Shelf) · USB 3.0 Bus',
 		status: 'ONLINE',
@@ -266,17 +266,53 @@ const FLEET_DATA = {
 		title: 'Adafruit Circuit Playground Bluefruit',
 		os: 'CircuitPython / Bare-Metal nRF52840',
 		power: '~0.4 W',
-		uptime: 'Raised Tier · USB Powered',
+		uptime: 'Top Shelf · NUC USB Host (Moved Dec 18, 2026)',
 		status: 'ONLINE',
-		workloads: 'Telemetry beaconing, environmental temperature and light sensing for the rack enclosure, and Bluetooth Low Energy (BLE) peripheral experimentation.',
-		salvage: 'Educational microcontroller board mounted alongside the NUC on the raised back tier, providing hardware sensor monitoring and visual status NeoPixels.',
+		workloads: 'Room telemetry hosted by the NUC since Dec 18, 2026 (Linux board_host service): temperature, light, sound, plus alligator-clip presence pins A1 stylus, A2 Dan PC chassis, A5 keychain USB-C to Lightning adapter, A6 Windows PC headphone jack.',
+		salvage: 'Educational microcontroller board clipped to half the desk; moved from the Windows PC to the NUC on Dec 18, 2026, with stale-snapshot rejection so the old Windows publisher cannot clobber fresh data.',
 		glpi: {
 			tag: 'HL-MCU-01-BLUEFRUIT',
 			cat: 'Microcontroller / Environmental Sensor',
 			state: 'Active Testbench / IoT',
 			depr: 'Educational Hardware Asset',
-			service: '2026-11-21 (Firmware 8.x Flashed)',
+			service: '2026-12-18 (NUC Host Migration + Pin Calibration)',
 			net: 'USB Serial CDC + Bluetooth LE'
+		}
+	},
+	'optiplex': {
+		tag: 'HL-NODE-09-OPTIPLEX',
+		title: 'Dell OptiPlex 9020 — the $70 Dan PC (Shelf 1 Top)',
+		os: 'Slax USB live system (Christmas SSD install pending)',
+		power: '~35 W (Dynamic)',
+		uptime: 'Shelf 1 (Top Shelf) · Joined Dec 18, 2026',
+		status: 'ONLINE',
+		workloads: 'Newest fleet node: i7-4770 (4C/8T), 12 GB RAM, GTX 1050 2 GB, no internal drive yet. Booted from the custom Slax USB on the old ThinkPad Ethernet drop, joined Tailscale, stress-tested Dec 18 (69C package peak, 3.69 GHz all-core, no throttling). Headless over SSH until the Christmas SSD makes it permanent.',
+		salvage: 'Facebook Marketplace rescue: listed $95 in Grandville, negotiated to $70 as-is with no drive or OS. Seller Dan sent a BIOS photo and held it pending; no BIOS password, exactly as listed. Dan the man.',
+		glpi: {
+			tag: 'HL-NODE-09-OPTIPLEX',
+			cat: 'Salvage Compute Node',
+			state: 'In Service / Awaiting SSD',
+			depr: 'Marketplace Reclaim ($70)',
+			service: '2026-12-18 (First Boot + Stress Test)',
+			net: 'Gigabit LAN + Tailscale Mesh'
+		}
+	},
+	'onetb': {
+		tag: 'HL-STOR-03-ONETB',
+		title: 'ONETB 1 TB Mirror Drive (NUC-Attached)',
+		os: 'WD Blue 1 TB HDD / exFAT / USB SATA',
+		power: '~4.5 W',
+		uptime: 'Shelf 1 (Top Shelf) · NUC USB',
+		status: 'ONLINE',
+		workloads: 'ONEFIVE twin: additive sync Dec 18, 2026 copied 13,932 files (62 GB) with zero deletes and verified clean. Holds both movie trees plus ONETB-only surplus awaiting canonical decisions; Jellyfin movie service planned tailnet-only.',
+		salvage: 'Drafted into service Dec 18, 2026 ahead of the Sabrent adapter arrival. Not blank and not a simple older copy — two diverged branches, so deletes stay off until Andrew rules on the surplus.',
+		glpi: {
+			tag: 'HL-STOR-03-ONETB',
+			cat: 'Direct Attached Storage / Mirror Pool',
+			state: 'In Production / Sync Verified',
+			depr: 'Reclaimed Storage',
+			service: '2026-12-18 (Inventory + Additive Sync)',
+			net: 'USB SATA / NUC Share'
 		}
 	},
 	'winws': {
@@ -284,7 +320,7 @@ const FLEET_DATA = {
 		title: 'FREEHPGAMER from Fishbeck (Windows 11 Workstation)',
 		os: 'Windows 11 Pro (x86_64)',
 		power: '~45.0 W (Dynamic)',
-		uptime: 'Shelf 1 (Top Shelf / Desk Surface) · (99.2%)',
+		uptime: 'Shelf 4 (Bottom Shelf) · Moved Dec 18, 2026',
 		status: 'ONLINE',
 		workloads: 'Folding@home molecular dynamics simulations, burst crypto mining, physical optical media archiving / DVD ripping, and local CIS virtualization hypervisor (Hyper-V).',
 		salvage: 'Hybrid academic workstation: dynamically schedules distributed medical research and mining workloads during idle hours while providing immediate hardware access for CIS coursework.',
@@ -293,14 +329,14 @@ const FLEET_DATA = {
 			cat: 'Hybrid Workstation / Hypervisor',
 			state: 'Primary Academic & Compute Node',
 			depr: 'Active Educational Hardware',
-			service: '2026-11-21 (Folding Client Check)',
+			service: '2026-12-18 (Moved to Bottom Shelf, Folding Verified)',
 			net: 'Gigabit LAN / Wi-Fi 6'
 		}
 	}
 };
 
 function initNodeFleetData() {
-	selectNode('winws');
+	selectNode('optiplex');
 }
 
 function selectNode(nodeId) {

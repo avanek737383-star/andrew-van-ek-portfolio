@@ -93,13 +93,13 @@
 		<header class="page-header fleet-header">
 
 			<h1>Hardware Fleet &amp; Salvage Architecture Hub</h1>
-			<p class="subtitle">Where discarded silicon gets a second tour of duty. Explore interactive 3D-ready shelf topologies based on Andrew's actual workbench layout: from the bottom shelf 2011 Mac powering the S4 Mini and USB fan, to the open-bench Yoga rig and wall-powered mobile miners.</p>
+			<p class="subtitle">Where discarded silicon gets a second tour of duty. Explore interactive 3D-ready shelf topologies based on Andrew's actual workbench layout: from the $70 OptiPlex 9020 crowning the top shelf beside the NUC and its ONEFIVE/ONETB drive stack, to FREEHPGAMER folding on the bottom shelf with the Samsung SSD waiting on trio blocks. Updated December 18, 2026.</p>
 		</header>
 
 		<main class="fleet-main"><section class="explain-card"><h2>What am I looking at?</h2><p>This is an owner-maintained inventory and interactive schematic of my setup. The 3D positions illustrate the physical arrangement; device descriptions and status labels come from the inventory, not continuous discovery of every device. Use the controls to inspect equipment, and treat the playbook as configuration notes rather than hardware guarantees.</p></section>
             <section class="fleet-overview" aria-labelledby="fleet-overview-title"><h2 id="fleet-overview-title">Fleet overview</h2>
 			<div class="fleet-badge-group">
-				<span class="fleet-badge live-badge"><span class="pulse-dot"></span> 9 devices in the inventory</span>
+				<span class="fleet-badge live-badge"><span class="pulse-dot"></span> 11 devices in the inventory</span>
 				<span class="fleet-badge">Workbench shelf layout</span>
 				<span class="fleet-badge ewaste-badge">24.2 kg E-Waste Diverted</span>
 				<span class="fleet-badge roi-badge">$11,850+ Reclaimed Value</span>
@@ -108,8 +108,8 @@
 			<section class="fleet-hero-stats">
 				<div class="stat-card">
 					<div class="stat-label">Active Fleet Nodes</div>
-					<div class="stat-value" id="kpi-node-count">9</div>
-					<div class="stat-sub">7 primary rigs + 2 mobile companion miners</div>
+					<div class="stat-value" id="kpi-node-count">11</div>
+					<div class="stat-sub">9 primary rigs + 2 mobile companion miners</div>
 				</div>
 				<div class="stat-card">
 					<div class="stat-label">Total Compute Hours</div>
@@ -148,10 +148,10 @@
 						<label for="camera-angle-select" class="toolbar-label">Camera Angle:</label>
 						<select id="camera-angle-select" class="camera-preset-select" aria-label="Choose 3D camera angle preset">
 							<option value="perspective" selected>🌐 Master Perspective (All Units)</option>
-							<option value="shelf1">💻 Shelf 1: Top Shelf (HP &amp; NUC)</option>
+							<option value="shelf1">💻 Shelf 1: Top Shelf (OptiPlex &amp; NUC)</option>
 							<option value="shelf2">💻 Shelf 2: Upper-Middle (HP Workhorse)</option>
 							<option value="shelf3">⚡ Shelf 3: Lower-Middle (Dell Inspiron)</option>
-							<option value="shelf4">🧪 Shelf 4: Bottom Shelf (Debian Mac &amp; Yoga)</option>
+							<option value="shelf4">🧪 Shelf 4: Bottom Shelf (FREEHPGAMER &amp; Yoga)</option>
 							<option value="switch">🖧 Secondary Shelf (Managed Switch &amp; HP Printer)</option>
 							<option value="wall">📱 Built-in Wall Ledge (Propped Mobile Miners)</option>
 						</select>
@@ -215,7 +215,7 @@
 							<g class="svg-node-group" data-node="bluefruit" transform="translate(680, 25)">
 								<rect x="0" y="0" width="165" height="50" rx="6" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="3 2" class="node-box" />
 								<text x="82" y="22" text-anchor="middle" fill="#22d3ee" font-size="9" font-weight="700">Circuit Playground Bluefruit</text>
-								<text x="82" y="38" text-anchor="middle" fill="#94a3b8" font-size="8">Adafruit BLE &middot; Sensors</text>
+								<text x="82" y="38" text-anchor="middle" fill="#94a3b8" font-size="8">NUC Host &middot; Presence Pins A1/A2/A5/A6</text>
 							</g>
 
 							<!-- Intel NUC (Top Right - Raised & Back) -->
@@ -233,26 +233,36 @@
 							<rect x="30" y="105" width="1000" height="185" rx="8" fill="rgba(30, 41, 59, 0.35)" stroke="rgba(71, 85, 105, 0.45)" stroke-width="1.5" />
 							<!-- Shelf Header with ample top padding - NEVER OBSTRUCTED -->
 							<rect x="42" y="115" width="460" height="24" rx="4" fill="rgba(15, 23, 42, 0.7)" />
-							<text x="52" y="131" fill="#38bdf8" font-size="10.5" font-family="'Fira Code', monospace" font-weight="700">SHELF 1 (TOP BENCH): COMPUTE WORKSTATION &amp; STORAGE</text>
+							<text x="52" y="131" fill="#38bdf8" font-size="10.5" font-family="'Fira Code', monospace" font-weight="700">SHELF 1 (TOP BENCH): OPTIPLEX, NUC DRIVES &amp; STORAGE</text>
 
-							<!-- FREEHPGAMER from Fishbeck (Windows Workstation) -->
-							<g class="svg-node-group" data-node="winws" transform="translate(50, 150)">
+							<!-- Dell OptiPlex 9020 (Dan PC, joined Dec 18, 2026) -->
+							<g class="svg-node-group" data-node="optiplex" transform="translate(50, 150)">
 								<rect x="0" y="0" width="460" height="120" rx="8" fill="#1e293b" stroke="#0284c7" stroke-width="2" class="node-box" />
-								<text x="230" y="32" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">FREEHPGAMER from Fishbeck ("AI Model Powerhouse")</text>
-								<text x="230" y="52" text-anchor="middle" fill="#e0e7ff" font-size="9.5">Windows 11 Workstation &middot; Multi-Core CPU &middot; Optical Drive</text>
-								<text x="230" y="72" text-anchor="middle" fill="#94a3b8" font-size="9">Folding@home Molecular Dynamics &middot; DVD Archiving &middot; CIS VMs</text>
-								<text x="230" y="92" text-anchor="middle" fill="#38bdf8" font-size="9">Dynamic Workload Scheduler &middot; Active Academic Workhorse</text>
+								<text x="230" y="32" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">Dell OptiPlex 9020 — the $70 Dan PC</text>
+								<text x="230" y="52" text-anchor="middle" fill="#e0e7ff" font-size="9.5">i7-4770 &middot; 12 GB RAM &middot; GTX 1050 &middot; No Drive Yet</text>
+								<text x="230" y="72" text-anchor="middle" fill="#94a3b8" font-size="9">Slax USB Boot &middot; Tailscale &middot; Stress Test Passed Dec 18</text>
+								<text x="230" y="92" text-anchor="middle" fill="#38bdf8" font-size="9">Headless Fleet Node &middot; Christmas SSD Pending</text>
 								<circle cx="438" cy="20" r="5" fill="#22c55e" class="status-pulse" />
 							</g>
 
 							<!-- ONEFIVE Network Storage & Y: Drive -->
 							<g class="svg-node-group" data-node="onefive" transform="translate(540, 150)">
-								<rect x="0" y="0" width="470" height="120" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="2" class="node-box" />
-								<text x="235" y="32" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="700">ONEFIVE Network Storage &amp; Sabrent USB Enclosure</text>
-								<text x="235" y="52" text-anchor="middle" fill="#e0e7ff" font-size="9.5">External USB 3.0 SATA Array &middot; UUID-Bound Ext4 Storage</text>
-								<text x="235" y="72" text-anchor="middle" fill="#94a3b8" font-size="9">Y: Drive Shared Network Mount for Mac Virtual Machines</text>
-								<text x="235" y="92" text-anchor="middle" fill="#a855f7" font-size="9">Intranet Slideshow Asset Vault &middot; High-Capacity Share</text>
-								<circle cx="448" cy="20" r="5" fill="#22c55e" class="status-pulse" />
+								<rect x="0" y="0" width="228" height="120" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="2" class="node-box" />
+								<text x="114" y="32" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="700">ONEFIVE 500 GB</text>
+								<text x="114" y="52" text-anchor="middle" fill="#e0e7ff" font-size="9.5">NUC Library Drive &middot; exFAT</text>
+								<text x="114" y="72" text-anchor="middle" fill="#94a3b8" font-size="9">Music &middot; Media &middot; Backups</text>
+								<text x="114" y="92" text-anchor="middle" fill="#a855f7" font-size="9">Dirty Bit Cleared Dec 18</text>
+								<circle cx="206" cy="20" r="5" fill="#22c55e" class="status-pulse" />
+							</g>
+
+							<!-- ONETB Mirror Drive (joined Dec 18, 2026) -->
+							<g class="svg-node-group" data-node="onetb" transform="translate(782, 150)">
+								<rect x="0" y="0" width="228" height="120" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2" class="node-box" />
+								<text x="114" y="32" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="700">ONETB 1 TB Mirror</text>
+								<text x="114" y="52" text-anchor="middle" fill="#e0e7ff" font-size="9.5">WD Blue &middot; NUC USB &middot; exFAT</text>
+								<text x="114" y="72" text-anchor="middle" fill="#94a3b8" font-size="9">Additive Sync Verified Dec 18</text>
+								<text x="114" y="92" text-anchor="middle" fill="#38bdf8" font-size="9">Jellyfin Movie Shelf Planned</text>
+								<circle cx="206" cy="20" r="5" fill="#22c55e" class="status-pulse" />
 							</g>
 
 							<!-- ==========================================
@@ -367,8 +377,8 @@
 					<div class="node-inspector-pane" id="node-inspector">
 						<div class="inspector-header">
 							<div>
-								<span class="inspector-badge" id="insp-tag">HL-NODE-07-WINWS</span>
-								<h3 id="insp-title">FREEHPGAMER from Fishbeck (Windows 11 Workstation)</h3>
+								<span class="inspector-badge" id="insp-tag">HL-NODE-09-OPTIPLEX</span>
+								<h3 id="insp-title">Dell OptiPlex 9020 — the $70 Dan PC (Shelf 1 Top)</h3>
 							</div>
 							<span class="status-chip online" id="insp-status">24/7 ONLINE</span>
 						</div>
@@ -376,7 +386,7 @@
 						<div class="inspector-meta-row">
 							<div class="meta-item">
 								<span class="meta-label">Primary OS</span>
-								<span class="meta-val" id="insp-os">Windows 11 Pro (x86_64)</span>
+								<span class="meta-val" id="insp-os">Slax USB live system (Christmas SSD install pending)</span>
 							</div>
 							<div class="meta-item">
 								<span class="meta-label">Power Draw</span>
@@ -384,7 +394,7 @@
 							</div>
 							<div class="meta-item">
 								<span class="meta-label">Shelf Placement</span>
-								<span class="meta-val" id="insp-uptime">Shelf 1 (Top Shelf) &middot; (99.2%)</span>
+								<span class="meta-val" id="insp-uptime">Shelf 1 (Top Shelf) &middot; Joined Dec 18, 2026</span>
 							</div>
 						</div>
 
@@ -453,7 +463,7 @@
 
 		<footer>
 			<p class="footer-pill">&copy; 2026 Andrew Van Ek. All Rights Reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="mailto:contact@andrewtvanekportfolio.online">contact@andrewtvanekportfolio.online</a></p>
-			<p class="footer-pill">Last modified: <time datetime="2026-11-26T22:06:04-05:00" title="November 26, 2026 at 10:06:04 PM EST">Nov 26, 2026, 10:06 PM EST</time></p>
+			<p class="footer-pill">Last modified: <time datetime="2026-12-18T12:40:00-05:00" title="December 18, 2026 at 12:40 PM EST">Dec 18, 2026, 12:40 PM EST</time></p>
 			<p class="footer-version footer-pill">Version v2.6.446 &middot; <a href="changelog.html">Read what's new &rarr;</a></p>
 		</footer>
 	</div>

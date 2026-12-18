@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T00:08:28+00:00",
+  "generatedAt": "2026-12-18T17:43:20+00:00",
   "stats": {
-    "totalProjects": 171,
-    "totalNodes": 599,
-    "totalLinks": 1222,
+    "totalProjects": 172,
+    "totalNodes": 604,
+    "totalLinks": 1229,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,93 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "optiplex-9020-title",
+      "name": "The $70 OptiPlex 9020 \u2014 Dan the Man, a Slax USB, and a New Fleet Node",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 18, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "A $95 Facebook Marketplace listing in Grandville, negotiated to $70 as-is \u2014 no drive, no OS \u2014 became the newest fleet node on December 18, 2026. The seller, Dan, sent a BIOS photo, held it as pending, and offered porch pickup or Venmo; the ratings did the talking, and the mach...",
+      "tech": [
+        "Dell OptiPlex 9020",
+        "i7-4770",
+        "GTX 1050",
+        "Slax",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Verified hardware",
+          "desc": "Intel i7-4770 (4 cores / 8 threads, 3.4 GHz), 12 GB RAM (4+4+2+2), NVIDIA GTX 1050 2 GB, DVD burner, no internal drive, and no BIOS password..."
+        },
+        {
+          "title": "Stress test passed",
+          "desc": "booted from the custom Slax USB on the ThinkPad\u2019s old Ethernet drop, joined Tailscale, and held 3.69 GHz all-core turbo for two minutes of f..."
+        },
+        {
+          "title": "Display quirk solved",
+          "desc": "the monitor on the motherboard DisplayPort-to-HDMI adapter capped at 1920\u00d71200 and Slax invented a phantom second screen for the GTX 1050; t..."
+        },
+        {
+          "title": "Next step",
+          "desc": "a Christmas SSD turns the Slax stopgap into a permanent install; until then it lives on the top shelf of the rack, reachable over SSH and Ta..."
+        }
+      ],
+      "url": "projects.html#optiplex-9020-title"
+    },
+    {
+      "id": "task-optiplex-9020-title-0",
+      "name": "Verified hardware",
+      "type": "task",
+      "parentProject": "The $70 OptiPlex 9020 \u2014 Dan the Man, a Slax USB, and a New Fleet Node",
+      "parentId": "optiplex-9020-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Intel i7-4770 (4 cores / 8 threads, 3.4 GHz), 12 GB RAM (4+4+2+2), NVIDIA GTX 1050 2 GB, DVD burner, no internal drive, and no BIOS password...",
+      "url": "projects.html#optiplex-9020-title"
+    },
+    {
+      "id": "task-optiplex-9020-title-1",
+      "name": "Stress test passed",
+      "type": "task",
+      "parentProject": "The $70 OptiPlex 9020 \u2014 Dan the Man, a Slax USB, and a New Fleet Node",
+      "parentId": "optiplex-9020-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "booted from the custom Slax USB on the ThinkPad\u2019s old Ethernet drop, joined Tailscale, and held 3.69 GHz all-core turbo for two minutes of f...",
+      "url": "projects.html#optiplex-9020-title"
+    },
+    {
+      "id": "task-optiplex-9020-title-2",
+      "name": "Display quirk solved",
+      "type": "task",
+      "parentProject": "The $70 OptiPlex 9020 \u2014 Dan the Man, a Slax USB, and a New Fleet Node",
+      "parentId": "optiplex-9020-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the monitor on the motherboard DisplayPort-to-HDMI adapter capped at 1920\u00d71200 and Slax invented a phantom second screen for the GTX 1050; t...",
+      "url": "projects.html#optiplex-9020-title"
+    },
+    {
+      "id": "task-optiplex-9020-title-3",
+      "name": "Next step",
+      "type": "task",
+      "parentProject": "The $70 OptiPlex 9020 \u2014 Dan the Man, a Slax USB, and a New Fleet Node",
+      "parentId": "optiplex-9020-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a Christmas SSD turns the Slax stopgap into a permanent install; until then it lives on the top shelf of the rack, reachable over SSH and Ta...",
+      "url": "projects.html#optiplex-9020-title"
     },
     {
       "id": "compass-title",
@@ -6579,13 +6666,13 @@
       "id": "vintage-hardware-mining-fleet-and-file-vault-title",
       "name": "Vintage Homelab Fleet: Samsung Galaxy Player (YP-G1) & Apple iPod Touch 1G Single-Core Duino-Coin Miners with Subnet Legacy File Vault & APK Archival Hub",
       "type": "project",
-      "domain": "embedded-hardware",
-      "domainName": "Embedded Hardware & Mobile",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
       "status": "completed",
       "statusLabel": "Completed Project",
       "date": "November 21, 2026",
       "val": 24,
-      "color": "#fbbf24",
+      "color": "#38bdf8",
       "summary": "Following the successful deployment of our 24/7 Samsung Galaxy S4 Mini miner, I expanded our salvaged mobile hardware fleet by commissioning two vintage computing artifacts: an ancient Samsung Galaxy Player (YP-G1 / YP-GI1) running Android 2.3 Gingerbread, and an original Appl...",
       "tech": [
         "Apple iPod Touch 1G (MA627LL)",
@@ -8111,9 +8198,11 @@
       "color": "#fbbf24",
       "summary": "What began as a low-power USB Duino-Coin miner has expanded into a full edge-computing telemetry platform. A single Adafruit Circuit Playground Bluefruit (Nordic nRF52840) now simultaneously mines cryptocurrency at ~2.4 kH/s while continuously polling a multi-sensor array\u2014ther...",
       "tech": [
-        "PowerShell",
+        "Python",
         "OpenRC",
-        "Web Bluetooth BLE"
+        "Web Bluetooth BLE",
+        "Host v2.0.0",
+        "commit 6e02d10"
       ],
       "tasks": [
         {
@@ -10548,6 +10637,48 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "optiplex-9020-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "task-optiplex-9020-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "task-optiplex-9020-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "task-optiplex-9020-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "task-optiplex-9020-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "optiplex-9020-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "compass-title",
@@ -14725,7 +14856,7 @@
       "distance": 85
     },
     {
-      "source": "domain-embedded-hardware",
+      "source": "domain-homelab-infra",
       "target": "vintage-hardware-mining-fleet-and-file-vault-title",
       "type": "domain-project",
       "distance": 65
