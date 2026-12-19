@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 362 Workbench Captures across 6 Curated Categories
+ * - 363 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "jellyfin-fire-tv-dan-pc-movie-night",
+        title: "Movie Night on Dan PC \u2014 Jellyfin for Fire TV Installing \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/jellyfin-fire-tv-dan-pc-movie-night.jpg",
+        thumb: "images/gallery/additions-2026-12-18/jellyfin-fire-tv-dan-pc-movie-night-thumb.jpg",
+        downloadFilename: "jellyfin-fire-tv-dan-pc-movie-night-2026-12-18.jpg",
+        tags: ["Jellyfin", "Fire TV", "Dan PC", "OptiPlex 9020", "movie night", "ONETB"],
+        summary: "December 18, 2026, evening: Jellyfin for Fire TV installing on the living-room TV, hours after Dan PC booted into BIOS for the first time. The $70 OptiPlex is now the family movie server \u2014 Jellyfin scanned the flat 92-movie collection on ONETB, Tenet was copied over and imported as movie 93 for Andrew\u2019s dad, and the Fire Stick app is the remote-friendly front door.",
+        sandboxObservation: "The LG TV in the wooden entertainment center shows the Amazon Appstore page for Jellyfin for Fire TV, Processing\u2026 under the download icon. Below the TV sit a soundbar, a GameCube-style controller, cables, and a Hitster box on the side shelf.",
+        technicalBreakdown: "Dan PC\u2019s first day went BIOS boot in the morning, Slax and Tailscale by midday, a persistence scare in the evening, and family movie server by night. Jellyfin 12.4 runs on the OptiPlex with the ONETB movie collection mounted read-only; the wizard added the Movies library, all 92 films imported, and Tenet joined as number 93 after a hash-verified copy. The Fire TV app connects over the home network, so Dad gets a proper TV interface instead of a browser tab.",
+        defensePlaybook: ["Photo taken December 18, 2026, while Jellyfin for Fire TV was installing.", "Server: Dan PC (OptiPlex 9020) running Jellyfin, movies read-only from ONETB.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the public Jellyfin app-store page, TV, controller, and shelves are visible \u2014 no passwords, addresses, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek set up the Fire TV app and took the photo; Muse (Meta) restored Dan PC persistence, verified the Jellyfin scan, copied Tenet to ONETB, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "optiplex-slax-persistence-partial",
         title: "Unit Not Found \u2014 Dan PC Boots Slax, Persistence Only Partly Home \u2014 December 18, 2026",
