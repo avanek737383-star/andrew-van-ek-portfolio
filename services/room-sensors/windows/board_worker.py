@@ -94,8 +94,9 @@ def update_pixels():
         return
     last_anim = now
 
-    # Sample room light frequently (3x/sec) for responsive ambient reaction
-    if now - last_light_sample > 0.3:
+    # Sample room light 10x/sec so ambient changes register immediately
+    # (Dec 18, 2026: 0.3s sampling + slow fade felt unresponsive).
+    if now - last_light_sample > 0.1:
         last_light_sample = now
         try:
             cached_level = cp.light
@@ -103,9 +104,11 @@ def update_pixels():
             if cached_level <= 1:
                 pixel_factor = 0.0
             else:
-                # Indoor room light curve (level 60-70 reaches full brightness)
-                norm = min(1.0, (cached_level - 1.0) / 70.0)
-                pixel_factor = math.pow(norm, 0.6)
+                # Indoor curve with visible contrast across the range
+                # Andrew actually sees (roughly level 5-55): full by ~52
+                # instead of compressing everything into the middle.
+                norm = min(1.0, (cached_level - 1.0) / 51.0)
+                pixel_factor = math.pow(norm, 0.75)
 
             if not cp.switch:
                 pixel_factor = 1.0 - pixel_factor
@@ -120,8 +123,11 @@ def update_pixels():
         except Exception:
             pass
 
-    # Smooth exponential fade / linear interpolation between brightness states
-    current_brightness += (target_brightness - current_brightness) * 0.12
+    # Time-based exponential fade (tau ~0.35s): reaches the new level in
+    # about a second regardless of how often mining lets us run. The old
+    # fixed 0.12 step took ~3s to settle at mining-loop call rates.
+    alpha = 1.0 - math.exp(-dt / 0.35)
+    current_brightness += (target_brightness - current_brightness) * alpha
 
     # Snap cleanly to completely OFF when in pitch darkness
     if current_brightness < 0.005 and target_brightness == 0.0:
@@ -209,7 +215,7 @@ while True:
             if hashlib.new('sha1', previous + str(nonce).encode()).digest() == target:
                 answer = nonce
                 break
-            if nonce and nonce % 128 == 0:
+            if nonce and nonce % 64 == 0:
                 update_pixels()
                 emit_sensors()
         elapsed = max(1, (time.monotonic_ns() - start) // 1000)

@@ -487,8 +487,12 @@ class Host:
                 difficulty = "MEGA"
             else:
                 difficulty = "AVR"
-            credentials = None if self.args.sensor_only else \
-                load_credentials(self.args.mining_config)
+            # Private JSON first: the old default pointed into the Duino
+            # PC miner folder, so deleting that miner (Dec 18, 2026)
+            # silently dropped the board to sensor-only on restart.
+            credentials = None if self.args.sensor_only else (
+                load_credentials(self.args.state_dir / "mining.json")
+                or load_credentials(self.args.mining_config))
             if credentials is None:
                 log("No usable mining credentials; sensor-only mode "
                     "(mining reported as retrying)")
@@ -496,7 +500,9 @@ class Host:
                 while True:
                     board.pump(5)
                     if not self.args.sensor_only:
-                        credentials = load_credentials(self.args.mining_config)
+                        credentials = (
+                            load_credentials(self.args.state_dir / "mining.json")
+                            or load_credentials(self.args.mining_config))
                         if credentials is not None:
                             log("Mining credentials appeared; starting miner")
                             break
