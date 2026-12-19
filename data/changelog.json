@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T23:17:03+00:00",
-  "sourceHead": "f698dd77739d86e3ec791758812016f8ac39468f",
-  "count": 2047,
+  "generatedAt": "2026-12-19T00:25:20+00:00",
+  "sourceHead": "de4c1d9d8f6f1ce1d7d5de9edda574923e7d5adf",
+  "count": 2053,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "de4c1d9d8f6f1ce1d7d5de9edda574923e7d5adf",
+      "date": "2026-12-18T19:01:09-05:00",
+      "subject": "Search index: rebuild from worktree (pre-commit hook staged stale main-tree index)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3ee893ec1cc14440304758300e94e0f0e39ff27b",
+      "date": "2026-12-18T19:00:32-05:00",
+      "subject": "PXE Fleet follow-up: PXE-E78 direct dhcp-boot fix v1.0.3 (bcc5ea6)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "5142caee3bfe873d6be79db398fd5769ebd88695",
+      "date": "2026-12-18T18:51:26-05:00",
+      "subject": "Gallery 362: Dan PC Slax persistence partial + maintenance 892",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "363d0bad5453682e4cd995bb8c0fac8718c5a5d7",
+      "date": "2026-12-18T18:49:40-05:00",
+      "subject": "Duino web miner follow-up: static fields removed v1.0.2 (08d0237)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6e7faab13056f6e5aa7e6efa94c9215cb89f53b8",
+      "date": "2026-12-18T18:46:58-05:00",
+      "subject": "PXE Fleet Boot project entry: NUC proxy-DHCP iPXE for Inspiron 3668 (pxe-fleet 8f0c09b)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "5bb0093f15247c95b30892197098a4ad7b963db8",
+      "date": "2026-12-18T18:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "f698dd77739d86e3ec791758812016f8ac39468f",
       "date": "2026-12-18T18:14:26-05:00",
