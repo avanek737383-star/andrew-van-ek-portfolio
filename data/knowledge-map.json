@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T23:46:28+00:00",
+  "generatedAt": "2026-12-19T01:07:13+00:00",
   "stats": {
     "totalProjects": 173,
     "totalNodes": 609,
-    "totalLinks": 1240,
+    "totalLinks": 1241,
     "domains": 6,
     "techBridges": 10
   },
@@ -680,11 +680,11 @@
       "type": "project",
       "domain": "ai-agents",
       "domainName": "AI & Agentic Systems",
-      "status": "in-progress",
-      "statusLabel": "In Progress",
+      "status": "completed",
+      "statusLabel": "Completed Project",
       "date": "Started December 17, 2026",
       "val": 24,
-      "color": "#f59e0b",
+      "color": "#c084fc",
       "summary": "Andrew\u2019s library already lives on ONEFIVE, the 500 GB drive on his NUC \u2014 music consolidated there, games and media served from it. What it does not have is a twin. The plan, in his shape: plug the 1 TB ONETB HDD into the NUC, inventory both drives, make them identical on a sch...",
       "tech": [
         "Scheduled Mirror",
@@ -718,9 +718,9 @@
       "type": "task",
       "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
       "parentId": "onetb-onefive-sync-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "the Sabrent USB 3.1 to 2.5in SATA adapter arrives December 18, 2026; Andrew asked for a 7:00 PM reminder that night to plug the drive into t...",
       "url": "projects.html#onetb-onefive-sync-title"
     },
@@ -730,9 +730,9 @@
       "type": "task",
       "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
       "parentId": "onetb-onefive-sync-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "version 0.1.0 ships a tested inventory/diff tool that compares both trees by file count, size, and optional SHA-256 \u2014 and never writes. Iden...",
       "url": "projects.html#onetb-onefive-sync-title"
     },
@@ -742,9 +742,9 @@
       "type": "task",
       "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
       "parentId": "onetb-onefive-sync-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "once scope and direction are decided with Andrew, a weekly mirror runs Sundays at 3:00 AM America/Detroit, so the twin stays a twin without ...",
       "url": "projects.html#onetb-onefive-sync-title"
     },
@@ -754,9 +754,9 @@
       "type": "task",
       "parentProject": "ONETB / ONEFIVE Sync + Movie Service \u2014 two drives, identical, and his own movie shelf",
       "parentId": "onetb-onefive-sync-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "Jellyfin on the NUC serving his own library, tailnet-only and never Funnel-exposed, joining the Service Launcher fleet like the other servic...",
       "url": "projects.html#onetb-onefive-sync-title"
     },
@@ -10913,6 +10913,12 @@
     {
       "source": "onetb-onefive-sync-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "onetb-onefive-sync-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
