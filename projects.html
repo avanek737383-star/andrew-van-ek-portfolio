@@ -137,6 +137,9 @@
 <li><strong>Display quirk solved:</strong> the monitor on the motherboard DisplayPort-to-HDMI adapter capped at 1920&times;1200 and Slax invented a phantom second screen for the GTX 1050; the phantom was removed from the config, and the box now runs headless like the rest of the fleet</li>
 <li><strong>Next step:</strong> a Christmas SSD turns the Slax stopgap into a permanent install; until then it lives on the top shelf of the rack, reachable over SSH and Tailscale</li>
 </ul>
+<h3 id="optiplex-9020-duino-light-miner-20261218">Follow-up: The Duino Miner Moves to Dan PC &mdash; Lightly (December 18, 2026)</h3>
+<p>The Duino-Coin PC miner that used to sip cycles from the NUC&rsquo;s Pentium was recreated on Dan PC the same evening the NUC copy was deleted &mdash; deliberately staged very slowly, because Jellyfin was serving Tenet to Andrew&rsquo;s dad on the family TV and a freeze mid-movie was the one unacceptable outcome. It runs a single thread at roughly a quarter duty cycle of one core, at the lowest scheduling priority, and pauses itself if system load spikes, temperatures climb, or a Jellyfin transcode starts; the Bluefruit board miner stays its own separate thing. Shares were accepted within minutes at load under 1.0 with temperatures flat, and Jellyfin never felt it. Like a houseguest who only uses the spare room and tiptoes past the living room during movie night.</p>
+<p class="credit"><strong>Credit:</strong> Andrew Van Ek directed the move and set the movie-night safety rule. Muse recreated the miner, staged it gently, and verified shares, load, temperatures, and Jellyfin responsiveness live.</p>
 <p>Credit: Andrew found, negotiated, picked up, first-booted, and photographed it; Muse helped with seller messages, the first-boot checklist, stress test, and display fix.</p>
 </section>
 
