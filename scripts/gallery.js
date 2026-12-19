@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 364 Workbench Captures across 6 Curated Categories
+ * - 367 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,72 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "pxe-alpine-inspiron-login-welcome",
+        title: "Welcome to Alpine Linux 3.25 \u2014 The Inspiron 3668 PXE-Boots to a Login \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-login-welcome.jpg",
+        thumb: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-login-welcome-thumb.jpg",
+        downloadFilename: "pxe-alpine-inspiron-login-welcome-2026-12-18.jpg",
+        tags: ["PXE", "iPXE", "Alpine Linux", "Inspiron 3668", "NUC", "network boot", "login"],
+        summary: "December 18, 2026, 8:22 PM: it boots. After the PXE-E78, PXE-E53, and Nothing to boot rounds earlier in the evening, the Inspiron 3668 pulled Alpine Linux 3.25 over the network from the NUC and landed at a real login prompt \u2014 inspiron-3668 login, kernel 7.3.9-0-lts on x86_64. Docker, sshd, and tailscale all started on the way up. Like a library book delivered straight to the reader: the operating system lives on the NUC, and the 3668 just opens it.",
+        sandboxObservation: "The Inspiron monitor shows OpenRC finishing startup \u2014 hostname set to inspiron-3668, networking up, Docker daemon, sshd, and tailscale started \u2014 then Welcome to Alpine Linux 3.25, Kernel 7.3.9-0-lts on x86_64, and the inspiron-3668 login prompt. IP addresses are redacted. An RGB keyboard and mouse sit on the wooden stand below.",
+        technicalBreakdown: "The NUC serves the boot over dnsmasq proxy-DHCP plus TFTP/HTTP and iPXE chainloading, so the router stays the only DHCP server. This frame is the end of the chain: kernel and initramfs fetched over the wire, Alpine userland mounted, OpenRC services \u2014 Docker, sshd, tailscale \u2014 started, and a login prompt on tty1. No local install was needed to get a working Alpine system on the 3668.",
+        defensePlaybook: ["Photo taken December 18, 2026, during the Inspiron 3668 PXE Alpine boot.", "All IP addresses, MAC addresses, and serial numbers blurred/redacted before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: IP addresses, MAC addresses, serial numbers, and device labels are blurred/redacted; no passwords or account details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the PXE boot tests and took the photos; Muse (Meta) built and debugged the NUC PXE server, blurred/redacted addresses and serials, stripped EXIF, and authored the gallery and maintenance entries."
+    },
+{
+        id: "pxe-alpine-inspiron-openrc-networking",
+        title: "OpenRC Brings Up Networking on the PXE-Booted Inspiron \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-openrc-networking.jpg",
+        thumb: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-openrc-networking-thumb.jpg",
+        downloadFilename: "pxe-alpine-inspiron-openrc-networking-2026-12-18.jpg",
+        tags: ["PXE", "Alpine Linux", "OpenRC", "Inspiron 3668", "DHCP", "Docker"],
+        summary: "December 18, 2026, 8:22 PM: seconds before the login prompt, Alpine\u2019s OpenRC init is walking its checklist on the PXE-booted Inspiron 3668 \u2014 filesystems mounted, hostname set to inspiron-3668, networking starting, a DHCP lease obtained, Docker daemon coming up, and ssh-keygen generating fresh host keys. A few modprobe warnings about a missing /lib/modules directory scroll by at the top; they did not stop the boot.",
+        sandboxObservation: "The monitor shows OpenRC service lines each ending in [ ok ]: system clock, security/debug/trace filesystems, local filesystems, hostname inspiron-3668, networking, then DHCP lease lines with addresses redacted, Docker log setup, and ssh-keygen generating new host keys. Framed photos and shelf gear sit above the monitor; RGB keyboard below.",
+        technicalBreakdown: "This is Alpine userland running from the network-delivered image: OpenRC mounts the pseudo-filesystems, sets the hostname from /etc/hostname, brings up lo and eth0, and udhcpc takes a lease so the box is reachable for Docker, sshd, and tailscale. The modprobe /lib/modules warnings are a known rough edge of the netboot image to clean up, but every service that mattered reported [ ok ].",
+        defensePlaybook: ["Photo taken December 18, 2026, during the Inspiron 3668 PXE Alpine boot.", "All IP addresses, MAC addresses, and serial numbers blurred/redacted before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: IP addresses, MAC addresses, serial numbers, and device labels are blurred/redacted; no passwords or account details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the PXE boot tests and took the photos; Muse (Meta) built and debugged the NUC PXE server, blurred/redacted addresses and serials, stripped EXIF, and authored the gallery and maintenance entries."
+    },
+{
+        id: "pxe-alpine-inspiron-kernel-dhcp",
+        title: "Mounting Boot Media: ok \u2014 The Alpine Kernel Asks DHCP for an Address \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-kernel-dhcp.jpg",
+        thumb: "images/gallery/additions-2026-12-18/pxe-alpine-inspiron-kernel-dhcp-thumb.jpg",
+        downloadFilename: "pxe-alpine-inspiron-kernel-dhcp-2026-12-18.jpg",
+        tags: ["PXE", "Alpine Linux", "kernel", "Inspiron 3668", "DHCP", "Realtek"],
+        summary: "December 18, 2026, 8:21 PM: the first frame of the successful PXE boot. The Alpine kernel has enumerated USB devices, mounted the boot media (ok), brought the Realtek gigabit link up at 1Gbps/Full, and is broadcasting a DHCP discover to get its address \u2014 the moment the network-delivered system starts becoming a real computer again.",
+        sandboxObservation: "The monitor shows kernel log lines: USB HID mouse receiver and card reader found (serial number redacted), Mounting boot media: ok, the Realtek r8169 PHY attached, Link is Up - 1Gbps/Full, then Obtaining IP via DHCP (eth0) and udhcpc broadcasting discover. RGB keyboard and mouse on the wooden stand below.",
+        technicalBreakdown: "iPXE fetched the kernel and initramfs from the NUC; from here the initramfs mounts the boot media, loads the r8169 driver for the Inspiron\u2019s Realtek NIC, negotiates gigabit Ethernet, and runs udhcpc to obtain a lease before handing off to OpenRC. It is the network-boot equivalent of a computer finding its shoes \u2014 link first, address second, everything else after.",
+        defensePlaybook: ["Photo taken December 18, 2026, during the Inspiron 3668 PXE Alpine boot.", "All IP addresses, MAC addresses, and serial numbers blurred/redacted before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: IP addresses, MAC addresses, serial numbers, and device labels are blurred/redacted; no passwords or account details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the PXE boot tests and took the photos; Muse (Meta) built and debugged the NUC PXE server, blurred/redacted addresses and serials, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "ipxe-inspiron-nothing-to-boot",
         title: "iPXE Loads on the Inspiron 3668 \u2014 Nothing to Boot, Yet \u2014 December 18, 2026",
