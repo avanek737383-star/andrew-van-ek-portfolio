@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T05:17:01+00:00",
-  "sourceHead": "9feb39ef0c19de31767b10258c28e98ff05e3679",
-  "count": 2156,
+  "generatedAt": "2026-12-19T13:17:02+00:00",
+  "sourceHead": "103c5a2fd7d0c38687e15eafcd6936c5a5a21bac",
+  "count": 2160,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "103c5a2fd7d0c38687e15eafcd6936c5a5a21bac",
+      "date": "2026-12-19T08:03:05-05:00",
+      "subject": "Bluefruit follow-up: steady in the dark, oscillation killed (4b39403)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4b394032bcf23e0cb820bd06beecf0a93c2717d5",
+      "date": "2026-12-19T08:02:29-05:00",
+      "subject": "Bluefruit: steady auto-brightness in the dark (smoothing, hysteresis, self-light compensation)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b0f95e471879b37b048e91dddb53ace346f685d",
+      "date": "2026-12-19T07:59:34-05:00",
+      "subject": "Home Net Clock follow-up: ui_version reload loop fixed (v1.1.1, fd49ff3)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7034e6682f116ec81041a743e99ee66215c1d95b",
+      "date": "2026-12-19T00:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "9feb39ef0c19de31767b10258c28e98ff05e3679",
       "date": "2026-12-19T00:04:47-05:00",
