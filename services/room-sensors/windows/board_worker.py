@@ -69,8 +69,8 @@ def wheel(pos):
         return (int(pos * 3), 0, int(255 - pos * 3))
 
 
-target_brightness = 0.05
-current_brightness = 0.05
+target_brightness = 0.0
+current_brightness = 0.0
 rainbow_pos = 0.0
 last_anim = time.monotonic()
 last_light_sample = -10.0
@@ -78,6 +78,10 @@ last_sensor_emit = -10.0
 pixel_pct = 0.0
 cached_celsius = 22.0
 cached_level = 0
+pixels_off = False
+# Auto-brightness controller state (see update_brightness_state).
+brightness_state = {'smoothed': None, 'latch_on': False,
+                    'target': 0.0, 'factor': 0.0, 'effective': 0.0}
 
 cp.pixels.brightness = current_brightness
 for i in range(10):
@@ -86,8 +90,89 @@ cp.pixels.show()
 cp.red_led = False
 
 
+def update_brightness_state(state, raw_level, switch_on,
+                            current_brightness, dt_sample):
+    """Map one raw light sample to a steady target brightness.
+
+    December 19, 2026: the December 18 responsiveness fix (10 Hz raw
+    sampling, tau 0.35 s fade, curve stretched to full by level ~52)
+    made the ring oscillate in a dark early-morning room. The raw
+    phototransistor count was fed straight into a curve that is
+    steepest exactly at the dark end (level 1 = off, level 2 = 7%
+    brightness, level 6 = 18%), so sensor noise, a barely-lit room
+    hovering at a few counts, and light from the ring itself
+    reflecting back into the sensor all became visible breathing.
+    Four stacked guards now keep it steady without giving back the
+    responsiveness Andrew asked for:
+
+    1. Sensor smoothing: an exponential average (tau 1 s) over the
+       10 Hz samples, so one-count noise and single spikes barely
+       move the estimate, while a real lights-on step still crosses
+       the turn-on threshold in a fraction of a second.
+    2. Self-illumination compensation: the ring sits on the same
+       board as the sensor, so an estimate of its own contribution
+       (16 counts at full brightness) is subtracted before deciding.
+       The ring can no longer hold itself on in a dark room, and in
+       inverse (night-light) mode it cannot chase its own light
+       down and back up.
+    3. Low-end hysteresis latch: in direct mode the ring stays off
+       until the compensated level rises above 6, and once on stays
+       on until it falls below 3. A room hovering between 3 and 6
+       keeps whatever state it already had instead of toggling.
+       The curve is re-anchored at the off threshold (full by ~52,
+       as before), so just above 3 the glow is barely-there and
+       there is no jump at either edge of the latch.
+    4. Target deadband: target changes under 0.02 brightness are
+       ignored (off and on transitions always pass), so slow drift
+       around a level does not hunt.
+
+    The slide switch still inverts the response for night-light
+    mode; the latch and compensation apply before inversion, which
+    is what steadies that mode too. Returns the target brightness
+    and records the accepted factor/effective level in `state`.
+    """
+    if state['smoothed'] is None:
+        state['smoothed'] = float(raw_level)
+    else:
+        dt = min(max(dt_sample, 0.0), 0.5)
+        alpha = 1.0 - math.exp(-dt / 1.0)
+        state['smoothed'] += (raw_level - state['smoothed']) * alpha
+
+    effective = state['smoothed'] - 16.0 * current_brightness
+    if effective < 0.0:
+        effective = 0.0
+    state['effective'] = effective
+
+    if state['latch_on']:
+        if effective < 3.0:
+            state['latch_on'] = False
+    elif effective > 6.0:
+        state['latch_on'] = True
+
+    if state['latch_on']:
+        norm = min(1.0, max(0.0, (effective - 3.0) / 49.0))
+        factor = math.pow(norm, 0.75)
+    else:
+        factor = 0.0
+
+    if not switch_on:
+        factor = 1.0 - factor
+
+    if factor <= 0.005:
+        new_target = 0.0
+    else:
+        # Scale target brightness from subtle glow up to 0.95.
+        new_target = 0.02 + factor * 0.93
+
+    if (new_target == 0.0 or state['target'] == 0.0
+            or abs(new_target - state['target']) >= 0.02):
+        state['target'] = new_target
+        state['factor'] = factor
+    return state['target']
+
+
 def update_pixels():
-    global last_anim, last_light_sample, rainbow_pos, target_brightness, current_brightness, pixel_pct, cached_level
+    global last_anim, last_light_sample, rainbow_pos, target_brightness, current_brightness, pixel_pct, cached_level, pixels_off
     now = time.monotonic()
     dt = now - last_anim
     if dt < 0.035:
@@ -95,47 +180,44 @@ def update_pixels():
     last_anim = now
 
     # Sample room light 10x/sec so ambient changes register immediately
-    # (Dec 18, 2026: 0.3s sampling + slow fade felt unresponsive).
+    # (Dec 18, 2026: 0.3s sampling + slow fade felt unresponsive). The
+    # controller smooths/hystereses those samples (Dec 19, 2026) so
+    # fast sampling no longer means fast visible hunting.
     if now - last_light_sample > 0.1:
+        dt_sample = now - last_light_sample
         last_light_sample = now
         try:
             cached_level = cp.light
-            # When dark (<= 1), turn 100% completely off (0.0)
-            if cached_level <= 1:
-                pixel_factor = 0.0
-            else:
-                # Indoor curve with visible contrast across the range
-                # Andrew actually sees (roughly level 5-55): full by ~52
-                # instead of compressing everything into the middle.
-                norm = min(1.0, (cached_level - 1.0) / 51.0)
-                pixel_factor = math.pow(norm, 0.75)
-
-            if not cp.switch:
-                pixel_factor = 1.0 - pixel_factor
-
-            pixel_pct = pixel_factor * 100.0
-
-            if pixel_factor <= 0.005:
-                target_brightness = 0.0
-            else:
-                # Scale target brightness from subtle glow up to 0.95 (vibrant high brightness)
-                target_brightness = 0.02 + pixel_factor * 0.93
+            target_brightness = update_brightness_state(
+                brightness_state, cached_level, cp.switch,
+                current_brightness, dt_sample)
+            pixel_pct = brightness_state['factor'] * 100.0
         except Exception:
             pass
 
-    # Time-based exponential fade (tau ~0.35s): reaches the new level in
-    # about a second regardless of how often mining lets us run. The old
-    # fixed 0.12 step took ~3s to settle at mining-loop call rates.
-    alpha = 1.0 - math.exp(-dt / 0.35)
+    # Time-based exponential fade. Big genuine changes (lights on/off)
+    # keep the responsive tau ~0.35s from Dec 18; small adjustments
+    # fade at tau ~1.2s so residual drift is not visible breathing.
+    if abs(target_brightness - current_brightness) > 0.15:
+        tau = 0.35
+    else:
+        tau = 1.2
+    alpha = 1.0 - math.exp(-dt / tau)
     current_brightness += (target_brightness - current_brightness) * alpha
+    if abs(target_brightness - current_brightness) < 0.003:
+        current_brightness = target_brightness
 
-    # Snap cleanly to completely OFF when in pitch darkness
+    # Snap cleanly to completely OFF when in pitch darkness, once:
+    # re-showing black every frame only steals hashing time.
     if current_brightness < 0.005 and target_brightness == 0.0:
         current_brightness = 0.0
-        cp.pixels.brightness = 0.0
-        cp.pixels.fill((0, 0, 0))
-        cp.pixels.show()
+        if not pixels_off:
+            pixels_off = True
+            cp.pixels.brightness = 0.0
+            cp.pixels.fill((0, 0, 0))
+            cp.pixels.show()
         return
+    pixels_off = False
 
     # Gently circulating rainbow
     rainbow_pos = (rainbow_pos + 1.2) % 256.0
@@ -144,7 +226,6 @@ def update_pixels():
     for i in range(10):
         cp.pixels[i] = wheel((i * 25.6 + rainbow_pos) % 256.0)
     cp.pixels.show()
-
 
 def emit_sensors():
     global last_sensor_emit, cached_celsius, cached_level
