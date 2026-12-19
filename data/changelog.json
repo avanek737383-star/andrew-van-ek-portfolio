@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T13:17:02+00:00",
-  "sourceHead": "103c5a2fd7d0c38687e15eafcd6936c5a5a21bac",
-  "count": 2160,
+  "generatedAt": "2026-12-19T14:17:01+00:00",
+  "sourceHead": "f293f3e82e50875053e0d7326ddf485f5385d0a7",
+  "count": 2172,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "f293f3e82e50875053e0d7326ddf485f5385d0a7",
+      "date": "2026-12-19T09:15:26-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1020 rendered (SCORE 723/411, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a72208dde4a245d378fb463ce780e8bb01d0ba22",
+      "date": "2026-12-19T09:13:05-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1019 rendered (SCORE 723/410, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "99437c59a7fc620a97fa8e4074ab0b07d75c5de5",
+      "date": "2026-12-19T09:10:20-05:00",
+      "subject": "Jukebox v1.2.78 (db9112e) follow-up: FLAC/WAV cached 192k MP3 transcode fixes You're to Blame 30MB stall, seek resume, error retry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6d3416f43394115348a0d8a7a3f65fe6e7076398",
+      "date": "2026-12-19T09:10:44-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1018 rendered (SCORE 723/409, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "54f3643178c5e1eb55fedf2ceac727b65240046d",
+      "date": "2026-12-19T09:08:22-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1017 rendered (SCORE 723/408, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1081617547e8d7974df61fd5ce9bc3a5da65807a",
+      "date": "2026-12-19T09:06:04-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1016 rendered (SCORE 723/407, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c54012ce26559cb6cd2d28ecddd8893642520e9f",
+      "date": "2026-12-19T09:03:39-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1015 rendered (SCORE 723/406, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "644b69df41f1e776b29623a8182906279f02da5e",
+      "date": "2026-12-19T09:01:15-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1014 rendered (SCORE 723/405, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "afc89a5dc45034af21ff309851508457ead76f98",
+      "date": "2026-12-19T08:58:56-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1013 rendered (SCORE 723/404, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bf864d0bddf90f26cabeb0c9d70d22fe1683105b",
+      "date": "2026-12-19T08:56:38-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1012 rendered (SCORE 723/403, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "941c5b4c5915ba3e0aa7037d1208a560ba05b169",
+      "date": "2026-12-19T08:54:16-05:00",
+      "subject": "Update live Gemini song counts: 1451 created, 1011 rendered (SCORE 723/402, EDM 728/609)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b4024210f4984ffa096833740b4bf8f94416be6b",
+      "date": "2026-12-19T08:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "103c5a2fd7d0c38687e15eafcd6936c5a5a21bac",
       "date": "2026-12-19T08:03:05-05:00",
