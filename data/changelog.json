@@ -1,11 +1,101 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T00:25:20+00:00",
-  "sourceHead": "de4c1d9d8f6f1ce1d7d5de9edda574923e7d5adf",
-  "count": 2053,
+  "generatedAt": "2026-12-19T01:17:03+00:00",
+  "sourceHead": "a4aa1c0af9537753ed78239c80d849817a83f58e",
+  "count": 2068,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "a4aa1c0af9537753ed78239c80d849817a83f58e",
+      "date": "2026-12-18T20:15:55-05:00",
+      "subject": "PXE follow-up: iPXE menu/kernel reached, initramfs chmod fix v1.0.7 bb9292f",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ad187615dbd462870d4823497369d77940a96adb",
+      "date": "2026-12-18T20:10:20-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 930 rendered (SCORE 696/367, EDM 702/563)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1cde6d1817b276bf6a996bce988eb7ab8c957fd9",
+      "date": "2026-12-18T20:08:59-05:00",
+      "subject": "OptiPlex follow-up: Duino light miner moves to Dan PC",
+      "category": "Feature"
+    },
+    {
+      "sha": "3178effc7fd6daa1201c88406650c84fdc6ab180",
+      "date": "2026-12-18T20:07:32-05:00",
+      "subject": "Jellyfin follow-up: marked completed, movie night on Dan PC",
+      "category": "Feature"
+    },
+    {
+      "sha": "f376fa1b21a33d2269fc4dc5ae730c22cf8fc6a0",
+      "date": "2026-12-18T20:01:21-05:00",
+      "subject": "Bluefruit follow-up: responsive auto-brightness (a76b41a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a76b41aff4a092d3f04ba2c5195d048fec324f7b",
+      "date": "2026-12-18T20:00:34-05:00",
+      "subject": "Bluefruit: responsive auto-brightness + mining creds survive Duino cleanup",
+      "category": "Feature"
+    },
+    {
+      "sha": "50ae5a6de86fe2cb20cf7c1d9ea7d084f4964755",
+      "date": "2026-12-18T19:57:15-05:00",
+      "subject": "Gallery 364: iPXE loads on Inspiron 3668, addresses blurred + maintenance 895",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7b118e5fabdf0c06068b6f508bbd12cd2801e956",
+      "date": "2026-12-18T19:53:38-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 929 rendered (SCORE 696/367, EDM 702/562)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f0dbb9d90e47b7c5ac0366bd655cf53a4959ad18",
+      "date": "2026-12-18T19:44:20-05:00",
+      "subject": "Gallery 363: Jellyfin Fire TV movie night on Dan PC + maintenance 894",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a4cb54dda37e32231c0a577d43d106a6dcaca318",
+      "date": "2026-12-18T19:43:02-05:00",
+      "subject": "PXE follow-up: PXE-E53 pxe-service explicit server, v1.0.4 (Dec 18)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "1a3f6cec24242e622198e1517a2acceb901ede08",
+      "date": "2026-12-18T19:41:20-05:00",
+      "subject": "Service Launcher follow-up: qBittorrent 5.3.1 joins the NUC fleet, LAN/tailnet only (Dec 18)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "a484a1cd23d9898962355419e9b0c913ead72151",
+      "date": "2026-12-18T19:40:12-05:00",
+      "subject": "ONETB persistent Tailscale-only share + maintenance entry 893",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "00d0493732f6c5f703fe13151047089e672cf4bc",
+      "date": "2026-12-18T19:38:58-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 928 rendered (SCORE 696/367, EDM 702/561)",
+      "category": "Feature"
+    },
+    {
+      "sha": "34617f2ede4cad78e44afdfd5aafceab45e50de0",
+      "date": "2026-12-18T19:32:49-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 927 rendered (SCORE 696/367, EDM 702/560)",
+      "category": "Feature"
+    },
+    {
+      "sha": "898410b7d4c1729ee2e64531995e1087754a1aaa",
+      "date": "2026-12-18T19:25:59-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "de4c1d9d8f6f1ce1d7d5de9edda574923e7d5adf",
       "date": "2026-12-18T19:01:09-05:00",
