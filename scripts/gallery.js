@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 363 Workbench Captures across 6 Curated Categories
+ * - 364 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "ipxe-inspiron-nothing-to-boot",
+        title: "iPXE Loads on the Inspiron 3668 \u2014 Nothing to Boot, Yet \u2014 December 18, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-18/ipxe-inspiron-nothing-to-boot.jpg",
+        thumb: "images/gallery/additions-2026-12-18/ipxe-inspiron-nothing-to-boot-thumb.jpg",
+        downloadFilename: "ipxe-inspiron-nothing-to-boot-2026-12-18.jpg",
+        tags: ["PXE", "iPXE", "Inspiron 3668", "NUC", "Alpine", "network boot"],
+        summary: "December 18, 2026, evening: progress on the Inspiron 3668 PXE test. After PXE-E78 and PXE-E53 rounds, iPXE itself finally loaded over the network from the NUC \u2014 then reported Nothing to boot, so the chainload to the Alpine menu is the next fix. The OS lives on the NUC and runs on the 3668; this photo is the moment the library book reached the reader, even if the first page would not open yet.",
+        sandboxObservation: "The Inspiron monitor shows iPXE initialising devices and the Open Source Network Boot Firmware banner, ending in Nothing to boot and No Boot Device Found. IP and MAC addresses are blurred. Below sit an RGB keyboard and mouse on a wooden stand.",
+        technicalBreakdown: "The NUC runs dnsmasq proxy-DHCP plus TFTP and HTTP so the router stays the only DHCP server. Earlier attempts failed at boot-server discovery (PXE-E78) and missing boot filename (PXE-E53); a stale permanent ARP entry was also cleared. This boot proves the Realtek ROM can fetch and start iPXE \u2014 the remaining failure is iPXE finding the boot script, which is a server-side chainload fix.",
+        defensePlaybook: ["Photo taken December 18, 2026, during the Inspiron PXE retry.", "All IP and MAC addresses blurred before publication.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: IP addresses, MAC addresses, and the shelf QR card are blurred; no passwords or account details visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the PXE boot tests and took the photo; Muse (Meta) built and debugged the NUC PXE server, blurred addresses, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "jellyfin-fire-tv-dan-pc-movie-night",
         title: "Movie Night on Dan PC \u2014 Jellyfin for Fire TV Installing \u2014 December 18, 2026",
