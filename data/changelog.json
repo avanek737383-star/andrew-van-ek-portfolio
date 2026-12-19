@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T01:17:03+00:00",
-  "sourceHead": "a4aa1c0af9537753ed78239c80d849817a83f58e",
-  "count": 2068,
+  "generatedAt": "2026-12-19T02:17:02+00:00",
+  "sourceHead": "bb73f6542bd15e2f272709e4ec976db0d90c5cb7",
+  "count": 2076,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bb73f6542bd15e2f272709e4ec976db0d90c5cb7",
+      "date": "2026-12-18T21:00:25-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 933 rendered (SCORE 696/367, EDM 702/566)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2b88d3fee1c1f6e66962e6fd9d872b0ae7b7b874",
+      "date": "2026-12-18T20:56:02-05:00",
+      "subject": "Rebuild search index in-worktree",
+      "category": "Feature"
+    },
+    {
+      "sha": "09f424f57f3efe864214591d018247d210001cd8",
+      "date": "2026-12-18T20:55:36-05:00",
+      "subject": "iPad GLPI page: all devices fixed friendly names",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cbf88e256357b34708214312aa209dee946b19c0",
+      "date": "2026-12-18T20:50:06-05:00",
+      "subject": "PXE Fleet follow-up: Inspiron 3668 diskless boot completed, v1.0.8 (f2cd023)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "c9c384f6314e5e40baf43a6bc11e77ef10992bc5",
+      "date": "2026-12-18T20:43:45-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 932 rendered (SCORE 696/367, EDM 702/565)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6342679b5392331d63451366e0b6c42f0ef1a53a",
+      "date": "2026-12-18T20:28:03-05:00",
+      "subject": "Gallery 365-367: PXE Alpine success on Inspiron 3668, addresses redacted + maintenance 896",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "16203b34415b571bbbea4e9f4c984eb89a80852b",
+      "date": "2026-12-18T20:26:56-05:00",
+      "subject": "Update live Gemini song counts: 1398 created, 931 rendered (SCORE 696/367, EDM 702/564)",
+      "category": "Feature"
+    },
+    {
+      "sha": "45888c7663697a513d9e62fbd65ec9e02b0c7369",
+      "date": "2026-12-18T20:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "a4aa1c0af9537753ed78239c80d849817a83f58e",
       "date": "2026-12-18T20:15:55-05:00",
