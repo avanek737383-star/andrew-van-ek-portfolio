@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "version": "1.2.0",
+  "counting_since": "2026-12-20",
+  "songs_played": 0,
+  "listened_seconds": 0.0,
+  "sessions": 0,
+  "photo_scans_attempted": 0,
+  "photo_scans_succeeded": 0,
+  "live_scans_succeeded": 0,
+  "scans_succeeded": 0,
+  "songs_completed": 0,
+  "unique_songs_played": 0,
+  "first_played_at": null,
+  "last_played_at": null,
+  "last_session_at": null,
+  "updated_at": "2026-12-20T23:16:24Z"
+}
