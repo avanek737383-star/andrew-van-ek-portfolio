@@ -804,6 +804,9 @@
 </div><p id="os-tracker-timestamp" class="os-check-summary" role="status">Loading source checks…</p><details><summary>What does “current” mean here?</summary><p>A successful source check within the last 48 hours is labeled current. The host attempts a new release check daily. Vendor pages, device eligibility, staged rollouts, and AOSP source tags are different things; a listed version is not a recommendation to install it on every device.</p><a href="data/releases.json">Download the source URLs, values, and check timestamps →</a></details></section>
 
 <section><h2>Tiny Packet Donkey</h2><p class="donkey-counters">Live Donkey counters: <span data-donkey="clicks_sent">–</span> clicks sent · <span data-donkey="images_returned">–</span> images returned · <span data-donkey="commands_sent">–</span> commands sent</p><script>fetch("data/donkey-counters.json").then(r=>r.json()).then(d=>document.querySelectorAll("[data-donkey]").forEach(e=>e.textContent=d[e.dataset.donkey]??"–")).catch(()=>{})</script></section>
+
+<section><h2>Hitster Replacement</h2>
+<p class="hitster-stats"><strong>Live lifetime stats</strong> (counting since December 20, 2026): <span data-hitster="songs_played">0</span> songs played &middot; <span data-hitster="listened">0s</span> listened &middot; <span data-hitster="sessions">0</span> sessions &middot; <span data-hitster="scans_succeeded">0</span> cards scanned &middot; <span data-hitster="unique_songs_played">0</span> unique songs &middot; <span data-hitster="songs_completed">0</span> played to the end</p><script>fetch("data/hitster-stats.json").then(r=>r.json()).then(d=>{const f=s=>{s=Math.round(s||0);if(s<60)return s+"s";const m=Math.floor(s/60);return m<60?m+"m "+(s%60)+"s":Math.floor(m/60)+"h "+(m%60)+"m"};document.querySelectorAll("[data-hitster]").forEach(e=>e.textContent=e.dataset.hitster==="listened"?f(d.listened_seconds):(d[e.dataset.hitster]??"\u2013"))}).catch(()=>{})</script></section>
 		</main>
 
 		<footer>
