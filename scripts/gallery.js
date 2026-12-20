@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 367 Workbench Captures across 6 Curated Categories
+ * - 368 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-pickup7-audit-zero-accept",
+        title: "0 ACCEPT \u00b7 4 FIXABLE \u00b7 6 REJECT \u2014 Codex Audits the Christmas Movie Pickup7 \u2014 December 19, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-19/codex-pickup7-audit-zero-accept.jpg",
+        thumb: "images/gallery/additions-2026-12-19/codex-pickup7-audit-zero-accept-thumb.jpg",
+        downloadFilename: "codex-pickup7-audit-zero-accept-2026-12-19.jpg",
+        tags: ["Codex", "Muse", "Christmas movie", "Tales by the Tree", "AI video", "visual QC", "Pickup7"],
+        summary: "December 19, 2026, 8:04 PM: taking orders from another AI, honestly. Muse re-rendered the Christmas movie Pickup7 batch on FREEHPGAMER, then Andrew had Codex audit all four clips and six stills in VS Code. The verdict was not gentle \u2014 0 ACCEPT, 4 FIXABLE, 6 REJECT, and \u201cNothing is usable as-is for its intended shot.\u201d Andrew took one look and said this should be a gallery image, so here it is: the two-AI quality gate, working exactly as intended by rejecting everything.",
+        sandboxObservation: "VS Code on Andrew\u2019s Mac showing Codex\u2019s sampled-frame audit table: wreath P7 rejected, wreath P7B fixable, both book clips rejected, the layout stills rejected or fixable, and both candle stills fixable. Codex broadly agrees with Muse, corrects the candle count to five jars and four visible flames, and lists four top fix orders led by locking character, door, hardware, book, and candle-count references.",
+        technicalBreakdown: "The Pickup7 prompts targeted every earlier audit item \u2014 porch fill light, continuous wreath hook attachment, a rigid closed book, one door and knob, exactly three one-wick candles, blank cards \u2014 but the video and stills models ignored several constraints: the book still morphs open, doors multiply, and pseudo-text survives. Codex independently reached the same conclusion Muse did, which is the useful part: two different AIs agreeing that blind text rerolls have hit their limit, and the next iteration needs reference-locked or image-conditioned generation, or compositing, instead of another roll of the dice.",
+        defensePlaybook: ["Screenshot taken December 19, 2026, from the Codex audit in VS Code on Andrew\u2019s Mac.", "Sampled-frame QC, not continuous playback \u2014 Codex said so itself.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the Codex audit verdict, asset filenames, and fix orders are visible \u2014 no passwords, addresses, keys, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the cross-AI audit, relayed Codex\u2019s findings back to Muse, and called for this screenshot to join the gallery. Muse (Meta) rendered Pickup7 on FREEHPGAMER, kicked off the Codex audit in VS Code, captured the screenshot, stripped EXIF, and authored the gallery and maintenance entries. Codex (OpenAI) performed the independent visual audit and wrote the verdict."
+    },
 {
         id: "pxe-alpine-inspiron-login-welcome",
         title: "Welcome to Alpine Linux 3.25 \u2014 The Inspiron 3668 PXE-Boots to a Login \u2014 December 18, 2026",
