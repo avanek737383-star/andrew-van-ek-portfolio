@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T13:03:15+00:00",
+  "generatedAt": "2026-12-20T02:01:14+00:00",
   "stats": {
-    "totalProjects": 173,
-    "totalNodes": 609,
-    "totalLinks": 1241,
+    "totalProjects": 174,
+    "totalNodes": 614,
+    "totalLinks": 1250,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "volume-flashlight-title",
+      "name": "Volume Flashlight \u2014 brighter is louder",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 19, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s idea, pitched from the stands at a Griffins game on December 19, 2026: a persistent Tailscale service that flashes his phone brighter as the volume rises and dims it back down as things quiet \u2014 a pocket VU meter where the needle is a light. He said build the prototype...",
+      "tech": [
+        "Web Audio API",
+        "Microphone",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "How it works",
+          "desc": "the page analyzes the microphone locally in the browser with Web Audio \u2014 nothing is recorded, uploaded, or logged, and the NUC only serves t..."
+        },
+        {
+          "title": "The torch attempt",
+          "desc": "it also asks the browser for the real camera flashlight. Web torch control is on/off only \u2014 no brightness levels exist in the API \u2014 and iOS ..."
+        },
+        {
+          "title": "Controls kept small",
+          "desc": "Start, a demo mode that simulates a crowd swell without the mic, sensitivity and smoothness sliders with sane defaults, and a pure-light mod..."
+        },
+        {
+          "title": "Where it lives",
+          "desc": "a persistent OpenRC service on the NUC behind Tailscale Serve HTTPS on its own tailnet-only port (8498) \u2014 microphone access requires a secur..."
+        }
+      ],
+      "url": "projects.html#volume-flashlight-title"
+    },
+    {
+      "id": "task-volume-flashlight-title-0",
+      "name": "How it works",
+      "type": "task",
+      "parentProject": "Volume Flashlight \u2014 brighter is louder",
+      "parentId": "volume-flashlight-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the page analyzes the microphone locally in the browser with Web Audio \u2014 nothing is recorded, uploaded, or logged, and the NUC only serves t...",
+      "url": "projects.html#volume-flashlight-title"
+    },
+    {
+      "id": "task-volume-flashlight-title-1",
+      "name": "The torch attempt",
+      "type": "task",
+      "parentProject": "Volume Flashlight \u2014 brighter is louder",
+      "parentId": "volume-flashlight-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "it also asks the browser for the real camera flashlight. Web torch control is on/off only \u2014 no brightness levels exist in the API \u2014 and iOS ...",
+      "url": "projects.html#volume-flashlight-title"
+    },
+    {
+      "id": "task-volume-flashlight-title-2",
+      "name": "Controls kept small",
+      "type": "task",
+      "parentProject": "Volume Flashlight \u2014 brighter is louder",
+      "parentId": "volume-flashlight-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Start, a demo mode that simulates a crowd swell without the mic, sensitivity and smoothness sliders with sane defaults, and a pure-light mod...",
+      "url": "projects.html#volume-flashlight-title"
+    },
+    {
+      "id": "task-volume-flashlight-title-3",
+      "name": "Where it lives",
+      "type": "task",
+      "parentProject": "Volume Flashlight \u2014 brighter is louder",
+      "parentId": "volume-flashlight-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a persistent OpenRC service on the NUC behind Tailscale Serve HTTPS on its own tailnet-only port (8498) \u2014 microphone access requires a secur...",
+      "url": "projects.html#volume-flashlight-title"
     },
     {
       "id": "pxe-fleet-title",
@@ -10724,6 +10810,60 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "volume-flashlight-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "task-volume-flashlight-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "task-volume-flashlight-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "task-volume-flashlight-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "task-volume-flashlight-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "volume-flashlight-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-homelab-infra",
       "target": "pxe-fleet-title",
