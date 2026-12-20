@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T01:17:05+00:00",
-  "sourceHead": "39cf9d653dbcf74eea57ea5175c29447bcc31e39",
-  "count": 2319,
+  "generatedAt": "2026-12-20T02:17:02+00:00",
+  "sourceHead": "6eafe399bf75897df78d19a1a6a304ac706a2c6a",
+  "count": 2322,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "6eafe399bf75897df78d19a1a6a304ac706a2c6a",
+      "date": "2026-12-19T21:01:30-05:00",
+      "subject": "Volume Flashlight v1.0.0 project entry (e164490) + knowledge map 174 projects",
+      "category": "Feature"
+    },
+    {
+      "sha": "8c7f615b4b84f7a925de4c732a5dc624634e1276",
+      "date": "2026-12-19T20:49:05-05:00",
+      "subject": "Gallery 368: Codex Pickup7 audit verdict, 0 accept + maintenance 897",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "352414bf14e1eceaea17ca789e229852bb02b2b3",
+      "date": "2026-12-19T20:17:05-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "39cf9d653dbcf74eea57ea5175c29447bcc31e39",
       "date": "2026-12-19T15:17:03-05:00",
