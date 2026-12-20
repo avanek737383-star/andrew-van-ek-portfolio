@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T02:17:02+00:00",
-  "sourceHead": "6eafe399bf75897df78d19a1a6a304ac706a2c6a",
-  "count": 2322,
+  "generatedAt": "2026-12-20T18:17:02+00:00",
+  "sourceHead": "951cf12e56b90f42f439c750c013d11ac323f800",
+  "count": 2324,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "951cf12e56b90f42f439c750c013d11ac323f800",
+      "date": "2026-12-20T13:15:26-05:00",
+      "subject": "Weather Globe v1.0.0 project entry (4544637) + knowledge map 175 projects",
+      "category": "Feature"
+    },
+    {
+      "sha": "c18420a3cd66e9a4f5fa406854a506d6baf6c87d",
+      "date": "2026-12-19T21:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "6eafe399bf75897df78d19a1a6a304ac706a2c6a",
       "date": "2026-12-19T21:01:30-05:00",
