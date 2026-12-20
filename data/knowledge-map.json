@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T18:15:11+00:00",
+  "generatedAt": "2026-12-20T23:23:07+00:00",
   "stats": {
     "totalProjects": 175,
     "totalNodes": 619,
-    "totalLinks": 1259,
+    "totalLinks": 1260,
     "domains": 6,
     "techBridges": 10
   },
@@ -13977,6 +13977,12 @@
     {
       "source": "ipad-ios12-glpi-netclock-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ipad-ios12-glpi-netclock-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
