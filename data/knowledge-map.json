@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T23:23:07+00:00",
+  "generatedAt": "2026-12-20T23:32:02+00:00",
   "stats": {
     "totalProjects": 175,
     "totalNodes": 619,
-    "totalLinks": 1260,
+    "totalLinks": 1262,
     "domains": 6,
     "techBridges": 10
   },
@@ -13058,7 +13058,19 @@
     },
     {
       "source": "gemini-song-video-pipeline-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "gemini-song-video-pipeline-title",
       "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "gemini-song-video-pipeline-title",
+      "target": "tech-gcp-cloud",
       "type": "project-tech",
       "distance": 85
     },
