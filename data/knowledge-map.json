@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T02:01:14+00:00",
+  "generatedAt": "2026-12-20T18:15:11+00:00",
   "stats": {
-    "totalProjects": 174,
-    "totalNodes": 614,
-    "totalLinks": 1250,
+    "totalProjects": 175,
+    "totalNodes": 619,
+    "totalLinks": 1259,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "weather-globe-title",
+      "name": "Weather Globe \u2014 live weather on a pan-anywhere Earth",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 20, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s idea on December 20, 2026, right after asking for day/night shading on SatTrack: a new Service Launcher project \u2014 a live Earth globe he can pan around anywhere, see country names, and watch live weather animations anywhere on the planet. Marked In Progress until Andre...",
+      "tech": [
+        "Globe.gl",
+        "Open-Meteo",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "The globe",
+          "desc": "drag to pan, pinch to zoom, slow auto-rotate until touched, with about 170 country-name labels pinned to the surface so orientation is never..."
+        },
+        {
+          "title": "Live animated layers",
+          "desc": "temperature (blue cold to red hot), precipitation (pulsing where it is actually raining or snowing), wind (animated flow particles drifting ..."
+        },
+        {
+          "title": "Tap anywhere",
+          "desc": "tapping any point on Earth \u2014 or a country name \u2014 pulls live conditions for that exact spot: temperature, feels-like, condition, day/night, w..."
+        },
+        {
+          "title": "The data",
+          "desc": "Open-Meteo, free with no API key. A 420-point global grid is fetched and cached on the NUC for 15 minutes, so the phone gets one fast answer..."
+        }
+      ],
+      "url": "projects.html#weather-globe-title"
+    },
+    {
+      "id": "task-weather-globe-title-0",
+      "name": "The globe",
+      "type": "task",
+      "parentProject": "Weather Globe \u2014 live weather on a pan-anywhere Earth",
+      "parentId": "weather-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "drag to pan, pinch to zoom, slow auto-rotate until touched, with about 170 country-name labels pinned to the surface so orientation is never...",
+      "url": "projects.html#weather-globe-title"
+    },
+    {
+      "id": "task-weather-globe-title-1",
+      "name": "Live animated layers",
+      "type": "task",
+      "parentProject": "Weather Globe \u2014 live weather on a pan-anywhere Earth",
+      "parentId": "weather-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "temperature (blue cold to red hot), precipitation (pulsing where it is actually raining or snowing), wind (animated flow particles drifting ...",
+      "url": "projects.html#weather-globe-title"
+    },
+    {
+      "id": "task-weather-globe-title-2",
+      "name": "Tap anywhere",
+      "type": "task",
+      "parentProject": "Weather Globe \u2014 live weather on a pan-anywhere Earth",
+      "parentId": "weather-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "tapping any point on Earth \u2014 or a country name \u2014 pulls live conditions for that exact spot: temperature, feels-like, condition, day/night, w...",
+      "url": "projects.html#weather-globe-title"
+    },
+    {
+      "id": "task-weather-globe-title-3",
+      "name": "The data",
+      "type": "task",
+      "parentProject": "Weather Globe \u2014 live weather on a pan-anywhere Earth",
+      "parentId": "weather-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Open-Meteo, free with no API key. A 420-point global grid is fetched and cached on the NUC for 15 minutes, so the phone gets one fast answer...",
+      "url": "projects.html#weather-globe-title"
     },
     {
       "id": "volume-flashlight-title",
@@ -10810,6 +10896,60 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "weather-globe-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "task-weather-globe-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "task-weather-globe-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "task-weather-globe-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "task-weather-globe-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "weather-globe-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "volume-flashlight-title",

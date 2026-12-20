@@ -103,6 +103,21 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="weather-globe-title">
+<h2 id="weather-globe-title">Weather Globe &mdash; live weather on a pan-anywhere Earth</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; Globe.gl &middot; Open-Meteo &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-20">Started December 20, 2026</time></span></p>
+<p>Andrew&rsquo;s idea on December 20, 2026, right after asking for day/night shading on SatTrack: a new Service Launcher project &mdash; a live Earth globe he can pan around anywhere, see country names, and watch live weather animations anywhere on the planet. Marked In Progress until Andrew&rsquo;s own phone test confirms the labels, layers, and tap-anywhere weather feel right in his hand.</p>
+<ul>
+<li><strong>The globe:</strong> drag to pan, pinch to zoom, slow auto-rotate until touched, with about 170 country-name labels pinned to the surface so orientation is never a guessing game</li>
+<li><strong>Live animated layers:</strong> temperature (blue cold to red hot), precipitation (pulsing where it is actually raining or snowing), wind (animated flow particles drifting with the real wind direction), and cloud cover &mdash; one tap each, one legend, no knobs to configure</li>
+<li><strong>Tap anywhere:</strong> tapping any point on Earth &mdash; or a country name &mdash; pulls live conditions for that exact spot: temperature, feels-like, condition, day/night, wind and gusts, precipitation, and humidity</li>
+<li><strong>The data:</strong> Open-Meteo, free with no API key. A 420-point global grid is fetched and cached on the NUC for 15 minutes, so the phone gets one fast answer instead of hundreds of weather calls</li>
+<li><strong>Where it lives:</strong> a persistent OpenRC service on the NUC behind Tailscale Serve HTTPS on its own tailnet-only port (8499), registered in the <a href="#service-launcher-title">Service Launcher</a> as service number 39 with the same one-percentage-loader ready signal SatTrack uses</li>
+</ul>
+<p>Version <strong>1.0.0</strong> (project repo commit <code>4544637</code>, pushed to GitHub; Service Launcher v1.0.37 commit <code>9db02b0</code>) was verified the same day: unit tests 7/7, the live grid returned all 420 points with real current conditions, a point query for Grand Rapids returned live local weather, and the health endpoint reports 1.0.0. What Andrew learned, in his shape: the same globe stack that tracks satellites can carry weather &mdash; the hard part is not drawing Earth, it is keeping the data live, cached, and honest about when it was fetched. The 3D knowledge map was checked and rebuilt with the new node.</p>
+<p><em>Credit:</em> Andrew Van Ek pitched the live weather globe with country names and called for the website entry. Muse (Meta) built the service and page, deployed it on the NUC, registered it in the launcher, verified it live, and documented it here; Andrew&rsquo;s phone test is the verdict.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="volume-flashlight-title">
 <h2 id="volume-flashlight-title">Volume Flashlight &mdash; brighter is louder</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; Web Audio API &middot; Microphone &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-19">Started December 19, 2026</time></span></p>
