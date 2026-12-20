@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 368 Workbench Captures across 6 Curated Categories
+ * - 369 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-pickup11-audit",
+        title: "0 ACCEPT \u00b7 8 FIXABLE \u00b7 2 REJECT \u2014 Codex Audits the Christmas Movie Pickup11 \u2014 December 20, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/codex-pickup11-audit.jpg",
+        thumb: "images/gallery/additions-2026-12-20/codex-pickup11-audit-thumb.jpg",
+        downloadFilename: "codex-pickup11-audit-2026-12-20.jpg",
+        tags: ["Codex", "Muse", "Christmas movie", "Tales by the Tree", "AI video", "visual QC", "Pickup11", "iterative development"],
+        summary: "December 20, 2026: the iterative loop, documented. Andrew spots what looks unnatural, Muse re-renders the Tales by the Tree pickup batch on FREEHPGAMER, Codex independently audits every clip and still, and the fix list drives the next regeneration. Pickup11 was real progress \u2014 the book finally borderless and closed, the wreath P11B lift-release-hold the best yet \u2014 but Codex still graded 0 ACCEPT, 8 FIXABLE, 2 REJECT and recommended no as-is promotion. Andrew asked for this verdict screenshot in the gallery too, right beside Pickup7\u2019s: collaborative development, receipts included.",
+        sandboxObservation: "Terminal on Andrew\u2019s Mac showing Codex\u2019s compact Pickup11 verdict: wreath P11 and P11B fixable, book P11 fixable with the border gone but page slab splitting, book P11B rejected for opening with pseudo-text, the XL9.2 still rejected as a gold torus wreath, and the remaining stills fixable. Below, Muse corrections and fix orders: rigid cloth book first, clean P11B wreath and hook preserving the hold, then seamless jars, grounded cards, and coherent room light. Best bases: book P11 plus wreath P11B.",
+        technicalBreakdown: "Pickup11 applied the Pickup10 orders with repaired plates and lower guide strength: the book cover was repainted borderless cloth, the door disk removed, a small brass hook painted in, and the wreath recolored evergreen. That fixed the frame-like inset Andrew had flagged since Pickup8 and produced the strongest book and wreath motion yet, but the cover still reads flat black rather than woven cloth, ribbon tails and an unproven hook remain, and the stills keep cartoon seams. Two AIs, one quality gate: Muse renders and reviews, Codex audits independently and corrects Muse where the frames disagree, Andrew directs and decides promotion \u2014 nothing promotes without his review.",
+        defensePlaybook: ["Screenshot taken December 20, 2026, from the Codex audit session on Andrew\u2019s Mac.", "Sampled-frame QC, not continuous playback \u2014 Codex said so itself.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the Codex audit verdict, asset names, and fix orders are visible \u2014 no passwords, addresses, keys, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the iterative loop, flagged the unnatural frame-like book, authorized each regeneration, and called for this screenshot to join the gallery. Muse (Meta) rendered Pickup11 on FREEHPGAMER, reviewed it, ran the Codex audit handoff, captured the screenshot, stripped EXIF, and authored the gallery and maintenance entries. Codex (OpenAI) performed the independent visual audit and wrote the verdict."
+    },
 {
         id: "codex-pickup7-audit-zero-accept",
         title: "0 ACCEPT \u00b7 4 FIXABLE \u00b7 6 REJECT \u2014 Codex Audits the Christmas Movie Pickup7 \u2014 December 19, 2026",
