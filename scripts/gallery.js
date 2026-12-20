@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 369 Workbench Captures across 6 Curated Categories
+ * - 370 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "ipad-home-net-clock",
+        title: "The iPad on the Wall \u2014 Home Net Clock Network + CPU Dashboard \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/ipad-home-net-clock.jpg",
+        thumb: "images/gallery/additions-2026-12-20/ipad-home-net-clock-thumb.jpg",
+        downloadFilename: "ipad-home-net-clock-2026-12-20.jpg",
+        tags: ["Home Net Clock", "iPad", "GLPI", "network graph", "CPU graph", "fleet dashboard", "NUC"],
+        summary: "December 20, 2026, 6:42 PM: Andrew photographed the old iPad running the redesigned Home Net Clock \u2014 analog clock and color-coded device list on the left, the scrolling network graph with download, upload, and the purple total-bandwidth line upper-right, per-device CPU lines below it, and the new lifetime totals strip along the bottom (334.01 MB of traffic and an estimated 22.329 trillion CPU cycles counted in its first 23.4 minutes). His verdict on seeing it in person was \u201coof\u201d plus a fix list \u2014 two-column names without the Andrew\u2019s prefix, no total CPU line, far more distinct colors, dynamic graph units, no Wi-Fi Help button, and an always-dark menu-bar clock \u2014 and then: a gallery image too. The before picture, honestly labeled.",
+        sandboxObservation: "An iPad in a dark case propped on a surface, showing the Home Net Clock dashboard at 6:42:38 PM on Sunday, December 20, 2026. Left: analog clock face, digital time and date, a Wi-Fi Help button, and the device list \u2014 ByteSpeed NUC at 25% CPU, HP 15 pinned at 100%, 2011 MacBook Pro, HP Fury G8 at 12%, Dell Inspiron 3668, M1 MacBook Air at 59%, Lenovo Yoga 2, and Dell OptiPlex 9020, each with its color dot. Right: the network throughput graph (last 90 seconds, scrolling) with download, upload, and total lines, and below it the CPU usage graph with the thick total line at 49.1% fleet average over the thin per-device lines. Along the bottom, the lifetime strip: 334.01 MB traffic, 23.4 minutes monitored, 1.37 hours of CPU device-time, an estimated 22.329 trillion cycles.",
+        technicalBreakdown: "Home Net Clock v1.2.0 (a4bfcde) rebuilt the iPad GLPI display that day: clock top-left with the device list below it, network graph upper-right at two-thirds width with the purple total-throughput line Andrew asked for, a CPU graph below it with per-device lines color-matched to the list, whole-graph scrolling on real timestamps, and 2-second updates end to end. v1.3.0 (d33d8f9) added the persistent lifetime totals \u2014 traffic, time monitored, CPU device-time, estimated cycles, GHz monitored \u2014 published to this site nightly at 3 AM. This photo is the first in-person look, and it immediately produced the next iteration: names in two columns, total CPU line removed, vastly more distinct colors, dynamic units, Wi-Fi Help gone, clock moved down, menu-bar clock always dark-backed for readability. Iterative development, photographed mid-loop.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 6:42 PM, sent the same evening with the fix list and the gallery request.", "EXIF stripped from the published copy and thumbnail.", "Visible in frame: device names, CPU percentages, and lifetime totals only \u2014 no IP addresses, passwords, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only device names, live CPU percentages, graph lines, and lifetime totals are visible \u2014 no passwords, addresses, keys, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek designed the dashboard layout, photographed the iPad in person, wrote the fix list from what he saw, and called for this photo to join the gallery. Muse (Meta) built Home Net Clock v1.2.0 and v1.3.0 on the NUC, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "codex-pickup11-audit",
         title: "0 ACCEPT \u00b7 8 FIXABLE \u00b7 2 REJECT \u2014 Codex Audits the Christmas Movie Pickup11 \u2014 December 20, 2026",
