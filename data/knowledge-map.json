@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T14:45:00+00:00",
+  "generatedAt": "2026-12-21T15:30:17+00:00",
   "stats": {
-    "totalProjects": 175,
-    "totalNodes": 619,
-    "totalLinks": 1263,
+    "totalProjects": 176,
+    "totalNodes": 624,
+    "totalLinks": 1271,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "ai-file-indexer-title",
+      "name": "AI File Indexer \u2014 search both drives, file uploads by confirmation",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 19, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s two big drives hold well over a hundred thousand files between them, and finding one meant remembering which numbered folder it lived in \u2014 like owning a library with no card catalog. The AI File Indexer is the catalog: a stdlib-only Python service with a SQLite FTS5 i...",
+      "tech": [
+        "Python",
+        "SQLite FTS5",
+        "Dan PC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Search + retrieve",
+          "desc": "full-text over names and paths, term-coverage scoring, drive copies collapsed into one card; sensitive folders stay download-disabled by des..."
+        },
+        {
+          "title": "Upload gate",
+          "desc": "a classifier maps extensions and keywords to Andrew\u2019s numbered layout with a confidence score, then stops at the confirmation gate \u2014 the fil..."
+        },
+        {
+          "title": "Where it lives",
+          "desc": "Dan PC, declared canonical December 21, 2026 (the original NUC copy was retired to a dated cold-backup archive the same day). A systemd user..."
+        },
+        {
+          "title": "Staying fresh",
+          "desc": "a nightly 3:30 AM ET systemd timer rescans both drives and prunes rows whose files vanished \u2014 only for roots actually walked, so an unmounte..."
+        }
+      ],
+      "url": "projects.html#ai-file-indexer-title"
+    },
+    {
+      "id": "task-ai-file-indexer-title-0",
+      "name": "Search + retrieve",
+      "type": "task",
+      "parentProject": "AI File Indexer \u2014 search both drives, file uploads by confirmation",
+      "parentId": "ai-file-indexer-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "full-text over names and paths, term-coverage scoring, drive copies collapsed into one card; sensitive folders stay download-disabled by des...",
+      "url": "projects.html#ai-file-indexer-title"
+    },
+    {
+      "id": "task-ai-file-indexer-title-1",
+      "name": "Upload gate",
+      "type": "task",
+      "parentProject": "AI File Indexer \u2014 search both drives, file uploads by confirmation",
+      "parentId": "ai-file-indexer-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a classifier maps extensions and keywords to Andrew\u2019s numbered layout with a confidence score, then stops at the confirmation gate \u2014 the fil...",
+      "url": "projects.html#ai-file-indexer-title"
+    },
+    {
+      "id": "task-ai-file-indexer-title-2",
+      "name": "Where it lives",
+      "type": "task",
+      "parentProject": "AI File Indexer \u2014 search both drives, file uploads by confirmation",
+      "parentId": "ai-file-indexer-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Dan PC, declared canonical December 21, 2026 (the original NUC copy was retired to a dated cold-backup archive the same day). A systemd user...",
+      "url": "projects.html#ai-file-indexer-title"
+    },
+    {
+      "id": "task-ai-file-indexer-title-3",
+      "name": "Staying fresh",
+      "type": "task",
+      "parentProject": "AI File Indexer \u2014 search both drives, file uploads by confirmation",
+      "parentId": "ai-file-indexer-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a nightly 3:30 AM ET systemd timer rescans both drives and prunes rows whose files vanished \u2014 only for roots actually walked, so an unmounte...",
+      "url": "projects.html#ai-file-indexer-title"
     },
     {
       "id": "weather-globe-title",
@@ -10896,6 +10982,54 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "ai-file-indexer-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "task-ai-file-indexer-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "task-ai-file-indexer-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "task-ai-file-indexer-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "task-ai-file-indexer-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "weather-globe-title",
