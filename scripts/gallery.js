@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 372 Workbench Captures across 6 Curated Categories
+ * - 373 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "dan-pc-fedora-install-review",
+        title: "Review and Install \u2014 Fedora 45 Meets the New SSD \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/dan-pc-fedora-install-review.jpg",
+        thumb: "images/gallery/additions-2026-12-20/dan-pc-fedora-install-review-thumb.jpg",
+        downloadFilename: "dan-pc-fedora-install-review-2026-12-20.jpg",
+        tags: ["Dan PC", "OptiPlex 9020", "Fedora 45", "SSD install", "btrfs", "Linux fleet"],
+        summary: "December 20, 2026, 7:17 PM: the Fedora Linux 45 (Workstation Edition) installer at Review and install on Dan PC \u2014 use entire disk, the new 500 GB PNY SATA SSD as sda, a 1.05 MB biosboot partition, 2.15 GB ext4 /boot, and the rest as btrfs subvolumes for / and /home. One click from Erase data and install: the moment the $70 OptiPlex stopped being a USB-boot experiment and became a real internal-drive machine. The drive serial visible in the original photo is blurred in the published copy.",
+        sandboxObservation: "The Fedora 45 installer Review and install screen: operating system, English (United States), hostname transient via DHCP, use entire disk on the 500 GB PNY SSD with biosboot, ext4 /boot, and btrfs subvolumes for root and home, and the blue Erase data and install button at the bottom. The drive serial on the storage line is blurred.",
+        technicalBreakdown: "Dan PC \u2014 the Dell OptiPlex 9020 bought for $70 on December 18, 2026 \u2014 had no internal drive and ran Jellyfin off a Slax USB, which meant reboots needed babysitting. On December 20 Andrew installed the 500 GB PNY CS900 SSD (RAM checked as 4+4+2+2 DDR3, one stick reseated after Dell\u2019s flashing orange power light), booted the Fedora installer USB for its last hurrah, and reached this review screen: whole-disk install, biosboot plus ext4 /boot plus btrfs subvolumes for / and /home. After this install the USB goes bye bye and Dan PC boots from its own SSD like a proper fleet box.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 7:17 PM, sent the same evening with the gallery request.", "Drive serial blurred before publication; EXIF stripped from the published copy and thumbnail.", "Visible in frame: installer options and partition layout only \u2014 no IP addresses, passwords, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the SSD serial number on the storage line is blurred, and no passwords, addresses, keys, or account details are visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek acquired and installed the SSD, reseated the RAM, ran the Fedora install, took the photo, and called for it to join the gallery. Muse (Meta) blurred the drive serial, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "dan-pc-fedora-usb-last-hurrah-logo",
         title: "The USB\u2019s Last Hurrah \u2014 Fedora Boots on Dan PC\u2019s New SSD \u2014 December 20, 2026",
