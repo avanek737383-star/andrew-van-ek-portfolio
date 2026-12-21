@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 374 Workbench Captures across 6 Curated Categories
+ * - 375 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "yoga-ssh-key-copy",
+        title: "Boom \u2014 The Yoga Gets Its SSH Key \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/yoga-ssh-key-copy.jpg",
+        thumb: "images/gallery/additions-2026-12-20/yoga-ssh-key-copy-thumb.jpg",
+        downloadFilename: "yoga-ssh-key-copy-2026-12-20.jpg",
+        tags: ["Lenovo Yoga 2", "SSH", "authorized_keys", "Dan PC", "Fedora 45", "Linux fleet"],
+        summary: "December 20, 2026, 7:43 PM: from Dan PC\u2019s fresh Fedora terminal, Andrew copied the NUC\u2019s SSH public key into the Lenovo Yoga 2\u2019s authorized_keys \u2014 the one fleet box nobody could reach remotely, which is why its CPU sat as dashes on the iPad dashboard. Host-key prompt accepted, password entered, clean prompt returned: \u201cLmk if you can see the yoga! It worked.\u201d IP addresses and the host key fingerprint are blurred in the published copy.",
+        sandboxObservation: "A Fedora terminal close-up: an earlier password attempt denied and retried, then the mkdir and ssh key-copy command aimed at the Yoga, the host authenticity prompt with its ED25519 fingerprint, the permanently-added warning, the password prompt, and a clean avanek@fedora prompt underneath. Every IP address and the fingerprint are blurred; the desk and Esc key sit below the monitor.",
+        technicalBreakdown: "The Yoga 2 was alive on the LAN and tailnet but authorized no SSH key, so its old Home Net Clock reporter could never be updated and its CPU showed as dashes while every other fleet box reported. The fix is one command run from a machine Andrew controls: create ~/.ssh on the Yoga and append the NUC\u2019s public key to authorized_keys, authenticating once with the Yoga password. Andrew ran the same command that had just authorized the NUC key on Dan PC itself, this time targeting the Yoga \u2014 after which the reporter can be installed remotely and the last dash on the dashboard becomes a real number.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 7:43 PM, sent the same evening with the gallery request and the scrub instruction.", "All IP addresses and the SSH host key fingerprint blurred before publication; EXIF stripped from the published copy and thumbnail.", "Visible in frame: generic SSH prompts and the local username/hostname only \u2014 no passwords, keys, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: every IP address and the host key fingerprint are blurred and unreadable, and no passwords, private keys, or account details are visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the key-copy command from Dan PC, took the photo, and called for the gallery addition with IPs scrubbed. Muse (Meta) supplied the command, blurred the addresses and fingerprint, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "dan-pc-tailscale-dnf-install",
         title: "sudo dnf install tailscale \u2014 Dan PC Joins the Fleet \u2014 December 20, 2026",
