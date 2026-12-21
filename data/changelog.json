@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T16:17:02+00:00",
-  "sourceHead": "4f2ab4e9b00bdf94835fdf3c6048d60e50221c32",
-  "count": 2664,
+  "generatedAt": "2026-12-21T17:17:02+00:00",
+  "sourceHead": "b379f1d179e54bced6063309125b3085886cd9c1",
+  "count": 2670,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b379f1d179e54bced6063309125b3085886cd9c1",
+      "date": "2026-12-21T12:05:26-05:00",
+      "subject": "Password Studio follow-up: launcher auto-close countdown replaces conditional closer (35eedc6); no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1fe85bbcf001b44c3d7d5e3186f488926df23c88",
+      "date": "2026-12-21T11:54:39-05:00",
+      "subject": "Wording cleanup: professional phrasing site-wide, counter unchanged",
+      "category": "Feature"
+    },
+    {
+      "sha": "cf47aefb9fe660fd6ebaf0585775a18cdae03367",
+      "date": "2026-12-21T11:52:05-05:00",
+      "subject": "Gallery 376 + Maintenance 906: Zoom Workplace remove/re-add victory",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8567a3292fce8f12036c2e4e523111afec09f466",
+      "date": "2026-12-21T11:51:41-05:00",
+      "subject": "Maintenance 905 title: professional wording for dropdown entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1eacf193c0a459c05fc5111984ae27b29ef0b3a2",
+      "date": "2026-12-21T11:45:51-05:00",
+      "subject": "Maintenance 905: nav dropdowns switch instantly, no lingering menu",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d081b88d9800589fd15eaf163a44a98ad2d446e6",
+      "date": "2026-12-21T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "4f2ab4e9b00bdf94835fdf3c6048d60e50221c32",
       "date": "2026-12-21T10:56:55-05:00",
