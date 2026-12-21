@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T18:17:01+00:00",
-  "sourceHead": "ce191830d7e65becd827646994d454bddbaba91d",
-  "count": 2672,
+  "generatedAt": "2026-12-21T20:17:01+00:00",
+  "sourceHead": "a04645408b576e1d2991a586cb7e63e5871742a0",
+  "count": 2674,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "a04645408b576e1d2991a586cb7e63e5871742a0",
+      "date": "2026-12-21T14:17:54-05:00",
+      "subject": "SMS follow-up: round 11 rerun 8/8 accuracy, weather 4-segment fix (48f55ea); no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "0c87ed3e8b48a859980cc25805267ef883e603da",
+      "date": "2026-12-21T13:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "ce191830d7e65becd827646994d454bddbaba91d",
       "date": "2026-12-21T12:19:42-05:00",
