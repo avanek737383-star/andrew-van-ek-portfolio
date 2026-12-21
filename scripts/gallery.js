@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 373 Workbench Captures across 6 Curated Categories
+ * - 374 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "dan-pc-tailscale-dnf-install",
+        title: "sudo dnf install tailscale \u2014 Dan PC Joins the Fleet \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/dan-pc-tailscale-dnf-install.jpg",
+        thumb: "images/gallery/additions-2026-12-20/dan-pc-tailscale-dnf-install-thumb.jpg",
+        downloadFilename: "dan-pc-tailscale-dnf-install-2026-12-20.jpg",
+        tags: ["Dan PC", "OptiPlex 9020", "Fedora 45", "Tailscale", "dnf", "Linux fleet"],
+        summary: "December 20, 2026, 7:34 PM: minutes after Fedora 45 landed on Dan PC\u2019s new SSD, Andrew added the Tailscale stable repo and ran sudo dnf install tailscale \u2014 the terminal shows the repo key import, tailscale 1.106.6 installing, and a second dnf run confirming it is already installed. The $70 OptiPlex officially joins the tailnet fleet it will serve with Jellyfin, the AI file indexer, and folding.",
+        sandboxObservation: "A Fedora terminal filling the monitor: dnf loading the Tailscale stable, RPM Fusion, Chrome, and Fedora 45 repositories, importing the Tailscale package-signing key, installing tailscale 1.106.6 for x86_64, then a repeat sudo dnf install tailscale reporting the package is already installed. The RGB keyboard sits below the screen and the iPad dashboard glows at the left edge.",
+        technicalBreakdown: "Tailscale is not in Fedora\u2019s default repositories, so joining the fleet takes three steps: add the Tailscale stable repo file with dnf config-manager, sudo dnf install tailscale, then enable tailscaled and authenticate with tailscale up. Andrew asked whether Fedora was DNF, got the repo-first version of the command, and ran it himself the same evening Dan PC graduated from a Slax USB to Fedora 45 on its own 500 GB SSD \u2014 the prerequisite for remotely managing its Jellyfin, AI indexer, and folding workloads.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 7:34 PM, sent the same evening with the gallery request.", "EXIF stripped from the published copy and thumbnail.", "Visible in frame: public repository URLs, package versions, and the local username/hostname prompt only \u2014 no IP addresses, passwords, keys, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no passwords, addresses, keys, or account details are visible \u2014 only public Tailscale repository URLs and package metadata. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek installed Fedora and Tailscale on Dan PC, took the photo, and called for it to join the gallery. Muse (Meta) supplied the Fedora repo-first install commands, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "dan-pc-fedora-install-review",
         title: "Review and Install \u2014 Fedora 45 Meets the New SSD \u2014 December 20, 2026",
