@@ -49,7 +49,11 @@ while [ "$attempt" -lt 2 ]; do
     exit 0
   fi
   git add data/releases.json data/changelog.json
-  git commit --quiet -m "[data] Refresh primary-source release checks and Git snapshot [skip ci]"
+  # No [skip ci] here (Dec 21, 2026): the digest polls the DEPLOYED
+  # data/changelog.json, and a skipped deploy left the snapshot
+  # unpublished on a quiet Sunday until an evening commit triggered
+  # one -- the 6 PM digest slipped to 6:19 PM counting 1 update.
+  git commit --quiet -m "[data] Refresh primary-source release checks and Git snapshot"
   if git push --quiet origin HEAD:master; then
     git rev-parse HEAD > "$LAST_STATE"
     exit 0
