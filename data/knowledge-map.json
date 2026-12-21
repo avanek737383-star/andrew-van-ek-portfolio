@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T15:30:17+00:00",
+  "generatedAt": "2026-12-21T15:46:34+00:00",
   "stats": {
     "totalProjects": 176,
     "totalNodes": 624,
-    "totalLinks": 1271,
+    "totalLinks": 1272,
     "domains": 6,
     "techBridges": 10
   },
@@ -11027,6 +11027,12 @@
     {
       "source": "ai-file-indexer-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ai-file-indexer-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
