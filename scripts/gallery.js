@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 375 Workbench Captures across 6 Curated Categories
+ * - 376 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "zoom-workplace-remove-readd",
+        title: "Remove, Re-Add, Signed In \u2014 Zoom Workplace After the TPM Tantrum \u2014 December 21, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-21/zoom-workplace-remove-readd.jpg",
+        thumb: "images/gallery/additions-2026-12-21/zoom-workplace-remove-readd-thumb.jpg",
+        downloadFilename: "zoom-workplace-remove-readd-2026-12-21.jpg",
+        tags: ["Zoom Workplace", "FREEHPGAMER", "TPM", "DPAPI", "Microsoft account", "ONEFIVE", "ONETB"],
+        summary: "December 21, 2026, 11:47 AM: Zoom Workplace open and signed in on Andrew\u2019s Mac after the morning\u2019s account remove-and-re-add and Microsoft account password sign-in \u2014 the victory screenshot for the FREEHPGAMER TPM saga. Inside the chat sits Andrew\u2019s own This PC capture from the Windows PC: ONEFIVE mapped as B: and ONETB newly mapped as O:, both showing real free space instead of the red X and \u201cuser name or password is incorrect\u201d error from an hour earlier. IP addresses and the email address in the embedded capture are blurred in the published copy.",
+        sandboxObservation: "The Zoom Workplace window on macOS, Chat selected, showing an image Andrew sent at 11:47 AM. The embedded Windows This PC screenshot lists the local drives plus two network locations with capacity bars and free space \u2014 the B: and O: mappings alive again. Address and email details inside the embedded capture are blurred; Andrew\u2019s name and profile photo remain, as on the rest of the site.",
+        technicalBreakdown: "After FREEHPGAMER restarted for an HP Support Assistant update, Teams threw a \u201cDevice TPM problem\u201d error and the B: ONEFIVE mapping refused with a credential error. The TPM itself was healthy; the real culprit was Windows\u2019 DPAPI master key not unlocking, so WAM could not decrypt its token cache and no Samba credential could be stored. The fix sequence: sign in with the actual account password instead of PIN/Hello, remove and re-add the account, sign back in \u2014 after which Zoom Workplace opened signed in and both network drives mapped persistently, ONEFIVE on B: and ONETB on its new O: letter.",
+        defensePlaybook: ["Screenshot captured December 21, 2026 at 11:48 AM from Andrew\u2019s Mac at his request, cropped to the Zoom Workplace window.", "IP addresses and the email address inside the embedded This PC capture blurred before publication; EXIF stripped from the published copy and thumbnail.", "Visible in frame: Andrew\u2019s name, profile photo, drive letters, and free-space figures only \u2014 no passwords or account credentials."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: IP addresses and the email address are blurred and unreadable, and no passwords or credentials are visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek performed the account remove-and-re-add and Microsoft account password sign-in, mapped the drives, sent the This PC capture, and called for the gallery image and maintenance log. Muse (Meta) diagnosed the DPAPI root cause, captured and scrubbed the screenshot, and authored the gallery and maintenance entries."
+    },
 {
         id: "yoga-ssh-key-copy",
         title: "Boom \u2014 The Yoga Gets Its SSH Key \u2014 December 20, 2026",
