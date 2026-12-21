@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:17:02+00:00",
-  "sourceHead": "bda10101e5bd708411abaacc3a8ba2321f0d543a",
-  "count": 2660,
+  "generatedAt": "2026-12-21T16:17:02+00:00",
+  "sourceHead": "4f2ab4e9b00bdf94835fdf3c6048d60e50221c32",
+  "count": 2664,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "4f2ab4e9b00bdf94835fdf3c6048d60e50221c32",
+      "date": "2026-12-21T10:56:55-05:00",
+      "subject": "Maintenance 904: hide XP/Jellyfin Samba shares from browsing",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9e82abf069393aa0a2cb5125150ad91a12ac0070",
+      "date": "2026-12-21T10:46:58-05:00",
+      "subject": "AI File Indexer v1.2.0 follow-up: Safari charset fix + folding gate (7098875)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "50fba4af6b141f59c646ec6d700340ea1a90a3b9",
+      "date": "2026-12-21T10:30:41-05:00",
+      "subject": "AI File Indexer entry: Dan canonical v1.1.0, nightly rescan + prune, HTTPS, launcher service 40",
+      "category": "Feature"
+    },
+    {
+      "sha": "59ea5476a6637cf40ca325f72ba39d4fb525eca2",
+      "date": "2026-12-21T10:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "bda10101e5bd708411abaacc3a8ba2321f0d543a",
       "date": "2026-12-21T09:45:39-05:00",
