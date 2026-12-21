@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T17:17:02+00:00",
-  "sourceHead": "b379f1d179e54bced6063309125b3085886cd9c1",
-  "count": 2670,
+  "generatedAt": "2026-12-21T18:17:01+00:00",
+  "sourceHead": "ce191830d7e65becd827646994d454bddbaba91d",
+  "count": 2672,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ce191830d7e65becd827646994d454bddbaba91d",
+      "date": "2026-12-21T12:19:42-05:00",
+      "subject": "MyApps follow-up: auto-close countdown batch-fixed across remaining 13 launchers (2c0161f); no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "34aee27fa661fa0f7e0943e06fb9b63447727554",
+      "date": "2026-12-21T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b379f1d179e54bced6063309125b3085886cd9c1",
       "date": "2026-12-21T12:05:26-05:00",
