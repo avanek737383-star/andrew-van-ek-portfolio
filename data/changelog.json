@@ -1,11 +1,215 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T06:17:01+00:00",
-  "sourceHead": "d31f50d4d9675390d20b4f6a5a8009f9f619f109",
-  "count": 2439,
+  "generatedAt": "2026-12-21T07:17:01+00:00",
+  "sourceHead": "b624a5f23470f4e11654408f79caaa0d33b818ef",
+  "count": 2473,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b624a5f23470f4e11654408f79caaa0d33b818ef",
+      "date": "2026-12-21T02:15:56-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1279 rendered (SCORE 723/546, EDM 733/733)",
+      "category": "Feature"
+    },
+    {
+      "sha": "533ab9f109b0c685299b43863d1b4ddb281bf399",
+      "date": "2026-12-21T02:13:33-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1278 rendered (SCORE 723/545, EDM 733/733)",
+      "category": "Feature"
+    },
+    {
+      "sha": "30ea4398a4634ffcf2a23dc203c0b8868e58ec2f",
+      "date": "2026-12-21T02:11:15-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1277 rendered (SCORE 723/544, EDM 733/733)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0c6750e158b8591020329a9a6fb5cd7bd20c2b68",
+      "date": "2026-12-21T02:08:53-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1276 rendered (SCORE 723/543, EDM 733/733)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4288b6a5fd67b2e00fb8d8c4a337868b284fe530",
+      "date": "2026-12-21T02:06:26-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1275 rendered (SCORE 723/542, EDM 733/733)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f87a7eb2cdf8f62af58775faa622d022f60bdf52",
+      "date": "2026-12-21T02:04:44-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1274 rendered (SCORE 723/542, EDM 733/732)",
+      "category": "Feature"
+    },
+    {
+      "sha": "630344cf9562053088222ba319c11d2aaebe084d",
+      "date": "2026-12-21T02:03:03-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1273 rendered (SCORE 723/542, EDM 733/731)",
+      "category": "Feature"
+    },
+    {
+      "sha": "15748940a34258d4fb2675588b598dbf0298c2a7",
+      "date": "2026-12-21T02:01:18-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1272 rendered (SCORE 723/542, EDM 733/730)",
+      "category": "Feature"
+    },
+    {
+      "sha": "91c5c204f9e31e47f127e9259ce4dc57e816024c",
+      "date": "2026-12-21T01:59:32-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1271 rendered (SCORE 723/542, EDM 733/729)",
+      "category": "Feature"
+    },
+    {
+      "sha": "831df8ab78950e0a1b90d847fbdf994989d24f37",
+      "date": "2026-12-21T01:57:50-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1270 rendered (SCORE 723/542, EDM 733/728)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0e2fb8d141cb31a0a98da38e7db605379f4e3960",
+      "date": "2026-12-21T01:56:05-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1269 rendered (SCORE 723/542, EDM 733/727)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3c3d07b0dfc81e2da3402eaf26d891586ba3c89",
+      "date": "2026-12-21T01:54:23-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1268 rendered (SCORE 723/542, EDM 733/726)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3d2d822b788ad3a9e4994b7151f995b15089f32e",
+      "date": "2026-12-21T01:52:41-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1267 rendered (SCORE 723/542, EDM 733/725)",
+      "category": "Feature"
+    },
+    {
+      "sha": "57b78fe6395db9ae8ed1af3c12fbee16d0d57a47",
+      "date": "2026-12-21T01:51:00-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1266 rendered (SCORE 723/542, EDM 733/724)",
+      "category": "Feature"
+    },
+    {
+      "sha": "09ccacc32592f2f6873b5cd4897afbb353b02f37",
+      "date": "2026-12-21T01:49:21-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1265 rendered (SCORE 723/542, EDM 733/723)",
+      "category": "Feature"
+    },
+    {
+      "sha": "40b1ad44fad11ed1ed27c0e93ffed2eca07ebe22",
+      "date": "2026-12-21T01:47:36-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1264 rendered (SCORE 723/542, EDM 733/722)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c91ffe31870a9f94536223d91333280182b61b12",
+      "date": "2026-12-21T01:45:50-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1263 rendered (SCORE 723/542, EDM 733/721)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bae385e2da8b07da9fda91fcfdba6238d77399f5",
+      "date": "2026-12-21T01:44:06-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1262 rendered (SCORE 723/542, EDM 733/720)",
+      "category": "Feature"
+    },
+    {
+      "sha": "387eb227bfedd9881cfc287243ee8be7f9c71c38",
+      "date": "2026-12-21T01:42:23-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1261 rendered (SCORE 723/542, EDM 733/719)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d8fdc16ca9b7e2169bb1094aa3489daa64fbad48",
+      "date": "2026-12-21T01:40:40-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1260 rendered (SCORE 723/542, EDM 733/718)",
+      "category": "Feature"
+    },
+    {
+      "sha": "26fd98cddb1a4e969c7c0f57a3d42f7bdc5347b2",
+      "date": "2026-12-21T01:39:00-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1259 rendered (SCORE 723/542, EDM 733/717)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cb5b43d9283d2488565c0497c057aba2c95e872d",
+      "date": "2026-12-21T01:37:19-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1258 rendered (SCORE 723/542, EDM 733/716)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0910f0954af9f8c7e6ab675cdbb6cc3547533e1d",
+      "date": "2026-12-21T01:35:35-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1257 rendered (SCORE 723/542, EDM 733/715)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cab914b7d8cbb6c0039d829f52a36ce295fe9c5f",
+      "date": "2026-12-21T01:33:53-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1256 rendered (SCORE 723/542, EDM 733/714)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1a918e70194247878bce22ea34ae8e9789da6ab3",
+      "date": "2026-12-21T01:32:12-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1255 rendered (SCORE 723/542, EDM 733/713)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cd675fe0e5269aa593b80c44dec7751027120352",
+      "date": "2026-12-21T01:30:26-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1254 rendered (SCORE 723/542, EDM 733/712)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fa329dcc5ed7b40f2ace197970dc09d4ebbe8070",
+      "date": "2026-12-21T01:28:44-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1253 rendered (SCORE 723/542, EDM 733/711)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f64fed6e519936e62221909488ea022efd6cf9f4",
+      "date": "2026-12-21T01:27:02-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1252 rendered (SCORE 723/542, EDM 733/710)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d8d70a35d523cec4b5dd089d68c656a131699f70",
+      "date": "2026-12-21T01:25:17-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1251 rendered (SCORE 723/542, EDM 733/709)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a918abdcf919c393cbab87306956b35254041ee4",
+      "date": "2026-12-21T01:23:32-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1250 rendered (SCORE 723/542, EDM 733/708)",
+      "category": "Feature"
+    },
+    {
+      "sha": "29a3547b7e4afca94de53b310904b38ed942ab68",
+      "date": "2026-12-21T01:21:53-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1249 rendered (SCORE 723/542, EDM 733/707)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ea8b19af0c51352bb4f66c9d22cc04626569d6fc",
+      "date": "2026-12-21T01:20:11-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1248 rendered (SCORE 723/542, EDM 733/706)",
+      "category": "Feature"
+    },
+    {
+      "sha": "adf7f2715bcd8740d891b433a1c51653a1755791",
+      "date": "2026-12-21T01:18:33-05:00",
+      "subject": "Update live Gemini song counts: 1456 created, 1247 rendered (SCORE 723/542, EDM 733/705)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d183756745f096d68226314809a56b6df9efe228",
+      "date": "2026-12-21T01:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "d31f50d4d9675390d20b4f6a5a8009f9f619f109",
       "date": "2026-12-21T01:16:54-05:00",
