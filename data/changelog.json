@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T18:17:02+00:00",
-  "sourceHead": "951cf12e56b90f42f439c750c013d11ac323f800",
-  "count": 2324,
+  "generatedAt": "2026-12-21T00:17:02+00:00",
+  "sourceHead": "0de0d2c28c77714e06d5e6b2843fbfe7e1a91db3",
+  "count": 2336,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "0de0d2c28c77714e06d5e6b2843fbfe7e1a91db3",
+      "date": "2026-12-20T19:16:41-05:00",
+      "subject": "Gallery items 371-372: Fedora USB last hurrah on Dan PC new SSD + maintenance entry 900",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f5b6c1354b01a326f5e857901869929915b60f24",
+      "date": "2026-12-20T18:46:28-05:00",
+      "subject": "Gallery item 370: iPad Home Net Clock dashboard photo + maintenance entry 899",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2d8739f82f5d13b0ca9622f2fc2d378fd26d6fa5",
+      "date": "2026-12-20T18:32:33-05:00",
+      "subject": "Stamp FAHGM follow-up with site commit ace5a87",
+      "category": "Feature"
+    },
+    {
+      "sha": "ace5a8735bfeca8eb9ab98bee2b52877e6be75da",
+      "date": "2026-12-20T18:32:21-05:00",
+      "subject": "Gemini pipeline FAHGM follow-up: one Mac Folding@home work unit (project 15503, finish mode), Gemini generation to limit kicked off, render after; no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b7361d251879a96c8be5675e748d2cd638cfc194",
+      "date": "2026-12-20T18:26:38-05:00",
+      "subject": "Gallery item 369: Codex Pickup11 audit verdict screenshot + maintenance entry 898",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1fdb1f30d9b5434c7ed4acc2c59cdd2e76b75372",
+      "date": "2026-12-20T18:23:21-05:00",
+      "subject": "Home Net Clock CPU graph (v1.2.0 a4bfcde) + lifetime totals nightly 3 AM publish (v1.3.0 d33d8f9) follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "dd2ce8d23924a3e17d9e8137fdbbc49f2124724e",
+      "date": "2026-12-20T18:22:21-05:00",
+      "subject": "Update live Home Net Clock lifetime totals: 0.009 GB down / 0.030 GB up, 0.0 h monitored, est. 4.637e+11 CPU cycles",
+      "category": "Feature"
+    },
+    {
+      "sha": "354284bbbd967fe45953b5cd20ca2fafc0d8071d",
+      "date": "2026-12-20T18:22:14-05:00",
+      "subject": "Update live Home Net Clock lifetime totals: 0.008 GB down / 0.022 GB up, 0.0 h monitored, est. 3.318e+11 CPU cycles",
+      "category": "Feature"
+    },
+    {
+      "sha": "a875021166897ce239d7973e3c652bcb3bbbb665",
+      "date": "2026-12-20T18:21:20-05:00",
+      "subject": "Rebuild search index after Hitster stats follow-up (1509 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "126cab02223cb9c33459bccd045134ef7a1a8f15",
+      "date": "2026-12-20T18:21:01-05:00",
+      "subject": "Hitster Replacement v1.2.0 lifetime stats follow-up (e7f8ea8) + live stats on entry and System & Stats",
+      "category": "Feature"
+    },
+    {
+      "sha": "107c0c5176ca46124bcabf3fd3acde28d9554064",
+      "date": "2026-12-20T18:18:18-05:00",
+      "subject": "Update live Hitster Replacement stats: 0 songs, 0s listened, 0 sessions",
+      "category": "Feature"
+    },
+    {
+      "sha": "fee0b4ea6fdff59a1775f7ada01c1a8d9ce9496c",
+      "date": "2026-12-20T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot [skip ci]",
+      "category": "Maintenance"
+    },
     {
       "sha": "951cf12e56b90f42f439c750c013d11ac323f800",
       "date": "2026-12-20T13:15:26-05:00",
