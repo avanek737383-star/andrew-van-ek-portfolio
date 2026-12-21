@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T14:37:58+00:00",
+  "generatedAt": "2026-12-21T14:45:00+00:00",
   "stats": {
     "totalProjects": 175,
     "totalNodes": 619,
-    "totalLinks": 1262,
+    "totalLinks": 1263,
     "domains": 6,
     "techBridges": 10
   },
@@ -1480,7 +1480,7 @@
         },
         {
           "title": "Visible, forgiving, logged",
-          "desc": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, press Enter and the ..."
+          "desc": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, and the tab auto-clo..."
         }
       ],
       "url": "projects.html#mac-upgrade-all-title"
@@ -1530,7 +1530,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, press Enter and the ...",
+      "summary": "per-step progress in the Terminal window (the window is the app \u2014 double-click the .command launcher, read the summary, and the tab auto-clo...",
       "url": "projects.html#mac-upgrade-all-title"
     },
     {
@@ -11553,6 +11553,12 @@
     {
       "source": "mac-upgrade-all-title",
       "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "mac-upgrade-all-title",
+      "target": "tech-antigravity",
       "type": "project-tech",
       "distance": 85
     },
