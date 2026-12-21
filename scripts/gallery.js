@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 370 Workbench Captures across 6 Curated Categories
+ * - 372 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,50 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "dan-pc-fedora-usb-last-hurrah-logo",
+        title: "The USB\u2019s Last Hurrah \u2014 Fedora Boots on Dan PC\u2019s New SSD \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/dan-pc-fedora-usb-last-hurrah-logo.jpg",
+        thumb: "images/gallery/additions-2026-12-20/dan-pc-fedora-usb-last-hurrah-logo-thumb.jpg",
+        downloadFilename: "dan-pc-fedora-usb-last-hurrah-logo-2026-12-20.jpg",
+        tags: ["Dan PC", "OptiPlex 9020", "Fedora", "SSD install", "USB installer", "Linux fleet"],
+        summary: "December 20, 2026, 7:15 PM: the Fedora logo on Dan PC\u2019s monitor, RGB keyboard glowing below \u2014 the installer USB booting for what Andrew called its last hurrah. That evening he installed the new 500 GB PNY CS900 SSD in the $70 OptiPlex 9020, survived the flashing-orange-light scare (one RAM stick not seated all the way), and booted the Fedora USB to install onto real internal storage at last. After this install, in Andrew\u2019s words, the USB is going bye bye \u2014 no more living off a thumb drive, no more reboot-only-when-home rule for this box.",
+        sandboxObservation: "A dark monitor showing the white Fedora wordmark and logo near the bottom center with a small spinner above it, an HP logo on the bezel, and a full-size RGB-backlit keyboard in rainbow colors on the wooden desk below. Cables are coiled under the monitor stand.",
+        technicalBreakdown: "Dan PC \u2014 the Dell OptiPlex 9020 Andrew bought for $70 on December 18, 2026 (i7-4770, 12 GB RAM as 4+4+2+2 DDR3, GTX 1050) \u2014 ran Jellyfin off a Slax USB because it had no drive, which made every reboot a babysat event. On December 20 the SSD arrived: Muse powered the box down remotely, Andrew opened it, checked the RAM (his spare 8 GB stick turned out to be DDR4, so 12 GB stays), plugged in SATA power (P6) and borrowed a SATA data cable, then hit Dell\u2019s flashing amber power light \u2014 one RAM stick not fully seated. Reseated, it came alive, and the Fedora installer USB booted to this logo to put a real OS on the new SSD, retiring the USB-boot era for this machine.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 7:15 PM, sent the same evening with the gallery request.", "EXIF stripped from the published copy and thumbnail.", "Visible in frame: monitor, keyboard, and boot screen only \u2014 no IP addresses, passwords, serial numbers, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the monitor, RGB keyboard, and Fedora boot screen are visible \u2014 no passwords, addresses, keys, serials, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek acquired and installed the SSD, reseated the RAM, ran the Fedora USB install, took the photos, and called for them to join the gallery. Muse (Meta) powered the OptiPlex down for the install, stripped EXIF, and authored the gallery and maintenance entries."
+    },
+{
+        id: "dan-pc-fedora-usb-last-hurrah-boot",
+        title: "It\u2019s Alive \u2014 First Boot Screen After the SSD Install \u2014 December 20, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-20/dan-pc-fedora-usb-last-hurrah-boot.jpg",
+        thumb: "images/gallery/additions-2026-12-20/dan-pc-fedora-usb-last-hurrah-boot-thumb.jpg",
+        downloadFilename: "dan-pc-fedora-usb-last-hurrah-boot-2026-12-20.jpg",
+        tags: ["Dan PC", "OptiPlex 9020", "Fedora", "SSD install", "first boot", "Linux fleet"],
+        summary: "December 20, 2026, 7:15 PM: the first dark-blue boot screen on Dan PC after the SSD install, a small cursor in the corner and the RGB keyboard lit below. Minutes earlier the OptiPlex had greeted Andrew with Dell\u2019s flashing orange power light; the culprit was one RAM stick not seated all the way. Reseated, powered on \u2014 it\u2019s alive \u2014 and the Fedora USB got its last hurrah installing onto the new internal SSD.",
+        sandboxObservation: "A monitor filled with a dark blue boot screen and a small light cursor in the upper-left corner, beside a white wall, with the corner of an RGB-backlit keyboard glowing on the wooden desk below.",
+        technicalBreakdown: "The sequence that evening: SSD acquired, Dan PC powered off remotely for the install, RAM identified as 4+4+2+2 DDR3 (the spare 8 GB stick was DDR4 and could not be used), SATA power and data connected, then the flashing amber light. Dell\u2019s flashing orange power LED means a power or hardware fault; here it was simply a RAM stick not clicked home. Once reseated, the machine POSTed to this screen and booted the Fedora installer USB \u2014 the last job that USB would do for Dan PC before the OS moved onto the internal 500 GB SSD for good.",
+        defensePlaybook: ["Photo taken by Andrew December 20, 2026 at 7:15 PM, sent the same evening with the gallery request.", "EXIF stripped from the published copy and thumbnail.", "Visible in frame: monitor, keyboard, and boot screen only \u2014 no IP addresses, passwords, serial numbers, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the monitor, RGB keyboard, and Fedora boot screen are visible \u2014 no passwords, addresses, keys, serials, or account details. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek acquired and installed the SSD, reseated the RAM, ran the Fedora USB install, took the photos, and called for them to join the gallery. Muse (Meta) powered the OptiPlex down for the install, stripped EXIF, and authored the gallery and maintenance entries."
+    },
 {
         id: "ipad-home-net-clock",
         title: "The iPad on the Wall \u2014 Home Net Clock Network + CPU Dashboard \u2014 December 20, 2026",
