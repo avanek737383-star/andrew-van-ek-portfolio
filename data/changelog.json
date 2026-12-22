@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T00:17:02+00:00",
-  "sourceHead": "4bcf16458dfeed2e67749a56dee6649523547a01",
-  "count": 2676,
+  "generatedAt": "2026-12-22T01:17:02+00:00",
+  "sourceHead": "3e4885f54f94324a8a620a47387746a33fdd195a",
+  "count": 2678,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "3e4885f54f94324a8a620a47387746a33fdd195a",
+      "date": "2026-12-21T19:23:19-05:00",
+      "subject": "Gallery 377: Porch Camera SMS-login first live sign-in + maintenance 907",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "620f41a42ac0f6b8f2f8388b5e59dad73ca8eef4",
+      "date": "2026-12-21T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "4bcf16458dfeed2e67749a56dee6649523547a01",
       "date": "2026-12-21T19:12:33-05:00",
