@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T02:17:04+00:00",
-  "sourceHead": "ac6126ff6c39cc6be39666ebbd21a0a8b1de8c08",
-  "count": 2680,
+  "generatedAt": "2026-12-22T03:17:02+00:00",
+  "sourceHead": "af138089c661131e35a602c932c93bdd1e4356d6",
+  "count": 2683,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "af138089c661131e35a602c932c93bdd1e4356d6",
+      "date": "2026-12-21T21:42:32-05:00",
+      "subject": "Jukebox v1.2.83 follow-up: white-noise sleep loop, no popcorn (408c71c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ffa59fbce2f6287dc4e1631893dd661a6b5358e5",
+      "date": "2026-12-21T21:32:21-05:00",
+      "subject": "Weather Globe v1.3.0 follow-up: smooth loading, pan perf, clouds/rain/wind overhaul (3954e7e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6e9342d3a345679313b8e24b52d709c5c8049b6f",
+      "date": "2026-12-21T21:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "ac6126ff6c39cc6be39666ebbd21a0a8b1de8c08",
       "date": "2026-12-21T20:26:17-05:00",
