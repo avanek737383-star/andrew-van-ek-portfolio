@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:52:09+00:00",
+  "generatedAt": "2026-12-22T13:55:58+00:00",
   "stats": {
     "totalProjects": 178,
     "totalNodes": 634,
@@ -420,11 +420,11 @@
       "type": "project",
       "domain": "homelab-infra",
       "domainName": "Homelab & Networking",
-      "status": "in-progress",
-      "statusLabel": "In Progress",
-      "date": "Started December 22, 2026",
+      "status": "completed",
+      "statusLabel": "Completed Project",
+      "date": "December 22, 2026",
       "val": 24,
-      "color": "#f59e0b",
+      "color": "#38bdf8",
       "summary": "Andrew wanted Roman numerals on his Apple Watch \u2014 not just any Roman numerals, but the old-style serif kind, like the Garamond/Baskerville dial he had just finished tuning on the Home Net Clock iPad (v1.3.8). A quick look through the Face Gallery turned up nothing, which raise...",
       "tech": [
         "watchOS",
@@ -441,8 +441,8 @@
           "desc": "oversized digital time in Roman symbols. A statement piece rather than a dial, and not the traditional clock face Andrew wants on his wrist"
         },
         {
-          "title": "Typograph, Style = Classic + Symbols = Roman (next to try)",
-          "desc": "the closest built-in to the goal. Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that traditional feel, wi..."
+          "title": "Typograph, Style = Classic + Symbols = Roman (tried December 22, 2026, rejected)",
+          "desc": "the closest built-in to the goal on letterforms \u2014 Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that trad..."
         },
         {
           "title": "Metropolitan",
@@ -457,9 +457,9 @@
       "type": "task",
       "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
       "parentId": "roman-watch-face-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "a full I-through-XII ring, full-screen or circular, with complications \u2014 and Andrew\u2019s verdict was precise: beautiful Roman numerals, but mod...",
       "url": "projects.html#roman-watch-face-title"
     },
@@ -469,22 +469,22 @@
       "type": "task",
       "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
       "parentId": "roman-watch-face-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "oversized digital time in Roman symbols. A statement piece rather than a dial, and not the traditional clock face Andrew wants on his wrist",
       "url": "projects.html#roman-watch-face-title"
     },
     {
       "id": "task-roman-watch-face-title-2",
-      "name": "Typograph, Style = Classic + Symbols = Roman (next to try)",
+      "name": "Typograph, Style = Classic + Symbols = Roman (tried December 22, 2026, rejected)",
       "type": "task",
       "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
       "parentId": "roman-watch-face-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
-      "summary": "the closest built-in to the goal. Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that traditional feel, wi...",
+      "color": "#10b981",
+      "summary": "the closest built-in to the goal on letterforms \u2014 Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that trad...",
       "url": "projects.html#roman-watch-face-title"
     },
     {
@@ -493,9 +493,9 @@
       "type": "task",
       "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
       "parentId": "roman-watch-face-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "looks classic at a glance, but its numerals are Bauhaus sans-serif \u2014 a twentieth-century design school answer to a question Andrew is asking...",
       "url": "projects.html#roman-watch-face-title"
     },
