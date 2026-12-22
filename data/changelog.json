@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T22:17:02+00:00",
-  "sourceHead": "23868babbd94ae0ef615f5f344bd8ea6c2c9dfd8",
-  "count": 2805,
+  "generatedAt": "2026-12-22T23:17:02+00:00",
+  "sourceHead": "4d06b726ee3efd3073555cbf2153f584c0ca0d88",
+  "count": 2809,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "4d06b726ee3efd3073555cbf2153f584c0ca0d88",
+      "date": "2026-12-22T17:31:26-05:00",
+      "subject": "Restore search index rebuilt in worktree (hook rebuilt from stale main tree)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0505b93a7eaf666a494ceecec079140029e2453b",
+      "date": "2026-12-22T17:31:08-05:00",
+      "subject": "Cloud Gaming v1.0.44 follow-up: same-host stream origin, static overlay sync (fec4904)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7d1dd9b266cf6ac623fe5128bee8691766b2b346",
+      "date": "2026-12-22T17:22:38-05:00",
+      "subject": "Area Code Finder v1.2.0 follow-up: amber wash winding fix, phantom-tap guard, header fits hub pills, fade-in regions, dots removed (fcc0381)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "0ef3a9be16e0ebd206c902825329f1fbf1dc5187",
+      "date": "2026-12-22T17:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "23868babbd94ae0ef615f5f344bd8ea6c2c9dfd8",
       "date": "2026-12-22T17:08:57-05:00",
