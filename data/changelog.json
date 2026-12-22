@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T18:17:02+00:00",
-  "sourceHead": "46b6130600d32c7dad9a85d950cc7893380f573d",
-  "count": 2765,
+  "generatedAt": "2026-12-22T19:17:01+00:00",
+  "sourceHead": "e4b8edaadd7a7cd6c0e2e96842b9a937655b8809",
+  "count": 2770,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e4b8edaadd7a7cd6c0e2e96842b9a937655b8809",
+      "date": "2026-12-22T14:01:53-05:00",
+      "subject": "Rebuild search index after Scam Defense telemetry sync",
+      "category": "Feature"
+    },
+    {
+      "sha": "67bca1d0ddb4c1e2821507026014c029033c072a",
+      "date": "2026-12-22T14:01:47-05:00",
+      "subject": "Update live Scam Defense telemetry: 577 calls, 371m airtime",
+      "category": "Feature"
+    },
+    {
+      "sha": "6956c980d1c07da383ade56d9632d4b94b30b09d",
+      "date": "2026-12-22T13:23:57-05:00",
+      "subject": "Search index: Ask Van Ek rename (pre-commit hook is worktree-unsafe)",
+      "category": "Feature"
+    },
+    {
+      "sha": "64441a4703e765dc8d7a7b7428545ad7d10d2d1d",
+      "date": "2026-12-22T13:23:51-05:00",
+      "subject": "Maintenance 922: Ask Nemo becomes Ask Van Ek site-wide",
+      "category": "Local AI"
+    },
+    {
+      "sha": "3061ffc31dc28d26855626b1f5262856bacd9502",
+      "date": "2026-12-22T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "46b6130600d32c7dad9a85d950cc7893380f573d",
       "date": "2026-12-22T13:16:02-05:00",
