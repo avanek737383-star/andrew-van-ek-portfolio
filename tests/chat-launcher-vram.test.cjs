@@ -18,7 +18,7 @@ assert.ok(js.includes('phoneToggle.setAttribute("aria-expanded", String(open))')
 assert.ok(js.includes('chatToggle.setAttribute("aria-expanded", String(open))'));
 // Clicking an open widget's launcher closes it (toggle on panel state).
 assert.ok(js.includes('setPhoneOpen(phonePanel.hidden)'));
-assert.ok(js.includes('setChatOpen(chatPanel.hidden, true)'));
+assert.ok(js.includes('requestChatOpen()'), 'Ask Nemo checks availability before expanding');
 
 // Panels offset above the launcher row on desktop and mobile; no
 // panel rule may anchor at bottom: 0 and cover the launchers.
@@ -41,5 +41,12 @@ assert.ok(!js.includes('if (form) form.hidden = assistantBusy'),
 assert.ok(!js.includes("narrowViewport"), "panels must exclude each other at every width");
 assert.ok(/if \(open\) \{\s*setChatOpen\(false, false\);/.test(js), "opening hotline closes chat");
 assert.ok(/if \(open\) \{\s*setPhoneOpen\(false\);/.test(js), "opening chat closes hotline");
+
+// Availability toast first (Dec 22, 2026): small popup while checking
+// or paused; full window expands only when online.
+assert.ok(js.includes("portfolio-chat-toast"), "small availability toast exists");
+assert.ok(js.includes("await checkAvailability()"), "fresh check before expanding");
+assert.ok(js.includes('hideChatToast();'), "toast hides on expand");
+assert.ok(css.includes(".portfolio-chat-toast[hidden]"), "toast hidden state styled");
 
 console.log('PASS: launchers never hide, panels clear the launcher row, VRAM-gated chat disables its composer and polls for recovery.');

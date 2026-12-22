@@ -298,6 +298,10 @@
 			'    <span class="chat-toggle-text" aria-hidden="true">Ask Nemo</span>',
 			'  </button>',
 			'</div>',
+			'<div class="portfolio-chat-toast" role="status" aria-live="polite" hidden>',
+			'  <p class="chat-toast-message">⏳ Checking whether Nemo is available right now...</p>',
+			'  <button class="chat-toast-close" type="button" aria-label="Dismiss Nemo availability notice">&times;</button>',
+			'</div>',
 			'<section id="portfolio-chat-panel" class="portfolio-chat-panel" aria-label="Portfolio AI assistant" hidden>',
 			'  <header class="portfolio-chat-header">',
 			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>VanEk-1.5B · privately hosted</span></div>',
@@ -333,6 +337,10 @@
 		var phoneClose = phoneWrapper.querySelector(".portfolio-phone-close");
 		var phoneCopyBtn = phoneWrapper.querySelector("#phone-copy-btn");
 		var chatBusy = chatWrapper.querySelector(".portfolio-chat-busy");
+		var chatToast = chatWrapper.querySelector(".portfolio-chat-toast");
+		var chatToastMessage = chatWrapper.querySelector(".chat-toast-message");
+		var chatToastClose = chatWrapper.querySelector(".chat-toast-close");
+		var toastWaiting = false;
 		var chatNote = chatWrapper.querySelector(".portfolio-chat-note");
 		var phoneBusy = phoneWrapper.querySelector(".phone-busy-banner");
 		var phoneBanner = phoneWrapper.querySelector(".phone-number-banner");
@@ -367,6 +375,7 @@
 			phoneToggle.setAttribute("aria-expanded", String(open));
 			if (open) {
 				setChatOpen(false, false);
+				hideChatToast();
 			}
 		}
 
@@ -399,9 +408,52 @@
 			setPhoneOpen(false);
 		});
 
+		function hideChatToast() {
+			toastWaiting = false;
+			if (chatToast) chatToast.hidden = true;
+		}
+
+		function showChatToast() {
+			if (chatToastMessage) chatToastMessage.textContent = availabilityMessage();
+			if (chatToast) chatToast.hidden = false;
+		}
+
+		// Andrew, Dec 22, 2026: clicking "Ask Nemo" must not open
+		// the full chat window just to say Nemo is checking/paused.
+		// A small availability toast appears first; the full window
+		// expands only when the gateway reports the PC/model is
+		// actually available. While unavailable the toast stays
+		// small with the honest reason, and polling expands it
+		// automatically if Nemo comes back while it is showing.
+		async function requestChatOpen() {
+			setPhoneOpen(false);
+			toastWaiting = true;
+			availability = "checking";
+			renderAvailability();
+			showChatToast();
+			await checkAvailability();
+			if (!toastWaiting) return;
+			if (availability === "online") {
+				hideChatToast();
+				setChatOpen(true, true);
+			} else {
+				showChatToast();
+			}
+		}
+
 		chatToggle.addEventListener("click", function () {
-			setChatOpen(chatPanel.hidden, true);
+			if (!chatPanel.hidden) {
+				setChatOpen(false, false);
+			} else if (chatToast && !chatToast.hidden) {
+				hideChatToast();
+			} else {
+				requestChatOpen();
+			}
 		});
+
+		if (chatToastClose) {
+			chatToastClose.addEventListener("click", hideChatToast);
+		}
 
 		chatClose.addEventListener("click", function () {
 			setChatOpen(false, false);
@@ -505,6 +557,14 @@
 			if (phoneBusy) phoneBusy.hidden = !assistantBusy;
 			if (phoneBanner) phoneBanner.hidden = assistantBusy;
 			if (phoneTutorial) phoneTutorial.hidden = assistantBusy;
+			if (toastWaiting && chatToast && !chatToast.hidden) {
+				if (availability === "online") {
+					hideChatToast();
+					setChatOpen(true, true);
+				} else if (chatToastMessage) {
+					chatToastMessage.textContent = message;
+				}
+			}
 		}
 
 		async function checkAvailability() {

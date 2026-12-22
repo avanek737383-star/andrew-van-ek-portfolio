@@ -10102,3 +10102,35 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
     opacity: 0.55;
     cursor: not-allowed;
 }
+
+/* Nemo availability toast (Dec 22, 2026): small popup first; the full
+   chat window expands only when the PC/model is actually available. */
+.portfolio-chat-toast {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 12px);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    width: min(300px, calc(100vw - 24px));
+    padding: 12px 14px;
+    border: 1px solid #fdba74;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 30, 60, 0.25);
+    background: #fff7ed;
+    color: #7c2d12;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    pointer-events: auto !important;
+}
+.portfolio-chat-toast[hidden] { display: none !important; }
+.portfolio-chat-toast p { margin: 0; flex: 1 1 auto; }
+.chat-toast-close {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 2px;
+}
