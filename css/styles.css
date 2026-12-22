@@ -10052,3 +10052,34 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
 /* Keep larger menus reachable within the viewport. */
 @media(min-width:1025px){nav.tablet-desktop .nav-dropdown-menu{max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain}}
 .certification-list { grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); }
+
+/* Seasonal theming for the Nemo chat widget + bot page accents:
+   variable-driven so every seasonal palette (not just the original
+   three) themes the widget header, toggle, panel, and send button. */
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-header {
+    background: var(--s-dark-grad) !important;
+    border-bottom: 2px solid var(--s-accent) !important;
+    color: #ffffff !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-header span {
+    color: var(--s-accent-text-on-dark) !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-toggle {
+    background: var(--s-primary) !important;
+    box-shadow: 0 5px 18px var(--s-shadow) !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-toggle:hover {
+    background: var(--s-primary-hover) !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-panel {
+    border-color: var(--s-border-accent) !important;
+    box-shadow: 0 12px 35px var(--s-shadow) !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-form button {
+    background: var(--s-primary) !important;
+    color: #ffffff !important;
+}
+:is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .cockpit-odometer-card {
+    border-color: var(--s-border-accent) !important;
+    background: var(--s-tint) !important;
+}

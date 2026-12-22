@@ -28,8 +28,9 @@
   }
 
   .chat-page-header {
-    background: #ffffff;
-    border: 1px solid var(--s-border-light, #d5e0eb);
+    background: var(--s-tint, #ffffff);
+    border: 1px solid var(--s-border-accent, #d5e0eb);
+    border-top: 3px solid var(--s-accent, #0056b3);
     border-radius: 12px;
     padding: 12px 18px;
     margin-bottom: 12px;
@@ -60,13 +61,13 @@
   .chat-header-info h1 {
     margin: 0 0 2px;
     font-size: 1.35rem;
-    color: #002d5a;
+    color: var(--s-heading, #002d5a);
     font-weight: 700;
   }
 
   .chat-header-info p {
     margin: 0;
-    color: #64748b;
+    color: var(--s-heading, #64748b); opacity: .78;
     font-size: 0.86rem;
     line-height: 1.45;
   }
@@ -92,14 +93,20 @@
 
 
   .btn-story {
-    background: var(--s-tint, #f1f5f9);
-    color: #002d5a;
-    border: 1px solid #cbd5e1;
+    background: var(--s-primary, #0056b3);
+    color: #ffffff;
+    border: 1px solid var(--s-primary-hover, #004494);
+  }
+  .chat-header-avatar {
+    width: 64px; height: 64px; border-radius: 50%; object-fit: cover;
+    border: 3px solid var(--s-accent, #0056b3);
+    box-shadow: 0 0 14px var(--s-shadow, rgba(0,45,90,.18));
+    flex: 0 0 auto;
   }
 
   .btn-story:hover {
-    background: var(--s-tint, #e2e8f0);
-    color: var(--s-primary, #0056b3);
+    background: var(--s-primary-hover, #004494);
+    color: #ffffff;
   }
 
   .chat-frame-container {
@@ -115,7 +122,7 @@
     height: 72vh;
     min-height: 520px;
     max-height: 780px;
-    border: 1px solid var(--s-border-accent, #cbd5e1);
+    border: 2px solid var(--s-border-accent, #cbd5e1);
     border-radius: 14px;
     background: #ffffff;
     box-shadow: 0 8px 30px var(--s-shadow, rgba(0, 45, 90, 0.08));
@@ -225,6 +232,7 @@
 		</nav>
     <main class="chat-app-wrapper">
       <div class="chat-page-header">
+        <img class="chat-header-avatar" data-themed-avatar src="images/andrewvanek.jpg" alt="Andrew Van Ek" width="64" height="64">
         <div class="chat-header-info">
           <span class="chat-header-eyebrow">Google Cloud Run &bull; Vertex AI Discovery Engine</span>
           <h1>Dual-Brain Class &amp; Service Desk Bot</h1>

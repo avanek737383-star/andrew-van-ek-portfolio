@@ -4706,6 +4706,42 @@
 			});
 		}
 
+		// Themed headshot: Andrew's suit and tie follow the seasonal
+		// palette (green suit + red tie at Christmas, pink at Valentine's,
+		// royal blue + red for patriotic week, and so on). Every theme
+		// ships images/andrewvanek-<name>.jpg recolored from the original
+		// headshot with the face untouched; standard uses the original.
+		// Also pushes the active theme into the Class & Service Desk Bot
+		// iframe (Cloud Run) so its panel matches the page around it.
+		function syncThemedAvatar() {
+			if (!document.body) return;
+			var activeTheme = null;
+			for (var ai = 0; ai < ALL_SEASONAL_THEMES.length; ai++) {
+				if (document.body.classList.contains(ALL_SEASONAL_THEMES[ai])) {
+					activeTheme = ALL_SEASONAL_THEMES[ai].slice(0, -6);
+					break;
+				}
+			}
+			var src = "images/andrewvanek" + (activeTheme ? "-" + activeTheme : "") + ".jpg";
+			var avatars = document.querySelectorAll("img.headerimg, img[data-themed-avatar]");
+			for (var av = 0; av < avatars.length; av++) {
+				if (avatars[av].getAttribute("src") !== src) avatars[av].setAttribute("src", src);
+			}
+			var botFrame = document.getElementById("cloud-chat-iframe");
+			if (botFrame && botFrame.contentWindow) {
+				try {
+					botFrame.contentWindow.postMessage(
+						{ type: "portfolio-theme", theme: activeTheme || "standard" },
+						"https://personal-chat-162231318915.us-central1.run.app"
+					);
+				} catch (e) {}
+				if (!botFrame.__themeSyncBound) {
+					botFrame.__themeSyncBound = true;
+					botFrame.addEventListener("load", function () { syncThemedAvatar(); });
+				}
+			}
+		}
+
 		function showSeasonalToast(msg) {
 			if (suppressSeasonalToast) return;
 			if (document.documentElement.classList.contains("karaoke-standalone")) return;
@@ -5012,6 +5048,7 @@
 				} catch (e) {}
 				showSeasonalToast("✨ Seasonal theme turned off. Standard portfolio palette restored.");
 				syncThemedFavicon();
+				syncThemedAvatar();
 				return false;
 			}
 
@@ -5046,6 +5083,7 @@
 				showSeasonalToast("🎄 <strong>Christmas Mode Active!</strong> Evergreen navbar, berry red accents & navy snow. <em>(Shake a supported device or tap Secrets to turn off)</em>");
 			}
 			syncThemedFavicon();
+			syncThemedAvatar();
 			return true;
 		}
 
@@ -5103,8 +5141,9 @@
 		// keep it following the displayed theme: any class change on <html>
 		// or <body> re-syncs the icon, whichever path applied the theme.
 		syncThemedFavicon();
+		syncThemedAvatar();
 		if (window.MutationObserver) {
-			var faviconThemeObserver = new MutationObserver(function () { syncThemedFavicon(); });
+			var faviconThemeObserver = new MutationObserver(function () { syncThemedFavicon(); syncThemedAvatar(); });
 			faviconThemeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
 			if (document.body) faviconThemeObserver.observe(document.body, { attributes: true, attributeFilter: ["class"] });
 		}
@@ -5134,6 +5173,7 @@
 					startSeasonalParticles(name);
 				}
 				syncThemedFavicon();
+				syncThemedAvatar();
 				suppressSeasonalToast = false;
 			}
 
