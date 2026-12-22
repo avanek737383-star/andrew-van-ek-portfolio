@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T01:17:02+00:00",
-  "sourceHead": "3e4885f54f94324a8a620a47387746a33fdd195a",
-  "count": 2678,
+  "generatedAt": "2026-12-22T02:17:04+00:00",
+  "sourceHead": "ac6126ff6c39cc6be39666ebbd21a0a8b1de8c08",
+  "count": 2680,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ac6126ff6c39cc6be39666ebbd21a0a8b1de8c08",
+      "date": "2026-12-21T20:26:17-05:00",
+      "subject": "Porch Camera follow-up: tailnet-only v0.2.0 (b2efd06), SMS login dormant",
+      "category": "Feature"
+    },
+    {
+      "sha": "213cd416a919a7a4edd6204dbf65b4d2eb3d37d4",
+      "date": "2026-12-21T20:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "3e4885f54f94324a8a620a47387746a33fdd195a",
       "date": "2026-12-21T19:23:19-05:00",
