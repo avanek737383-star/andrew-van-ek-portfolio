@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T20:17:01+00:00",
-  "sourceHead": "a04645408b576e1d2991a586cb7e63e5871742a0",
-  "count": 2674,
+  "generatedAt": "2026-12-22T00:17:02+00:00",
+  "sourceHead": "4bcf16458dfeed2e67749a56dee6649523547a01",
+  "count": 2676,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "4bcf16458dfeed2e67749a56dee6649523547a01",
+      "date": "2026-12-21T19:12:33-05:00",
+      "subject": "Projects: add Porch Camera entry (v0.1.0, commit 0920a3c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6ebfcafcedc309b98cc0ae8faf7e4659ce332c00",
+      "date": "2026-12-21T15:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "a04645408b576e1d2991a586cb7e63e5871742a0",
       "date": "2026-12-21T14:17:54-05:00",
