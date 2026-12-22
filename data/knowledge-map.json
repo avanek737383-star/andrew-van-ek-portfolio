@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T13:55:58+00:00",
+  "generatedAt": "2026-12-22T15:08:53+00:00",
   "stats": {
-    "totalProjects": 178,
-    "totalNodes": 634,
-    "totalLinks": 1287,
+    "totalProjects": 179,
+    "totalNodes": 639,
+    "totalLinks": 1295,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "area-code-finder-title",
+      "name": "Area Code Finder \u2014 \u201cwhere is that number from?\u201d on a spinning globe",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 22, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew already had persistent globes on the dashboard \u2014 satellites, weather, Earth and Mars \u2014 and on December 22, 2026 he approved one more with a very specific job. A number shows up on the Scam Defense Dashboard, and the immediate question is where that number claims to be f...",
+      "tech": [
+        "3D Globe",
+        "NANP Data",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Paste anything phone-shaped",
+          "desc": "a full phone number, a bare area code, a city, or a state/province \u2014 the globe flies there and a card shows the region, its cities, and any ..."
+        },
+        {
+          "title": "The globe itself",
+          "desc": "pan and zoom a 3D Earth with United States, Canada, and Mexico state/province boundaries drawn in; country labels carry the far-out view, ar..."
+        },
+        {
+          "title": "Coverage, honestly labeled",
+          "desc": "486 NANP area codes in the dataset, 454 of them geographic and mapped across the United States, Canada, and the Caribbean; toll-free and oth..."
+        },
+        {
+          "title": "The data",
+          "desc": "the BlueRival/areacodes dataset (MIT licensed), itself sourced from NANPA, CNAC, and GeoNames \u2014 the numbering authorities\u2019 own records rathe..."
+        }
+      ],
+      "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "task-area-code-finder-title-0",
+      "name": "Paste anything phone-shaped",
+      "type": "task",
+      "parentProject": "Area Code Finder \u2014 \u201cwhere is that number from?\u201d on a spinning globe",
+      "parentId": "area-code-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a full phone number, a bare area code, a city, or a state/province \u2014 the globe flies there and a card shows the region, its cities, and any ...",
+      "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "task-area-code-finder-title-1",
+      "name": "The globe itself",
+      "type": "task",
+      "parentProject": "Area Code Finder \u2014 \u201cwhere is that number from?\u201d on a spinning globe",
+      "parentId": "area-code-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "pan and zoom a 3D Earth with United States, Canada, and Mexico state/province boundaries drawn in; country labels carry the far-out view, ar...",
+      "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "task-area-code-finder-title-2",
+      "name": "Coverage, honestly labeled",
+      "type": "task",
+      "parentProject": "Area Code Finder \u2014 \u201cwhere is that number from?\u201d on a spinning globe",
+      "parentId": "area-code-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "486 NANP area codes in the dataset, 454 of them geographic and mapped across the United States, Canada, and the Caribbean; toll-free and oth...",
+      "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "task-area-code-finder-title-3",
+      "name": "The data",
+      "type": "task",
+      "parentProject": "Area Code Finder \u2014 \u201cwhere is that number from?\u201d on a spinning globe",
+      "parentId": "area-code-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the BlueRival/areacodes dataset (MIT licensed), itself sourced from NANPA, CNAC, and GeoNames \u2014 the numbering authorities\u2019 own records rathe...",
+      "url": "projects.html#area-code-finder-title"
     },
     {
       "id": "roman-watch-face-title",
@@ -11153,6 +11239,54 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "area-code-finder-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "task-area-code-finder-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "task-area-code-finder-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "task-area-code-finder-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "task-area-code-finder-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "area-code-finder-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-homelab-infra",
       "target": "roman-watch-face-title",
