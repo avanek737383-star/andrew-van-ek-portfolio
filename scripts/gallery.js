@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 376 Workbench Captures across 6 Curated Categories
+ * - 377 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "porch-camera-sms-login-first-signin",
+        title: "Hi Andrew \u2014 The Porch Camera Page\u2019s First Live Sign-In \u2014 December 21, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-21/porch-camera-sms-login-first-signin.jpg",
+        thumb: "images/gallery/additions-2026-12-21/porch-camera-sms-login-first-signin-thumb.jpg",
+        downloadFilename: "porch-camera-sms-login-first-signin-2026-12-21.jpg",
+        tags: ["Porch Camera", "SMS login", "Twilio", "NUC", "allowlist", "no subscription"],
+        summary: "December 21, 2026, 7:20 PM: the Porch Camera page greeting Andrew by name after its first live sign-in \u2014 an allowlisted phone number, a six-digit code texted through the existing Twilio setup, and a 30-day session, with the live-feed placeholder standing in until the camera arrives. The project exists because a subscription doorbell was not the answer: a cheap plug-in Wi-Fi pan/tilt camera will stream locally to the NUC, and family members will reach the feed from a bookmarked page with an SMS code instead of a vendor app, a VPN install, or a monthly fee.",
+        sandboxObservation: "A phone screenshot cropped to the Porch Camera card: the title, a \u201cHi Andrew.\u201d greeting, a dashed placeholder reading \u201cLive feed coming soon \u2014 camera not installed yet,\u201d and a Sign out link on the dark page. The notification banner, login code, and phone chrome from the original screenshot are cropped out of the published copy.",
+        technicalBreakdown: "The sign-in flow is deliberately small: only allowlisted family numbers can request a code, and numbers not on the list receive the same generic response with no text sent, which closes off code-request abuse before it starts. Codes expire in ten minutes, allow five attempts, and are stored hashed; a successful sign-in sets a 30-day secure session cookie so checking the porch does not mean texting a code every time. The camera itself will stay on the home network with its internet access blocked, streaming over RTSP to the NUC, which serves the feed only after sign-in \u2014 the camera is a sensor, and the brains live in the house.",
+        defensePlaybook: ["Screenshot taken by Andrew December 21, 2026 at 7:20 PM on his phone, cropped to the Porch Camera card before publication.", "The login code, notification banner, and phone status bar visible in the original screenshot are cropped out; no codes, phone numbers, or network addresses appear in the published copy.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the published crop shows only the signed-in page card \u2014 no login codes, phone numbers, IP addresses, or credentials. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek set the requirements \u2014 no subscription, no vendor app, no VPN install for family \u2014 chose the camera, ordered it, and performed and photographed the first live sign-in. Muse (Meta) designed the SMS-login page, built and deployed the prototype on the NUC, and authored the gallery and maintenance entries."
+    },
 {
         id: "zoom-workplace-remove-readd",
         title: "Remove, Re-Add, Signed In \u2014 Zoom Workplace After the TPM Tantrum \u2014 December 21, 2026",
