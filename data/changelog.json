@@ -1,11 +1,143 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T14:17:02+00:00",
-  "sourceHead": "a85577534d9cd002dfee503a71a1318fd7f33f2e",
-  "count": 2693,
+  "generatedAt": "2026-12-22T15:17:02+00:00",
+  "sourceHead": "a60e5c60f7509f73f70d21dff2e15486ddd8f457",
+  "count": 2715,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "a60e5c60f7509f73f70d21dff2e15486ddd8f457",
+      "date": "2026-12-22T10:15:15-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1472 rendered (SCORE 745/723, EDM 755/749)",
+      "category": "Feature"
+    },
+    {
+      "sha": "03d8ebb2c1a624e0159d29555d8c086dbe5ebb13",
+      "date": "2026-12-22T10:13:14-05:00",
+      "subject": "AI File Indexer entry: stamp v1.3.3 (2aeda01)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3040cdfb739c40875db050ac2524577120e6d3e1",
+      "date": "2026-12-22T10:12:14-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1471 rendered (SCORE 745/723, EDM 755/748)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4db42d83df3ad1bd799d8c27c97dc0ffe3696e69",
+      "date": "2026-12-22T10:09:16-05:00",
+      "subject": "AI File Indexer stamp addendum: v1.3.2/af39b8f, locations dropdown + hint removed (Dec 22, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7a006641bebb0d55a743c50839c1c5c3ee990381",
+      "date": "2026-12-22T10:08:15-05:00",
+      "subject": "Area Code Finder: new In Progress entry (v1.0.0, 002e3e2), launcher card 41 follow-up (v1.0.40, 1fdf9d8), map node, maintenance 909",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3eaa21300a1259dd439ccb071a1e91227e2ef798",
+      "date": "2026-12-22T10:08:58-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1470 rendered (SCORE 745/723, EDM 755/747)",
+      "category": "Feature"
+    },
+    {
+      "sha": "49a23fc42b5b1f0df8506aafca901e0ecd020517",
+      "date": "2026-12-22T10:06:56-05:00",
+      "subject": "AI File Indexer follow-up: v1.3.0/v1.3.1 dedupe, centered layout, upload picker fix (Dec 22, 2026)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "f6a639cc9fb529d641cb19f56078f3e54f7a89f9",
+      "date": "2026-12-22T10:05:35-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1469 rendered (SCORE 745/723, EDM 755/746)",
+      "category": "Feature"
+    },
+    {
+      "sha": "19ee8156f2a2e05b46d76e4353376b8fd646320d",
+      "date": "2026-12-22T10:02:04-05:00",
+      "subject": "Scam Defense follow-up: office-greeting hold, never converse with a recording (Dec 22, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f55a904b2a4b1302e3bab72d5b46bf69a9927640",
+      "date": "2026-12-22T10:02:10-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1468 rendered (SCORE 745/723, EDM 755/745)",
+      "category": "Feature"
+    },
+    {
+      "sha": "60ad907fa421958864fde2ea5c4c1101886e89b0",
+      "date": "2026-12-22T09:57:35-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1467 rendered (SCORE 745/723, EDM 755/744)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ffd01fd45d9e73b68ae5c173baebfdef1a40063f",
+      "date": "2026-12-22T09:54:25-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1466 rendered (SCORE 745/723, EDM 755/743)",
+      "category": "Feature"
+    },
+    {
+      "sha": "537610f305370453850ec45ebb715fb8a65ac4a6",
+      "date": "2026-12-22T09:50:48-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1465 rendered (SCORE 745/723, EDM 755/742)",
+      "category": "Feature"
+    },
+    {
+      "sha": "79f9a4d02c0b593a0f6dab11d9aec9f0ae4c7631",
+      "date": "2026-12-22T09:47:20-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1464 rendered (SCORE 745/723, EDM 755/741)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6a312c7617b765e50e0caa88d4536ef99568146f",
+      "date": "2026-12-22T09:43:50-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1463 rendered (SCORE 745/723, EDM 755/740)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e4825ba64398bda590af6dbdd5312b3eaf0673e3",
+      "date": "2026-12-22T09:39:31-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1462 rendered (SCORE 745/723, EDM 755/739)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb8cc2e167bb21b3784bea8586f58cf892ca00b5",
+      "date": "2026-12-22T09:36:34-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1461 rendered (SCORE 745/723, EDM 755/738)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7fdfa27e87479933d7319fcb5851e8a2b7dda728",
+      "date": "2026-12-22T09:33:42-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1460 rendered (SCORE 745/723, EDM 755/737)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2169cec188511984cf004fb235c5bb6b9406c4bd",
+      "date": "2026-12-22T09:30:46-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1459 rendered (SCORE 745/723, EDM 755/736)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c85d70c1783f6117d70ea64c117c841254b338d1",
+      "date": "2026-12-22T09:27:46-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1458 rendered (SCORE 745/723, EDM 755/735)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1a4353aae590d371a893b658f3fac82a80a67f2a",
+      "date": "2026-12-22T09:24:44-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1457 rendered (SCORE 745/723, EDM 755/734)",
+      "category": "Feature"
+    },
+    {
+      "sha": "27323c5097fd1cf9ec0de4088c767916e570e87f",
+      "date": "2026-12-22T09:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "a85577534d9cd002dfee503a71a1318fd7f33f2e",
       "date": "2026-12-22T08:56:05-05:00",
