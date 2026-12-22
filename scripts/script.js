@@ -361,18 +361,22 @@
 		function setPhoneOpen(open) {
 			if (!phonePanel) return;
 			phonePanel.hidden = !open;
-			phoneToggle.hidden = open;
+			// The launcher never hides: the panel opens above the
+			// launcher row, so this same button stays visible and
+			// clicking it again closes the panel.
+			phoneToggle.hidden = false;
 			phoneToggle.setAttribute("aria-expanded", String(open));
 			if (open && narrowViewport.matches) {
 				setChatOpen(false, false);
 			}
-			if (chatToggle) chatToggle.hidden = open || !chatPanel.hidden;
 		}
 
 		function setChatOpen(open, shouldFocus) {
 			if (!chatPanel) return;
 			chatPanel.hidden = !open;
-			chatToggle.hidden = open;
+			// The launcher never hides (see setPhoneOpen): clicking
+			// "Ask Nemo" again closes the open chat.
+			chatToggle.hidden = false;
 			chatToggle.setAttribute("aria-expanded", String(open));
 			try {
 				localStorage.setItem(STORAGE_OPEN_KEY, String(open));
@@ -388,7 +392,6 @@
 					}, 150);
 				}
 			}
-			if (phoneToggle) phoneToggle.hidden = open || !phonePanel.hidden;
 		}
 
 		phoneToggle.addEventListener("click", function () {
@@ -463,6 +466,9 @@
 			if (availability === "offline") {
 				return "⏳ The PC that hosts Nemo is offline right now. Please check back later!";
 			}
+			if (availability === "vram") {
+				return "⏳ Nemo is paused while the PC's graphics memory is full with other work. This page checks automatically, and chat reopens on its own when space frees up.";
+			}
 			return "⏳ The PC is busy with other work right now, so Nemo can't answer. Please check back later!";
 		}
 
@@ -484,8 +490,20 @@
 				if (line) line.textContent = message;
 			});
 			if (chatBusy) chatBusy.hidden = !assistantBusy;
-			if (messages) messages.hidden = assistantBusy;
-			if (form) form.hidden = assistantBusy;
+			// Gated/busy: keep the conversation and composer visible
+			// but disabled, with the busy notice above them. Polling
+			// (checkAvailability) re-enables them automatically when
+			// the gateway reports room again -- no refresh needed.
+			if (messages) messages.hidden = false;
+			if (form) form.hidden = false;
+			if (input) {
+				input.disabled = assistantBusy;
+				input.placeholder = assistantBusy
+					? "Nemo is paused right now..."
+					: "Ask about Andrew...";
+			}
+			var sendButton = form ? form.querySelector("button") : null;
+			if (sendButton && !waiting) sendButton.disabled = assistantBusy;
 			if (chatNote) chatNote.hidden = assistantBusy;
 			if (phoneBusy) phoneBusy.hidden = !assistantBusy;
 			if (phoneBanner) phoneBanner.hidden = assistantBusy;
@@ -500,6 +518,8 @@
 					availability = "online";
 				} else if (data.status === "busy" && data.reason === "training") {
 					availability = "training";
+				} else if (data.status === "busy" && (data.reason === "vram-overflow" || data.reason === "cold-load-headroom" || data.reason === "gpu-busy")) {
+					availability = "vram";
 				} else if (data.status === "busy") {
 					availability = "busy";
 				} else {
@@ -624,7 +644,10 @@
 					body: JSON.stringify({ message: text })
 				});
 				var data = await response.json();
-				if (!response.ok) throw new Error(data.error || "The assistant is unavailable.");
+				if (!response.ok) {
+					if (response.status === 503) checkAvailability();
+					throw new Error(data.error || "The assistant is unavailable.");
+				}
 				renderMessage(pending, data.reply, "assistant", false);
 				recordMessage(data.reply, "assistant", false);
 				try { localStorage.removeItem(STORAGE_PENDING_KEY); } catch (e) {}
@@ -636,15 +659,15 @@
 				try { localStorage.removeItem(STORAGE_PENDING_KEY); } catch (e) {}
 			} finally {
 				waiting = false;
-				form.querySelector("button").disabled = false;
-				input.focus();
+				form.querySelector("button").disabled = assistantBusy;
+				if (!assistantBusy) input.focus();
 				messages.scrollTop = messages.scrollHeight;
 			}
 		}
 
 		form.addEventListener("submit", async function (event) {
 			event.preventDefault();
-			if (waiting) return;
+			if (waiting || assistantBusy) return;
 			var text = input.value.trim();
 			if (!text) return;
 
@@ -682,8 +705,14 @@
 		renderHistory();
 		checkPendingPrompt();
 		renderAvailability();
-		checkAvailability();
-		window.setInterval(checkAvailability, 30000);
+		// Poll for availability: every 10 seconds while gated/busy so
+		// the chat reopens promptly on its own, every 30 seconds while
+		// available.
+		(function pollAvailability() {
+			checkAvailability().then(function () {
+				window.setTimeout(pollAvailability, assistantBusy ? 10000 : 30000);
+			});
+		})();
 	}
 
 	function initHomeTelemetry() {

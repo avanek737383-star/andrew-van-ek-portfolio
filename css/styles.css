@@ -485,10 +485,10 @@ footer {
 .portfolio-chat-panel {
     position: absolute;
     right: 0;
-    bottom: 0;
+    bottom: calc(100% + 12px);
     display: flex;
     flex-direction: column;
-    max-height: calc(100dvh - 40px);
+    max-height: calc(100dvh - 110px);
     width: min(380px, calc(100vw - 30px));
     overflow: hidden;
     border: 1px solid #c9d5e2;
@@ -6646,10 +6646,12 @@ body.search-modal-open {
 .portfolio-phone-panel {
     position: absolute;
     left: 0;
-    bottom: 0;
+    /* Above the launcher row: the hotline button stays visible and
+       clickable while its panel is open (Dec 22, 2026). */
+    bottom: calc(100% + 12px);
     display: flex;
     flex-direction: column;
-    max-height: calc(100dvh - 40px);
+    max-height: calc(100dvh - 110px);
     width: min(420px, calc(100vw - 30px));
     overflow: hidden;
     border: 1px solid #1e293b;
@@ -6882,10 +6884,12 @@ body.search-modal-open {
 .portfolio-chat-panel {
     position: absolute;
     right: 0;
-    bottom: 0;
+    /* Above the launcher row: "Ask Nemo" stays visible and clickable
+       while the chat is open (Dec 22, 2026). */
+    bottom: calc(100% + 12px);
     display: flex;
     flex-direction: column;
-    max-height: calc(100dvh - 40px);
+    max-height: calc(100dvh - 110px);
     width: min(380px, calc(100vw - 30px));
     overflow: hidden;
     border: 1px solid #c9d5e2;
@@ -6969,9 +6973,10 @@ body.search-modal-open {
         position: fixed !important;
         left: 10px !important;
         right: 10px !important;
-        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        /* Clear of the launcher row so both buttons stay reachable. */
+        bottom: calc(max(12px, env(safe-area-inset-bottom)) + 60px) !important;
         width: auto !important;
-        max-height: calc(100dvh - 80px) !important;
+        max-height: calc(100dvh - 140px) !important;
         z-index: 10002 !important;
     }
 
@@ -7051,9 +7056,10 @@ body.search-modal-open {
         position: fixed !important;
         left: 10px !important;
         right: 10px !important;
-        bottom: max(10px, env(safe-area-inset-bottom)) !important;
+        /* Clear of the launcher row so both buttons stay reachable. */
+        bottom: calc(max(12px, env(safe-area-inset-bottom)) + 60px) !important;
         width: auto !important;
-        max-height: calc(100dvh - 80px) !important;
+        max-height: calc(100dvh - 140px) !important;
         z-index: 10002 !important;
     }
 }
@@ -10082,4 +10088,17 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .cockpit-odometer-card {
     border-color: var(--s-border-accent) !important;
     background: var(--s-tint) !important;
+}
+
+
+/* VRAM-gated chat composer (Dec 22, 2026): visible but disabled while
+   the gateway reports graphics-memory overflow; polling re-enables it. */
+.portfolio-chat-form textarea:disabled {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+.portfolio-chat-form button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
 }
