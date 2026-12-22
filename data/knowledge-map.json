@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T16:52:05+00:00",
+  "generatedAt": "2026-12-22T13:52:09+00:00",
   "stats": {
-    "totalProjects": 176,
-    "totalNodes": 624,
-    "totalLinks": 1272,
+    "totalProjects": 178,
+    "totalNodes": 634,
+    "totalLinks": 1287,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,177 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "roman-watch-face-title",
+      "name": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 22, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew wanted Roman numerals on his Apple Watch \u2014 not just any Roman numerals, but the old-style serif kind, like the Garamond/Baskerville dial he had just finished tuning on the Home Net Clock iPad (v1.3.8). A quick look through the Face Gallery turned up nothing, which raise...",
+      "tech": [
+        "watchOS",
+        "Typography",
+        "Exploration"
+      ],
+      "tasks": [
+        {
+          "title": "California, Numerals = Roman (tried December 22, 2026)",
+          "desc": "a full I-through-XII ring, full-screen or circular, with complications \u2014 and Andrew\u2019s verdict was precise: beautiful Roman numerals, but mod..."
+        },
+        {
+          "title": "Numerals Mono, Symbols = Roman",
+          "desc": "oversized digital time in Roman symbols. A statement piece rather than a dial, and not the traditional clock face Andrew wants on his wrist"
+        },
+        {
+          "title": "Typograph, Style = Classic + Symbols = Roman (next to try)",
+          "desc": "the closest built-in to the goal. Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that traditional feel, wi..."
+        },
+        {
+          "title": "Metropolitan",
+          "desc": "looks classic at a glance, but its numerals are Bauhaus sans-serif \u2014 a twentieth-century design school answer to a question Andrew is asking..."
+        }
+      ],
+      "url": "projects.html#roman-watch-face-title"
+    },
+    {
+      "id": "task-roman-watch-face-title-0",
+      "name": "California, Numerals = Roman (tried December 22, 2026)",
+      "type": "task",
+      "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
+      "parentId": "roman-watch-face-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a full I-through-XII ring, full-screen or circular, with complications \u2014 and Andrew\u2019s verdict was precise: beautiful Roman numerals, but mod...",
+      "url": "projects.html#roman-watch-face-title"
+    },
+    {
+      "id": "task-roman-watch-face-title-1",
+      "name": "Numerals Mono, Symbols = Roman",
+      "type": "task",
+      "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
+      "parentId": "roman-watch-face-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "oversized digital time in Roman symbols. A statement piece rather than a dial, and not the traditional clock face Andrew wants on his wrist",
+      "url": "projects.html#roman-watch-face-title"
+    },
+    {
+      "id": "task-roman-watch-face-title-2",
+      "name": "Typograph, Style = Classic + Symbols = Roman (next to try)",
+      "type": "task",
+      "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
+      "parentId": "roman-watch-face-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the closest built-in to the goal. Classic is Apple\u2019s serif-leaning type style, so its Roman numerals carry some of that traditional feel, wi...",
+      "url": "projects.html#roman-watch-face-title"
+    },
+    {
+      "id": "task-roman-watch-face-title-3",
+      "name": "Metropolitan",
+      "type": "task",
+      "parentProject": "Roman Watch Face \u2014 hunting old-style serif numerals for the Apple Watch",
+      "parentId": "roman-watch-face-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "looks classic at a glance, but its numerals are Bauhaus sans-serif \u2014 a twentieth-century design school answer to a question Andrew is asking...",
+      "url": "projects.html#roman-watch-face-title"
+    },
+    {
+      "id": "porch-camera-title",
+      "name": "Porch Camera \u2014 no subscription, no vendor app, just a texted code",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 21, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s mom wanted a porch camera but not a Ring subscription, and Andrew\u2019s answer was the family motto: engineer it ourselves. The design he settled on December 21, 2026 skips the doorbell swap entirely \u2014 a cheap plug-in WiFi pan/tilt camera inside a front window, angled off...",
+      "tech": [
+        "Python",
+        "Twilio SMS",
+        "RTSP",
+        "NUC"
+      ],
+      "tasks": [
+        {
+          "title": "The login is a texted code",
+          "desc": "family members open a bookmarked page, enter their phone number, and get a 6-digit SMS code. No app install, no VPN, no password to remember..."
+        },
+        {
+          "title": "Allowlist only",
+          "desc": "only pre-approved family numbers can request a code. Anyone else gets a generic response and no text is ever sent, which shuts down SMS-pump..."
+        },
+        {
+          "title": "Codes done properly",
+          "desc": "10-minute expiry, 5 attempts maximum, stored only as HMAC-SHA256 hashes, single use, with per-number, per-IP, and global daily rate limits a..."
+        },
+        {
+          "title": "Sessions that respect Mom",
+          "desc": "a 30-day HttpOnly Secure cookie means the code dance happens about once a month, not every package check; sessions are revocable per device"
+        }
+      ],
+      "url": "projects.html#porch-camera-title"
+    },
+    {
+      "id": "task-porch-camera-title-0",
+      "name": "The login is a texted code",
+      "type": "task",
+      "parentProject": "Porch Camera \u2014 no subscription, no vendor app, just a texted code",
+      "parentId": "porch-camera-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "family members open a bookmarked page, enter their phone number, and get a 6-digit SMS code. No app install, no VPN, no password to remember...",
+      "url": "projects.html#porch-camera-title"
+    },
+    {
+      "id": "task-porch-camera-title-1",
+      "name": "Allowlist only",
+      "type": "task",
+      "parentProject": "Porch Camera \u2014 no subscription, no vendor app, just a texted code",
+      "parentId": "porch-camera-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "only pre-approved family numbers can request a code. Anyone else gets a generic response and no text is ever sent, which shuts down SMS-pump...",
+      "url": "projects.html#porch-camera-title"
+    },
+    {
+      "id": "task-porch-camera-title-2",
+      "name": "Codes done properly",
+      "type": "task",
+      "parentProject": "Porch Camera \u2014 no subscription, no vendor app, just a texted code",
+      "parentId": "porch-camera-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "10-minute expiry, 5 attempts maximum, stored only as HMAC-SHA256 hashes, single use, with per-number, per-IP, and global daily rate limits a...",
+      "url": "projects.html#porch-camera-title"
+    },
+    {
+      "id": "task-porch-camera-title-3",
+      "name": "Sessions that respect Mom",
+      "type": "task",
+      "parentProject": "Porch Camera \u2014 no subscription, no vendor app, just a texted code",
+      "parentId": "porch-camera-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a 30-day HttpOnly Secure cookie means the code dance happens about once a month, not every package check; sessions are revocable per device",
+      "url": "projects.html#porch-camera-title"
     },
     {
       "id": "ai-file-indexer-title",
@@ -10982,6 +11153,96 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "roman-watch-face-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "roman-watch-face-title",
+      "target": "task-roman-watch-face-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "roman-watch-face-title",
+      "target": "task-roman-watch-face-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "roman-watch-face-title",
+      "target": "task-roman-watch-face-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "roman-watch-face-title",
+      "target": "task-roman-watch-face-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "roman-watch-face-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "porch-camera-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "task-porch-camera-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "task-porch-camera-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "task-porch-camera-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "task-porch-camera-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "porch-camera-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "ai-file-indexer-title",
