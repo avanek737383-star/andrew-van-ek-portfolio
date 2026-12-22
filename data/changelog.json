@@ -1,11 +1,155 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T16:17:02+00:00",
-  "sourceHead": "89217a149b4ec8f03ecd5958c911695b29987981",
-  "count": 2735,
+  "generatedAt": "2026-12-22T17:17:01+00:00",
+  "sourceHead": "b3c204720ac259b11891e18ddc6b032462b9f836",
+  "count": 2759,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b3c204720ac259b11891e18ddc6b032462b9f836",
+      "date": "2026-12-22T12:03:25-05:00",
+      "subject": "Maintenance 918: Class & Service Desk Bot admit-and-guess follow-up (ad7c2be/e166f1a)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f7496b90945a6c7ef63a4fdaaa1e3ab89cd22a06",
+      "date": "2026-12-22T11:56:26-05:00",
+      "subject": "AI File Indexer v1.4.0 follow-up: classify-before-upload, streamed progress, cancel/undo, ONETB-only search (e1b2595)",
+      "category": "Feature"
+    },
+    {
+      "sha": "47c15dfbd1014627f54f60b33d1b09a67a36f71b",
+      "date": "2026-12-22T11:52:44-05:00",
+      "subject": "Maintenance 917: class bot names its real backend, Vertex AI Search",
+      "category": "Local AI"
+    },
+    {
+      "sha": "8636751678cc400718df079b48b6a84934e2cd66",
+      "date": "2026-12-22T11:46:44-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1500 rendered (SCORE 745/745, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "75b1f0a744970b32c93c7dc81e5d5ede9d04299b",
+      "date": "2026-12-22T11:43:32-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1499 rendered (SCORE 745/744, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a0662b5f33d9d5e105668fa007f558e24604374a",
+      "date": "2026-12-22T11:42:05-05:00",
+      "subject": "Cache-bust script.js and styles.css for VRAM gate and launcher fixes (maintenance 915-916)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "9458a21189e3c3487d603d03efb5ebf81f246389",
+      "date": "2026-12-22T11:40:14-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1498 rendered (SCORE 745/743, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c3ae7523b840c47589c19e3cd7abb9cb35b57f46",
+      "date": "2026-12-22T11:38:18-05:00",
+      "subject": "VRAM-overflow chat gate with tandem FAH/Liquid operation; hotline and chat launchers never hide + maintenance entries 915-916",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "077eedf9314e224024f886f828f584a72242e720",
+      "date": "2026-12-22T11:38:39-05:00",
+      "subject": "AI File Indexer v1.3.4 follow-up: large match percent, truthful no-GPU-model status (1760848)",
+      "category": "Local AI"
+    },
+    {
+      "sha": "d36066d95031b996646690004da1e6aff7d91a23",
+      "date": "2026-12-22T11:38:32-05:00",
+      "subject": "Answer bot theme handshake; fix apostrophe syntax error breaking script.js",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2d2be37ca5b0967d1aca1c2237ac19aa8b929484",
+      "date": "2026-12-22T11:36:52-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1497 rendered (SCORE 745/742, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2d7fb617ee8e887d4b70a4019c263888b76185db",
+      "date": "2026-12-22T11:36:00-05:00",
+      "subject": "Bot page Project Story button text stays white on themed background",
+      "category": "Feature"
+    },
+    {
+      "sha": "9e21c7c3223e3c25a37f5a5a5e16947c170e8f17",
+      "date": "2026-12-22T11:34:31-05:00",
+      "subject": "Voice hotline labels name VanEk-1.5B; model routing audit maintenance entry",
+      "category": "Local AI"
+    },
+    {
+      "sha": "33ff7d1f77dcaa374d34e80e7027e6641f37d6f4",
+      "date": "2026-12-22T11:33:58-05:00",
+      "subject": "Sudoku project entry: Dec 22 GPU-sharing audit follow-up (f4d22135)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f4d22135ff1ac5514e6be96f3a017c613e8ff0bb",
+      "date": "2026-12-22T11:33:37-05:00",
+      "subject": "Sudoku: lock in zero server-VRAM invariant (no busy gate needed)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "2933822e7aad4d1ffd018e3a6ba7b3a91a8e5376",
+      "date": "2026-12-22T11:33:39-05:00",
+      "subject": "Project follow-up: bot seasonal theming and themed avatars",
+      "category": "Feature"
+    },
+    {
+      "sha": "8ba79129c42f2f43457a4a4d0f1f670b56a65fc2",
+      "date": "2026-12-22T11:32:27-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1496 rendered (SCORE 745/741, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0e9e778c37c7740323f4ac9367dd0d0f170de575",
+      "date": "2026-12-22T11:31:02-05:00",
+      "subject": "Bot gets its own themed robot avatar; VanEk-1.5B thinking indicator",
+      "category": "Feature"
+    },
+    {
+      "sha": "c6ee88fc92639d08032f31c4287a6e512dfe758a",
+      "date": "2026-12-22T11:28:26-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1495 rendered (SCORE 745/740, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "433595c27a917fd7e6761c08b25f53fbc72e1209",
+      "date": "2026-12-22T11:27:56-05:00",
+      "subject": "Theme Class & Service Desk Bot + themed headshot variants for every season",
+      "category": "Feature"
+    },
+    {
+      "sha": "8a6926600b49410fe27649fcff321adbf64c3cf7",
+      "date": "2026-12-22T11:24:41-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1494 rendered (SCORE 745/739, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b139434b84391933ea5539dfe2c34b6804185c7",
+      "date": "2026-12-22T11:21:09-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1493 rendered (SCORE 745/738, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e4fdb37c4ba501c61a9ea9ad575aeb369e023514",
+      "date": "2026-12-22T11:17:58-05:00",
+      "subject": "Update live Gemini song counts: 1500 created, 1492 rendered (SCORE 745/737, EDM 755/755)",
+      "category": "Feature"
+    },
+    {
+      "sha": "802c864caef12e685ea03934d1e26ee6a9896111",
+      "date": "2026-12-22T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "89217a149b4ec8f03ecd5958c911695b29987981",
       "date": "2026-12-22T11:14:40-05:00",
