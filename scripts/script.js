@@ -227,7 +227,7 @@
 	var STORAGE_KEY = "nemo_chat_history";
 	var STORAGE_OPEN_KEY = "nemo_chat_open";
 	var STORAGE_PENDING_KEY = "nemo_chat_pending";
-	var DEFAULT_WELCOME = "Hi! I'm Nemo, Andrew's local AI. Ask me about Andrew's experience, skills, or this local-AI project.";
+	var DEFAULT_WELCOME = "Hi! I'm Van Ek, Andrew's local AI. Ask me about Andrew's experience, skills, or this local-AI project.";
 
 	function createChat() {
 		// 1. Phone AI Voice Hotline Widget (Fixed Lower-Left on all screens)
@@ -239,14 +239,14 @@
 		// appearance; checkAvailability() below only drives the busy
 		// state shown inside the panels once opened.
 		phoneWrapper.innerHTML = [
-			'<button class="portfolio-phone-toggle" type="button" aria-expanded="false" aria-controls="portfolio-phone-panel" title="Call AI Telephone Hotline (+1 912-915-3851)" aria-label="Call Nemo AI Voice Hotline (+1 912-915-3851)">',
+			'<button class="portfolio-phone-toggle" type="button" aria-expanded="false" aria-controls="portfolio-phone-panel" title="Call AI Telephone Hotline (+1 912-915-3851)" aria-label="Call Van Ek AI Voice Hotline (+1 912-915-3851)">',
 			'  <span class="phone-toggle-icon" aria-hidden="true">📞</span>',
 			'  <span class="phone-toggle-label">+1 (912) 915-3851 · AI Hotline</span>',
 			'</button>',
 			'<section id="portfolio-phone-panel" class="portfolio-phone-panel" aria-label="Voice AI Telephone Hotline" hidden>',
 			'  <header class="portfolio-phone-header">',
 			'    <div class="phone-header-title">',
-			'      <strong>📞 Voice AI Hotline · Talk to Nemo</strong>',
+			'      <strong>📞 Voice AI Hotline · Talk to Van Ek</strong>',
 			'      <span>Direct telephony bridge to local VanEk-1.5B</span>',
 			'    </div>',
 			'    <div class="portfolio-chat-controls">',
@@ -255,7 +255,7 @@
 			'  </header>',
 			'  <div class="portfolio-phone-body">',
 			'    <div class="phone-busy-banner" role="status" hidden>',
-			'      <p class="availability-message">⏳ Checking whether Nemo is available right now...</p>',
+			'      <p class="availability-message">⏳ Checking whether Van Ek is available right now...</p>',
 			'    </div>',
 			'    <div class="phone-number-banner">',
 			'      <div class="phone-banner-digits">+1 (912) 915-3851</div>',
@@ -293,25 +293,25 @@
 		chatWrapper.id = "portfolio-chat";
 		chatWrapper.innerHTML = [
 			'<div class="chat-toggle-container">',
-			'  <button class="portfolio-chat-toggle" type="button" aria-expanded="false" aria-controls="portfolio-chat-panel" title="Chat with Nemo AI" aria-label="Chat with Nemo, Andrew\'s Local AI">',
+			'  <button class="portfolio-chat-toggle" type="button" aria-expanded="false" aria-controls="portfolio-chat-panel" title="Chat with Van Ek AI" aria-label="Chat with Van Ek, Andrew\'s Local AI">',
 			'    <span class="chat-toggle-icon" aria-hidden="true">🤖</span>',
-			'    <span class="chat-toggle-text" aria-hidden="true">Ask Nemo</span>',
+			'    <span class="chat-toggle-text" aria-hidden="true">Ask Van Ek</span>',
 			'  </button>',
 			'</div>',
 			'<div class="portfolio-chat-toast" role="status" aria-live="polite" hidden>',
-			'  <p class="chat-toast-message">⏳ Checking whether Nemo is available right now...</p>',
-			'  <button class="chat-toast-close" type="button" aria-label="Dismiss Nemo availability notice">&times;</button>',
+			'  <p class="chat-toast-message">⏳ Checking whether Van Ek is available right now...</p>',
+			'  <button class="chat-toast-close" type="button" aria-label="Dismiss Van Ek availability notice">&times;</button>',
 			'</div>',
 			'<section id="portfolio-chat-panel" class="portfolio-chat-panel" aria-label="Portfolio AI assistant" hidden>',
 			'  <header class="portfolio-chat-header">',
-			'    <div><strong>Nemo · Andrew\'s Local AI</strong><span>VanEk-1.5B · privately hosted</span></div>',
+			'    <div><strong>Van Ek · Andrew\'s Local AI</strong><span>VanEk-1.5B · privately hosted</span></div>',
 			'    <div class="portfolio-chat-controls">',
 			'      <button class="portfolio-chat-clear" type="button" aria-label="Clear chat" title="Clear chat history">Clear</button>',
 			'      <button class="portfolio-chat-close" type="button" aria-label="Close chat">&times;</button>',
 			'    </div>',
 			'  </header>',
 			'  <div class="portfolio-chat-busy" role="status" hidden>',
-			'    <p class="availability-message">⏳ Checking whether Nemo is available right now...</p>',
+			'    <p class="availability-message">⏳ Checking whether Van Ek is available right now...</p>',
 			'  </div>',
 			'  <div class="portfolio-chat-messages" role="log" aria-live="polite"></div>',
 			'  <form class="portfolio-chat-form">',
@@ -383,7 +383,7 @@
 			if (!chatPanel) return;
 			chatPanel.hidden = !open;
 			// The launcher never hides (see setPhoneOpen): clicking
-			// "Ask Nemo" again closes the open chat.
+			// "Ask Van Ek" again closes the open chat.
 			chatToggle.hidden = false;
 			chatToggle.setAttribute("aria-expanded", String(open));
 			try {
@@ -418,13 +418,13 @@
 			if (chatToast) chatToast.hidden = false;
 		}
 
-		// Andrew, Dec 22, 2026: clicking "Ask Nemo" must not open
-		// the full chat window just to say Nemo is checking/paused.
+		// Andrew, Dec 22, 2026: clicking "Ask Van Ek" must not open
+		// the full chat window just to say Van Ek is checking/paused.
 		// A small availability toast appears first; the full window
 		// expands only when the gateway reports the PC/model is
 		// actually available. While unavailable the toast stays
 		// small with the honest reason, and polling expands it
-		// automatically if Nemo comes back while it is showing.
+		// automatically if Van Ek comes back while it is showing.
 		async function requestChatOpen() {
 			setPhoneOpen(false);
 			toastWaiting = true;
@@ -503,7 +503,7 @@
 
 		function availabilityMessage() {
 			if (availability === "checking") {
-				return "⏳ Checking whether Nemo is available right now...";
+				return "⏳ Checking whether Van Ek is available right now...";
 			}
 			if (availability === "training") {
 				var text = "⏳ The PC is hard at work training a new model right now. Please check back later!";
@@ -513,12 +513,12 @@
 				return text;
 			}
 			if (availability === "offline") {
-				return "⏳ The PC that hosts Nemo is offline right now. Please check back later!";
+				return "⏳ The PC that hosts Van Ek is offline right now. Please check back later!";
 			}
 			if (availability === "vram") {
-				return "⏳ Nemo is paused while the PC's graphics memory is full with other work. This page checks automatically, and chat reopens on its own when space frees up.";
+				return "⏳ Van Ek is paused while the PC's graphics memory is full with other work. This page checks automatically, and chat reopens on its own when space frees up.";
 			}
-			return "⏳ The PC is busy with other work right now, so Nemo can't answer. Please check back later!";
+			return "⏳ The PC is busy with other work right now, so Van Ek can't answer. Please check back later!";
 		}
 
 		function renderAvailability() {
@@ -548,7 +548,7 @@
 			if (input) {
 				input.disabled = assistantBusy;
 				input.placeholder = assistantBusy
-					? "Nemo is paused right now..."
+					? "Van Ek is paused right now..."
 					: "Ask about Andrew...";
 			}
 			var sendButton = form ? form.querySelector("button") : null;
@@ -620,7 +620,7 @@
 			message.replaceChildren();
 			var sender = document.createElement("div");
 			sender.className = "chat-sender";
-			sender.textContent = role === "user" ? "You" : "Nemo";
+			sender.textContent = role === "user" ? "You" : "Van Ek";
 			message.appendChild(sender);
 
 			var content = document.createElement("div");
@@ -629,7 +629,7 @@
 			if (isPending) {
 				var thinking = document.createElement("div");
 				thinking.className = "chat-thinking";
-				thinking.innerHTML = '<span class="chat-thinking-label">Nemo is thinking</span><span class="chat-dots" aria-hidden="true"><span class="chat-dot"></span><span class="chat-dot"></span><span class="chat-dot"></span></span>';
+				thinking.innerHTML = '<span class="chat-thinking-label">Van Ek is thinking</span><span class="chat-dots" aria-hidden="true"><span class="chat-dot"></span><span class="chat-dot"></span><span class="chat-dot"></span></span>';
 				content.appendChild(thinking);
 			} else if (role !== "assistant") {
 				content.textContent = text;
@@ -811,7 +811,7 @@
 					var data = await res.json();
 					if (chatBtn) {
 						chatBtn.disabled = false;
-						chatBtn.textContent = "Chat with Nemo →";
+						chatBtn.textContent = "Chat with Van Ek →";
 						chatBtn.style.opacity = "";
 						chatBtn.style.cursor = "";
 					}
@@ -1015,10 +1015,10 @@
 			analogy: "A reliable two-lane paved road that comfortably handles 60 mph traffic for everyday driving over reasonable distances, perfect for standard peripherals and accessories.",
 			techFact: "Enhanced Category 5 twisted-pair cable rated up to 100 MHz, reliably delivering 1 Gbps Ethernet up to 100 meters."
 		},
-		"nemotron": {
-			title: "Local AI Language Model (Nemotron)",
-			analogy: "Having an expert technical assistant living locally in your own office who knows your entire resume by heart and answers immediately—without ever having to call an expensive outsourced call center that logs and records your conversations.",
-			techFact: "A 4-billion parameter language model running on local hardware (NVIDIA RTX GPU) using quantized neural network weights to perform private inference on-premise."
+		"vanek": {
+			title: "VanEk-1.5B, Andrew's Local AI Model",
+			analogy: "Like a shop assistant Andrew trained himself on his own notes: it lives on his own PC, knows his portfolio by heart, and answers without calling an outside service.",
+			techFact: "VanEk-1.5B is Andrew's own 1.5-billion-parameter fine-tune, served locally from his Windows PC through LM Studio; it powers the Ask Van Ek website chat and visitor voice calls. It is not NVIDIA Nemotron."
 		},
 		"quantization": {title: "Reduced-precision model weights", analogy: "Packing measurements into fewer digits saves space, but can lose information.", techFact: "Quantization can reduce memory and sometimes improve execution speed. Its quality and speed effects must be measured for the model, format, hardware, and task."},
 		"openrc": {

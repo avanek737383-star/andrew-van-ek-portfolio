@@ -1,4 +1,4 @@
-/* Nemo Sudoku Vision & Cognitive Reasoning Styles */
+/* Solver Sudoku Vision & Cognitive Reasoning Styles */
 
 .sudoku-container {
     max-width: 1180px;
@@ -223,8 +223,8 @@
     color: #ffffff;
 }
 
-/* Nemo Mind HUD (Current Thought Bubble) */
-.nemo-mind-bubble {
+/* Solver Mind HUD (Current Thought Bubble) */
+.solver-mind-bubble {
     background: #0f172a;
     border: 1px solid #1e293b;
     border-left: 4px solid #10b981;
@@ -239,18 +239,18 @@
     transition: all 0.25s ease;
 }
 
-.nemo-mind-bubble.highlight {
+.solver-mind-bubble.highlight {
     border-left-color: #38bdf8;
     background: #162032;
 }
 
-.nemo-mind-bubble.hover-paused {
+.solver-mind-bubble.hover-paused {
     border-left-color: #f59e0b !important;
     background: #1a2234;
     box-shadow: 0 0 14px rgba(245, 158, 11, 0.25);
 }
 
-.nemo-mind-bubble.hover-paused .nemo-mind-state::after {
+.solver-mind-bubble.hover-paused .solver-mind-state::after {
     content: " (PAUSED)";
     color: #f59e0b;
     font-size: 0.72rem;
@@ -258,7 +258,7 @@
     margin-left: 6px;
 }
 
-.nemo-avatar {
+.solver-avatar {
     width: 36px;
     height: 36px;
     border-radius: 50%;
@@ -271,11 +271,11 @@
     box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
 }
 
-.nemo-mind-content {
+.solver-mind-content {
     flex: 1;
 }
 
-.nemo-mind-header {
+.solver-mind-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -283,7 +283,7 @@
     margin-bottom: 4px;
 }
 
-.nemo-mind-name {
+.solver-mind-name {
     color: #38bdf8;
     font-size: 0.76rem;
     font-weight: 700;
@@ -291,7 +291,7 @@
     letter-spacing: 0.06em;
 }
 
-.nemo-mind-state {
+.solver-mind-state {
     color: #94a3b8;
     font-size: 0.72rem;
     font-family: monospace;
@@ -300,7 +300,7 @@
     border-radius: 4px;
 }
 
-.nemo-mind-text {
+.solver-mind-text {
     color: #f8fafc;
     font-size: 0.96rem;
     line-height: 1.5;
@@ -531,7 +531,7 @@
     min-width: 95px;
 }
 
-/* Nemo Thought Terminal */
+/* Solver Thought Terminal */
 .sudoku-terminal-card {
     background: #0f172a;
     border: 1px solid #1e293b;
@@ -777,18 +777,18 @@
     .sudoku-board-card {
         padding: 14px 10px;
     }
-    .nemo-mind-bubble {
+    .solver-mind-bubble {
         padding: 10px 12px;
         min-height: 56px;
         gap: 10px;
         margin-bottom: 12px;
     }
-    .nemo-avatar {
+    .solver-avatar {
         width: 32px;
         height: 32px;
         font-size: 1rem;
     }
-    .nemo-mind-text {
+    .solver-mind-text {
         font-size: 0.88rem;
         line-height: 1.4;
     }
@@ -900,11 +900,11 @@
 .sudoku-container .sudoku-sample-btn:hover { border-color: var(--sdk-accent); color: var(--sdk-accent); background: var(--sdk-tint); }
 .sudoku-container :is(.sudoku-sample-btn.active,.sudoku-tab-btn.active,.sudoku-btn-primary) { background: var(--sdk-accent); border-color: var(--sdk-accent); color: #fff; }
 .sudoku-container .sudoku-slider { accent-color: var(--sdk-accent); }
-.sudoku-container :is(.nemo-mind-bubble,.sudoku-terminal-card) { background: var(--s-dark-grad,#0f172a); border-color: var(--sdk-border); }
-.sudoku-container .nemo-mind-bubble { border-left-color: var(--sdk-bright); }
-.sudoku-container .nemo-avatar { background: var(--sdk-accent); }
-.sudoku-container .nemo-mind-name { color: var(--sdk-bright); }
-.sudoku-container :is(.nemo-mind-state,.nemo-mind-text,.terminal-header-title,.log-text,.spotlight-quote) { color: #f1f5f9; }
+.sudoku-container :is(.solver-mind-bubble,.sudoku-terminal-card) { background: var(--s-dark-grad,#0f172a); border-color: var(--sdk-border); }
+.sudoku-container .solver-mind-bubble { border-left-color: var(--sdk-bright); }
+.sudoku-container .solver-avatar { background: var(--sdk-accent); }
+.sudoku-container .solver-mind-name { color: var(--sdk-bright); }
+.sudoku-container :is(.solver-mind-state,.solver-mind-text,.terminal-header-title,.log-text,.spotlight-quote) { color: #f1f5f9; }
 .sudoku-container :is(.terminal-header,.terminal-metrics,.terminal-badge,.terminal-spotlight,.log-entry) { background: var(--sdk-panel); border-color: var(--sdk-border); }
 .sudoku-container .terminal-spotlight { border-left-color: var(--sdk-bright); }
 .sudoku-container :is(.spotlight-badge,.mobile-collapse-btn) { color: var(--sdk-bright); background: rgba(255,255,255,.1); border-color: var(--sdk-border); }

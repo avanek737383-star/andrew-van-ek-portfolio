@@ -18,7 +18,7 @@ assert.ok(js.includes('phoneToggle.setAttribute("aria-expanded", String(open))')
 assert.ok(js.includes('chatToggle.setAttribute("aria-expanded", String(open))'));
 // Clicking an open widget's launcher closes it (toggle on panel state).
 assert.ok(js.includes('setPhoneOpen(phonePanel.hidden)'));
-assert.ok(js.includes('requestChatOpen()'), 'Ask Nemo checks availability before expanding');
+assert.ok(js.includes('requestChatOpen()'), 'Ask Van Ek checks availability before expanding');
 
 // Panels offset above the launcher row on desktop and mobile; no
 // panel rule may anchor at bottom: 0 and cover the launchers.
@@ -48,5 +48,12 @@ assert.ok(js.includes("portfolio-chat-toast"), "small availability toast exists"
 assert.ok(js.includes("await checkAvailability()"), "fresh check before expanding");
 assert.ok(js.includes('hideChatToast();'), "toast hides on expand");
 assert.ok(css.includes(".portfolio-chat-toast[hidden]"), "toast hidden state styled");
+
+// Honest naming (Dec 22, 2026): VanEk-1.5B serves chat + visitor
+// hotline, so user-facing labels say Van Ek, never Nemo/Nemotron.
+assert.ok(js.includes('>Ask Van Ek</span>'), 'launcher says Ask Van Ek');
+assert.ok(js.includes('Talk to Van Ek'), 'hotline says Talk to Van Ek');
+assert.ok(!/\bNemo\b/.test(js), 'no user-facing Nemo left in script.js');
+assert.ok(!js.includes('"nemotron"'), 'stale Nemotron glossary entry removed');
 
 console.log('PASS: launchers never hide, panels clear the launcher row, VRAM-gated chat disables its composer and polls for recovery.');

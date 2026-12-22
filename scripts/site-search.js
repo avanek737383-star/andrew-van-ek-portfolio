@@ -558,7 +558,7 @@
         function renderSuggestions() {
             var suggestions = [
                 'Slax', 'XFS', 'Tailscale', 'DPMS', 'Night Light', 'Folding@home',
-                'Coin Predictor', 'exFAT', 'Cinnamon', 'Desk Clock', 'GVSU', 'Fishbeck', 'Nemo'
+                'Coin Predictor', 'exFAT', 'Cinnamon', 'Desk Clock', 'GVSU', 'Fishbeck', 'Van Ek'
             ];
             var html = [
                 '<div class="search-suggestions-box">',

@@ -1,11 +1,11 @@
 /**
- * Nemo Sudoku Vision & Cognitive Reasoning Engine
+ * Solver Sudoku Vision & Cognitive Reasoning Engine
  * Part of Andrew Van Ek's Portfolio (andrewtvanekportfolio.online)
  *
  * Features:
  * 1. Human-like template-based solver narration
  * 2. Side-by-side synchronized board & auto-scrolling thought stream
- * 3. Prominent Nemo Mind HUD speech bubble directly above the grid
+ * 3. Prominent Solver Mind HUD speech bubble directly above the grid
  * 4. Realistic thinking pace (Story 2.5s to Turbo)
  * 5. Procedural authentic puzzle styles + custom image upload
  */
@@ -228,9 +228,9 @@
         gridPanel = document.getElementById("grid-view-panel");
         scanPanel = document.getElementById("scan-view-panel");
 
-        mindBubble = document.getElementById("nemo-mind-bubble");
-        mindState = document.getElementById("nemo-mind-state");
-        mindText = document.getElementById("nemo-mind-text");
+        mindBubble = document.getElementById("solver-mind-bubble");
+        mindState = document.getElementById("solver-mind-state");
+        mindText = document.getElementById("solver-mind-text");
         spotlightEl = document.getElementById("terminal-spotlight");
         spotlightTag = document.getElementById("spotlight-tag");
         spotlightCoords = document.getElementById("spotlight-coords");
@@ -1179,7 +1179,7 @@
             entry.scrollIntoView({ behavior: "smooth", block: "nearest" });
         });
 
-        // Also update Nemo Mind Bubble directly above the grid
+        // Also update Solver Mind Bubble directly above the grid
         const cleanState = displayTag.toUpperCase();
         updateMindBubble(cleanState, message);
     }

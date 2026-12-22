@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:10:10+00:00",
+  "generatedAt": "2026-12-22T18:23:30+00:00",
   "stats": {
     "totalProjects": 179,
     "totalNodes": 639,
@@ -10950,7 +10950,7 @@
       "date": "October 15, 2026",
       "val": 16,
       "color": "#c084fc",
-      "summary": "I built the chatbot in the corner of this website to answer questions about my experience, skills, and projects. It now runs NVIDIA Nemotron 3 Nano 4B locally on my Windows PC through LM Studio. Visitor messages pass through my Alpine Linux Intel NUC and a private SSH connecti...",
+      "summary": "I built the chatbot in the corner of this website to answer questions about my experience, skills, and projects. It now runs VanEk-1.5B, my own fine-tuned model, locally on my Windows PC through LM Studio \u2014 which is why the launcher now says \u201cAsk Van Ek.\u201d Visitor messages pass...",
       "tech": [],
       "tasks": [],
       "url": "projects.html#local-ai-title"

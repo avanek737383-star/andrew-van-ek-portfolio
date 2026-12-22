@@ -3367,7 +3367,7 @@ nav.tablet-desktop > ul { flex-wrap: wrap; row-gap: 6px; }
     }
 }
 
-/* Mobile Ask Nemo floating fixes */
+/* Mobile Ask Van Ek floating fixes */
 .portfolio-chat {
     pointer-events: none !important;
 }
@@ -4693,7 +4693,7 @@ nav.tablet-desktop:has(.nav-item-dropdown:hover) .nav-item-dropdown:not(:hover):
         margin: 24px 0 0 0;
     }
 
-    /* Hide Nemo Sudoku teaser on mobile per user request */
+    /* Hide Van Ek Sudoku teaser on mobile per user request */
     .home-sudoku-teaser {
         display: none !important;
     }
@@ -6826,7 +6826,7 @@ body.search-modal-open {
     margin-bottom: 2px;
 }
 
-/* Right Dock: AI Chatbot (Nemo) */
+/* Right Dock: AI Chatbot (Van Ek) */
 .portfolio-chat {
     position: fixed;
     right: 20px;
@@ -6884,7 +6884,7 @@ body.search-modal-open {
 .portfolio-chat-panel {
     position: absolute;
     right: 0;
-    /* Above the launcher row: "Ask Nemo" stays visible and clickable
+    /* Above the launcher row: "Ask Van Ek" stays visible and clickable
        while the chat is open (Dec 22, 2026). */
     bottom: calc(100% + 12px);
     display: flex;
@@ -8350,7 +8350,7 @@ body.thanksgiving-theme .search-card-title a:hover {
     color: #d97706 !important;
 }
 
-/* Thanksgiving Ask Nemo AI Chat */
+/* Thanksgiving Ask Van Ek AI Chat */
 body.thanksgiving-theme .portfolio-chat-toggle {
     background: #b45309 !important;
     border: 1px solid #d97706 !important;
@@ -8510,7 +8510,7 @@ body.christmas-theme .search-card-title a:hover {
     color: #16a34a !important;
 }
 
-/* Christmas Ask Nemo AI Chat */
+/* Christmas Ask Van Ek AI Chat */
 body.christmas-theme .portfolio-chat-toggle {
     background: #15803d !important;
     border: 1px solid #22c55e !important;
@@ -8670,7 +8670,7 @@ body.valentines-theme .search-card-title a:hover {
     color: #e11d48 !important;
 }
 
-/* Valentine Ask Nemo AI Chat */
+/* Valentine Ask Van Ek AI Chat */
 body.valentines-theme .portfolio-chat-toggle {
     background: #e11d48 !important;
     border: 1px solid #fb7185 !important;
@@ -10027,7 +10027,7 @@ html.winter-theme {
     border-bottom-color: var(--s-accent-bright) !important;
 }
 
-/* Icon-only Nemo launcher, with its accessible name supplied by the button. */
+/* Icon-only Van Ek launcher, with its accessible name supplied by the button. */
 body .portfolio-chat-toggle { width: 48px; height: 48px; padding: 0; border-radius: 50%; }
 body .portfolio-chat-toggle .chat-toggle-icon { display: flex; align-items: center; justify-content: center; }
 
@@ -10059,7 +10059,7 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
 @media(min-width:1025px){nav.tablet-desktop .nav-dropdown-menu{max-height:calc(100dvh - 85px);overflow-y:auto;overscroll-behavior:contain}}
 .certification-list { grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); }
 
-/* Seasonal theming for the Nemo chat widget + bot page accents:
+/* Seasonal theming for the Van Ek chat widget + bot page accents:
    variable-driven so every seasonal palette (not just the original
    three) themes the widget header, toggle, panel, and send button. */
 :is(body.thanksgiving-theme, body.christmas-theme, body.valentines-theme, body.halloween-theme, body.stpatricks-theme, body.patriotic-theme, body.winter-theme) .portfolio-chat-header {
@@ -10103,7 +10103,7 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
     cursor: not-allowed;
 }
 
-/* Nemo availability toast (Dec 22, 2026): small popup first; the full
+/* Van Ek availability toast (Dec 22, 2026): small popup first; the full
    chat window expands only when the PC/model is actually available. */
 .portfolio-chat-toast {
     position: absolute;

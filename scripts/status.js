@@ -135,7 +135,7 @@
 			var modelName = data && data.model && data.model.name ? data.model.name : "the local model";
 
 			if (status === "online") {
-				setRow("chatbot", "up", "Working", "Ask Nemo is answering \u2014 " + modelName + " is loaded on the homelab PC.");
+				setRow("chatbot", "up", "Working", "Ask Van Ek is answering \u2014 " + modelName + " is loaded on the homelab PC.");
 				setRow("sms", "up", "Working", "Text +1 (912) 915-3851 and the AI answers.");
 				setRow("phone", "up", "Working", "Call +1 (912) 915-3851 and the voice AI answers.");
 				setRow("training", "idle", "Not running", "No training run is active \u2014 the GPU is serving the AI services.");
