@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T21:17:02+00:00",
-  "sourceHead": "cb39280ffa71c2a46be938a6137733fcf90ecbc8",
-  "count": 2798,
+  "generatedAt": "2026-12-22T22:17:02+00:00",
+  "sourceHead": "23868babbd94ae0ef615f5f344bd8ea6c2c9dfd8",
+  "count": 2805,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "23868babbd94ae0ef615f5f344bd8ea6c2c9dfd8",
+      "date": "2026-12-22T17:08:57-05:00",
+      "subject": "Restore ACF v1.1.0 follow-up clobbered by CG v1.0.43 reset; keep CG follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c12591cafadd55b8bdbfbd4bae530911e2aa9f4",
+      "date": "2026-12-22T17:08:38-05:00",
+      "subject": "Cloud Gaming follow-up: v1.0.43 reload-loop guard (4700620)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e9d2d4d7d82a5672ab071c9c7cd84818052aca9",
+      "date": "2026-12-22T17:08:01-05:00",
+      "subject": "Area Code Finder follow-up: v1.1.0 real NANP boundary shading",
+      "category": "Feature"
+    },
+    {
+      "sha": "7bba0c04df61334ecef87ed66bbcb36c2cea03bf",
+      "date": "2026-12-22T17:01:36-05:00",
+      "subject": "Area Code Finder follow-up: v1.0.3 shading + constant screen-size labels",
+      "category": "Feature"
+    },
+    {
+      "sha": "a886139617bd05fa5c9818a4879a574f7b666bcd",
+      "date": "2026-12-22T16:56:08-05:00",
+      "subject": "Area Code Finder follow-up: v1.0.2 label tiers by zoom",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c86e3ab4b6c5d28d53866e9c59367fde501fa44",
+      "date": "2026-12-22T16:54:57-05:00",
+      "subject": "Area Code Finder v1.0.1 + Service Launcher v1.0.41 follow-ups: synced loading bar, zoomed-out lag cuts",
+      "category": "Feature"
+    },
+    {
+      "sha": "264b3bfa20bc75a5be094aaa714e292827976ad7",
+      "date": "2026-12-22T16:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "cb39280ffa71c2a46be938a6137733fcf90ecbc8",
       "date": "2026-12-22T15:45:32-05:00",
