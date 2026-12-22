@@ -4727,6 +4727,11 @@
 			for (var av = 0; av < avatars.length; av++) {
 				if (avatars[av].getAttribute("src") !== src) avatars[av].setAttribute("src", src);
 			}
+			var botSrc = "images/bot-avatar-" + (activeTheme || "standard") + ".png";
+			var botAvatars = document.querySelectorAll("img[data-themed-bot-avatar]");
+			for (var ba = 0; ba < botAvatars.length; ba++) {
+				if (botAvatars[ba].getAttribute("src") !== botSrc) botAvatars[ba].setAttribute("src", botSrc);
+			}
 			var botFrame = document.getElementById("cloud-chat-iframe");
 			if (botFrame && botFrame.contentWindow) {
 				try {
