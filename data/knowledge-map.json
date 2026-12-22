@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T16:38:55+00:00",
+  "generatedAt": "2026-12-22T17:33:24+00:00",
   "stats": {
     "totalProjects": 179,
     "totalNodes": 639,
-    "totalLinks": 1296,
+    "totalLinks": 1297,
     "domains": 6,
     "techBridges": 10
   },
@@ -14440,6 +14440,12 @@
     {
       "source": "openpuff-tailnet-password-studio-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "openpuff-tailnet-password-studio-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
