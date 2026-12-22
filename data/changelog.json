@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T17:17:01+00:00",
-  "sourceHead": "b3c204720ac259b11891e18ddc6b032462b9f836",
-  "count": 2759,
+  "generatedAt": "2026-12-22T18:17:02+00:00",
+  "sourceHead": "46b6130600d32c7dad9a85d950cc7893380f573d",
+  "count": 2765,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "46b6130600d32c7dad9a85d950cc7893380f573d",
+      "date": "2026-12-22T13:16:02-05:00",
+      "subject": "Maintenance 921: Ask Nemo small availability popup first, expand only when available",
+      "category": "Local AI"
+    },
+    {
+      "sha": "d5d41466d095a0eca30a659dd73396712fd07355",
+      "date": "2026-12-22T13:10:41-05:00",
+      "subject": "Search index: Pickup15 gallery entry (pre-commit hook is worktree-unsafe)",
+      "category": "Feature"
+    },
+    {
+      "sha": "54cdcd3982877a5f28a83d365bf74890efc30b52",
+      "date": "2026-12-22T13:10:29-05:00",
+      "subject": "Maintenance 920: Pickup15 Codex audit card joins gallery as item 378",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7e1e0feaa017925e1a9d54086ebfdaa583868b72",
+      "date": "2026-12-22T12:58:55-05:00",
+      "subject": "Maintenance 919: hotline and Nemo panels mutually exclusive at every width",
+      "category": "Local AI"
+    },
+    {
+      "sha": "dd144a5051da3e90727b7b21d3b1be751bf31f29",
+      "date": "2026-12-22T12:33:38-05:00",
+      "subject": "Password Studio follow-up: tabs never generate, per-mode cache, busy cursor paints (bea94b5); project-entry-only, no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "28b88ce845516d1fe2de22dd57e64179a2237f21",
+      "date": "2026-12-22T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b3c204720ac259b11891e18ddc6b032462b9f836",
       "date": "2026-12-22T12:03:25-05:00",
