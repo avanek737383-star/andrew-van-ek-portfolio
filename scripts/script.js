@@ -269,7 +269,7 @@
 			'      <ol class="phone-tutorial-steps">',
 			'        <li><strong>Dial From Any Phone:</strong> Call from your mobile carrier, landline, or VoIP. No special app or user registration is required.</li>',
 			'        <li><strong>PIN-Free Instant Connection:</strong> Calls connect directly into Andrew\'s homelab Twilio PSTN gateway without prompting for a security code or PIN.</li>',
-			'        <li><strong>Speak Aloud Naturally:</strong> Twilio streams your audio with real-time speech transcription. The local PC GPU (VanEk-1.5B, Andrew's own fine-tune) generates general-purpose spoken answers and reads them aloud.</li>',
+			'        <li><strong>Speak Aloud Naturally:</strong> Twilio streams your audio with real-time speech transcription. The local PC GPU (VanEk-1.5B, Andrew&rsquo;s own fine-tune) generates general-purpose spoken answers and reads them aloud.</li>',
 			'        <li><strong>Hang Up When Finished:</strong> When you\'re done conversing, simply hang up your phone. No trigger phrases like &ldquo;goodbye&rdquo; or &ldquo;exit&rdquo; are needed.</li>',
 			'      </ol>',
 			'      <div class="phone-guardrails-box">',
@@ -4746,6 +4746,13 @@
 				}
 			}
 		}
+
+		// The embedded bot panel asks for the active theme once its
+		// listener is ready; answer with a fresh sync.
+		window.addEventListener("message", function (event) {
+			if (event.origin !== "https://personal-chat-162231318915.us-central1.run.app") return;
+			if (event.data && event.data.type === "portfolio-theme-request") syncThemedAvatar();
+		});
 
 		function showSeasonalToast(msg) {
 			if (suppressSeasonalToast) return;
