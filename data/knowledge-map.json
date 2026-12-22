@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T18:23:30+00:00",
+  "generatedAt": "2026-12-22T23:17:36+00:00",
   "stats": {
-    "totalProjects": 179,
-    "totalNodes": 639,
-    "totalLinks": 1297,
+    "totalProjects": 180,
+    "totalNodes": 644,
+    "totalLinks": 1309,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "always-available-migration-title",
+      "name": "Offshoring the Always-Available Services \u2014 Dan PC & NUC Take Over from the Mac",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 22, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Some of Andrew\u2019s services only existed while a Terminal window on his MacBook Air stayed open \u2014 close the lid, close the tab, or take the laptop to campus, and the service went with it. That is fine for a tool you run on purpose, but it is the wrong shape for services that sho...",
+      "tech": [
+        "Dan PC",
+        "NUC",
+        "Tailscale",
+        "Local AI"
+      ],
+      "tasks": [
+        {
+          "title": "No start/stop controls, on purpose",
+          "desc": "migrated services run as persistent system services on Dan PC or the NUC and come back on their own after reboots and crashes. The Mac-side ..."
+        },
+        {
+          "title": "Scam Defense Dashboard, Mac to Dan PC",
+          "desc": "now tailnet-only at fedora.taile72a68.ts.net:8520, with a fresh SSD in Dan underneath it. Its conversation model is Llama 3.2 3B (Q3_K_M qua..."
+        },
+        {
+          "title": "Password Studio, Mac to NUC",
+          "desc": "now at nucwol3-ssd.taile72a68.ts.net:8643 as a persistent OpenRC service whose auto-restart was proven by killing it and watching it return;..."
+        },
+        {
+          "title": "Jellyfin gets a proper front door",
+          "desc": "HTTPS via Tailscale Serve on port 8522, and its MyApps launcher opens a new Safari tab and un-minimizes the window instead of hunting for an..."
+        }
+      ],
+      "url": "projects.html#always-available-migration-title"
+    },
+    {
+      "id": "task-always-available-migration-title-0",
+      "name": "No start/stop controls, on purpose",
+      "type": "task",
+      "parentProject": "Offshoring the Always-Available Services \u2014 Dan PC & NUC Take Over from the Mac",
+      "parentId": "always-available-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "migrated services run as persistent system services on Dan PC or the NUC and come back on their own after reboots and crashes. The Mac-side ...",
+      "url": "projects.html#always-available-migration-title"
+    },
+    {
+      "id": "task-always-available-migration-title-1",
+      "name": "Scam Defense Dashboard, Mac to Dan PC",
+      "type": "task",
+      "parentProject": "Offshoring the Always-Available Services \u2014 Dan PC & NUC Take Over from the Mac",
+      "parentId": "always-available-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "now tailnet-only at fedora.taile72a68.ts.net:8520, with a fresh SSD in Dan underneath it. Its conversation model is Llama 3.2 3B (Q3_K_M qua...",
+      "url": "projects.html#always-available-migration-title"
+    },
+    {
+      "id": "task-always-available-migration-title-2",
+      "name": "Password Studio, Mac to NUC",
+      "type": "task",
+      "parentProject": "Offshoring the Always-Available Services \u2014 Dan PC & NUC Take Over from the Mac",
+      "parentId": "always-available-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "now at nucwol3-ssd.taile72a68.ts.net:8643 as a persistent OpenRC service whose auto-restart was proven by killing it and watching it return;...",
+      "url": "projects.html#always-available-migration-title"
+    },
+    {
+      "id": "task-always-available-migration-title-3",
+      "name": "Jellyfin gets a proper front door",
+      "type": "task",
+      "parentProject": "Offshoring the Always-Available Services \u2014 Dan PC & NUC Take Over from the Mac",
+      "parentId": "always-available-migration-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "HTTPS via Tailscale Serve on port 8522, and its MyApps launcher opens a new Safari tab and un-minimizes the window instead of hunting for an...",
+      "url": "projects.html#always-available-migration-title"
     },
     {
       "id": "area-code-finder-title",
@@ -11241,6 +11327,66 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "always-available-migration-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "task-always-available-migration-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "task-always-available-migration-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "task-always-available-migration-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "task-always-available-migration-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "area-code-finder-title",
       "type": "domain-project",
       "distance": 65
@@ -13797,6 +13943,12 @@
     },
     {
       "source": "myapps-dock-launchers-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "myapps-dock-launchers-title",
       "target": "tech-python-fastapi",
       "type": "project-tech",
       "distance": 85
@@ -13804,6 +13956,12 @@
     {
       "source": "myapps-dock-launchers-title",
       "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "myapps-dock-launchers-title",
+      "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
     },
