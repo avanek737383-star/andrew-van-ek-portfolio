@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 377 Workbench Captures across 6 Curated Categories
+ * - 378 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-pickup15-wreath-audit",
+        title: "Two Agents, One Wreath \u2014 The Pickup15 Audit Card \u2014 December 22, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-22/codex-pickup15-wreath-audit.jpg",
+        thumb: "images/gallery/additions-2026-12-22/codex-pickup15-wreath-audit-thumb.jpg",
+        downloadFilename: "codex-pickup15-wreath-audit-2026-12-22.jpg",
+        tags: ["Tales by the Tree", "Christmas movie", "Codex audit", "Muse review", "iterative development", "AI video"],
+        summary: "December 22, 2026: the audit card for Pickup15 of Tales by the Tree, Andrew\u2019s AI Christmas movie \u2014 three candidate wreath-hanging takes graded in the open. Muse called P15A an ACCEPT; Codex, auditing independently, called it FIXABLE and caught the late release and short final hold. Both agents agreed P15B was fixable and P15C was a reject. The disagreement is the point: one agent reviews, a second agent grades the review, and nothing gets promoted without Andrew. He later promoted P15A over the earlier P13B after seeing both verdicts.",
+        sandboxObservation: "A dark audit card titled Pickup15 wreath audit, listing P15A as Muse ACCEPT / Codex FIXABLE with timing notes, P15B as FIXABLE by both, and P15C as REJECT by both, with a small final-frame still of the wreath hanging on the blue door. A footer line reads: Nothing promoted without Andrew. Sampled frames only.",
+        technicalBreakdown: "The Christmas movie workflow is deliberately iterative: Muse reviews a generated take frame by frame, Codex audits the same take independently against strict criteria, and the two verdicts are compared before Andrew decides. In Pickup15 the split verdict on P15A \u2014 best take yet, but the wreath releases after the midpoint and the continuous arms-down hold is only about half a second \u2014 is exactly the kind of catch a single reviewer waves through. Keeping the disagreement visible, instead of averaging it away, is what makes the loop trustworthy.",
+        defensePlaybook: ["Audit card generated December 22, 2026 during the Pickup15 review; Andrew asked for it in the gallery the same afternoon.", "Checked before publication: no phone numbers, email addresses, IP addresses, or credentials appear in the card \u2014 only take names, timing notes, and a film still.", "EXIF stripped from the published copy and thumbnail."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the card shows only audit verdicts, timing notes, and a film still \u2014 no private contact details or network addresses. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the Christmas movie project, set the review-then-audit workflow, made the final promotion call, and asked for this card in the gallery. Muse (Meta) reviewed the takes and authored the gallery and maintenance entries; Codex (OpenAI) audited the takes independently and supplied the stricter verdicts."
+    },
 {
         id: "porch-camera-sms-login-first-signin",
         title: "Hi Andrew \u2014 The Porch Camera Page\u2019s First Live Sign-In \u2014 December 21, 2026",
