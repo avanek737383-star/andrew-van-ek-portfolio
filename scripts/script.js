@@ -351,12 +351,11 @@
 
 		var initialCheckDone = false;
 
-		// The two floating panels only exclude each other on small
-		// screens: at or below the site's 600px widget breakpoint (where
-		// the panels go full-width), opening one closes the other, as
-		// before. On wider screens they coexist -- opening the hotline
-		// never hides the chatbot, and vice versa.
-		var narrowViewport = window.matchMedia("(max-width: 600px)");
+		// The two floating panels are mutually exclusive at every
+		// viewport width (Andrew, Dec 22, 2026): opening the hotline
+		// closes the chatbot, and opening the chatbot closes the
+		// hotline. Clicking an open panel's own launcher still
+		// closes that panel.
 
 		function setPhoneOpen(open) {
 			if (!phonePanel) return;
@@ -366,7 +365,7 @@
 			// clicking it again closes the panel.
 			phoneToggle.hidden = false;
 			phoneToggle.setAttribute("aria-expanded", String(open));
-			if (open && narrowViewport.matches) {
+			if (open) {
 				setChatOpen(false, false);
 			}
 		}
@@ -382,9 +381,7 @@
 				localStorage.setItem(STORAGE_OPEN_KEY, String(open));
 			} catch (e) {}
 			if (open) {
-				if (narrowViewport.matches) {
-					setPhoneOpen(false);
-				}
+				setPhoneOpen(false);
 				messages.scrollTop = messages.scrollHeight;
 				if (shouldFocus && !assistantBusy) {
 					setTimeout(function () {

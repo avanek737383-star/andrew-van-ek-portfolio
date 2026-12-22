@@ -35,4 +35,11 @@ assert.ok(js.includes('assistantBusy ? 10000 : 30000'), 'faster polling while ga
 assert.ok(!js.includes('if (form) form.hidden = assistantBusy'),
   'gated chat keeps a visible disabled composer');
 
+
+// Mutual exclusion at every width (Dec 22, 2026): opening one panel
+// closes the other; no viewport-width gate may reintroduce coexistence.
+assert.ok(!js.includes("narrowViewport"), "panels must exclude each other at every width");
+assert.ok(/if \(open\) \{\s*setChatOpen\(false, false\);/.test(js), "opening hotline closes chat");
+assert.ok(/if \(open\) \{\s*setPhoneOpen\(false\);/.test(js), "opening chat closes hotline");
+
 console.log('PASS: launchers never hide, panels clear the launcher row, VRAM-gated chat disables its composer and polls for recovery.');
