@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T23:17:36+00:00",
+  "generatedAt": "2026-12-23T00:20:03+00:00",
   "stats": {
-    "totalProjects": 180,
-    "totalNodes": 644,
-    "totalLinks": 1309,
+    "totalProjects": 181,
+    "totalNodes": 649,
+    "totalLinks": 1316,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,93 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "dan-gaming-title",
+      "name": "Dan PC Gaming Rig \u2014 Better Than a Slow Switch, and Folding@home Fills the Gaps",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 22, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Dan PC, the $70 OptiPlex 9020, already works for a living \u2014 Jellyfin, the file indexer, the always-available services, and Folding@home in the gaps. On December 22, 2026 Andrew gave it an after-hours job too: a gaming rig. The comparison he set was his Switch, which is fine fo...",
+      "tech": [
+        "Dan PC",
+        "Fedora 45",
+        "Heroic",
+        "Cemu",
+        "Folding@home"
+      ],
+      "tasks": [
+        {
+          "title": "The hardware, honestly sized",
+          "desc": "Fedora 45 on an Intel i7-4770 with 12 GB of RAM and a GTX 1050 (2 GB), with 444 GB free. That is not a flagship gaming PC and this entry doe..."
+        },
+        {
+          "title": "Rocket League through Heroic",
+          "desc": "Heroic Games Launcher v2.22.4 (Flatpak) is installed for the free-to-play Epic version of Rocket League, roughly a 20 GB install, running th..."
+        },
+        {
+          "title": "Wii U games through Cemu",
+          "desc": "Cemu 2.6 (Flatpak, native Linux) is installed for Andrew\u2019s Wii U library, which lives on the ONETB storage mount \u2014 Mario Kart 8 (4.4 GB), Su..."
+        },
+        {
+          "title": "Visible where Andrew actually looks",
+          "desc": "Heroic and Cemu have desktop shortcut files, app-grid entries, and pinned GNOME dock favorites. Fedora\u2019s GNOME has no desktop-icons extensio..."
+        }
+      ],
+      "url": "projects.html#dan-gaming-title"
+    },
+    {
+      "id": "task-dan-gaming-title-0",
+      "name": "The hardware, honestly sized",
+      "type": "task",
+      "parentProject": "Dan PC Gaming Rig \u2014 Better Than a Slow Switch, and Folding@home Fills the Gaps",
+      "parentId": "dan-gaming-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Fedora 45 on an Intel i7-4770 with 12 GB of RAM and a GTX 1050 (2 GB), with 444 GB free. That is not a flagship gaming PC and this entry doe...",
+      "url": "projects.html#dan-gaming-title"
+    },
+    {
+      "id": "task-dan-gaming-title-1",
+      "name": "Rocket League through Heroic",
+      "type": "task",
+      "parentProject": "Dan PC Gaming Rig \u2014 Better Than a Slow Switch, and Folding@home Fills the Gaps",
+      "parentId": "dan-gaming-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Heroic Games Launcher v2.22.4 (Flatpak) is installed for the free-to-play Epic version of Rocket League, roughly a 20 GB install, running th...",
+      "url": "projects.html#dan-gaming-title"
+    },
+    {
+      "id": "task-dan-gaming-title-2",
+      "name": "Wii U games through Cemu",
+      "type": "task",
+      "parentProject": "Dan PC Gaming Rig \u2014 Better Than a Slow Switch, and Folding@home Fills the Gaps",
+      "parentId": "dan-gaming-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Cemu 2.6 (Flatpak, native Linux) is installed for Andrew\u2019s Wii U library, which lives on the ONETB storage mount \u2014 Mario Kart 8 (4.4 GB), Su...",
+      "url": "projects.html#dan-gaming-title"
+    },
+    {
+      "id": "task-dan-gaming-title-3",
+      "name": "Visible where Andrew actually looks",
+      "type": "task",
+      "parentProject": "Dan PC Gaming Rig \u2014 Better Than a Slow Switch, and Folding@home Fills the Gaps",
+      "parentId": "dan-gaming-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Heroic and Cemu have desktop shortcut files, app-grid entries, and pinned GNOME dock favorites. Fedora\u2019s GNOME has no desktop-icons extensio...",
+      "url": "projects.html#dan-gaming-title"
     },
     {
       "id": "always-available-migration-title",
@@ -11325,6 +11412,48 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "dan-gaming-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "task-dan-gaming-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "task-dan-gaming-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "task-dan-gaming-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "task-dan-gaming-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "dan-gaming-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "always-available-migration-title",
