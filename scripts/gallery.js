@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 379 Workbench Captures across 6 Curated Categories
+ * - 380 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "scam-defense-dashboard-vram-lifecycle",
+        title: "Proof of the Lifecycle \u2014 VRAM Load, Plateau, Unload, Folding Resumes \u2014 December 22, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-22/scam-defense-dashboard-vram-lifecycle.jpg",
+        thumb: "images/gallery/additions-2026-12-22/scam-defense-dashboard-vram-lifecycle-thumb.jpg",
+        downloadFilename: "scam-defense-dashboard-vram-lifecycle-2026-12-22.jpg",
+        tags: ["Scam Defense Dashboard", "Dan PC", "VRAM graph", "Llama 3.2 3B", "GTX 1050", "Folding@home", "idle unload", "redacted"],
+        summary: "December 22, 2026, 7:42 PM: the companion proof to the previous capture. Florence \u00b7 Flo has finished leaving her voicemail, the call is complete, and the desktop VRAM graph tells the whole lifecycle in one trace \u2014 flat idle, a clean plateau while the local Llama 3.2 3B persona model was loaded for the call, then back down to 104 of 2,048 MiB (5%) after the five-minute idle unload, with the GPU at 88% because Folding@home has already reclaimed it. Load on dial, plateau through the call, unload on timeout, folding fills the gap: exactly the always-available shape Andrew asked for, visible at a glance.",
+        sandboxObservation: "Safari on the Mac showing the dashboard at its Dan PC tailnet address after the call: the VRAM card top-right reading 104 / 2,048 MiB at 5% with GPU at 88%, the trace showing idle, plateau, and drop back to idle; Florence \u00b7 Flo (US) with \u201cFlorence finished speaking; call completed,\u201d the voicemail transcript below, and the Case Carousel and Recycle Bin at the bottom. The private callback number, the persona street address in the transcript, and the case target number are covered by solid redaction bars before publication.",
+        technicalBreakdown: "The dashboard runs always-available on Dan PC with no start or stop controls; the persona model loads on dial preflight, never on page view, and unloads after five idle minutes so Folding@home resumes on the 2 GB GTX 1050. Sixty minutes of server-side VRAM history at five-second sampling makes the full cycle \u2014 spike, plateau, drop, folding resume \u2014 readable in a single frame, which is why Andrew wanted this capture public despite the sensitive transcript: the important parts are redacted, the proof is not.",
+        defensePlaybook: ["Screenshot taken by Andrew December 22, 2026 at 7:42 PM EST; published the same evening at his direction with redactions.", "Solid redaction bars cover the private callback number and persona street address in the voicemail transcript, plus the case target number; verified unreadable at pixel level in the published file.", "EXIF, XMP, and ICC metadata stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Redacted before publication: the private callback number, the persona street address, and the case target number are covered by solid bars and unreadable in the published image and thumbnail. No persona surname, credentials, or personal number appears. EXIF stripped.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the always-available migration and desktop VRAM graph, ran the call, took the screenshot, and called for it in the gallery with redactions. Muse (Meta) built the graph and idle-unload lifecycle, redacted the sensitive transcript details, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "scam-defense-dashboard-vram-graph",
         title: "The Model Loads When He Dials \u2014 Scam Defense Dashboard VRAM Graph on Dan PC \u2014 December 22, 2026",
