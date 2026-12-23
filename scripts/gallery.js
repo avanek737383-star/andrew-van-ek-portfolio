@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 383 Workbench Captures across 6 Curated Categories
+ * - 384 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "red-wii-teardown",
+        title: "Red Wii, Before the Pry \u2014 Hidden Screws First \u2014 December 23, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/red-wii-teardown.jpg",
+        thumb: "images/gallery/additions-2026-12-23/red-wii-teardown-thumb.jpg",
+        downloadFilename: "red-wii-teardown-2026-12-23.jpg",
+        tags: ["red Wii", "Wii teardown", "Nintendo", "triwing screws", "hardware repair", "retro console"],
+        summary: "December 23, 2026: the red Wii on the bench before teardown, glossy shell still closed and the front vents showing their dust. Andrew asked whether the next step was gently prying the shell away and whether Nintendo hid any screws \u2014 including under the little side covers visible at the shell edges. They did: triwing and Phillips screws hide under rubber feet, stickers, and those side/front covers, so the covers and screws come out first and the shell lifts after. Prying first is how red plastic clips crack. This capture is the before shot, not an opened console.",
+        sandboxObservation: "A glossy red Nintendo Wii photographed from above at an angle on a dark desk, front disc slot and power/reset buttons facing the camera, dusty vent slots along the front edge, and small rectangular screw covers visible at the corners and side edges of the shell. No serial label is visible in this frame.",
+        technicalBreakdown: "The Wii shell is a screw-first design wearing a clip-together costume. The fasteners are deliberately concealed \u2014 triwing screws under the rubber feet and stickers, Phillips screws around the front faceplate, and more under the small covers along the side edges Andrew pointed at \u2014 so the correct sequence is covers off, screws out (kept in order, they are not all the same length), faceplate released, then the top shell lifts without force. Any resistance while lifting means a missed screw, not a clip that needs a harder pry.",
+        defensePlaybook: ["Photo taken by Andrew December 23, 2026 as teardown began; he asked for it in the gallery the same day.", "Checked before publication: no serial number is visible in this frame, so nothing needed blurring; the serial label on the console rear is not shown.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no serial number, address, or credential appears in the frame. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek owns the red Wii, started the teardown, took the photo, and asked for it in the gallery. Muse (Meta) identified the hidden-screw sequence, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "arthur-scam-bait-contact",
         title: "Arthur, Scam Bait — The Contact Card — December 23, 2026",
