@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T00:20:03+00:00",
+  "generatedAt": "2026-12-23T00:29:20+00:00",
   "stats": {
     "totalProjects": 181,
     "totalNodes": 649,
-    "totalLinks": 1316,
+    "totalLinks": 1317,
     "domains": 6,
     "techBridges": 10
   },
@@ -11505,6 +11505,12 @@
     {
       "source": "always-available-migration-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "always-available-migration-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
