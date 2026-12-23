@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T00:44:26+00:00",
+  "generatedAt": "2026-12-23T01:10:02+00:00",
   "stats": {
-    "totalProjects": 181,
-    "totalNodes": 649,
-    "totalLinks": 1317,
+    "totalProjects": 182,
+    "totalNodes": 654,
+    "totalLinks": 1323,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,92 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "drive-wholeness-audit-title",
+      "name": "ONEFIVE Is Master \u2014 The ONETB Wholeness Audit",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 22, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s two big storage drives have one rule: ONEFIVE is the master, ONETB is the mirror. On December 22, 2026 that rule got its enforcement project. While the Dan PC gaming rig was filling in its Cemu Wii U library from ONETB, the Super Smash Bros. .wua copy turned out to be...",
+      "tech": [
+        "Data Integrity",
+        "ONEFIVE",
+        "ONETB",
+        "Python"
+      ],
+      "tasks": [
+        {
+          "title": "The trigger, honestly flagged",
+          "desc": "the Smash .wua on ONETB is not counted as working and does not join the Cemu library until a whole copy replaces it. One hollow file found b..."
+        },
+        {
+          "title": "ONEFIVE is master",
+          "desc": "when the drives disagree, ONEFIVE wins. The audit never \u201cfixes\u201d the master from the mirror, and anything extra on ONETB is reported for Andr..."
+        },
+        {
+          "title": "The method, cheapest proof first",
+          "desc": "inventory both drives (path and size), diff the inventories for missing and size-mismatched files, inspect the tail of every suspect \u2014 a lon..."
+        },
+        {
+          "title": "Movies are wholeness-only",
+          "desc": "the ONETB movies shelf is excluded from re-copying and gets a wholeness check instead \u2014 present, full size, real tail. Movies are re-downloa..."
+        }
+      ],
+      "url": "projects.html#drive-wholeness-audit-title"
+    },
+    {
+      "id": "task-drive-wholeness-audit-title-0",
+      "name": "The trigger, honestly flagged",
+      "type": "task",
+      "parentProject": "ONEFIVE Is Master \u2014 The ONETB Wholeness Audit",
+      "parentId": "drive-wholeness-audit-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the Smash .wua on ONETB is not counted as working and does not join the Cemu library until a whole copy replaces it. One hollow file found b...",
+      "url": "projects.html#drive-wholeness-audit-title"
+    },
+    {
+      "id": "task-drive-wholeness-audit-title-1",
+      "name": "ONEFIVE is master",
+      "type": "task",
+      "parentProject": "ONEFIVE Is Master \u2014 The ONETB Wholeness Audit",
+      "parentId": "drive-wholeness-audit-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "when the drives disagree, ONEFIVE wins. The audit never \u201cfixes\u201d the master from the mirror, and anything extra on ONETB is reported for Andr...",
+      "url": "projects.html#drive-wholeness-audit-title"
+    },
+    {
+      "id": "task-drive-wholeness-audit-title-2",
+      "name": "The method, cheapest proof first",
+      "type": "task",
+      "parentProject": "ONEFIVE Is Master \u2014 The ONETB Wholeness Audit",
+      "parentId": "drive-wholeness-audit-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "inventory both drives (path and size), diff the inventories for missing and size-mismatched files, inspect the tail of every suspect \u2014 a lon...",
+      "url": "projects.html#drive-wholeness-audit-title"
+    },
+    {
+      "id": "task-drive-wholeness-audit-title-3",
+      "name": "Movies are wholeness-only",
+      "type": "task",
+      "parentProject": "ONEFIVE Is Master \u2014 The ONETB Wholeness Audit",
+      "parentId": "drive-wholeness-audit-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the ONETB movies shelf is excluded from re-copying and gets a wholeness check instead \u2014 present, full size, real tail. Movies are re-downloa...",
+      "url": "projects.html#drive-wholeness-audit-title"
     },
     {
       "id": "dan-gaming-title",
@@ -11412,6 +11498,42 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "drive-wholeness-audit-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "task-drive-wholeness-audit-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "task-drive-wholeness-audit-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "task-drive-wholeness-audit-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "task-drive-wholeness-audit-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-homelab-infra",
       "target": "dan-gaming-title",
