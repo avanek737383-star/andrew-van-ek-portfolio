@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T20:17:02+00:00",
-  "sourceHead": "29b68e4cba92f18ff73462eed3362ff7f52a29bc",
-  "count": 2944,
+  "generatedAt": "2026-12-23T22:17:02+00:00",
+  "sourceHead": "958b43d1cc7783115c9b28a19e942f5e667013e9",
+  "count": 2956,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "958b43d1cc7783115c9b28a19e942f5e667013e9",
+      "date": "2026-12-23T17:01:05-05:00",
+      "subject": "Gallery 386: VLC Santa cone Easter egg spotted on XP",
+      "category": "Feature"
+    },
+    {
+      "sha": "2208af28049118dee7daaf17f6bccb0655ee93ea",
+      "date": "2026-12-23T16:57:43-05:00",
+      "subject": "Update live Gemini song counts: 1616 created, 1616 rendered (SCORE 803/803, EDM 813/813)",
+      "category": "Feature"
+    },
+    {
+      "sha": "265aade461e63e51c2cb9acd918fdb9815cb1418",
+      "date": "2026-12-23T16:54:07-05:00",
+      "subject": "Update live Gemini song counts: 1616 created, 1615 rendered (SCORE 803/802, EDM 813/813)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3fe12bc4ddfb470cd1c3e0e604754fd342806d2a",
+      "date": "2026-12-23T16:51:04-05:00",
+      "subject": "Gallery 385: red Wii triwing screw found under the side cover",
+      "category": "Feature"
+    },
+    {
+      "sha": "8ca687c7d2271e631197f4c2b88b04b26e9b43a5",
+      "date": "2026-12-23T16:50:30-05:00",
+      "subject": "Update live Gemini song counts: 1616 created, 1614 rendered (SCORE 803/801, EDM 813/813)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2028d3e4cc2e0a80903f46a902376d021a18dddf",
+      "date": "2026-12-23T16:47:33-05:00",
+      "subject": "Update live Gemini song counts: 1616 created, 1613 rendered (SCORE 803/801, EDM 813/812)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c9f85e942a8d3e354b39e78fb5d78efa6ade952",
+      "date": "2026-12-23T16:46:52-05:00",
+      "subject": "Gallery 384: red Wii teardown before shot, hidden screws first",
+      "category": "Feature"
+    },
+    {
+      "sha": "e3cf146ac9ac6514ca2c20f1b58bc69d3279916e",
+      "date": "2026-12-23T16:44:43-05:00",
+      "subject": "Update live Gemini song counts: 1616 created, 1612 rendered (SCORE 803/801, EDM 813/811)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fe45d51e088661ea080508068fbf6816bc304a6c",
+      "date": "2026-12-23T16:43:14-05:00",
+      "subject": "Scam Defense v0.3.4 follow-up: inbound silence VRAM fit (2f08070)",
+      "category": "Feature"
+    },
+    {
+      "sha": "80d06ed4498f0063be4243754d03e781020731c0",
+      "date": "2026-12-23T16:40:35-05:00",
+      "subject": "Scam Defense v0.3.3 follow-up: inbound persona matching (117f0ab)",
+      "category": "Feature"
+    },
+    {
+      "sha": "63c4cc2363bd9a6dce10663c332a1527ffe53035",
+      "date": "2026-12-23T16:35:48-05:00",
+      "subject": "Gallery 383: Arthur Scam Bait contact card, phone blurred (maintenance 932)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6a7917b75c96711efef580c0d626c5b35db1b332",
+      "date": "2026-12-23T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "29b68e4cba92f18ff73462eed3362ff7f52a29bc",
       "date": "2026-12-23T14:17:58-05:00",
