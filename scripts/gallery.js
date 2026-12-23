@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 385 Workbench Captures across 6 Curated Categories
+ * - 386 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "vlc-santa-cone-xp",
+        title: "Bro, VLC Easter Egg \u2014 The Santa Cone on XP \u2014 December 23, 2026",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/vlc-santa-cone-xp.jpg",
+        thumb: "images/gallery/additions-2026-12-23/vlc-santa-cone-xp-thumb.jpg",
+        downloadFilename: "vlc-santa-cone-xp-2026-12-23.jpg",
+        tags: ["VLC", "Santa cone", "Easter egg", "Windows XP", "retro OS", "Christmas"],
+        summary: "December 23, 2026: Andrew spotted VLC\u2019s Christmas Easter egg on the XP machine \u2014 the famous traffic cone wearing a Santa hat, glowing through the orange-washed photo, with a whole column of little cones marching down the right edge of the screen. His verdict: \u201cBro Vlc Easter egg! For gallery on XP.\u201d Some software just quietly knows what week it is.",
+        sandboxObservation: "A phone photo of a screen washed in orange light: center frame, the VLC traffic cone wearing a fuzzy Santa hat; down the right edge, a vertical column of smaller VLC cones in a file or playlist view. The hat is the whole point of the frame.",
+        technicalBreakdown: "VLC has carried this seasonal touch for years: around Christmas the cone in the player window puts on a Santa hat, no setting to enable and nothing to install \u2014 it is simply date-aware. Seeing it on Windows XP, an operating system old enough to be retro in its own right, makes the capture a double time capsule: a current player keeping a holiday tradition alive on a classic OS.",
+        defensePlaybook: ["Photo taken by Andrew December 23, 2026 on the XP machine; he called for it in the gallery the same day.", "Checked before publication: no serial number, address, credential, or personal file name is legible in the frame.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: nothing personal is legible in the frame. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek spotted the Santa cone on XP, took the photo, and called for it in the gallery. Muse (Meta) stripped metadata and authored the gallery and maintenance entries."
+    },
 {
         id: "red-wii-triwing",
         title: "And Yup, Triwing \u2014 Nintendo Hid It Under the Cover \u2014 December 23, 2026",
