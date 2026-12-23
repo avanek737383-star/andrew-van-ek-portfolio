@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T14:17:02+00:00",
-  "sourceHead": "f6e1444b4e81d0fd033b08e62ba4f1fa4c035f39",
-  "count": 2925,
+  "generatedAt": "2026-12-23T15:17:02+00:00",
+  "sourceHead": "3d0c8a63a13c3d55562a2788f73ec4bc9a91e91d",
+  "count": 2931,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "3d0c8a63a13c3d55562a2788f73ec4bc9a91e91d",
+      "date": "2026-12-23T09:43:28-05:00",
+      "subject": "Search index rebuild from clean tree (1563 items; pre-commit hook worktree issue)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8a7be8fd22508318a1b95c8c3b877808f17a5e71",
+      "date": "2026-12-23T09:43:05-05:00",
+      "subject": "Currency Finder project entry (3b279ad) + launcher card 45; search index + 3D knowledge map rebuilt (183 projects)",
+      "category": "Feature"
+    },
+    {
+      "sha": "179856c6ae523b94e124ab9d178ca93324f98d64",
+      "date": "2026-12-23T09:40:28-05:00",
+      "subject": "Service Launcher v1.0.45 follow-up: search bar, centered online count and legend (01aed6e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0d3c4e680b9b99771ca199be62d2f58202adfa86",
+      "date": "2026-12-23T09:31:01-05:00",
+      "subject": "Service Launcher v1.0.44 follow-up: Refresh button removed, pull-to-refresh only (161f373)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "0e9a7431d7eb6e8631c917705317ff6f87446e57",
+      "date": "2026-12-23T09:28:32-05:00",
+      "subject": "Speedometer HUD v1.1.3 (8c174d2) + Area Code Finder v1.3.0 (b1ba521) follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "e7ee5ce8df5bdedbd0a28dacab648a4b5deb5abe",
+      "date": "2026-12-23T09:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "f6e1444b4e81d0fd033b08e62ba4f1fa4c035f39",
       "date": "2026-12-23T08:57:52-05:00",
