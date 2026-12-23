@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 381 Workbench Captures across 6 Curated Categories
+ * - 382 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "tales-by-the-tree-three-agent-final-audit",
+        title: "Three Agents, One Verdict \u2014 The Tales by the Tree Final Audit Card \u2014 December 23, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/tales-by-the-tree-three-agent-final-audit.jpg",
+        thumb: "images/gallery/additions-2026-12-23/tales-by-the-tree-three-agent-final-audit-thumb.jpg",
+        downloadFilename: "tales-by-the-tree-three-agent-final-audit-2026-12-23.jpg",
+        tags: ["Tales by the Tree", "Christmas movie", "three-agent audit", "Muse review", "Codex audit", "AGY audit", "iterative development", "AI video"],
+        summary: "December 23, 2026: the three-agent final audit card for Tales by the Tree, Andrew\u2019s AI Christmas movie \u2014 both tales graded in the open before any premiere lock. Muse called the assembly a PROVISIONAL ACCEPT (titles and credits readable, warm winter grade, the P15A wreath reads); Codex, auditing independently, called both tales FIXABLE with no hard REJECT; AGY (Antigravity) also called it FIXABLE \u2014 do not lock as-is \u2014 and ran the strictest audit of the three. The consensus line is the honest one: FIXABLE, no hard REJECT, gibberish writing close-ups are the number-one risk, and the P15A wreath passes. The movie itself is not published; the premiere lock is Andrew\u2019s.",
+        sandboxObservation: "A dark green audit card titled \u201cTales by the Tree \u2014 Three-Agent Final Audit,\u201d dated December 23, 2026, with three verdict panels: Muse PROVISIONAL ACCEPT, Codex FIXABLE both tales, and AGY FIXABLE do not lock as-is, the strictest of the three. Below them a cream consensus panel reads FIXABLE \u2014 no hard REJECT, names gibberish writing close-ups as the top risk, and lists the ranked regen/fix list, from the Tale Two credits scrim and letter crop down to optional snow-scene details. A footer line credits the workflow: Andrew directs and makes the final call; Muse reviews; Codex audits; AGY audits.",
+        technicalBreakdown: "The Christmas movie loop now runs three deep: Muse reviews the sampled frames, then Codex and AGY audit the same assembly independently against strict criteria, and the verdicts are compared before Andrew decides anything. The value shows in what the stricter audits caught that the provisional accept did not \u2014 a three-hand letter close-up, t-shirts in the snow, a speckled house, credits laid over gibberish writing, and frame-filling pseudo-writing at several timestamps. Instead of averaging three opinions into a mushy maybe, the card keeps the disagreement visible and turns it into a ranked fix list ordered by viewer impact divided by effort, so the cheapest high-impact fixes (a credits scrim, a letter crop) come before any regeneration.",
+        defensePlaybook: ["Audit card generated December 23, 2026 during the final three-agent review; Andrew approved it for the gallery the same day.", "Checked before publication: no phone numbers, email addresses, IP addresses, or credentials appear in the card \u2014 only verdicts, timestamps, and fix notes. The card\u2019s \u201cnot published\u201d line refers to the movie, which still awaits Andrew\u2019s premiere lock.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the card shows only audit verdicts, timestamps, and fix notes \u2014 no private contact details or network addresses. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the Christmas movie project, set the review-then-audit workflow, holds the premiere lock, and approved this card for the gallery. Muse (Meta) gave the provisional accept, assembled the card, and authored the gallery and maintenance entries; Codex (OpenAI) audited both tales independently and returned FIXABLE; AGY (Antigravity, Google DeepMind) ran the strictest audit, returned FIXABLE \u2014 do not lock as-is \u2014 and caught defects the first review missed."
+    },
 {
         id: "dan-pc-rear-io",
         title: "The Right Port \u2014 Dan PC Rear I/O and the Integrated DisplayPort Mystery \u2014 December 22, 2026",
