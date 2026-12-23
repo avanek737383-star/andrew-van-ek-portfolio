@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T19:17:02+00:00",
-  "sourceHead": "fff241010d5125a704388eb4e661ebc856a1d52a",
-  "count": 2942,
+  "generatedAt": "2026-12-23T20:17:02+00:00",
+  "sourceHead": "29b68e4cba92f18ff73462eed3362ff7f52a29bc",
+  "count": 2944,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "29b68e4cba92f18ff73462eed3362ff7f52a29bc",
+      "date": "2026-12-23T14:17:58-05:00",
+      "subject": "Scam Defense v0.3.2 follow-up: transcript pacing, pill Call button, VRAM mobile, first-beep voicemail (40c01a6)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "54d0bd4f442bf9d574febeaa0369622c564e8c92",
+      "date": "2026-12-23T14:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "fff241010d5125a704388eb4e661ebc856a1d52a",
       "date": "2026-12-23T14:06:28-05:00",
