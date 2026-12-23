@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 380 Workbench Captures across 6 Curated Categories
+ * - 381 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "dan-pc-rear-io",
+        title: "The Right Port \u2014 Dan PC Rear I/O and the Integrated DisplayPort Mystery \u2014 December 22, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-22/dan-pc-rear-io.jpg",
+        thumb: "images/gallery/additions-2026-12-22/dan-pc-rear-io-thumb.jpg",
+        downloadFilename: "dan-pc-rear-io-2026-12-22.jpg",
+        tags: ["Dan PC", "OptiPlex 9020", "GTX 1050", "HDMI", "DisplayPort", "gaming rig", "Fedora 45"],
+        summary: "December 22, 2026, 7:59 PM: the back of Dan PC, the $70 OptiPlex 9020 that became the always-available gaming rig that evening \u2014 Heroic and Rocket League, Cemu streaming the Wii U library from ONETB, Folding@home pausing for games and resuming on quit. The photo documents the display mystery solved minutes earlier: the two DisplayPort sockets under the USB cluster are motherboard integrated graphics and gave no signal with the GTX 1050 installed, while the card\u2019s own HDMI output lit the monitor at 2560\u00d71440 immediately. Trio blocks and the cable run over them complete the homelab portrait.",
+        sandboxObservation: "The rear of the OptiPlex tower: power supply and green status light up top, PS/2 and USB cluster with the two integrated DisplayPort sockets below it, serial and VGA ports, the GTX 1050 bracket lower down with the working HDMI cable, and a tangle of power, network, and braided cables running past colorful trio blocks in the foreground. Case serial and barcode labels are blurred in the published copy.",
+        technicalBreakdown: "With a discrete GPU installed, the OptiPlex deprioritizes or disables its integrated graphics outputs, so a DisplayPort-to-HDMI adapter in a motherboard socket handshakes with nothing \u2014 Linux reported every output disconnected while the machine itself was healthy and serving. Moving the same proven cable to the GTX 1050\u2019s HDMI port brought the display up at 2560\u00d71440, which is the port that matters: Dan runs the dashboard, Jellyfin, Blood Pressure, and now games, with Folding@home filling the GPU gaps between them.",
+        defensePlaybook: ["Photo taken by Andrew December 22, 2026 at 7:59 PM EST, sent the same evening with the gallery request.", "Case serial and barcode labels blurred before publication; EXIF, XMP, and ICC metadata stripped from the published copy and thumbnail; re-encoded as JPEG.", "Visible in frame: hardware, ports, and cables only \u2014 no IP addresses, credentials, or account details."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Serial and barcode labels blurred before publication and unreadable in the published image and thumbnail. No credentials, IP addresses, or personal details appear. EXIF stripped.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek built Dan PC into the gaming rig, diagnosed the display ports with Muse, took the photo, and called for it in the gallery. Muse (Meta) verified the GPU outputs from the machine, blurred the serial labels, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "scam-defense-dashboard-vram-lifecycle",
         title: "Proof of the Lifecycle \u2014 VRAM Load, Plateau, Unload, Folding Resumes \u2014 December 22, 2026",
