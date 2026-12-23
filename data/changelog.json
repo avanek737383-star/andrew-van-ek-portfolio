@@ -1,11 +1,155 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T02:17:02+00:00",
-  "sourceHead": "9028c1d7f4d0cde1c7fffc8a67076090be6e458d",
-  "count": 2832,
+  "generatedAt": "2026-12-23T03:17:04+00:00",
+  "sourceHead": "ec8e88e6871f4f15bb7a252c13e9a26ec05ef90b",
+  "count": 2856,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "ec8e88e6871f4f15bb7a252c13e9a26ec05ef90b",
+      "date": "2026-12-22T22:16:23-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1551 rendered (SCORE 780/761, EDM 790/790)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c2fb2f3ebf23fc3428584eb24d26a0e084f40672",
+      "date": "2026-12-22T22:11:36-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1550 rendered (SCORE 780/760, EDM 790/790)",
+      "category": "Feature"
+    },
+    {
+      "sha": "68db6faaf8b9eca45421be59ba6a85422d4aafa8",
+      "date": "2026-12-22T22:07:49-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1549 rendered (SCORE 780/759, EDM 790/790)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4f356dc4c32c754e737e3476a84dc418057f83dc",
+      "date": "2026-12-22T22:04:21-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1548 rendered (SCORE 780/759, EDM 790/789)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e8e4b81167d6816eee182a5902657a68ea326807",
+      "date": "2026-12-22T22:00:51-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1547 rendered (SCORE 780/759, EDM 790/788)",
+      "category": "Feature"
+    },
+    {
+      "sha": "54cd97111f9c3896a361a22bcf642cd4de278d75",
+      "date": "2026-12-22T21:57:35-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1546 rendered (SCORE 780/759, EDM 790/787)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6a13a01b701242b587e841a7fb5b6d860c99b401",
+      "date": "2026-12-22T21:54:29-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1545 rendered (SCORE 780/759, EDM 790/786)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7de84cd4d88b2e380ce4a628e16d81c43fdc4819",
+      "date": "2026-12-22T21:51:23-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1544 rendered (SCORE 780/759, EDM 790/785)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cd723b7571761f028d002a5a4e87b601acf48fd6",
+      "date": "2026-12-22T21:48:21-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1543 rendered (SCORE 780/759, EDM 790/784)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a25ec9c5797ccd25def5d047ee65659928d24260",
+      "date": "2026-12-22T21:45:16-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1542 rendered (SCORE 780/759, EDM 790/783)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5128e98f07178f04cecc83a3aa7b4b9195c5982c",
+      "date": "2026-12-22T21:43:25-05:00",
+      "subject": "Dan gaming v1.2.2 follow-up: Wii NAND restored into Dolphin (BootMii backup, System Menu 4.3U)",
+      "category": "Feature"
+    },
+    {
+      "sha": "38cc9c3174e6800a5a14c665203c7fe54bb7d86d",
+      "date": "2026-12-22T21:42:03-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1541 rendered (SCORE 780/759, EDM 790/782)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d963118ffbf246761e07440366699d66d28e0155",
+      "date": "2026-12-22T21:38:52-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1540 rendered (SCORE 780/759, EDM 790/781)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c5a5ac2ab661e86a52c2afc8e1ca8da0ccaab0f5",
+      "date": "2026-12-22T21:37:23-05:00",
+      "subject": "Restore search index 1562 after pre-commit hook clobber",
+      "category": "Feature"
+    },
+    {
+      "sha": "fc8594ba290df7c70a151177c0bb29793971bc44",
+      "date": "2026-12-22T21:37:05-05:00",
+      "subject": "Dan gaming v1.2.1 follow-up: Cemu audio explicit analog device",
+      "category": "Feature"
+    },
+    {
+      "sha": "ef3543deb30e803c0ec6bd18de8568ae51d42880",
+      "date": "2026-12-22T21:35:36-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1539 rendered (SCORE 780/759, EDM 790/780)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8dc30a004f037d7301cd57d655caa31d049435ba",
+      "date": "2026-12-22T21:34:00-05:00",
+      "subject": "Dan gaming v1.2.0 follow-up: Dolphin Wii streaming, gate Cemu exe fix, MK8 on ONEFIVE",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d1a52732643324d5937a5419de75d9ff4336ae71",
+      "date": "2026-12-22T21:32:21-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1538 rendered (SCORE 780/759, EDM 790/779)",
+      "category": "Feature"
+    },
+    {
+      "sha": "15bc3c21f054156d83a1f4106a54feb9ef255208",
+      "date": "2026-12-22T21:29:11-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1537 rendered (SCORE 780/759, EDM 790/778)",
+      "category": "Feature"
+    },
+    {
+      "sha": "369aa7e75c55789a18966602ac675749c18588ed",
+      "date": "2026-12-22T21:26:02-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1536 rendered (SCORE 780/759, EDM 790/777)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3f1d09a84ab6914c4df8720fed86682101e42082",
+      "date": "2026-12-22T21:22:54-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1535 rendered (SCORE 780/759, EDM 790/776)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4a26204090908e82c56348e6c6dd4549fdf6867f",
+      "date": "2026-12-22T21:19:46-05:00",
+      "subject": "Update live Gemini song counts: 1570 created, 1534 rendered (SCORE 780/759, EDM 790/775)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0090edb4a11a207734e291d7246a6ed4194bf3c3",
+      "date": "2026-12-22T21:19:19-05:00",
+      "subject": "Dan gaming follow-ups: Smash whole in Cemu library (v1.1.1 70d202f) and Rocket League config immortalized (v1.1.2 1210e87); maintenance 930",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "4ae69de69db8b929cf62356a5730fa7d845f82cb",
+      "date": "2026-12-22T21:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "9028c1d7f4d0cde1c7fffc8a67076090be6e458d",
       "date": "2026-12-22T21:16:38-05:00",
