@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 384 Workbench Captures across 6 Curated Categories
+ * - 385 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "red-wii-triwing",
+        title: "And Yup, Triwing \u2014 Nintendo Hid It Under the Cover \u2014 December 23, 2026",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/red-wii-triwing.jpg",
+        thumb: "images/gallery/additions-2026-12-23/red-wii-triwing-thumb.jpg",
+        downloadFilename: "red-wii-triwing-2026-12-23.jpg",
+        tags: ["red Wii", "Wii teardown", "Nintendo", "triwing screw", "hidden screws", "hardware repair", "retro console"],
+        summary: "December 23, 2026: proof, minutes after the before shot. Andrew popped one of the little side covers on the red Wii and there it was \u2014 a triwing screw sitting at the bottom of its deep well, exactly where Nintendo hid it. His verdict on finding it: \u201cAnd yup look at that there\u2019s a gallery image AND TRI WING.\u201d The pry-first plan is officially dead; covers off, triwing and Phillips screws out in order, then the shell lifts.",
+        sandboxObservation: "A close-up of the glossy red Wii shell corner resting on Andrew\u2019s lap, one side cover removed to reveal a deep circular screw well with a silver triwing screw head visible at the bottom. No serial label is visible in this frame.",
+        technicalBreakdown: "This is why the shell does not pry apart: the fasteners are triwing screws recessed in deep wells under snap-on covers, a deliberate keep-out design Nintendo used across the Wii line. The correct driver is a triwing (Y-tip) bit long enough to reach the bottom of the well; a Phillips forced into it chews the head and turns a teardown into a drilling job. Screws come out in order and stay sorted \u2014 they are not all the same length, and the wrong one back in can crack a post.",
+        defensePlaybook: ["Photo taken by Andrew December 23, 2026 during the red Wii teardown; he called for it in the gallery the same day.", "Checked before publication: no serial number is visible in this frame, so nothing needed blurring; the serial label on the console rear is not shown.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: no serial number, address, or credential appears in the frame. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek owns the red Wii, found the hidden triwing screw, took the photo, and called for it in the gallery. Muse (Meta) stripped metadata and authored the gallery and maintenance entries."
+    },
 {
         id: "red-wii-teardown",
         title: "Red Wii, Before the Pry \u2014 Hidden Screws First \u2014 December 23, 2026",
