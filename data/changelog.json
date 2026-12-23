@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T15:17:02+00:00",
-  "sourceHead": "3d0c8a63a13c3d55562a2788f73ec4bc9a91e91d",
-  "count": 2931,
+  "generatedAt": "2026-12-23T16:17:02+00:00",
+  "sourceHead": "27f15f19890dd5da31cadf26ec794f9296883072",
+  "count": 2933,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "27f15f19890dd5da31cadf26ec794f9296883072",
+      "date": "2026-12-23T10:29:31-05:00",
+      "subject": "Jukebox v1.2.84 follow-up: resumable giant-track loads (6ddebb4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5955e9bb7a61ff364464b76411b8989e5743d1b6",
+      "date": "2026-12-23T10:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "3d0c8a63a13c3d55562a2788f73ec4bc9a91e91d",
       "date": "2026-12-23T09:43:28-05:00",
