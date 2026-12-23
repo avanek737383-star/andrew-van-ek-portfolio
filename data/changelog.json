@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T17:17:02+00:00",
-  "sourceHead": "2cc50d1ffe9f00d43aa746eaee89447bb9b72eb1",
-  "count": 2935,
+  "generatedAt": "2026-12-23T19:17:02+00:00",
+  "sourceHead": "fff241010d5125a704388eb4e661ebc856a1d52a",
+  "count": 2942,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fff241010d5125a704388eb4e661ebc856a1d52a",
+      "date": "2026-12-23T14:06:28-05:00",
+      "subject": "Area Code Finder v1.3.1 follow-up: land always drawn, no polygon dataset swap on zoom (b959a48); search index rebuilt (1565 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1e8a1af07deb8ea8c3988f525e4fc7a0354628d2",
+      "date": "2026-12-23T14:03:54-05:00",
+      "subject": "Bird ID v1.0.2 Dan fallback + Service Launcher v1.0.49 follow-ups (a4d472c, 6921194); search index rebuilt (1565 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2901bb2ec7ab598247e2836901b7f9a3c236d2fc",
+      "date": "2026-12-23T14:01:00-05:00",
+      "subject": "Currency Finder v1.1.0 globe + Service Launcher v1.0.48 loader follow-ups (0ef5abb, 1d1bf13); search index rebuilt (1565 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f56195251748e379944e05fe86b6c8f255f55be0",
+      "date": "2026-12-23T13:57:59-05:00",
+      "subject": "Blood Pressure Tracker v1.1.2 follow-up: picture upload first on mobile, then Review, Last Reading, graph (5d51df9); search index rebuilt (1565 items)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "1a069467d189429088724853ce675c018ec9ac9e",
+      "date": "2026-12-23T13:44:49-05:00",
+      "subject": "Speed Check v2.4.0 follow-up: persistent server-side history, needle fades from upload (6d5c9bc); live version fallback 2.4.0; search index rebuilt (1565 items)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "295c5e6aa90bfd92f062ab2cae2e3d8b3b31f080",
+      "date": "2026-12-23T13:42:09-05:00",
+      "subject": "Service Launcher v1.0.47 follow-up: header is just the stat now (cf2ec2e); live version fallback 1.0.47; search index rebuilt (1565 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4df976df12fced89b041dd2e278068ed6fd6373e",
+      "date": "2026-12-23T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "2cc50d1ffe9f00d43aa746eaee89447bb9b72eb1",
       "date": "2026-12-23T12:07:42-05:00",
