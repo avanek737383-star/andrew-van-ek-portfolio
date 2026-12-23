@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T01:11:39+00:00",
+  "generatedAt": "2026-12-23T14:42:49+00:00",
   "stats": {
-    "totalProjects": 182,
-    "totalNodes": 654,
-    "totalLinks": 1323,
+    "totalProjects": 183,
+    "totalNodes": 659,
+    "totalLinks": 1330,
     "domains": 6,
     "techBridges": 10
   },
@@ -758,6 +758,92 @@
       "color": "#facc15",
       "summary": "the BlueRival/areacodes dataset (MIT licensed), itself sourced from NANPA, CNAC, and GeoNames \u2014 the numbering authorities\u2019 own records rathe...",
       "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "currency-finder-title",
+      "name": "Currency Finder \u2014 the world, shaded by what its money is worth",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 23, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Fresh off approving the Area Code Finder\u2019s flat-shaded map, Andrew pitched the sibling on December 23, 2026: instead of area codes, shade countries by their currency, tap one, and see the actual types of currency and the conversion rate to USD \u2014 which is worth more. The Curren...",
+      "tech": [
+        "World Map",
+        "Exchange Rates",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "Tap a country",
+          "desc": "currency name, code and symbol, coins & notes denominations for major currencies, the rate both ways, and the plain-English verdict \u2014 one un..."
+        },
+        {
+          "title": "Quick converter",
+          "desc": "type an amount in the local currency, see the dollars, live as you type"
+        },
+        {
+          "title": "Search",
+          "desc": "country name, currency name, or code (try \u201cpound\u201d or \u201cJPY\u201d) flies the map there"
+        },
+        {
+          "title": "Honest rates",
+          "desc": "open.er-api.com free tier, cached on the NUC for six hours with the updated timestamp shown on the map and a stale flag if a refresh ever fa..."
+        }
+      ],
+      "url": "projects.html#currency-finder-title"
+    },
+    {
+      "id": "task-currency-finder-title-0",
+      "name": "Tap a country",
+      "type": "task",
+      "parentProject": "Currency Finder \u2014 the world, shaded by what its money is worth",
+      "parentId": "currency-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "currency name, code and symbol, coins & notes denominations for major currencies, the rate both ways, and the plain-English verdict \u2014 one un...",
+      "url": "projects.html#currency-finder-title"
+    },
+    {
+      "id": "task-currency-finder-title-1",
+      "name": "Quick converter",
+      "type": "task",
+      "parentProject": "Currency Finder \u2014 the world, shaded by what its money is worth",
+      "parentId": "currency-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "type an amount in the local currency, see the dollars, live as you type",
+      "url": "projects.html#currency-finder-title"
+    },
+    {
+      "id": "task-currency-finder-title-2",
+      "name": "Search",
+      "type": "task",
+      "parentProject": "Currency Finder \u2014 the world, shaded by what its money is worth",
+      "parentId": "currency-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "country name, currency name, or code (try \u201cpound\u201d or \u201cJPY\u201d) flies the map there",
+      "url": "projects.html#currency-finder-title"
+    },
+    {
+      "id": "task-currency-finder-title-3",
+      "name": "Honest rates",
+      "type": "task",
+      "parentProject": "Currency Finder \u2014 the world, shaded by what its money is worth",
+      "parentId": "currency-finder-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "open.er-api.com free tier, cached on the NUC for six hours with the updated timestamp shown on the map and a stale flag if a refresh ever fa...",
+      "url": "projects.html#currency-finder-title"
     },
     {
       "id": "roman-watch-face-title",
@@ -11691,6 +11777,42 @@
       "distance": 85
     },
     {
+      "source": "domain-ai-agents",
+      "target": "currency-finder-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "task-currency-finder-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "task-currency-finder-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "task-currency-finder-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "task-currency-finder-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-homelab-infra",
       "target": "roman-watch-face-title",
       "type": "domain-project",
@@ -14309,6 +14431,12 @@
     {
       "source": "ad-free-gps-speedometer-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-gps-speedometer-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },

@@ -234,6 +234,23 @@
 <p><em>Credit:</em> Andrew Van Ek conceived the tool and its use case &mdash; a dedicated area-code globe on the service dashboard for placing numbers that land on the scam dashboard &mdash; and approved building it on December 22, 2026. Muse (Meta) built the service and globe, wired the NANP dataset and boundaries, deployed it on the NUC, registered launcher card 41, verified it live, and documented it here; Andrew&rsquo;s phone retest is the verdict.</p>
 </section>
 
+<section class="project-entry" aria-labelledby="currency-finder-title">
+<h2 id="currency-finder-title">Currency Finder &mdash; the world, shaded by what its money is worth</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; World Map &middot; Exchange Rates &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-23">Started December 23, 2026</time></span></p>
+<p>Fresh off approving the <a href="#area-code-finder-title">Area Code Finder</a>&rsquo;s flat-shaded map, Andrew pitched the sibling on December 23, 2026: instead of area codes, shade countries by their currency, tap one, and see the actual types of currency and the conversion rate to USD &mdash; which is worth more. The Currency Finder is that idea: a flat world map with no satellite imagery, every country colored by what one unit of its currency buys against one US dollar, green for worth more and red for worth less, like a weather map where the temperature is purchasing power.</p>
+<ul>
+<li><strong>Tap a country:</strong> currency name, code and symbol, coins &amp; notes denominations for major currencies, the rate both ways, and the plain-English verdict &mdash; one unit worth more or less than , and by how much</li>
+<li><strong>Quick converter:</strong> type an amount in the local currency, see the dollars, live as you type</li>
+<li><strong>Search:</strong> country name, currency name, or code (try &ldquo;pound&rdquo; or &ldquo;JPY&rdquo;) flies the map there</li>
+<li><strong>Honest rates:</strong> open.er-api.com free tier, cached on the NUC for six hours with the updated timestamp shown on the map and a stale flag if a refresh ever fails &mdash; for exploring, not trading</li>
+<li><strong>Where it lives:</strong> persistent on the NUC behind Tailscale Serve at <a href="https://nucwol3-ssd.taile72a68.ts.net:8503/">nucwol3-ssd.taile72a68.ts.net:8503</a> (tailnet-only), Service Launcher card 45</li>
+</ul>
+<p>Version <strong>1.0.0</strong> (project repo commit <code>3b279ad</code> on the NUC; GitHub repository creation is pending Andrew&rsquo;s gh re-login, so the live version line below is static until the first push; Service Launcher v1.0.46 commit <code>0cb2c0e</code>, pushed) was verified live December 23, 2026: 179 countries, 166 live rates, health check green, launcher card online. What Andrew learned, in his shape: a currency&rsquo;s unit size is mostly history &mdash; the yen looks &ldquo;weak&rdquo; at 161 to the dollar and the Kuwaiti dinar looks mighty at three dollars apiece, but neither says the economy is strong or weak, only how the slices were cut. Marked In Progress until Andrew&rsquo;s phone test confirms the tap, shades, and converter feel right; that test is the verdict. Project-entry-only, so no maintenance entry.</p>
+<p class="live-version">Version <span>1.0.0</span> &middot; latest commit <code>3b279ad</code> (NUC repo, GitHub push pending)</p>
+<p><em>Credit:</em> Andrew Van Ek conceived the Currency Finder as the Area Code Finder&rsquo;s sibling and set the worth-more/worth-less framing. Muse (Meta) built the flat map, rate cache, and converter, deployed it on the NUC, registered launcher card 45, verified it live, and documented it here.</p>
+</section>
+
+
 <section class="project-entry" aria-labelledby="roman-watch-face-title">
 <h2 id="roman-watch-face-title">Roman Watch Face &mdash; hunting old-style serif numerals for the Apple Watch</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed Project</span> <span>Apple Watch &middot; watchOS &middot; Typography &middot; Exploration &middot; <time datetime="2026-12-22">December 22, 2026</time></span></p>
