@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T00:17:02+00:00",
-  "sourceHead": "39fac4bd7e9e874033f2151fc36c5385d04c3f55",
-  "count": 2812,
+  "generatedAt": "2026-12-23T01:17:02+00:00",
+  "sourceHead": "2a3f96203c2bc0724af59dfaa26eb1ab01b8b5b8",
+  "count": 2823,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2a3f96203c2bc0724af59dfaa26eb1ab01b8b5b8",
+      "date": "2026-12-22T20:12:14-05:00",
+      "subject": "Maintenance 929: Dan PC rear I/O joins gallery as item 381 (serial labels blurred)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cb272a3268da41527b2ca3ca06e397e6a9f2f32f",
+      "date": "2026-12-22T20:10:25-05:00",
+      "subject": "Maintenance 928: ONEFIVE Is Master - ONETB wholeness audit dedicated project (drive-wholeness-audit v0.1.0, 2780be2), map node added",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f250167068c60f4a8864b0c8c393d1b5036c0212",
+      "date": "2026-12-22T19:57:52-05:00",
+      "subject": "Dan gaming follow-up Dec 22: Cemu Wii U library streams from ONETB, Mario Kart 8 merged to one .wua (v1.1.0, dan-gaming ffeb405); Smash .wua incomplete flagged; project-entry-only, no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "810760e2f046e62f53936b3efe6c375a7e1d1c4d",
+      "date": "2026-12-22T19:50:20-05:00",
+      "subject": "Maintenance 927: persona-address sweep removes fictional street address example",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "67026ed062eef18f32aa8f7ff6a4fbff018d2b15",
+      "date": "2026-12-22T19:45:20-05:00",
+      "subject": "Maintenance 926: Scam Defense VRAM lifecycle proof joins gallery as item 380 (redacted)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a3f9a806b7a0e12a1b908a3984a8e90f823847d2",
+      "date": "2026-12-22T19:39:44-05:00",
+      "subject": "Blood Pressure Tracker stamp refresh: v1.1.1 commit 1ce9b16 (bounded OCR fallback), map + search index rebuilt; project-entry-only",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "dc1e5c3c89a3163b078a11e4b13a790aadca55db",
+      "date": "2026-12-22T19:33:30-05:00",
+      "subject": "Maintenance 925: Scam Defense Dashboard VRAM graph joins gallery as item 379",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3c58c551bc86bb2e35a06294ee18461ef54ffad5",
+      "date": "2026-12-22T19:29:38-05:00",
+      "subject": "Blood Pressure Tracker offshoring complete: Dan PC v1.1.0 follow-ups (BP + always-available entries, commits 4e994e8/b103c5d), knowledge map + search index rebuilt; project-entry-only, no maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b8aedc44383c5a53e49dea5d3e2765c65040e42a",
+      "date": "2026-12-22T19:28:07-05:00",
+      "subject": "Scam Defense Dashboard v0.3.1 follow-up: desktop VRAM graph + line-busy auto-trash (dashboard commit da52d77)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb4ccefec9cda998ad70e568037312bba8cb7f90",
+      "date": "2026-12-22T19:20:24-05:00",
+      "subject": "Dan PC gaming rig: dedicated project entry, OptiPlex/always-available follow-ups, knowledge map node + maintenance entry 924",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9c2efe002ae0ea0abfefdd1a12e2013429dd7b84",
+      "date": "2026-12-22T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "39fac4bd7e9e874033f2151fc36c5385d04c3f55",
       "date": "2026-12-22T18:59:21-05:00",
