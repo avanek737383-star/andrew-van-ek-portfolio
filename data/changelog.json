@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T16:17:02+00:00",
-  "sourceHead": "27f15f19890dd5da31cadf26ec794f9296883072",
-  "count": 2933,
+  "generatedAt": "2026-12-23T17:17:02+00:00",
+  "sourceHead": "2cc50d1ffe9f00d43aa746eaee89447bb9b72eb1",
+  "count": 2935,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2cc50d1ffe9f00d43aa746eaee89447bb9b72eb1",
+      "date": "2026-12-23T12:07:42-05:00",
+      "subject": "Gallery item 382: Tales by the Tree three-agent final audit card (Muse provisional accept, Codex FIXABLE, AGY FIXABLE strictest); maintenance 931; search index rebuilt (1565 items)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "383139435b34055e36e6d681ea5fd391fcabf175",
+      "date": "2026-12-23T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "27f15f19890dd5da31cadf26ec794f9296883072",
       "date": "2026-12-23T10:29:31-05:00",
