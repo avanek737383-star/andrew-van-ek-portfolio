@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 382 Workbench Captures across 6 Curated Categories
+ * - 383 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "arthur-scam-bait-contact",
+        title: "Arthur, Scam Bait — The Contact Card — December 23, 2026",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/arthur-scam-bait-contact.jpg",
+        thumb: "images/gallery/additions-2026-12-23/arthur-scam-bait-contact-thumb.jpg",
+        downloadFilename: "arthur-scam-bait-contact-2026-12-23.jpg",
+        tags: ["Scam Defense Dashboard", "Arthur", "scam bait", "inbound callback", "Twilio", "persona voice", "contact card"],
+        summary: "December 23, 2026: Arthur gets a contact card. That afternoon a fake prize-scam mailbox called the Scam Defense Dashboard back 41 seconds after a persona voicemail ended, proving the inbound path live — Arthur, the original persona, answers inbound calls on the dashboard numbers with the same conversation engine used outbound. Andrew then called in himself playing the scammer, rated the conversation 7/10 (nonsense rambling very much present, a couple of awkward silences to fix), and saved Arthur as a phone contact with a generated portrait: rotary phone in hand, prize letter in the other. The phone number is blurred in the published capture.",
+        sandboxObservation: "An iPhone New Contact screen for “Arthur Scam Bait,” with a generated portrait of a smiling elderly man holding a rotary phone receiver and a congratulations prize letter. The mobile number field below is pixelated and unreadable in the published copy.",
+        technicalBreakdown: "Inbound and outbound now share one engine: a Twilio voice webhook connects the same media stream and voice session used for outbound persona calls — speech-to-text, the local Llama 3.2 3B persona reply, text-to-speech, live transcript on the dashboard, and a saved call record. Arthur is the default inbound persona on both dashboard numbers; outbound personas like Harold do not yet carry their case context into a callback, which is the next linking step. The honest gaps from Andrew’s test call are latency gaps — dead air while a reply generates is where a real scammer hangs up — so filler speech while generating is the queued fix.",
+        defensePlaybook: ["Screenshot taken by Andrew December 23, 2026 after his inbound test call; he approved it for the gallery the same day with the phone number blurred.", "The dashboard callback number is pixelated in the published copy and thumbnail and was verified unreadable before publication; it is never published in full.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: the phone number is blurred unreadable, and no other contact details, addresses, or credentials appear. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek built and directs the Scam Defense Dashboard, made the inbound test call, created the contact, and approved the capture for the gallery. Muse (Meta) generated the Arthur portrait, verified the inbound engine and callback logs, blurred the number, and authored the gallery and maintenance entries."
+    },
 {
         id: "tales-by-the-tree-three-agent-final-audit",
         title: "Three Agents, One Verdict \u2014 The Tales by the Tree Final Audit Card \u2014 December 23, 2026",
