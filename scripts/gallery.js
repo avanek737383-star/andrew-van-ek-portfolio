@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 378 Workbench Captures across 6 Curated Categories
+ * - 379 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "scam-defense-dashboard-vram-graph",
+        title: "The Model Loads When He Dials \u2014 Scam Defense Dashboard VRAM Graph on Dan PC \u2014 December 22, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-22/scam-defense-dashboard-vram-graph.jpg",
+        thumb: "images/gallery/additions-2026-12-22/scam-defense-dashboard-vram-graph-thumb.jpg",
+        downloadFilename: "scam-defense-dashboard-vram-graph-2026-12-22.jpg",
+        tags: ["Scam Defense Dashboard", "Dan PC", "VRAM graph", "Llama 3.2 3B", "GTX 1050", "Folding@home", "always available"],
+        summary: "December 22, 2026, 7:30 PM: the Scam Defense Dashboard on its new always-available home on Dan PC, mid-dial \u2014 Arthur \u00b7 Daniel calling the DISH WIRELESS pch case \u2014 with the new desktop VRAM graph top-right reading 1,878 of 2,048 MiB (92%) on the GTX 1050. The spike at the right edge of the trace is the whole point: the local Llama 3.2 3B persona model loads when Andrew dials, not when he merely opens the page, plateaus through the call, and unloads on the five-minute idle timeout so Folding@home takes the GPU back. On mobile the graph steps aside and the screen-on pill stays, because that toggle only matters there.",
+        sandboxObservation: "Safari on the Mac showing the dashboard at its Dan PC tailnet address: PRIVATE / SUPERVISED header, the VRAM card top-right reading 1,878 / 2,048 MiB at 92% with the load spike at the trace\u2019s right edge, \u201cCall placed. Open Live transcript in the call panel,\u201d Arthur \u00b7 Daniel \u201cCalling remote party\u2026\u201d with Sound on, PIN/digits, Hang up, and Speak callback info controls, the empty Live transcript panel, and the Case Carousel and Recycle Bin below. The only phone number in frame is the scam-case target number in the header pill, which Andrew approved for publication; no private callback or personal number appears.",
+        technicalBreakdown: "That evening the dashboard moved off the Mac \u2014 where a Terminal-window launcher had to stay open and a reboot killed it \u2014 to Dan PC as an always-available service with no start or stop controls. The persona model is local now: Llama 3.2 3B quantized on the 2 GB GTX 1050, loaded by dial preflight, with Folding@home pausing for the call and resuming after the idle unload \u2014 folding fills the gaps, never the main act. Andrew asked for the desktop graph in place of the mobile-only screen-on toggle so the lifecycle is visible at a glance: spike at dialing, plateau during the call, drop at timeout. Sixty minutes of server-side history at five-second sampling survives page reloads, and a login-time model load found during verification was removed so opening the page loads nothing.",
+        defensePlaybook: ["Screenshot taken by Andrew December 22, 2026 at 7:30 PM EST, sent the same evening with the gallery request.", "Checked before publication: the only number visible is the scam-case target, approved by Andrew for the gallery; no private callback number, personal number, or persona surname appears anywhere in the frame.", "EXIF, XMP, and ICC metadata stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: only the approved scam-case target number is visible \u2014 no private callback number, personal number, persona surname, credentials, or network addresses beyond the tailnet hostname in the address bar. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the always-available migration and the desktop VRAM graph, placed the call, took the screenshot, and called for it in the gallery. Muse (Meta) migrated the dashboard to Dan PC, built the graph and idle-unload lifecycle, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "codex-pickup15-wreath-audit",
         title: "Two Agents, One Wreath \u2014 The Pickup15 Audit Card \u2014 December 22, 2026",
