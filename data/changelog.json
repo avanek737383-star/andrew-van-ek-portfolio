@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T19:17:02+00:00",
-  "sourceHead": "62230126fa7753f93829231325e317c7bed8ed7c",
-  "count": 3005,
+  "generatedAt": "2026-12-24T22:17:02+00:00",
+  "sourceHead": "30a4c84912f9df8896380d19dc5550c3191feefa",
+  "count": 3012,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "30a4c84912f9df8896380d19dc5550c3191feefa",
+      "date": "2026-12-24T16:57:34-05:00",
+      "subject": "Currency Finder v1.1.1 follow-up: centered zoom, clear header, full-name legend (6103dfc)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b3b391b1ff69b82c371f9b71b11a95582ef7bef3",
+      "date": "2026-12-24T16:54:11-05:00",
+      "subject": "Cloud Gaming v1.0.45 mint 429 follow-up (8dd851b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2fb67d5c9644a1f4da808a8aecdef9471a71ae33",
+      "date": "2026-12-24T16:46:10-05:00",
+      "subject": "Area Code Finder v1.4.0 follow-up: canvas land, path boundaries, locked pinch target (0385838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "581ce9356cff4f14181c5d3675c2a8f6758f54e5",
+      "date": "2026-12-24T16:46:27-05:00",
+      "subject": "Weather Globe v1.4.0 follow-up: big bright snow flakes, clouds mean cloudy, header below Awake pill (5fd92ec)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c73e6502b5aee6603e852dbf265969c381269835",
+      "date": "2026-12-24T16:45:50-05:00",
+      "subject": "Service Launcher v1.0.52 follow-up: clear search on close (9c58c56)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dddbfa3b18066f5e449f567c203923fc6f58d060",
+      "date": "2026-12-24T16:33:13-05:00",
+      "subject": "Porch camera v0.4.2 follow-up: soft auto-reconnect on return (4e83b04)",
+      "category": "Feature"
+    },
+    {
+      "sha": "999d32b342dd3bafe4065f05f193a9eb69604539",
+      "date": "2026-12-24T14:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "62230126fa7753f93829231325e317c7bed8ed7c",
       "date": "2026-12-24T14:16:08-05:00",
