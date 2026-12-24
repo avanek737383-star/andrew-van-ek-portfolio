@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T14:42:49+00:00",
+  "generatedAt": "2026-12-24T03:01:32+00:00",
   "stats": {
     "totalProjects": 183,
     "totalNodes": 659,
-    "totalLinks": 1330,
+    "totalLinks": 1333,
     "domains": 6,
     "techBridges": 10
   },
@@ -11777,6 +11777,12 @@
       "distance": 85
     },
     {
+      "source": "area-code-finder-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-ai-agents",
       "target": "currency-finder-title",
       "type": "domain-project",
@@ -11809,6 +11815,18 @@
     {
       "source": "currency-finder-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "currency-finder-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
