@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T22:17:02+00:00",
-  "sourceHead": "30a4c84912f9df8896380d19dc5550c3191feefa",
-  "count": 3012,
+  "generatedAt": "2026-12-24T23:17:02+00:00",
+  "sourceHead": "d3fff554e44d5ad01ed6c8637e5c9145c3bc9746",
+  "count": 3018,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d3fff554e44d5ad01ed6c8637e5c9145c3bc9746",
+      "date": "2026-12-24T17:45:01-05:00",
+      "subject": "Porch Camera v0.4.4 follow-up: portrait header clears hub pills (64ab8e5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a454c184eea7482123e50d02214c287cef868558",
+      "date": "2026-12-24T17:43:59-05:00",
+      "subject": "Restore LEVEL entry clobbered by porch follow-up reset; porch v0.4.3 follow-up re-applied",
+      "category": "Feature"
+    },
+    {
+      "sha": "0e9966d7e0101307284b3b057555276126be0822",
+      "date": "2026-12-24T17:43:39-05:00",
+      "subject": "Porch Camera v0.4.3 follow-up: landscape frame fits whole (d8f6c83)",
+      "category": "Feature"
+    },
+    {
+      "sha": "116c4f6adb713f7a98ffea7e355e4e9d8d05e25c",
+      "date": "2026-12-24T17:43:23-05:00",
+      "subject": "LEVEL project entry: bubble level v1.0.0 (c74c412), launcher card 46, knowledge map 184",
+      "category": "Feature"
+    },
+    {
+      "sha": "5d20e8313ebc3bd6159ab8fe862aeff82d272e2d",
+      "date": "2026-12-24T17:26:22-05:00",
+      "subject": "CellRadar v1.2.3 follow-up: map and heatmap reveal together (79b1a3e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bb062002f2b51e0229f53156bea6eaf718706840",
+      "date": "2026-12-24T17:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "30a4c84912f9df8896380d19dc5550c3191feefa",
       "date": "2026-12-24T16:57:34-05:00",
