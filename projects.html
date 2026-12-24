@@ -243,6 +243,24 @@
 <p><em>Credit:</em> Andrew Van Ek conceived the tool and its use case &mdash; a dedicated area-code globe on the service dashboard for placing numbers that land on the scam dashboard &mdash; and approved building it on December 22, 2026. Muse (Meta) built the service and globe, wired the NANP dataset and boundaries, deployed it on the NUC, registered launcher card 41, verified it live, and documented it here; Andrew&rsquo;s phone retest is the verdict.</p>
 </section>
 
+<section class="project-entry" aria-labelledby="level-title">
+<h2 id="level-title">LEVEL &mdash; a bubble level that lives in the service launcher</h2>
+<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; Device Orientation &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-24">Started December 24, 2026</time></span></p>
+<p>Andrew pitched it on December 24, 2026, mid phone-testing sweep: a bubble level &mdash; put the phone on a surface and show whether it is flat, with the X/Y/Z sensor readings behind it, levels for other positions too, and screen rotation handled somehow. LEVEL is that idea, built the same evening as an always-available NUC service: the phone becomes the spirit level you already carry, no app-store download, no ads, no account.</p>
+<ul>
+<li><strong>Flat bullseye:</strong> phone flat on a table, shelf, or appliance top; the bubble rolls to the high side, the center ring and a green &#10003; LEVEL mean under half a degree, and plain-language hints say which edge to raise</li>
+<li><strong>Edge and plumb tubes:</strong> a long-axis spirit tube for boards and picture frames on edge, and a vertical tube for door frames and wall edges; Auto mode picks from how the phone is held, with manual override</li>
+<li><strong>Screen rotation handled:</strong> readings are remapped by the screen angle, so rotating the phone never flips which way is truly downhill</li>
+<li><strong>The numbers behind the bubble:</strong> pitch, roll, total tilt, gravity X/Y/Z in phone coordinates, grade percent, and rise per foot</li>
+<li><strong>Zero here / Absolute / Hold:</strong> relative zero for matching an existing surface (or cancelling a camera-bump case), one tap back to true level, and a frozen reading when you need to carry the number across the room</li>
+<li><strong>Permission up front:</strong> the Motion &amp; Orientation prompt is explained on the Start button before iOS shows it &mdash; the CellRadar lesson from earlier the same day, where the prompt hid behind a Reset button</li>
+<li><strong>Where it lives:</strong> persistent on the NUC behind Tailscale Serve at <a href="https://nucwol3-ssd.taile72a68.ts.net:8504/">nucwol3-ssd.taile72a68.ts.net:8504</a> (tailnet-only), Service Launcher card 46, plus a MyApps launcher on the Mac</li>
+</ul>
+<p>Version <strong>1.0.0</strong> (project repo commit <code>c74c412</code>, pushed to <a href="https://github.com/avanek737383-star/level">GitHub</a>; Service Launcher v1.0.53 commit <code>0917864</code>, pushed) was verified live December 24, 2026: health check green, tailnet page answering from the Mac, launcher card online, and a headless phone-size render showing the bullseye and Start flow. The gravity math is unit-tested &mdash; flat reads X 0, Y 0, Z &minus;9.8, a dropped right edge pulls gravity toward +X and sends the bubble left to the high side, like the air pocket in a real vial always fleeing downhill. What Andrew learned, in his shape: a bubble level is just gravity with a window in it &mdash; the phone already knows which way is down on all three axes, the whole app is drawing that honestly. Marked In Progress until Andrew&rsquo;s phone test on a real surface confirms the bubble, the permission prompt, and the rotation handling; that test is the verdict. Project-entry-only, so no maintenance entry.</p>
+<p class="live-version">Version <span>1.0.0</span> &middot; latest commit <code>c74c412</code> &middot; <a href="https://github.com/avanek737383-star/level">GitHub repository</a></p>
+<p><em>Credit:</em> Andrew Van Ek conceived LEVEL and specified flat, other positions, XYZ readings, and screen-rotation handling. Muse (Meta) built the service, gravity math, and permission flow, deployed it on the NUC, registered launcher card 46 and the MyApps launcher, verified it live, and documented it here.</p>
+</section>
+
 <section class="project-entry" aria-labelledby="currency-finder-title">
 <h2 id="currency-finder-title">Currency Finder &mdash; the world, shaded by what its money is worth</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; World Map &middot; Exchange Rates &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-23">Started December 23, 2026</time></span></p>
