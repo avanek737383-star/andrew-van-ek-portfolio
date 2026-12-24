@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 388 Workbench Captures across 6 Curated Categories
+ * - 389 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "porch-camera-credential-lesson",
+        title: "CAMERA PORCH STRM \u2014 Rotate the Exposed Credential \u2014 December 23, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/porch-camera-credential-lesson.jpg",
+        thumb: "images/gallery/additions-2026-12-23/porch-camera-credential-lesson-thumb.jpg",
+        downloadFilename: "porch-camera-credential-lesson-2026-12-23.jpg",
+        tags: ["porch camera", "credential rotation", "Apple Passwords", "go2rtc", "custom solution", "valuable lesson"],
+        summary: "December 23, 2026: the custom porch stream is saved \u2014 Apple Passwords holds the CAMERA PORCH STRM entry, and the terminal underneath confirms the local camera account was saved for go2rtc and the portal. The valuable lesson arrived in the same breath: a credential that appears in a screenshot or a browser search box is exposed, full stop. The fix is not hoping nobody saw it; the fix is rotating it in the camera, the password manager, and the server, so the exposed value becomes a dead key. Andrew\u2019s verdict: \u201cnew gallery image - blur out avanek but VALUABLE LESSON LEARNED lol.\u201d",
+        sandboxObservation: "A Mac screenshot: Apple Passwords open on the CAMERA PORCH STRM entry with the password shown only as dots, and a terminal below confirming the Tapo Camera Account for the Front Door porch camera was saved and that go2rtc and the portal pick it up within about ten seconds. Every username, hostname, and network address in the frame is blurred.",
+        technicalBreakdown: "This is the unglamorous half of a custom solution: credential hygiene. The camera account password lives in Apple Passwords, gets typed once into a locked-down file on the NUC through a hidden prompt, and never needs to pass through chat. When a value does surface somewhere it should not \u2014 a screenshot, a search box, a paste in the wrong window \u2014 rotation is what actually closes the hole, because it makes every retained copy worthless at once. The stream itself stays local: go2rtc pulls the camera\u2019s video on the home network, audio is excluded, and the portal decides who may watch.",
+        defensePlaybook: ["Screenshot taken by Andrew December 23, 2026 after saving the rotated camera credential; he called for it in the gallery the same night.", "Checked before publication: every username, hostname, and network address occurrence is blurred and verified illegible; the password itself appears only as dots.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: usernames, hostname, and network addresses blurred and verified illegible; no credential value is visible. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek designed the custom porch-camera solution, rotated the exposed camera credential, saved it in Apple Passwords, took the screenshot, and called for it in the gallery. Muse (Meta) built the portal and stream wiring with Andrew, blurred identifiers, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "porch-camera-front-door",
         title: "Front Door, New \u2014 The Porch Camera Gets Its Name \u2014 December 23, 2026",
