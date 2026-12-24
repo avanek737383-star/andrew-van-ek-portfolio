@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 386 Workbench Captures across 6 Curated Categories
+ * - 387 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "porch-camera-tapo-found",
+        title: "It Finally Found It \u2014 The Custom Porch Camera Meets the Tapo C206 \u2014 December 23, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/porch-camera-tapo-found.jpg",
+        thumb: "images/gallery/additions-2026-12-23/porch-camera-tapo-found-thumb.jpg",
+        downloadFilename: "porch-camera-tapo-found-2026-12-23.jpg",
+        tags: ["porch camera", "Tapo C206", "custom solution", "SMS login", "least privilege", "home camera", "no subscription"],
+        summary: "December 23, 2026: it finally found it. After the Tapo C206 did its pan-and-tilt stretching on the windowsill and flashed red and green, and after iOS kept side-eyeing the camera\u2019s temporary no-internet setup network, the Tapo app finally discovered the camera and reached the choose-an-icon screen. Andrew\u2019s verdict: \u201cGallery image! It finally found it oh my fart I\u2019m so happy we r designing a custom solution this was driving me bonkers.\u201d The vendor app is only the setup tool here \u2014 the actual porch feed is Andrew\u2019s own portal, with texted-code sign-in, view-only family access, and pan/settings reserved for Andrew alone.",
+        sandboxObservation: "An iPhone screenshot of the Tapo app\u2019s \u201cChoose an icon for your Tapo device\u201d screen, showing a grid of room icons \u2014 bed, cat tree, dining, dog house, fireplace, garage, house, and couch among them \u2014 above a blue Next button. No camera name, network name, code, or account detail is visible.",
+        technicalBreakdown: "The hard part was not the camera; it was the handoff. A new Tapo broadcasts its own temporary Wi-Fi network for setup, and phones are trained to abandon networks with no internet, so discovery can stall even while the phone is technically connected. Once setup completes, the design flips the usual smart-camera model: the camera streams locally, Andrew\u2019s portal handles identity with an allowlist and texted codes, Dad, Mom, Nathan, and Austin get view-only access, and only Andrew can pan or change settings \u2014 least privilege enforced by the server, not just hidden buttons. No Ring subscription, no family members installing a VPN, and no vendor app needed for everyday viewing.",
+        defensePlaybook: ["Screenshot taken by Andrew December 23, 2026 the moment the Tapo app finally found the C206; he called for it in the gallery the same night.", "Checked before publication: no phone number, login code, Wi-Fi name or password, account detail, serial number, or network address is visible in the frame.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: nothing sensitive is legible in the frame. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek chose and set up the Tapo C206, designed the custom porch-camera portal and its least-privilege access rules, took the screenshot, and called for it in the gallery. Muse (Meta) built the SMS-role portal with Andrew, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "vlc-santa-cone-xp",
         title: "Bro, VLC Easter Egg \u2014 The Santa Cone on XP \u2014 December 23, 2026",
