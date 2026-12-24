@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T17:17:02+00:00",
-  "sourceHead": "0da822ce81b1befdd735e1af0677d9a4398c5911",
-  "count": 2984,
+  "generatedAt": "2026-12-24T18:17:02+00:00",
+  "sourceHead": "64459682c1046ee9b042b5cfa2dee8f42b39a158",
+  "count": 2991,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "64459682c1046ee9b042b5cfa2dee8f42b39a158",
+      "date": "2026-12-24T13:07:41-05:00",
+      "subject": "MyApps v1.1.3 follow-up Dec 24: one-line Accessibility Stale warning + Copy Prompt / Fix with Codex elite launch (973478c c73ca35)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "32efe71e1e14acb86889dc54ccb1af5e7b902181",
+      "date": "2026-12-24T12:58:52-05:00",
+      "subject": "Jukebox v1.2.87 follow-up: hover scrub preview (562f5d1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d2cb119f0d2e7f1728673a54ba0a1bc7744f1b9e",
+      "date": "2026-12-24T12:56:50-05:00",
+      "subject": "Blood Pressure v1.1.3 follow-up: multi-scale RapidOCR vote (32eda73)",
+      "category": "Feature"
+    },
+    {
+      "sha": "16347d525e0215d28e3e337cdc345af15bdcce66",
+      "date": "2026-12-24T12:56:09-05:00",
+      "subject": "MyApps follow-up Dec 24: one-shot paging swipe v1.1.1 (69dfc01) + generated macOS-style icons for 38 launchers v1.1.2 (b9dcda3)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "963677cffc54f8ffb466d0e6eb25c2c9bb8c1c2e",
+      "date": "2026-12-24T12:55:53-05:00",
+      "subject": "Restore search index clobbered by pre-commit hook (1579 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "82d5a0307c0e3678008af19ac842d7e85ab7a9ff",
+      "date": "2026-12-24T12:55:36-05:00",
+      "subject": "Speed Check follow-up: balanced legs, device/location history v2.5.0 (001beca)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c53a79eba37e3a0a69ee74302517a71e33a231d8",
+      "date": "2026-12-24T12:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "0da822ce81b1befdd735e1af0677d9a4398c5911",
       "date": "2026-12-24T11:34:47-05:00",
