@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T08:17:02+00:00",
-  "sourceHead": "ebeaaadda8ff886fff50df94ef1da7226f82fe4b",
-  "count": 2978,
+  "generatedAt": "2026-12-24T16:17:02+00:00",
+  "sourceHead": "177fc7f06d984ef0e92a484724a55790d588b1ab",
+  "count": 2980,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "177fc7f06d984ef0e92a484724a55790d588b1ab",
+      "date": "2026-12-24T10:45:35-05:00",
+      "subject": "Porch Camera follow-up: person-first recorder v0.4.0 (48e81aa)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d652a7c653f55cbe62f38dce4afdaf9edefda026",
+      "date": "2026-12-24T03:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "ebeaaadda8ff886fff50df94ef1da7226f82fe4b",
       "date": "2026-12-24T03:00:04-05:00",
