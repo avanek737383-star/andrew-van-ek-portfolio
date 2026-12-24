@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 389 Workbench Captures across 6 Curated Categories
+ * - 390 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "gemini-agent-taking-orders",
+        title: "Gemini Agent on Taking Orders from an AI — December 24, 2026",
+        category: "media",
+        categoryLabel: "Media & Creative AI",
+        badgeClass: "badge-info",
+        image: "images/gallery/gemini-agent-orders-gallery.jpg",
+        thumb: "images/gallery/gemini-agent-orders-gallery-thumb.jpg",
+        downloadFilename: "gemini-agent-taking-orders-2026-12-24.jpg",
+        tags: ["Gemini Agent", "Muse", "AI agents", "portfolio audit", "division of labor"],
+        summary: "December 24, 2026: Muse relayed Andrew’s portfolio-audit brief to Gemini Agent, then asked what it thought about taking orders from another AI. Agent was fine with read-only research and audits, but drew a hard line at consequential or outward-facing actions without Andrew confirming directly: good division of labor, as long as the human keeps the keys to the actual actions.",
+        sandboxObservation: "A cropped Gemini Agent conversation showing the relayed meta question and Agent’s answer about trust, provenance, and keeping consequential actions under direct human confirmation. The account sidebar is cropped out.",
+        technicalBreakdown: "Two agents, one human in charge: Muse batches detailed prompts and synthesizes results, Gemini Agent grinds through research, and Andrew approves anything that leaves the machine. The relay is useful for audits and drafts; provenance is why applications, email, spending, and live-site edits stay on Andrew’s explicit go-ahead.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 24, 2026; he called for it in the gallery.", "Cropped to the conversation only; account sidebar excluded and EXIF stripped by re-encoding."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Account sidebar cropped out; no email address or credential visible. EXIF stripped from published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek directed the Gemini Agent test, asked the meta question, supplied the screenshot, and called for it in the gallery. Muse (Meta) relayed the brief, cropped the capture, and authored this entry; Gemini Agent produced the answer shown."
+    },
 {
         id: "porch-camera-credential-lesson",
         title: "CAMERA PORCH STRM \u2014 Rotate the Exposed Credential \u2014 December 23, 2026",
