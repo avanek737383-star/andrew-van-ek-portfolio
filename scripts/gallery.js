@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 390 Workbench Captures across 6 Curated Categories
+ * - 391 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "myapps-fix-with-codex",
+        title: "MyApps — Accessibility Stale, Fix with Codex — December 24, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/myapps-fix-codex-gallery.jpg",
+        thumb: "images/gallery/myapps-fix-codex-gallery-thumb.jpg",
+        downloadFilename: "myapps-fix-with-codex-2026-12-24.jpg",
+        tags: ["MyApps", "Codex", "Accessibility", "macOS", "elite tier"],
+        summary: "December 24, 2026: MyApps v1.1.3 turns the orphaned Accessibility grant into one simple line — Accessibility Stale, Add and Re-Add w/ Codex — with Copy Prompt and Fix with Codex buttons right there. Fix launches Codex with a Computer-Use prompt; Andrew approves Touch ID, Codex does the remove/re-add.",
+        sandboxObservation: "A cropped MyApps flyout showing the orange stale-accessibility warning line with Copy Prompt and Fix with Codex buttons above the first row of app icons.",
+        technicalBreakdown: "Rebuilding a flyout orphans its Accessibility grant; instead of a cryptic warning, the flyout now carries its own cure: a Codex-ready prompt naming the exact app and System Settings pane, copied or launched in one click, with Touch ID staying Andrew’s step.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 24, 2026; he called for it in the gallery.", "No account, email, or credential visible; EXIF stripped by re-encoding."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "No personal identifiers visible. EXIF stripped from published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;", observationHeading: "Visible in the Capture", technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek designed the one-line merged warning and elite Codex launch, supplied the screenshot, and called for it in the gallery. Muse (Meta) implemented MyApps v1.1.3 and authored this entry."
+    },
 {
         id: "gemini-agent-taking-orders",
         title: "Gemini Agent on Taking Orders from an AI — December 24, 2026",
