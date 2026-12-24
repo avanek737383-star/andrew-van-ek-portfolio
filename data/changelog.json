@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T16:17:02+00:00",
-  "sourceHead": "177fc7f06d984ef0e92a484724a55790d588b1ab",
-  "count": 2980,
+  "generatedAt": "2026-12-24T17:17:02+00:00",
+  "sourceHead": "0da822ce81b1befdd735e1af0677d9a4398c5911",
+  "count": 2984,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "0da822ce81b1befdd735e1af0677d9a4398c5911",
+      "date": "2026-12-24T11:34:47-05:00",
+      "subject": "Dan gaming follow-up: Captain Toad .wux joins Cemu Library (525f143)",
+      "category": "Feature"
+    },
+    {
+      "sha": "110ce833a15ec278c5d7bcfba6118c2f956208a5",
+      "date": "2026-12-24T11:33:24-05:00",
+      "subject": "Jukebox follow-up: Mac Pixel Buds auto-resume v1.2.86 (bd421b9)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c95d1d477d9fcd56993aace5b0a24b05146e266a",
+      "date": "2026-12-24T11:26:58-05:00",
+      "subject": "MyApps follow-up: phone-service parity, swipeable 4x4 pages v1.1.0 (b19efbb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a8b345c88fb078468a1195b51e04a23652090cb5",
+      "date": "2026-12-24T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "177fc7f06d984ef0e92a484724a55790d588b1ab",
       "date": "2026-12-24T10:45:35-05:00",
