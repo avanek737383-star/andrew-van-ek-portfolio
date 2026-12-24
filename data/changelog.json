@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T00:17:02+00:00",
-  "sourceHead": "b4f8aa6e1de5d1103f9398c83cc718b4b8e1a3cf",
-  "count": 2959,
+  "generatedAt": "2026-12-24T03:17:02+00:00",
+  "sourceHead": "eb6e951254cb88fbd4cc5287558ebc6b354e9a3c",
+  "count": 2961,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "eb6e951254cb88fbd4cc5287558ebc6b354e9a3c",
+      "date": "2026-12-23T22:01:59-05:00",
+      "subject": "Porch Camera v0.3.0 follow-up: SMS roles and viewer counter (7baacca)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e7b35f03c8c909900aaf064f1dec568af3125f8e",
+      "date": "2026-12-23T19:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b4f8aa6e1de5d1103f9398c83cc718b4b8e1a3cf",
       "date": "2026-12-23T18:53:02-05:00",
