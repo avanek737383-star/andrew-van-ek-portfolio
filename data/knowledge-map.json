@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T04:22:04+00:00",
+  "generatedAt": "2026-12-24T16:26:31+00:00",
   "stats": {
     "totalProjects": 183,
     "totalNodes": 659,
-    "totalLinks": 1333,
+    "totalLinks": 1334,
     "domains": 6,
     "techBridges": 10
   },
@@ -14341,6 +14341,12 @@
     {
       "source": "myapps-dock-launchers-title",
       "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "myapps-dock-launchers-title",
+      "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
     },
