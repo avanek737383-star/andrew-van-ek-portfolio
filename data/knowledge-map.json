@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T22:43:03+00:00",
+  "generatedAt": "2026-12-24T17:56:50+00:00",
   "stats": {
-    "totalProjects": 184,
-    "totalNodes": 664,
-    "totalLinks": 1340,
+    "totalProjects": 183,
+    "totalNodes": 659,
+    "totalLinks": 1334,
     "domains": 6,
     "techBridges": 10
   },
@@ -758,91 +758,6 @@
       "color": "#facc15",
       "summary": "the BlueRival/areacodes dataset (MIT licensed), itself sourced from NANPA, CNAC, and GeoNames \u2014 the numbering authorities\u2019 own records rathe...",
       "url": "projects.html#area-code-finder-title"
-    },
-    {
-      "id": "level-title",
-      "name": "LEVEL \u2014 a bubble level that lives in the service launcher",
-      "type": "project",
-      "domain": "ai-agents",
-      "domainName": "AI & Agentic Systems",
-      "status": "in-progress",
-      "statusLabel": "In Progress",
-      "date": "Started December 24, 2026",
-      "val": 24,
-      "color": "#f59e0b",
-      "summary": "Andrew pitched it on December 24, 2026, mid phone-testing sweep: a bubble level \u2014 put the phone on a surface and show whether it is flat, with the X/Y/Z sensor readings behind it, levels for other positions too, and screen rotation handled somehow. LEVEL is that idea, built th...",
-      "tech": [
-        "Device Orientation",
-        "NUC",
-        "Tailscale"
-      ],
-      "tasks": [
-        {
-          "title": "Flat bullseye",
-          "desc": "phone flat on a table, shelf, or appliance top; the bubble rolls to the high side, the center ring and a green \u2713 LEVEL mean under half a deg..."
-        },
-        {
-          "title": "Edge and plumb tubes",
-          "desc": "a long-axis spirit tube for boards and picture frames on edge, and a vertical tube for door frames and wall edges; Auto mode picks from how ..."
-        },
-        {
-          "title": "Screen rotation handled",
-          "desc": "readings are remapped by the screen angle, so rotating the phone never flips which way is truly downhill"
-        },
-        {
-          "title": "The numbers behind the bubble",
-          "desc": "pitch, roll, total tilt, gravity X/Y/Z in phone coordinates, grade percent, and rise per foot"
-        }
-      ],
-      "url": "projects.html#level-title"
-    },
-    {
-      "id": "task-level-title-0",
-      "name": "Flat bullseye",
-      "type": "task",
-      "parentProject": "LEVEL \u2014 a bubble level that lives in the service launcher",
-      "parentId": "level-title",
-      "status": "in-progress",
-      "val": 5,
-      "color": "#facc15",
-      "summary": "phone flat on a table, shelf, or appliance top; the bubble rolls to the high side, the center ring and a green \u2713 LEVEL mean under half a deg...",
-      "url": "projects.html#level-title"
-    },
-    {
-      "id": "task-level-title-1",
-      "name": "Edge and plumb tubes",
-      "type": "task",
-      "parentProject": "LEVEL \u2014 a bubble level that lives in the service launcher",
-      "parentId": "level-title",
-      "status": "in-progress",
-      "val": 5,
-      "color": "#facc15",
-      "summary": "a long-axis spirit tube for boards and picture frames on edge, and a vertical tube for door frames and wall edges; Auto mode picks from how ...",
-      "url": "projects.html#level-title"
-    },
-    {
-      "id": "task-level-title-2",
-      "name": "Screen rotation handled",
-      "type": "task",
-      "parentProject": "LEVEL \u2014 a bubble level that lives in the service launcher",
-      "parentId": "level-title",
-      "status": "in-progress",
-      "val": 5,
-      "color": "#facc15",
-      "summary": "readings are remapped by the screen angle, so rotating the phone never flips which way is truly downhill",
-      "url": "projects.html#level-title"
-    },
-    {
-      "id": "task-level-title-3",
-      "name": "The numbers behind the bubble",
-      "type": "task",
-      "parentProject": "LEVEL \u2014 a bubble level that lives in the service launcher",
-      "parentId": "level-title",
-      "status": "in-progress",
-      "val": 5,
-      "color": "#facc15",
-      "summary": "pitch, roll, total tilt, gravity X/Y/Z in phone coordinates, grade percent, and rise per foot",
-      "url": "projects.html#level-title"
     },
     {
       "id": "currency-finder-title",
@@ -11864,42 +11779,6 @@
     {
       "source": "area-code-finder-title",
       "target": "tech-forensics-reversing",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "domain-ai-agents",
-      "target": "level-title",
-      "type": "domain-project",
-      "distance": 65
-    },
-    {
-      "source": "level-title",
-      "target": "task-level-title-0",
-      "type": "project-task",
-      "distance": 26
-    },
-    {
-      "source": "level-title",
-      "target": "task-level-title-1",
-      "type": "project-task",
-      "distance": 26
-    },
-    {
-      "source": "level-title",
-      "target": "task-level-title-2",
-      "type": "project-task",
-      "distance": 26
-    },
-    {
-      "source": "level-title",
-      "target": "task-level-title-3",
-      "type": "project-task",
-      "distance": 26
-    },
-    {
-      "source": "level-title",
-      "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
     },
