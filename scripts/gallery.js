@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 387 Workbench Captures across 6 Curated Categories
+ * - 388 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,28 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "porch-camera-front-door",
+        title: "Front Door, New \u2014 The Porch Camera Gets Its Name \u2014 December 23, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-23/porch-camera-front-door.jpg",
+        thumb: "images/gallery/additions-2026-12-23/porch-camera-front-door-thumb.jpg",
+        downloadFilename: "porch-camera-front-door-2026-12-23.jpg",
+        tags: ["porch camera", "Front Door", "Tapo C206", "custom solution", "SMS login", "least privilege", "no subscription"],
+        summary: "December 23, 2026, minutes after the Tapo app finally found the camera: the C206 exists, it has a name, and the name is Front Door \u2014 complete with the app\u2019s little New badge. This is the vendor app doing its one allowed job, setup. The everyday feed belongs to Andrew\u2019s custom portal: allowlisted texted-code sign-in, Dad, Mom, Nathan, and Austin view-only, and pan/settings reserved for Andrew alone. No Ring subscription, no family VPN installs, no vendor app required to check the porch.",
+        sandboxObservation: "An iPhone screenshot of the Tapo app home screen: \u201cMy home\u201d at the top, Favorites selected, and one camera card labeled Front Door with a New badge. No live feed, account detail, network name, or address is visible.",
+        technicalBreakdown: "Naming the camera sounds trivial, but it is the moment a gadget becomes infrastructure. Front Door is the identity the family will recognize in Andrew\u2019s portal, where access is decided by phone-number allowlist and role rather than by who has the vendor app password: viewers can watch, only Andrew can move the camera or change settings, and the server enforces that split. The Tapo app remains a setup and fallback tool; the local stream and Andrew\u2019s portal are the product.",
+        defensePlaybook: ["Screenshot taken by Andrew December 23, 2026 after naming the new Tapo C206 Front Door; supplied for the gallery the same night.", "Checked before publication: no phone number, login code, Wi-Fi name or password, account detail, serial number, live feed, or network address is visible in the frame.", "EXIF stripped from the published copy and thumbnail; re-encoded as JPEG."],
+        playbookHeading: "Capture Details",
+        outcomeHeading: "What This Capture Shows",
+        containment: "Checked before publication: nothing sensitive is legible in the frame. EXIF stripped from the published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;",
+        observationHeading: "Visible in the Capture",
+        technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek set up and named the Tapo C206, designed the custom porch-camera portal and its least-privilege access rules, took the screenshot, and supplied it for the gallery. Muse (Meta) built the SMS-role portal with Andrew, stripped metadata, and authored the gallery and maintenance entries."
+    },
 {
         id: "porch-camera-tapo-found",
         title: "It Finally Found It \u2014 The Custom Porch Camera Meets the Tapo C206 \u2014 December 23, 2026",
