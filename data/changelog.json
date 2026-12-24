@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T22:17:02+00:00",
-  "sourceHead": "958b43d1cc7783115c9b28a19e942f5e667013e9",
-  "count": 2956,
+  "generatedAt": "2026-12-24T00:17:02+00:00",
+  "sourceHead": "b4f8aa6e1de5d1103f9398c83cc718b4b8e1a3cf",
+  "count": 2959,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b4f8aa6e1de5d1103f9398c83cc718b4b8e1a3cf",
+      "date": "2026-12-23T18:53:02-05:00",
+      "subject": "Currency Finder follow-up: GitHub repo pushed (0ef5abb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "68e3b1e435b909b49b7fcb40c27be2c1009bb4b1",
+      "date": "2026-12-23T18:25:21-05:00",
+      "subject": "Jukebox v1.2.85 follow-up: Safari font-inflation fix (546cd30)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "41756fad31915d775b5d32f8cced0932b585eaee",
+      "date": "2026-12-23T17:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "958b43d1cc7783115c9b28a19e942f5e667013e9",
       "date": "2026-12-23T17:01:05-05:00",
