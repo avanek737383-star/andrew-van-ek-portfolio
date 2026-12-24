@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T04:17:04+00:00",
-  "sourceHead": "cad545f3fe06347fc0aff07594b560c3c781bc53",
-  "count": 2974,
+  "generatedAt": "2026-12-24T05:17:02+00:00",
+  "sourceHead": "cdf6ea1136dc24cfd8cebea2bce6d49741088bb4",
+  "count": 2976,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cdf6ea1136dc24cfd8cebea2bce6d49741088bb4",
+      "date": "2026-12-23T23:22:16-05:00",
+      "subject": "Porch Camera v0.3.8 follow-up: tap-to-nudge hold-to-move PTZ",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c035fd66b738410e7fc8d545225a49ee9a34de5",
+      "date": "2026-12-23T23:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "cad545f3fe06347fc0aff07594b560c3c781bc53",
       "date": "2026-12-23T23:15:31-05:00",
