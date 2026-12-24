@@ -1,11 +1,95 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T18:17:02+00:00",
-  "sourceHead": "64459682c1046ee9b042b5cfa2dee8f42b39a158",
-  "count": 2991,
+  "generatedAt": "2026-12-24T19:17:02+00:00",
+  "sourceHead": "62230126fa7753f93829231325e317c7bed8ed7c",
+  "count": 3005,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "62230126fa7753f93829231325e317c7bed8ed7c",
+      "date": "2026-12-24T14:16:08-05:00",
+      "subject": "Gallery 392 blurred porch feed + maintenance 943",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "aa5e1972041d5b39891dee790a440dd09d4ca447",
+      "date": "2026-12-24T14:11:05-05:00",
+      "subject": "Gallery 392: Mom porch camera Home Screen share + maintenance 942",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e6f12642612d95464ea3798dbf98a33dde8de48f",
+      "date": "2026-12-24T14:01:55-05:00",
+      "subject": "Restore full search index after pre-commit hook clobber (1584 items)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4987552d9efd954822930b2606271e3f13d95dc4",
+      "date": "2026-12-24T14:01:39-05:00",
+      "subject": "Porch Camera follow-up Dec 24: desktop overhaul + viewing-log popup v0.4.1 (7258137)",
+      "category": "Feature"
+    },
+    {
+      "sha": "258a5307672f65ede708ab1d9017d95b240a3124",
+      "date": "2026-12-24T13:51:08-05:00",
+      "subject": "Koi Pond follow-up Dec 24: loading percentage + edge-to-edge vegetation v1.2.5 (a4d5a51)",
+      "category": "Feature"
+    },
+    {
+      "sha": "79338098c8a5b0bc700cfee5be8635fdf9aa74db",
+      "date": "2026-12-24T13:42:51-05:00",
+      "subject": "Porch Camera follow-up Dec 24: Funnel public link looks tailnet, verified off-tailnet, SMS view-only family / tailnet admin (no link published)",
+      "category": "Feature"
+    },
+    {
+      "sha": "db3bb6d28398bbd06779ad982de5c1b54456598c",
+      "date": "2026-12-24T13:37:57-05:00",
+      "subject": "Restore Speed Check v2.5.0 follow-up clobbered by MyApps batch (001beca)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c29bd379058f3803db3bb0b66bc9403218ed8922",
+      "date": "2026-12-24T13:33:04-05:00",
+      "subject": "ONEFIVE Jukebox v1.2.88 follow-up Dec 24: seek tooltip timestamp only, live pink/grayed track split (9cdc8b2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "37a1f1f8ea837cc1c82433ae7e7f1a913f812975",
+      "date": "2026-12-24T13:30:01-05:00",
+      "subject": "Speed Check v2.5.1 follow-up Dec 24: gauge favicon matching launcher (6a6cdf7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "07304ae31370609cd3eb8b9a9e737956a8612ea4",
+      "date": "2026-12-24T13:26:41-05:00",
+      "subject": "Blood Pressure v1.1.4 follow-up Dec 24: VRAM graph, Print box, full-frame upload (c5f2f40)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b883ac11d293b03e36d8155767f886e1822c77f7",
+      "date": "2026-12-24T13:22:27-05:00",
+      "subject": "MyApps v1.1.4 follow-up Dec 24: stale-Accessibility warning simplified, one Fix button, full label (8dca976)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "590c3852ece2f967fb2ca9ccc774df6a863ff076",
+      "date": "2026-12-24T13:20:50-05:00",
+      "subject": "Gallery 391 MyApps Fix with Codex, maintenance 941 Dec 24",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cc495965cd7e3bb602111283f9c44061f725f1c5",
+      "date": "2026-12-24T13:18:00-05:00",
+      "subject": "Gallery 390 Gemini Agent orders + remove public cover docx, maintenance 940 Dec 24",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8f7c77a59a92db6d16130454580a3d953d0a9d4f",
+      "date": "2026-12-24T13:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "64459682c1046ee9b042b5cfa2dee8f42b39a158",
       "date": "2026-12-24T13:07:41-05:00",
