@@ -1,11 +1,89 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T03:17:02+00:00",
-  "sourceHead": "eb6e951254cb88fbd4cc5287558ebc6b354e9a3c",
-  "count": 2961,
+  "generatedAt": "2026-12-24T04:17:04+00:00",
+  "sourceHead": "cad545f3fe06347fc0aff07594b560c3c781bc53",
+  "count": 2974,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "cad545f3fe06347fc0aff07594b560c3c781bc53",
+      "date": "2026-12-23T23:15:31-05:00",
+      "subject": "Update live Gemini song counts: 1621 created, 1621 rendered (SCORE 805/805, EDM 816/816)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d9d9e580572b991d14aa05affab95b3227ab6ad0",
+      "date": "2026-12-23T23:11:59-05:00",
+      "subject": "Update live Gemini song counts: 1621 created, 1620 rendered (SCORE 805/804, EDM 816/816)",
+      "category": "Feature"
+    },
+    {
+      "sha": "923e881f29f3648e1794288d65915701eefcfe2e",
+      "date": "2026-12-23T23:08:24-05:00",
+      "subject": "Update live Gemini song counts: 1621 created, 1619 rendered (SCORE 805/803, EDM 816/816)",
+      "category": "Feature"
+    },
+    {
+      "sha": "453559cd01a925524510c58d60c6306e2cd93771",
+      "date": "2026-12-23T23:05:31-05:00",
+      "subject": "Update live Gemini song counts: 1621 created, 1618 rendered (SCORE 805/803, EDM 816/815)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e74bb0538c18e9f53a42fcde3faf803543cd309b",
+      "date": "2026-12-23T23:02:44-05:00",
+      "subject": "Update live Gemini song counts: 1621 created, 1617 rendered (SCORE 805/803, EDM 816/814)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c620c297d3fdd9fe75e87c33a373925791586d59",
+      "date": "2026-12-23T22:56:07-05:00",
+      "subject": "Porch Camera v0.3.6-v0.3.7 follow-up: ONVIF PTZ control room + rotation restart (5dbd769, 5d31b3e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c4ea3d6c7e173a8b571855be580901e95552f9cd",
+      "date": "2026-12-23T22:51:43-05:00",
+      "subject": "Gallery 389: CAMERA PORCH STRM credential-rotation lesson + maintenance 938",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2200f5268a2d5336687f101832659acc66abe7a4",
+      "date": "2026-12-23T22:49:31-05:00",
+      "subject": "Porch Camera v0.3.5 follow-up: pure H264 video, WebRTC tailnet + HLS public (55cd7ba)",
+      "category": "Feature"
+    },
+    {
+      "sha": "040e17d71a209e021a0a310e6c026c55cee6b71f",
+      "date": "2026-12-23T22:41:08-05:00",
+      "subject": "Restore correct search index (1577 items) after worktree hook rebuild",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3dc3104005cae033661b981f629990d39546ebf2",
+      "date": "2026-12-23T22:40:52-05:00",
+      "subject": "Porch Camera public view-only + tailnet control room follow-ups (f2bb797, 054fe9d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e54e96de624745fb538844746ca5e2b61bd5c9f1",
+      "date": "2026-12-23T22:30:26-05:00",
+      "subject": "Gallery 388: Front Door named, custom porch camera (maintenance 937)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f9792d1e63c764f725479e3824038580fd01459b",
+      "date": "2026-12-23T22:26:42-05:00",
+      "subject": "Gallery 387: Tapo C206 finally found, custom porch camera (maintenance 936)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "44d8cf2a0f014daaf4cfa411eaec8f4c19634cbd",
+      "date": "2026-12-23T22:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "eb6e951254cb88fbd4cc5287558ebc6b354e9a3c",
       "date": "2026-12-23T22:01:59-05:00",
