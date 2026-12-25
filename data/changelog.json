@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T08:17:02+00:00",
-  "sourceHead": "422f4c0099c6cff8ab3bd1804c9d9f670a05ea85",
-  "count": 3082,
+  "generatedAt": "2026-12-25T14:17:02+00:00",
+  "sourceHead": "d932f2fa4ec3efaca22abd5b87b8b182cce0b9f6",
+  "count": 3085,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d932f2fa4ec3efaca22abd5b87b8b182cce0b9f6",
+      "date": "2026-12-25T09:15:54-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1659 rendered (SCORE 828/821, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "719a6afd4d830256f863588b79fff8efc91c26c1",
+      "date": "2026-12-25T09:09:00-05:00",
+      "subject": "Snow Globe v1.10.0 follow-up: snow-ified family photo background (3df4137)",
+      "category": "Feature"
+    },
+    {
+      "sha": "206f741a54441efaee1308a091474868b9d626b6",
+      "date": "2026-12-25T03:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "422f4c0099c6cff8ab3bd1804c9d9f670a05ea85",
       "date": "2026-12-25T03:00:03-05:00",
