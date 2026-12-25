@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T00:17:02+00:00",
-  "sourceHead": "ba612054eeaf132e3d2fea78f6fcb9ca43ed66ac",
-  "count": 3020,
+  "generatedAt": "2026-12-25T01:17:05+00:00",
+  "sourceHead": "2115bf98e16446329176bc3923b6814e40deb4e0",
+  "count": 3026,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2115bf98e16446329176bc3923b6814e40deb4e0",
+      "date": "2026-12-24T20:17:00-05:00",
+      "subject": "Porch Camera follow-up: digital zoom buttons v0.4.5 (313dd12)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bf8763b27bad420f720c277d511560e630b685d7",
+      "date": "2026-12-24T20:08:45-05:00",
+      "subject": "Snow Globe follow-up: natural globe, more snow every shake v1.3.0 (18191da)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6d360d0285d1ad8f020ef57aee212630ac8a8a05",
+      "date": "2026-12-24T19:49:34-05:00",
+      "subject": "Snow Globe follow-up: amount-only shake v1.2.0 (17e7c4b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f624963e56e3d4020783c4f4bb519379803e235b",
+      "date": "2026-12-24T19:37:57-05:00",
+      "subject": "Snow Globe follow-up: unlimited shake v1.1.0 (cbf71bd)",
+      "category": "Feature"
+    },
+    {
+      "sha": "db703421bae60eac931016469b60e0a6d47d75b6",
+      "date": "2026-12-24T19:22:23-05:00",
+      "subject": "Snow Globe project entry: shake permission, settle lockout (a5dd07c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d4fd9fe48e4dcd56c2301f20b87ed52bf5b52061",
+      "date": "2026-12-24T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "ba612054eeaf132e3d2fea78f6fcb9ca43ed66ac",
       "date": "2026-12-24T18:33:23-05:00",
