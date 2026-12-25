@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T16:17:02+00:00",
-  "sourceHead": "14084f543594acb6f0bf06e1ffee7f4156de5105",
-  "count": 3122,
+  "generatedAt": "2026-12-25T17:17:02+00:00",
+  "sourceHead": "69f277ab0efae1c1f163a5c6d802f8d8d0aeeafb",
+  "count": 3133,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "69f277ab0efae1c1f163a5c6d802f8d8d0aeeafb",
+      "date": "2026-12-25T12:14:12-05:00",
+      "subject": "Update live Gemini song counts: 1754 created, 1703 rendered (SCORE 872/845, EDM 882/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8433424f73084828e9706914ed6b846bda50de5e",
+      "date": "2026-12-25T12:13:35-05:00",
+      "subject": "Scam Defense v0.3.8 follow-up: stall-cue variety/captions, carousel quick-swipe, queued-audio test sound (35c77b6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "60437aa4194b5fe23f656b15f07e26a27223b6ab",
+      "date": "2026-12-25T12:10:51-05:00",
+      "subject": "Update live Gemini song counts: 1754 created, 1702 rendered (SCORE 872/844, EDM 882/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "43fdb2608d04c48c53c7bbc46a0e0c090c87bc62",
+      "date": "2026-12-25T12:07:29-05:00",
+      "subject": "Update live Gemini song counts: 1754 created, 1701 rendered (SCORE 872/843, EDM 882/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e17b4386f029b7aad8c43af60ba4dfc6f9e64497",
+      "date": "2026-12-25T12:04:16-05:00",
+      "subject": "Update live Gemini song counts: 1754 created, 1700 rendered (SCORE 872/842, EDM 882/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8223235f9eb2487acdddfc96dda36b6584f804eb",
+      "date": "2026-12-25T12:01:03-05:00",
+      "subject": "Update live Gemini song counts: 1754 created, 1699 rendered (SCORE 872/841, EDM 882/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0829c3c5ed72985db856adff0b9f763821b73537",
+      "date": "2026-12-25T11:28:47-05:00",
+      "subject": "Update live Gemini song counts: 1705 created, 1698 rendered (SCORE 847/840, EDM 858/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "35f15ee423f8970063ec6ebdb0561f76b0660bbe",
+      "date": "2026-12-25T11:24:57-05:00",
+      "subject": "Update live Gemini song counts: 1705 created, 1697 rendered (SCORE 847/839, EDM 858/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a947b4b22113391cc31fd0d6045f62f2a3231b1f",
+      "date": "2026-12-25T11:21:22-05:00",
+      "subject": "Update live Gemini song counts: 1705 created, 1696 rendered (SCORE 847/838, EDM 858/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "82a2cc664a24d5f12e705ad3784092678d8193bc",
+      "date": "2026-12-25T11:17:46-05:00",
+      "subject": "Update live Gemini song counts: 1705 created, 1695 rendered (SCORE 847/837, EDM 858/858)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8168ad970a38934bb32e45c36ce58e85af1af1bf",
+      "date": "2026-12-25T11:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "14084f543594acb6f0bf06e1ffee7f4156de5105",
       "date": "2026-12-25T11:14:03-05:00",
