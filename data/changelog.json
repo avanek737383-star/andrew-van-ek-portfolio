@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T04:17:04+00:00",
-  "sourceHead": "b3f381a81fc7b13b5b0086bfebbbc2aa91a8adfc",
-  "count": 3079,
+  "generatedAt": "2026-12-25T08:17:02+00:00",
+  "sourceHead": "422f4c0099c6cff8ab3bd1804c9d9f670a05ea85",
+  "count": 3082,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "422f4c0099c6cff8ab3bd1804c9d9f670a05ea85",
+      "date": "2026-12-25T03:00:03-05:00",
+      "subject": "Update live Home Net Clock lifetime totals: 248.708 GB down / 178.016 GB up, 104.6 h monitored, est. 2.680e+16 CPU cycles",
+      "category": "Feature"
+    },
+    {
+      "sha": "3c2efc4fda40e2a25295cbfc0b1f6edcdd039f06",
+      "date": "2026-12-25T02:18:09-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1657 rendered (SCORE 828/819, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a56c8e4b8dab5dab463b425659eb490a2db6b551",
+      "date": "2026-12-24T23:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b3f381a81fc7b13b5b0086bfebbbc2aa91a8adfc",
       "date": "2026-12-24T22:48:30-05:00",
