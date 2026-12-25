@@ -1,17 +1,17 @@
 {
   "created": 1754,
-  "rendered": 1703,
-  "remaining": 51,
+  "rendered": 1704,
+  "remaining": 50,
   "score": {
     "created": 872,
-    "rendered": 845,
-    "remaining": 27
+    "rendered": 846,
+    "remaining": 26
   },
   "edm": {
     "created": 882,
     "rendered": 858,
     "remaining": 24
   },
-  "updated_at": "2026-12-25T12:14:06-05:00",
+  "updated_at": "2026-12-25T12:17:55-05:00",
   "source": "Gemini song pipeline watcher (Temp stockpile + state.json)"
 }
