@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T00:22:06+00:00",
+  "generatedAt": "2026-12-25T01:27:24+00:00",
   "stats": {
-    "totalProjects": 185,
-    "totalNodes": 669,
-    "totalLinks": 1346,
+    "totalProjects": 186,
+    "totalNodes": 674,
+    "totalLinks": 1353,
     "domains": 6,
     "techBridges": 10
   },
@@ -758,6 +758,94 @@
       "color": "#facc15",
       "summary": "the BlueRival/areacodes dataset (MIT licensed), itself sourced from NANPA, CNAC, and GeoNames \u2014 the numbering authorities\u2019 own records rathe...",
       "url": "projects.html#area-code-finder-title"
+    },
+    {
+      "id": "tales-by-the-tree-title",
+      "name": "Tales by the Tree \u2014 A Christmas Anthology",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 Premiered December 24, 2026",
+      "date": "Premiered December 24, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "",
+      "tech": [
+        "AI Video",
+        "Maple Hollow",
+        "26:09",
+        "720p",
+        "Captions Included",
+        "Google Drive"
+      ],
+      "tasks": [
+        {
+          "title": "Two tales, one anthology",
+          "desc": "Tale One and Tale Two, both set in Maple Hollow, edited into a single 26:09 master"
+        },
+        {
+          "title": "Triple-audited before premiere",
+          "desc": "the film went through three independent audits \u2014 Muse, Codex, and AGY \u2014 and the fixes they surfaced were rebuilt into the final fix3 master,..."
+        },
+        {
+          "title": "Captions included",
+          "desc": "a caption file ships alongside the film, linked above, so nobody has to guess at a line"
+        },
+        {
+          "title": "The premiere call was Andrew\u2019s",
+          "desc": "the film sat behind a premiere lock until Andrew lifted it on the evening of December 24, 2026 and chose public, view-only hosting on Google..."
+        }
+      ],
+      "url": "projects.html#tales-by-the-tree-title"
+    },
+    {
+      "id": "task-tales-by-the-tree-title-0",
+      "name": "Two tales, one anthology",
+      "type": "task",
+      "parentProject": "Tales by the Tree \u2014 A Christmas Anthology",
+      "parentId": "tales-by-the-tree-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "Tale One and Tale Two, both set in Maple Hollow, edited into a single 26:09 master",
+      "url": "projects.html#tales-by-the-tree-title"
+    },
+    {
+      "id": "task-tales-by-the-tree-title-1",
+      "name": "Triple-audited before premiere",
+      "type": "task",
+      "parentProject": "Tales by the Tree \u2014 A Christmas Anthology",
+      "parentId": "tales-by-the-tree-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the film went through three independent audits \u2014 Muse, Codex, and AGY \u2014 and the fixes they surfaced were rebuilt into the final fix3 master,...",
+      "url": "projects.html#tales-by-the-tree-title"
+    },
+    {
+      "id": "task-tales-by-the-tree-title-2",
+      "name": "Captions included",
+      "type": "task",
+      "parentProject": "Tales by the Tree \u2014 A Christmas Anthology",
+      "parentId": "tales-by-the-tree-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "a caption file ships alongside the film, linked above, so nobody has to guess at a line",
+      "url": "projects.html#tales-by-the-tree-title"
+    },
+    {
+      "id": "task-tales-by-the-tree-title-3",
+      "name": "The premiere call was Andrew\u2019s",
+      "type": "task",
+      "parentProject": "Tales by the Tree \u2014 A Christmas Anthology",
+      "parentId": "tales-by-the-tree-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the film sat behind a premiere lock until Andrew lifted it on the evening of December 24, 2026 and chose public, view-only hosting on Google...",
+      "url": "projects.html#tales-by-the-tree-title"
     },
     {
       "id": "level-title",
@@ -11955,6 +12043,42 @@
     },
     {
       "source": "domain-ai-agents",
+      "target": "tales-by-the-tree-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "tales-by-the-tree-title",
+      "target": "task-tales-by-the-tree-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "tales-by-the-tree-title",
+      "target": "task-tales-by-the-tree-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "tales-by-the-tree-title",
+      "target": "task-tales-by-the-tree-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "tales-by-the-tree-title",
+      "target": "task-tales-by-the-tree-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "tales-by-the-tree-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "level-title",
       "type": "domain-project",
       "distance": 65
@@ -12022,6 +12146,12 @@
     {
       "source": "snow-globe-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
