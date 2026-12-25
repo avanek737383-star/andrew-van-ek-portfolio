@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T22:43:03+00:00",
+  "generatedAt": "2026-12-25T00:22:06+00:00",
   "stats": {
-    "totalProjects": 184,
-    "totalNodes": 664,
-    "totalLinks": 1340,
+    "totalProjects": 185,
+    "totalNodes": 669,
+    "totalLinks": 1346,
     "domains": 6,
     "techBridges": 10
   },
@@ -843,6 +843,92 @@
       "color": "#facc15",
       "summary": "pitch, roll, total tilt, gravity X/Y/Z in phone coordinates, grade percent, and rise per foot",
       "url": "projects.html#level-title"
+    },
+    {
+      "id": "snow-globe-title",
+      "name": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 24, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Andrew pitched it on December 24, 2026, right after LEVEL: a persistent snow globe in the Service Launcher that prompts for permission to shake the phone, fills a nice globe shape with virtual snow, and \u2014 the important part \u2014 only lets you shake it again once the snow has died...",
+      "tech": [
+        "Device Motion",
+        "Canvas Physics",
+        "NUC",
+        "Tailscale"
+      ],
+      "tasks": [
+        {
+          "title": "The globe",
+          "desc": "a glass sphere over a wooden base with a brass plaque \u2014 cabin with lit windows, pine trees, a snowman, moon and twinkling stars over a snowf..."
+        },
+        {
+          "title": "Shake permission up front",
+          "desc": "an \u201cEnable shake\u201d card explains the iOS Motion & Orientation prompt before Safari shows it \u2014 the CellRadar lesson from earlier the same day ..."
+        },
+        {
+          "title": "Settle lockout",
+          "desc": "a shake launches roughly 680 flakes into a swirling storm; while snow is still falling, further shakes are ignored with a \u201cwait for it to se..."
+        },
+        {
+          "title": "Flake physics",
+          "desc": "every flake has its own terminal velocity, flutter, and a decaying swirl, bounces off the glass, and lands on the snowfield mound; a few fla..."
+        }
+      ],
+      "url": "projects.html#snow-globe-title"
+    },
+    {
+      "id": "task-snow-globe-title-0",
+      "name": "The globe",
+      "type": "task",
+      "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
+      "parentId": "snow-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a glass sphere over a wooden base with a brass plaque \u2014 cabin with lit windows, pine trees, a snowman, moon and twinkling stars over a snowf...",
+      "url": "projects.html#snow-globe-title"
+    },
+    {
+      "id": "task-snow-globe-title-1",
+      "name": "Shake permission up front",
+      "type": "task",
+      "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
+      "parentId": "snow-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "an \u201cEnable shake\u201d card explains the iOS Motion & Orientation prompt before Safari shows it \u2014 the CellRadar lesson from earlier the same day ...",
+      "url": "projects.html#snow-globe-title"
+    },
+    {
+      "id": "task-snow-globe-title-2",
+      "name": "Settle lockout",
+      "type": "task",
+      "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
+      "parentId": "snow-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "a shake launches roughly 680 flakes into a swirling storm; while snow is still falling, further shakes are ignored with a \u201cwait for it to se...",
+      "url": "projects.html#snow-globe-title"
+    },
+    {
+      "id": "task-snow-globe-title-3",
+      "name": "Flake physics",
+      "type": "task",
+      "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
+      "parentId": "snow-globe-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "every flake has its own terminal velocity, flutter, and a decaying swirl, bounces off the glass, and lands on the snowfield mound; a few fla...",
+      "url": "projects.html#snow-globe-title"
     },
     {
       "id": "currency-finder-title",
@@ -11899,6 +11985,42 @@
     },
     {
       "source": "level-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "snow-globe-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "task-snow-globe-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "task-snow-globe-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "task-snow-globe-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "task-snow-globe-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "snow-globe-title",
       "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
