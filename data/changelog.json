@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T03:17:02+00:00",
-  "sourceHead": "e4d334ff500ae9f5672ecb28cc9d36ae03a09c40",
-  "count": 3067,
+  "generatedAt": "2026-12-25T04:17:04+00:00",
+  "sourceHead": "b3f381a81fc7b13b5b0086bfebbbc2aa91a8adfc",
+  "count": 3079,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b3f381a81fc7b13b5b0086bfebbbc2aa91a8adfc",
+      "date": "2026-12-24T22:48:30-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1655 rendered (SCORE 828/817, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7929a2e9c57c4f53c3bccbd380944d4daea1febf",
+      "date": "2026-12-24T22:44:55-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1654 rendered (SCORE 828/816, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "51c49e6798d2f44b87270ca754647397b9d57573",
+      "date": "2026-12-24T22:41:24-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1653 rendered (SCORE 828/815, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5ecef5f7d886fc5b37eee038c8bf5808162d4346",
+      "date": "2026-12-24T22:38:02-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1652 rendered (SCORE 828/814, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "938d8b5aacedd62367826d22ee7fbd991b612b75",
+      "date": "2026-12-24T22:34:39-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1651 rendered (SCORE 828/813, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f7b66b84287cdbfdc9c8161f80f3178e9f6d051e",
+      "date": "2026-12-24T22:31:15-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1650 rendered (SCORE 828/812, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "41234b83fcadf6d25bc4d9a84f6337376e54fe47",
+      "date": "2026-12-24T22:27:52-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1649 rendered (SCORE 828/811, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "de64b05d2abb61b09000528142da6fad814b5d49",
+      "date": "2026-12-24T22:24:25-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1648 rendered (SCORE 828/810, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e609b174bce548adc466890202ce1aa506f3cfe7",
+      "date": "2026-12-24T22:22:04-05:00",
+      "subject": "Scam Dashboard v0.3.7 + Blood Pressure v1.1.5 follow-ups: return recovery, truthful sound, VRAM history persists across restarts (Dec 24, 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4fe61fed8b8960d8abc0711f9b044fec7f821e78",
+      "date": "2026-12-24T22:20:48-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1647 rendered (SCORE 828/809, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0cfad8535a5611785d6af2a9d9c997b136c97d27",
+      "date": "2026-12-24T22:17:25-05:00",
+      "subject": "Update live Gemini song counts: 1666 created, 1646 rendered (SCORE 828/808, EDM 838/838)",
+      "category": "Feature"
+    },
+    {
+      "sha": "08a5678b630e13db4ef8065bd0d58d1808a8d270",
+      "date": "2026-12-24T22:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "e4d334ff500ae9f5672ecb28cc9d36ae03a09c40",
       "date": "2026-12-24T22:13:56-05:00",
