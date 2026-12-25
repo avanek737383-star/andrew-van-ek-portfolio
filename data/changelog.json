@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T20:17:02+00:00",
-  "sourceHead": "bbf0a5e8b526d9973c52c98e6b963cb17b80c06e",
-  "count": 3193,
+  "generatedAt": "2026-12-25T21:17:03+00:00",
+  "sourceHead": "be151cc1e9f36d76191009720358a5a16b1613dd",
+  "count": 3201,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "be151cc1e9f36d76191009720358a5a16b1613dd",
+      "date": "2026-12-25T16:01:08-05:00",
+      "subject": "FishDepth v2.3.0 follow-up: Lake Michigan loads, chart look, alignment (d7a283b)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c20cef7f70e07c36bf1f138261c0cfb536c40be0",
+      "date": "2026-12-25T15:59:27-05:00",
+      "subject": "Earth & Mars Globe v1.4.1 follow-up: tap stays top-down, explicit 360 switch, one finger never zooms (02b2a22)",
+      "category": "Feature"
+    },
+    {
+      "sha": "df7a3887eb6793ca36760dfc97cd2f000d07fce7",
+      "date": "2026-12-25T15:49:33-05:00",
+      "subject": "Earth & Mars Globe v1.4.0 follow-up: Street View dive, sky pan, 8192 panoramas (33e0f6e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b52f1ae61fde474e077824f9c16ad74d5b790923",
+      "date": "2026-12-25T15:47:49-05:00",
+      "subject": "Currency Finder v1.2.0 follow-up: limb-arc clipping, farther swipes, one-line sheet (c3b0f79)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9119aedf98f75e2b4a0c1caa2c44abe02d16419f",
+      "date": "2026-12-25T15:47:05-05:00",
+      "subject": "Speed Check v2.5.2 follow-up: evenly spaced 1-2-5 dial (d666903)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7d0de8cc92c14afa9c020ebd028d7fa25d5ce610",
+      "date": "2026-12-25T15:36:01-05:00",
+      "subject": "Compass v1.1.1 follow-up update: header note, permission on load (15625dc)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b2bb24e4cffa84ad1830c2cfd239cd2a6740755",
+      "date": "2026-12-25T15:34:02-05:00",
+      "subject": "Compass v1.1.0 follow-up: true default, no pan, permission explained (5e40688)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a9a24c6e1df251951eb2ac6b33a6f32af902a644",
+      "date": "2026-12-25T15:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "bbf0a5e8b526d9973c52c98e6b963cb17b80c06e",
       "date": "2026-12-25T15:11:36-05:00",
