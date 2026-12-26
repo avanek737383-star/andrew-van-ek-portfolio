@@ -1,11 +1,59 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T15:17:02+00:00",
-  "sourceHead": "80cf40dc62d5e24b672b2f461584b5bcdcf08597",
-  "count": 3300,
+  "generatedAt": "2026-12-26T16:17:03+00:00",
+  "sourceHead": "945694d8a5bc1168f3c6b65759e2a67408513e07",
+  "count": 3308,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "945694d8a5bc1168f3c6b65759e2a67408513e07",
+      "date": "2026-12-26T11:07:22-05:00",
+      "subject": "Speedometer v1.1.7 follow-up: universally smooth needle (ec173b0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8e59f01c40c966decaec14ae7e7f0fb7b6411a60",
+      "date": "2026-12-26T11:00:10-05:00",
+      "subject": "Auto-refresh search index & 3D knowledge map [skip ci]",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "bf4685814d2dcfbaa349585fbe033785adaa0177",
+      "date": "2026-12-26T10:38:44-05:00",
+      "subject": "Restore Speedometer v1.1.6 follow-up clobbered in hook-fix rebase recovery",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c42b431c4ff58453ebf0c99eb4c67585a92986bd",
+      "date": "2026-12-26T10:38:25-05:00",
+      "subject": "Fix pre-commit hook to rebuild search index from committing worktree",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e29461bf983d2407106ec0c5aa577dd144f166a2",
+      "date": "2026-12-26T10:37:04-05:00",
+      "subject": "Speedometer v1.1.6 follow-up: needle flows, stopped means zero (Dec 26)",
+      "category": "Feature"
+    },
+    {
+      "sha": "43f6412f21ae1c6592be314b22a8ec89e2ef27e1",
+      "date": "2026-12-26T10:36:37-05:00",
+      "subject": "Sweep raw fleet IPs, MACs, and private phone numbers from public text",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "35d1de7bc4382bea65327d5c8430a83ff2d6b109",
+      "date": "2026-12-26T10:33:41-05:00",
+      "subject": "Snow Globe: publish security-check lesson follow-up (Dec 25)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fd2438656cab14f564f0d4f0744fca652af4ac86",
+      "date": "2026-12-26T10:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "80cf40dc62d5e24b672b2f461584b5bcdcf08597",
       "date": "2026-12-26T10:07:36-05:00",
