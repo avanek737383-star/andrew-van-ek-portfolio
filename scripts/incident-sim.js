@@ -18,8 +18,8 @@
 					type: 'diag'
 				},
 				{
-					cmd: 'dig @192.168.0.201 google.com +short',
-					label: 'dig @192.168.0.201 google.com',
+					cmd: 'dig @nuc-lan-alt google.com +short',
+					label: 'dig @nuc-lan-alt google.com',
 					desc: 'Test if your local AdGuard Home router is responding',
 					type: 'diag'
 				},
@@ -30,7 +30,7 @@
 					type: 'diag'
 				},
 				{
-					cmd: 'sudo networksetup -setdnsservers Wi-Fi 192.168.0.201',
+					cmd: 'sudo networksetup -setdnsservers Wi-Fi nuc-lan-alt',
 					label: 'networksetup -setdnsservers Wi-Fi',
 					desc: 'Hardcode Wi-Fi DNS (Band-aid: does not fix profile priority)',
 					type: 'fix_partial'
@@ -47,16 +47,16 @@
 					output: 'Resolver configuration\nresolver #1\n  search domain[0] : taile72a68.ts.net\n  nameserver[0] : 100.100.100.100\n  flags    : Scoped, Request A records\n  order    : 100400 (PRIMARY)\n\nresolver #2\n  nameserver[0] : https://doh.adguard.com/dns-query\n  flags    : Supplemental (Encrypted)\n  order    : 200000',
 					explanation: '💡 WHAT THIS COMMAND DID & WHAT IT FOUND:\n`scutil --dns` asks macOS to display its internal DNS resolver hierarchy. Notice resolver #1 has order 100400 (Tailscale MagicDNS), while your AdGuard profile is stuck at order 200000. Because lower order numbers win, Tailscale hijacked all your web lookups instead of letting your local AdGuard Home resolve them!'
 				},
-				'dig @192.168.0.201 google.com +short': {
+				'dig @nuc-lan-alt google.com +short': {
 					output: '142.250.190.46\n142.250.190.78',
-					explanation: '💡 WHAT THIS COMMAND DID & WHAT IT FOUND:\n`dig` queried your local router (192.168.0.201) directly on port 53. It returned IP addresses in 12ms! This proves your AdGuard Home server is 100% HEALTHY and working fine. The bug is inside your Mac\'s internal priority list, not your home server.'
+					explanation: '💡 WHAT THIS COMMAND DID & WHAT IT FOUND:\n`dig` queried your local router (nuc-lan-alt) directly on port 53. It returned IP addresses in 12ms! This proves your AdGuard Home server is 100% HEALTHY and working fine. The bug is inside your Mac\'s internal priority list, not your home server.'
 				},
 				'tailscale status': {
-					output: '100.87.81.52   nucwol2-0--hdd  avanek@  linux   active; direct 192.168.0.202:41641\n100.101.40.12  macbook-air-m1  avanek@  macOS   active; self',
+					output: 'nucwol3-ssd   nucwol2-0--hdd  avanek@  linux   active; direct nuc-lan:41641\n100.101.40.12  macbook-air-m1  avanek@  macOS   active; self',
 					explanation: '💡 WHAT THIS COMMAND DID & WHAT IT FOUND:\n`tailscale status` checked the WireGuard mesh tunnel. It shows the NUC and M1 MacBook Air are happily connected. The VPN tunnel itself is healthy; it just grabbed DNS priority without asking.'
 				},
-				'sudo networksetup -setdnsservers Wi-Fi 192.168.0.201': {
-					output: '[WARN] Wi-Fi DNS adjusted to 192.168.0.201, but scutil reveals macOS configuration profiles override standard Wi-Fi network settings. Symptom persists.',
+				'sudo networksetup -setdnsservers Wi-Fi nuc-lan-alt': {
+					output: '[WARN] Wi-Fi DNS adjusted to nuc-lan-alt, but scutil reveals macOS configuration profiles override standard Wi-Fi network settings. Symptom persists.',
 					explanation: '💡 WHY THIS DIDN\'T WORK:\nOn macOS, installed security profiles (.mobileconfig) and VPN extensions override whatever you manually type into the Wi-Fi settings box. You have to fix the profile priority itself!'
 				},
 				'reorder-dns-priority': {
