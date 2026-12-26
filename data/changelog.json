@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T07:17:01+00:00",
-  "sourceHead": "694c8ae0167404b82f86cf218ea41c1254eacb20",
-  "count": 3250,
+  "generatedAt": "2026-12-26T08:17:01+00:00",
+  "sourceHead": "6da9de96231ee3d27522dbfb91899752633c093d",
+  "count": 3252,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "6da9de96231ee3d27522dbfb91899752633c093d",
+      "date": "2026-12-26T03:00:03-05:00",
+      "subject": "Update live Home Net Clock lifetime totals: 279.011 GB down / 206.383 GB up, 128.6 h monitored, est. 3.333e+16 CPU cycles",
+      "category": "Feature"
+    },
+    {
+      "sha": "6c9ca764ea475b89e9aac66fd320fcff88c6e8d1",
+      "date": "2026-12-26T02:17:01-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "694c8ae0167404b82f86cf218ea41c1254eacb20",
       "date": "2026-12-26T01:34:26-05:00",
