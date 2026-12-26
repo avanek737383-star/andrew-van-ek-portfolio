@@ -1,11 +1,137 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T03:17:02+00:00",
-  "sourceHead": "fc3935e095b3bcd516d1353e10e150f2f66db36c",
-  "count": 3203,
+  "generatedAt": "2026-12-26T05:17:04+00:00",
+  "sourceHead": "62461d76ccf3d6a0f473af2ae13d3a69c7913303",
+  "count": 3224,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "62461d76ccf3d6a0f473af2ae13d3a69c7913303",
+      "date": "2026-12-26T00:15:42-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1769 rendered (SCORE 892/872, EDM 902/897)",
+      "category": "Feature"
+    },
+    {
+      "sha": "47fa069217bfee386870b53af9319d1fa1f644f4",
+      "date": "2026-12-26T00:12:55-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1768 rendered (SCORE 892/872, EDM 902/896)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8f0482e59f36c9a2bc924900d0a3c4f79ba3b3dc",
+      "date": "2026-12-26T00:10:08-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1767 rendered (SCORE 892/872, EDM 902/895)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9fe038a537383496da01508bc0dec161affc6eaf",
+      "date": "2026-12-26T00:07:21-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1766 rendered (SCORE 892/872, EDM 902/894)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e1e975fcbcef51f17051d4b671ddd4b2868d0caa",
+      "date": "2026-12-26T00:04:39-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1765 rendered (SCORE 892/872, EDM 902/893)",
+      "category": "Feature"
+    },
+    {
+      "sha": "618f29234a8c70d5e56e0540829d97c89118ba63",
+      "date": "2026-12-26T00:01:52-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1764 rendered (SCORE 892/872, EDM 902/892)",
+      "category": "Feature"
+    },
+    {
+      "sha": "19931cec451e18d9bf20410047fbaa80a002d175",
+      "date": "2026-12-25T23:59:00-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1763 rendered (SCORE 892/872, EDM 902/891)",
+      "category": "Feature"
+    },
+    {
+      "sha": "64a951814911601a3aefd064c5b056c2d6335523",
+      "date": "2026-12-25T23:56:13-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1762 rendered (SCORE 892/872, EDM 902/890)",
+      "category": "Feature"
+    },
+    {
+      "sha": "755227274b9d8254ca2aebd2114ff806ab7e8e79",
+      "date": "2026-12-25T23:53:23-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1761 rendered (SCORE 892/872, EDM 902/889)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cff30435d97c29476a00a17fa8f20a94eefe8ea0",
+      "date": "2026-12-25T23:50:31-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1760 rendered (SCORE 892/872, EDM 902/888)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e563afb17dc3ba42d0b4f2513825dd56f05452f2",
+      "date": "2026-12-25T23:48:19-05:00",
+      "subject": "Projects: Ask Van Ek chat-links follow-up stamped 5a746e9d (Dec 25 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5a746e9dae0c4293b434f77f366ce0d8f141ad8e",
+      "date": "2026-12-25T23:47:50-05:00",
+      "subject": "Ask Van Ek chat: Explore page links with superscript markers, centered spaced footer, drop Enter-to-send hint (Dec 25 2026)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "14271c3f98d8f823772b8c92abeb73e5642ffb68",
+      "date": "2026-12-25T23:47:39-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1759 rendered (SCORE 892/872, EDM 902/887)",
+      "category": "Feature"
+    },
+    {
+      "sha": "febd2e7dd66c031bdfed3bdf41ce37c15bbe6092",
+      "date": "2026-12-25T23:47:35-05:00",
+      "subject": "Search index: restore full index after worktree pre-commit hook rebuilt it from main tree",
+      "category": "Feature"
+    },
+    {
+      "sha": "30ed735207ab312e1fb80a32eb91332ccc254c38",
+      "date": "2026-12-25T23:47:11-05:00",
+      "subject": "Projects: Compass v1.2.0 joined needle, degree numbers, aligned header follow-up (Dec 25 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6fe3d983c58cd9e3f8c31915e8fcbca6b579f9dd",
+      "date": "2026-12-25T23:45:02-05:00",
+      "subject": "Projects: Service Launcher v1.0.59 search auto-capitalization + Speedometer HUD v1.1.5 Mirror removed follow-ups (Dec 25 2026)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8e858eded8b872369e94b22d130c38d941bae4f9",
+      "date": "2026-12-25T23:44:44-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1758 rendered (SCORE 892/872, EDM 902/886)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e5a2c6bff0f9af590886dc0ba0007a8613010584",
+      "date": "2026-12-25T23:41:49-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1757 rendered (SCORE 892/872, EDM 902/885)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb039ff2024a41ec4e58a77381334e3b0675cd4f",
+      "date": "2026-12-25T23:38:53-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1756 rendered (SCORE 892/872, EDM 902/884)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2c95c7863ffbcdf1ac391b281ff25229de470c6f",
+      "date": "2026-12-25T23:36:06-05:00",
+      "subject": "Update live Gemini song counts: 1794 created, 1755 rendered (SCORE 892/872, EDM 902/883)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bcbc3bf7b1b6167ee6934e27c712530ba4a4bb9f",
+      "date": "2026-12-25T22:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "fc3935e095b3bcd516d1353e10e150f2f66db36c",
       "date": "2026-12-25T22:05:43-05:00",
