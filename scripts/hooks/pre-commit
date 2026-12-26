@@ -1,0 +1,32 @@
+#!/bin/sh
+# Git pre-commit hook: Auto-rebuild search index if any HTML files are modified.
+# Fixed Dec 26, 2026: resolve the repo from the committing worktree, not from
+# this hook's own path. Hooks live in the shared .git/hooks directory, so
+# dirname($0)/../.. always pointed at the main working tree -- in a linked
+# worktree that rebuilt (and staged) an index built from the stale main tree.
+# Canonical copy: scripts/hooks/pre-commit in the portfolio repo; install with
+#   cp scripts/hooks/pre-commit "$(git rev-parse --git-common-dir)/hooks/pre-commit"
+REPO_DIR="$(git rev-parse --show-toplevel)" || exit 1
+cd "$REPO_DIR" || exit 1
+
+INDEXER="$REPO_DIR/scripts/build-search-index.py"
+INDEX_FILE="$REPO_DIR/data/search-index.json"
+
+# Check if any .html file is staged for commit
+CHANGED_HTML=$(git diff --cached --name-only 2>/dev/null | grep -E '\.html$')
+
+if [ -n "$CHANGED_HTML" ]; then
+    echo "[pre-commit] HTML changes detected in staged commit. Rebuilding search-index.json in $REPO_DIR..."
+    if [ -f "$INDEXER" ]; then
+        python3 "$INDEXER"
+        if [ $? -eq 0 ] && [ -f "$INDEX_FILE" ]; then
+            git add "$INDEX_FILE"
+            echo "[pre-commit] search-index.json successfully updated and staged."
+        else
+            echo "[pre-commit] ERROR: build-search-index.py failed!" >&2
+            exit 1
+        fi
+    fi
+fi
+
+exit 0
