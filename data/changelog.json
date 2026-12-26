@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T16:17:03+00:00",
-  "sourceHead": "945694d8a5bc1168f3c6b65759e2a67408513e07",
-  "count": 3308,
+  "generatedAt": "2026-12-26T17:17:02+00:00",
+  "sourceHead": "d85a9a4dd4d0c931b2a6aeefd469b9544da3a933",
+  "count": 3313,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d85a9a4dd4d0c931b2a6aeefd469b9544da3a933",
+      "date": "2026-12-26T11:54:57-05:00",
+      "subject": "Semantic search follow-ups: Service Launcher v1.0.61/v1.0.62 (e5f7706/748f1f3) + AI File Indexer v1.5.0 (4dc1270) - meaning-based hub search, silent 5-min model/FAH dance",
+      "category": "Local AI"
+    },
+    {
+      "sha": "c461eacf89892ac3018d72b621ade0a14d039e75",
+      "date": "2026-12-26T11:44:51-05:00",
+      "subject": "Speed Check v2.6.0 follow-up: equal legs, video, edge ping, data stats (5f199c0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "10ece88fa115749c71f696938acd2932e82af9cd",
+      "date": "2026-12-26T11:39:21-05:00",
+      "subject": "Service Launcher v1.0.60 follow-up: typo-tolerant LIKE search (32565eb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "435a9c62c8ffb78dc13b8d4ef5a3d99c44c11f2e",
+      "date": "2026-12-26T11:38:33-05:00",
+      "subject": "Speedometer v1.1.8 follow-up: MPH 5s ticks/labels, tap-to-switch pill (2ebc3ac)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ef3a86ccbe809081703eb741b9d249ce72f95f66",
+      "date": "2026-12-26T11:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "945694d8a5bc1168f3c6b65759e2a67408513e07",
       "date": "2026-12-26T11:07:22-05:00",
