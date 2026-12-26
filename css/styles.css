@@ -710,9 +710,36 @@ footer {
 
 .portfolio-chat-note {
     margin: 0;
-    padding: 0 12px 10px;
+    padding: 2px 16px 12px;
     color: #667788;
     font-size: 0.7rem;
+    line-height: 1.75;
+    text-align: center;
+}
+
+/* Page links inside Ask Van Ek answers (Dec 25, 2026): distinct
+   weight/underline color with a raised superscript number. */
+.chat-page-link {
+    color: #147a3d;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #2ea35c;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 2px;
+}
+
+.chat-page-link:hover,
+.chat-page-link:focus-visible {
+    color: #0d5c2c;
+    text-decoration-color: #0d5c2c;
+}
+
+.chat-page-link-marker {
+    font-size: 0.62em;
+    font-weight: 700;
+    line-height: 0;
+    margin-left: 1px;
+    vertical-align: super;
 }
 
 .sr-only {

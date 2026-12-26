@@ -319,7 +319,7 @@
 			'    <textarea id="portfolio-chat-input" rows="1" maxlength="1000" autocomplete="off" placeholder="Ask about Andrew..." aria-describedby="portfolio-chat-help" required></textarea>',
 			'    <button type="submit">Send</button>',
 			'  </form>',
-			'  <p id="portfolio-chat-help" class="portfolio-chat-note">Enter to send · Shift+Enter for a new line.<br>Portfolio questions only. 5 messages/minute per IP.<br>Prompts are logged privately for abuse review; avoid sharing sensitive information.</p>',
+			'  <p id="portfolio-chat-help" class="portfolio-chat-note">Shift+Enter for a new line.<br>Portfolio questions only. 5 messages/minute per IP.<br>Prompts are logged privately for abuse review; avoid sharing sensitive information.</p>',
 			'</section>'
 		].join("");
 		document.body.appendChild(chatWrapper);
@@ -616,6 +616,48 @@
 			});
 		}
 
+		// Andrew, Dec 25, 2026: when an answer points visitors at his
+		// pages ("Explore his Resume, Skills, Projects, About, and
+		// Contact pages..."), those page names become real links with
+		// raised superscript markers numbered 1, 2, 3... per message.
+		// Scoped to that Explore context so ordinary mentions of e.g.
+		// "about" or "projects" in other answers stay plain text.
+		var CHAT_PAGE_LINKS = {
+			Resume: "resume.html",
+			Skills: "job.html",
+			Projects: "projects.html",
+			About: "about.html",
+			Contact: "contact.html"
+		};
+		function appendChatParagraph(part, paragraph, linkState) {
+			if (!/explore his/i.test(paragraph)) {
+				part.textContent = paragraph;
+				return;
+			}
+			var pattern = /\b(Resume|Skills|Projects|About|Contact)\b/g;
+			var last = 0, match;
+			while ((match = pattern.exec(paragraph)) !== null) {
+				if (match.index > last) {
+					part.appendChild(document.createTextNode(paragraph.slice(last, match.index)));
+				}
+				linkState.count += 1;
+				var link = document.createElement("a");
+				link.className = "chat-page-link";
+				link.href = CHAT_PAGE_LINKS[match[1]];
+				link.appendChild(document.createTextNode(match[1]));
+				var marker = document.createElement("sup");
+				marker.className = "chat-page-link-marker";
+				marker.textContent = String(linkState.count);
+				link.appendChild(marker);
+				part.appendChild(link);
+				last = match.index + match[1].length;
+			}
+			if (last < paragraph.length) {
+				part.appendChild(document.createTextNode(paragraph.slice(last)));
+			}
+			if (last === 0) part.textContent = paragraph;
+		}
+
 		function renderMessage(message, text, role, isPending) {
 			message.replaceChildren();
 			var sender = document.createElement("div");
@@ -634,10 +676,11 @@
 			} else if (role !== "assistant") {
 				content.textContent = text;
 			} else {
+				var linkState = { count: 0 };
 				replyParagraphs(text).forEach(function (paragraph) {
 					var part = document.createElement("p");
 					part.className = "chat-paragraph";
-					part.textContent = paragraph;
+					appendChatParagraph(part, paragraph, linkState);
 					content.appendChild(part);
 				});
 			}
