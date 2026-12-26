@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T21:17:03+00:00",
-  "sourceHead": "be151cc1e9f36d76191009720358a5a16b1613dd",
-  "count": 3201,
+  "generatedAt": "2026-12-26T03:17:02+00:00",
+  "sourceHead": "fc3935e095b3bcd516d1353e10e150f2f66db36c",
+  "count": 3203,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fc3935e095b3bcd516d1353e10e150f2f66db36c",
+      "date": "2026-12-25T22:05:43-05:00",
+      "subject": "Scam Defense v0.3.10 voicemail timing follow-up (e6d75df)",
+      "category": "Feature"
+    },
+    {
+      "sha": "62e4b84e57afcda019eb3bf518be55938ae5e021",
+      "date": "2026-12-25T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "be151cc1e9f36d76191009720358a5a16b1613dd",
       "date": "2026-12-25T16:01:08-05:00",
