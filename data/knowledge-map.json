@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T01:27:24+00:00",
+  "generatedAt": "2026-12-26T16:00:09+00:00",
   "stats": {
     "totalProjects": 186,
     "totalNodes": 674,
-    "totalLinks": 1353,
+    "totalLinks": 1358,
     "domains": 6,
     "techBridges": 10
   },
@@ -938,11 +938,11 @@
       "type": "project",
       "domain": "ai-agents",
       "domainName": "AI & Agentic Systems",
-      "status": "in-progress",
-      "statusLabel": "In Progress",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 24, 2026",
       "date": "Started December 24, 2026",
       "val": 24,
-      "color": "#f59e0b",
+      "color": "#c084fc",
       "summary": "Andrew pitched it on December 24, 2026, right after LEVEL: a persistent snow globe in the Service Launcher that prompts for permission to shake the phone, fills a nice globe shape with virtual snow, and \u2014 the important part \u2014 only lets you shake it again once the snow has died...",
       "tech": [
         "Device Motion",
@@ -976,9 +976,9 @@
       "type": "task",
       "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
       "parentId": "snow-globe-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "a glass sphere over a wooden base with a brass plaque \u2014 cabin with lit windows, pine trees, a snowman, moon and twinkling stars over a snowf...",
       "url": "projects.html#snow-globe-title"
     },
@@ -988,9 +988,9 @@
       "type": "task",
       "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
       "parentId": "snow-globe-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "an \u201cEnable shake\u201d card explains the iOS Motion & Orientation prompt before Safari shows it \u2014 the CellRadar lesson from earlier the same day ...",
       "url": "projects.html#snow-globe-title"
     },
@@ -1000,9 +1000,9 @@
       "type": "task",
       "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
       "parentId": "snow-globe-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "a shake launches roughly 680 flakes into a swirling storm; while snow is still falling, further shakes are ignored with a \u201cwait for it to se...",
       "url": "projects.html#snow-globe-title"
     },
@@ -1012,9 +1012,9 @@
       "type": "task",
       "parentProject": "Snow Globe \u2014 shake your phone, then wait for the snow to settle",
       "parentId": "snow-globe-title",
-      "status": "in-progress",
+      "status": "completed",
       "val": 5,
-      "color": "#facc15",
+      "color": "#10b981",
       "summary": "every flake has its own terminal velocity, flutter, and a decaying swirl, bounces off the glass, and lands on the snowfield mound; a few fla...",
       "url": "projects.html#snow-globe-title"
     },
@@ -3949,7 +3949,7 @@
       "date": "Started December 11, 2026",
       "val": 24,
       "color": "#c084fc",
-      "summary": "A homemade take on the Hitster timeline game: print a deck of QR cards, scan one, hear the song with no title, artist, or year shown anywhere, place it on your timeline, then reveal. First to 10 correctly placed hits wins. The whole thing runs as a persistent service on Andrew...",
+      "summary": "A homemade take on the Hitster timeline game: print a deck of QR cards, scan one, hear the song with no title, artist, or year shown anywhere, place it on your timeline, then reveal. First to 10 correctly placed hits wins. The whole thing runs as an always-available service on...",
       "tech": [
         "QR Cards",
         "yt-dlp",
@@ -6024,7 +6024,7 @@
         },
         {
           "title": "Pivot from Whole-Home UPnP to Strictly GLPI-Only Aggregation",
-          "desc": "Initially verified live WAN counters from the TP-Link Archer AX3000 via UPnP IGD (http://router-lan:1900/ctl/CmnIfCfg, GetTotalBytesReceive..."
+          "desc": "Initially verified live WAN counters from the TP-Link Archer AX3000 via UPnP IGD (http://router-lan:1900/ctl/CmnIfCfg, GetTotalBytesReceived..."
         }
       ],
       "url": "projects.html#ipad-ios12-glpi-netclock-title"
@@ -6074,7 +6074,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Initially verified live WAN counters from the TP-Link Archer AX3000 via UPnP IGD (http://router-lan:1900/ctl/CmnIfCfg, GetTotalBytesReceive...",
+      "summary": "Initially verified live WAN counters from the TP-Link Archer AX3000 via UPnP IGD (http://router-lan:1900/ctl/CmnIfCfg, GetTotalBytesReceived...",
       "url": "projects.html#ipad-ios12-glpi-netclock-title"
     },
     {
@@ -6363,7 +6363,7 @@
       "date": "November 25, 2026",
       "val": 24,
       "color": "#c084fc",
-      "summary": "Every time a new feature, hardware hack, or troubleshooting session wrapped up in Google Antigravity CLI (agy) or desktop sessions, documenting it on the portfolio previously required repeating the same boilerplate instructions: the SSH destination (avanek@nucwol3-ssd), repos...",
+      "summary": "Every time a new feature, hardware hack, or troubleshooting session wrapped up in Google Antigravity CLI (agy) or desktop sessions, documenting it on the portfolio previously required repeating the same boilerplate instructions: the SSH destination (avanek@nucwol3-ssd), reposi...",
       "tech": [
         "Progressive-Disclosure Skills",
         "Global Agent Rules",
@@ -6734,7 +6734,7 @@
         },
         {
           "title": "Tailscale Encrypted Mesh",
-          "desc": "Verified cross-subnet routing over private Tailscale addresses (the-macbook-air), guaranteeing zero-friction fallback even across isolated cel..."
+          "desc": "Verified cross-subnet routing over private Tailscale addresses (the-macbook-air), guaranteeing zero-friction fallback even across isolated c..."
         },
         {
           "title": "Automated Chrome Launch & Intentional HTTP Preservation (November 25, 2026)",
@@ -6776,7 +6776,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Verified cross-subnet routing over private Tailscale addresses (the-macbook-air), guaranteeing zero-friction fallback even across isolated cel...",
+      "summary": "Verified cross-subnet routing over private Tailscale addresses (the-macbook-air), guaranteeing zero-friction fallback even across isolated c...",
       "url": "projects.html#apple-watch-macos-presentation-remote-title"
     },
     {
@@ -6822,7 +6822,7 @@
         },
         {
           "title": "Network Validation & Sub-35ms Upstream Routing",
-          "desc": "Upon soft reboot, the ESP32 established an immediate link with BSSID [MAC redacted] on Channel 2 at -63 dBm RSSI, obtaining DHCP address ..."
+          "desc": "Upon soft reboot, the ESP32 established an immediate link with BSSID [MAC redacted] on Channel 2 at -63 dBm RSSI, obtaining DHCP address esp..."
         },
         {
           "title": "Headless 5V Wall Deployment",
@@ -6864,7 +6864,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Upon soft reboot, the ESP32 established an immediate link with BSSID [MAC redacted] on Channel 2 at -63 dBm RSSI, obtaining DHCP address ...",
+      "summary": "Upon soft reboot, the ESP32 established an immediate link with BSSID [MAC redacted] on Channel 2 at -63 dBm RSSI, obtaining DHCP address esp...",
       "url": "projects.html#esp32-nat-router-wifi-extender-title"
     },
     {
@@ -8512,7 +8512,7 @@
       "date": "November 18, 2026",
       "val": 24,
       "color": "#fbbf24",
-      "summary": "My existing Duino-Coin web miner (hosted on the Alpine Linux NUC at nucwol3-ssd:8095) was engineered specifically for an Apple iPhone roaming across school Wi-Fi via an encrypted Tailscale WireGuard mesh. That version relies on 4-thread parallel concurrency, modern Bulma CSS,...",
+      "summary": "My existing Duino-Coin web miner (hosted on the Alpine Linux NUC at nucwol3-ssd:8095) was engineered specifically for an Apple iPhone roaming across school Wi-Fi via an encrypted Tailscale WireGuard mesh. That version relies on 4-thread parallel concurrency, modern Bulma CSS, ...",
       "tech": [
         "SCH-I435",
         "Qualcomm Snapdragon 400",
@@ -11622,7 +11622,7 @@
         },
         {
           "title": "Telephony Gateway Controller (Alpine Linux Intel NUC)",
-          "desc": "Hosted on my Alpine Linux gateway (nucwol3-ssd), an asynchronous FastAPI service (servingcall.py) validates Twilio cryptographic signatures..."
+          "desc": "Hosted on my Alpine Linux gateway (nucwol3-ssd), an asynchronous FastAPI service (servingcall.py) validates Twilio cryptographic signatures,..."
         },
         {
           "title": "Dual-Channel Port Forwarding (Tailscale SSH Tunnels)",
@@ -11656,7 +11656,7 @@
       "status": "completed",
       "val": 5,
       "color": "#10b981",
-      "summary": "Hosted on my Alpine Linux gateway (nucwol3-ssd), an asynchronous FastAPI service (servingcall.py) validates Twilio cryptographic signatures...",
+      "summary": "Hosted on my Alpine Linux gateway (nucwol3-ssd), an asynchronous FastAPI service (servingcall.py) validates Twilio cryptographic signatures,...",
       "url": "projects.html#phone-ai-title"
     },
     {
@@ -12151,7 +12151,19 @@
     },
     {
       "source": "snow-globe-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "snow-globe-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "snow-globe-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -12602,6 +12614,12 @@
     {
       "source": "compass-title",
       "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "compass-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -13910,6 +13928,12 @@
     {
       "source": "earth-mars-globe-title",
       "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "earth-mars-globe-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -15728,12 +15752,6 @@
     {
       "source": "autonomous-portfolio-publisher-plugin-title",
       "target": "tech-alpine",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "autonomous-portfolio-publisher-plugin-title",
-      "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
     },
@@ -19748,6 +19766,18 @@
     {
       "source": "local-ai-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "local-ai-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "local-ai-title",
+      "target": "tech-docker-containers",
       "type": "project-tech",
       "distance": 85
     },
