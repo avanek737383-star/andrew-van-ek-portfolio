@@ -331,7 +331,7 @@
 
     
     // Easter Egg Search Interceptor for Mobile & Desktop
-    var EASTER_EGG_WORDS = ['christmas', 'xmas', 'thanksgiving', 'autumn', 'harvest', 'valentines', 'valentine', 'hearts', 'mac', 'macintosh', 'andrew', '500t', 'iphone', 'apple', 'windows', 'android'];
+    var EASTER_EGG_WORDS = ['christmas', 'xmas', 'thanksgiving', 'autumn', 'harvest', 'valentines', 'valentine', 'hearts', 'winter', 'halloween', 'spooky', 'stpatricks', 'shamrock', 'patriotic', 'july4', 'mac', 'macintosh', 'andrew', '500t', 'iphone', 'apple', 'windows', 'android'];
     function checkEasterEggQuery(rawQuery, isModal) {
         if (!rawQuery) return false;
         var q = rawQuery.toLowerCase().trim();

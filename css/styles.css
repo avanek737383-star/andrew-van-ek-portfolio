@@ -7733,10 +7733,14 @@ body.christmas-theme .bias-header {
 }
 
 body.christmas-theme .project-status,
-body.christmas-theme .footer-version,
-body.christmas-theme footer p,
 body.christmas-theme .stat-card-meta {
     color: #991b1b !important;
+}
+/* Footer sits on the dark evergreen band: dark red #991b1b was
+   unreadable there (Dec 27, 2026 audit). Light berry instead. */
+body.christmas-theme .footer-version,
+body.christmas-theme footer p {
+    color: #fecaca !important;
 }
 
 body.christmas-theme footer {
@@ -8136,12 +8140,9 @@ footer {
     font-family: inherit;
 }
 
-@media (min-width: 769px) {
-    .footer-easter-egg-btn,
-    #footer-easter-egg-btn {
-        display: none !important;
-    }
-}
+/* Drawer button stays visible on desktop too (Dec 27, 2026 audit fix):
+   hiding it at >=769px left desktop visitors no way to open the
+   Secrets & Seasonal Themes drawer. */
 @media (max-width: 768px) {
     .footer-easter-egg-btn,
     #footer-easter-egg-btn {
@@ -10161,3 +10162,8 @@ body > .container > main { width: 100%; max-width: none; box-sizing: border-box;
     cursor: pointer;
     padding: 0 2px;
 }
+
+/* Dec 27, 2026 audit: fixed bottom pills overlapped footer/card
+   content at page end. Reserve clearance below the footer. */
+body { padding-bottom: 84px; }
+@media (max-width: 768px) { body { padding-bottom: 104px; } }

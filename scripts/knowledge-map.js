@@ -196,7 +196,7 @@
         rawGraphData = data;
 
         if (typeof ForceGraph3D === "undefined") {
-            container.innerHTML = "<div style='color:#fff;padding:40px;text-align:center;'><h3>Loading 3D Engine...</h3><p>Please refresh in a moment if the graphics do not render automatically.</p></div>";
+            container.innerHTML = "<div class='map-state-message' role='alert'><h3>3D engine unavailable</h3><p>The WebGL library did not load, so the constellation cannot render. Check your connection and refresh; the project list on the Projects page has the same entries in text form.</p></div>";
             return;
         }
 
@@ -585,6 +585,8 @@
         })
         .catch(function (err) {
             console.error("Failed to load knowledge map data:", err);
-            container.innerHTML = "<div style='color:#fff;padding:40px;text-align:center;'><h3>Unable to Load Knowledge Constellation</h3><p>Could not fetch data/knowledge-map.json. Error: " + escapeHtml(err.message) + "</p></div>";
+            container.innerHTML = "<div class='map-state-message' role='alert'><h3>Unable to load the knowledge constellation</h3><p>The map dataset could not be fetched (" + escapeHtml(err.message) + "). Refresh to retry; the Projects page lists the same entries in text form.</p></div>";
+            var dateStamp = document.getElementById("knowledge-data-date");
+            if (dateStamp) dateStamp.textContent = "Dataset unavailable right now.";
         });
 })();

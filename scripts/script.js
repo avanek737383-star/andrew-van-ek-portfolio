@@ -3895,7 +3895,7 @@
 				tzIndex = (tzIndex + 1) % tzModes.length;
 				var curMode = tzModes[tzIndex];
 				if (curMode === "est") {
-					tzLabel.textContent = "EST (Homelab)";
+					tzLabel.textContent = easternZoneInfo(new Date()).abbr + " (Homelab)";
 					if (dialTzEl) dialTzEl.textContent = "EASTERN TIME • MICHIGAN";
 				} else if (curMode === "local") {
 					tzLabel.textContent = "Local Device Time";
@@ -3916,6 +3916,24 @@
 					document.exitFullscreen().catch(function () {});
 				}
 			});
+		}
+
+		// Eastern abbreviation + UTC offset for a given instant, DST-aware.
+		function easternZoneInfo(instant) {
+			try {
+				var parts = new Intl.DateTimeFormat("en-US", {
+					timeZone: "America/New_York", timeZoneName: "short"
+				}).formatToParts(instant);
+				var abbr = "ET";
+				parts.forEach(function (p) { if (p.type === "timeZoneName") abbr = p.value; });
+				var isDst = abbr === "EDT";
+				return {
+					abbr: abbr,
+					offsetLabel: isDst ? "UTC-04:00 (Eastern Daylight Time)" : "UTC-05:00 (Eastern Standard Time)"
+				};
+			} catch (e) {
+				return { abbr: "ET", offsetLabel: "Eastern Time (Michigan)" };
+			}
 		}
 
 		// 5. Continuous Clock Render Loop
@@ -3952,7 +3970,17 @@
 				var pad = function (n) { return n < 10 ? "0" + n : "" + n; };
 				timeValEl.textContent = pad(h12) + ":" + pad(m) + ":" + pad(s);
 				if (ampmEl) ampmEl.textContent = h >= 12 ? "PM" : "AM";
-				if (zoneEl) zoneEl.textContent = curMode === "est" ? "EDT" : (curMode === "utc" ? "UTC" : "LOCAL");
+				if (zoneEl) {
+					// Derive EST vs EDT from the actual Eastern offset for
+					// today (Dec 27, 2026 audit: this was hardcoded "EDT",
+					// so December wrongly showed daylight time).
+					var eastern = easternZoneInfo(now);
+					zoneEl.textContent = curMode === "est" ? eastern.abbr : (curMode === "utc" ? "UTC" : "LOCAL");
+					if (offsetEl) {
+						offsetEl.textContent = curMode === "est" ? eastern.offsetLabel :
+							(curMode === "utc" ? "UTC+00:00 (Coordinated Universal Time)" : "Device local time");
+					}
+				}
 			}
 
 			if (dateEl) {
@@ -3978,7 +4006,7 @@
 				return;
 			}
 			if (e.key && e.key.length === 1 && !e.ctrlKey && !e.altKey && !e.metaKey) {
-				buffer = (buffer + e.key.toLowerCase()).slice(-10);
+				buffer = (buffer + e.key.toLowerCase()).slice(-16);
 				if (buffer.endsWith("andrew")) {
 					buffer = "";
 					triggerFaviconExplosion();
@@ -4003,12 +4031,24 @@
 				} else if (buffer.endsWith("christmas") || buffer.endsWith("xmas")) {
 					buffer = "";
 					setSeasonalTheme("christmas");
-				} else if (buffer.endsWith("thanksgiving") || buffer.endsWith("autumn")) {
+				} else if (buffer.endsWith("thanksgiving") || buffer.endsWith("autumn") || buffer.endsWith("harvest")) {
 					buffer = "";
 					setSeasonalTheme("thanksgiving");
-				} else if (buffer.endsWith("valentines") || buffer.endsWith("valentine")) {
+				} else if (buffer.endsWith("valentines") || buffer.endsWith("valentine") || buffer.endsWith("hearts")) {
 					buffer = "";
 					setSeasonalTheme("valentines");
+				} else if (buffer.endsWith("winter")) {
+					buffer = "";
+					setSeasonalTheme("winter");
+				} else if (buffer.endsWith("halloween") || buffer.endsWith("spooky")) {
+					buffer = "";
+					setSeasonalTheme("halloween");
+				} else if (buffer.endsWith("stpatricks") || buffer.endsWith("shamrock")) {
+					buffer = "";
+					setSeasonalTheme("stpatricks");
+				} else if (buffer.endsWith("patriotic") || buffer.endsWith("july4")) {
+					buffer = "";
+					setSeasonalTheme("patriotic");
 				}
 			}
 		});

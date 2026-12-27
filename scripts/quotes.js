@@ -1243,6 +1243,14 @@
 
 		if (!grid) return;
 
+		// Single source of truth for the total (Dec 27, 2026 audit:
+		// chip said 165, badge said 147, data holds 86).
+		filterPills.forEach(function (pill) {
+			if (pill.getAttribute('data-filter') === 'all') {
+				pill.textContent = 'All (' + HOMELAB_QUOTES.length + ')';
+			}
+		});
+
 		var currentFeatIndex = 1; // Start on the signature thermal quote
 
 		function setFeatured(index) {

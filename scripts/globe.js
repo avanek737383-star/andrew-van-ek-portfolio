@@ -9,6 +9,11 @@
 
     if (typeof Globe === "undefined") {
         console.error("Globe library not loaded.");
+        container.innerHTML = "<div class='map-state-message' role='alert'><h3>3D globe unavailable</h3><p>The WebGL library did not load, so the globe cannot render. Check your connection and refresh.</p></div>";
+        var badge = document.querySelector(".hud-badge-pill");
+        if (badge) { badge.classList.add("map-state-error"); badge.textContent = "Globe library unavailable"; }
+        var status = document.getElementById("country-map-status");
+        if (status) status.textContent = "Country map unavailable because the globe library did not load.";
         return;
     }
 
@@ -475,7 +480,8 @@
             console.error("Error loading planetary data:", err);
             var badgePill = document.querySelector(".hud-badge-pill");
             if (badgePill) {
-                badgePill.innerHTML = "<span style='color:#f87171;'>&#9888;</span> Cable data unavailable";
+                badgePill.classList.add("map-state-error");
+                badgePill.innerHTML = "<span aria-hidden='true'>&#9888;</span> Cable data unavailable — refresh to retry";
             }
         });
 
