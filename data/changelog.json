@@ -1,11 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T03:17:02+00:00",
-  "sourceHead": "1c25d67a628325f9073e3b09340681a77f5c8070",
-  "count": 3400,
+  "generatedAt": "2026-12-27T06:17:03+00:00",
+  "sourceHead": "7506b693a1335ae2b27911b3fdf78002370ce2f9",
+  "count": 3401,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7506b693a1335ae2b27911b3fdf78002370ce2f9",
+      "date": "2026-12-26T22:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "1c25d67a628325f9073e3b09340681a77f5c8070",
       "date": "2026-12-26T22:12:15-05:00",
