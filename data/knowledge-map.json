@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T20:16:57+00:00",
+  "generatedAt": "2026-12-27T23:39:52+00:00",
   "stats": {
-    "totalProjects": 188,
-    "totalNodes": 680,
-    "totalLinks": 1367,
+    "totalProjects": 189,
+    "totalNodes": 681,
+    "totalLinks": 1370,
     "domains": 6,
     "techBridges": 10
   },
@@ -431,7 +431,8 @@
         "Android Open Accessory",
         "AM8268",
         "Galaxy S4 Mini",
-        "Reverse Engineering"
+        "Reverse Engineering",
+        "Diag v0.3.0"
       ],
       "tasks": [],
       "url": "projects.html#miraplug-custom-sender-title"
@@ -522,6 +523,28 @@
       "color": "#facc15",
       "summary": "after a power cycle, the Mac extended its desktop to the dongle and the kelp-forest wallpaper proved the path end to end \u2014 \u201cCurrently Extend...",
       "url": "projects.html#anycast-fixed-caster-appliance-title"
+    },
+    {
+      "id": "vanek-maps-title",
+      "name": "VanEk Maps \u2014 Directions Without the Telemetry",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 27, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Google Maps is great at getting you from A to B. It also keeps the receipts. So, in the grand tradition of \u201cI didn\u2019t like it, so I made my own,\u201d VanEk Maps is a directions app that runs entirely on Andrew\u2019s own hardware: OpenStreetMap data, a Valhalla routing engine on Dan PC,...",
+      "tech": [
+        "OpenStreetMap",
+        "Valhalla",
+        "PMTiles",
+        "MapLibre",
+        "Aero Launcher"
+      ],
+      "tasks": [],
+      "url": "projects.html#vanek-maps-title"
     },
     {
       "id": "drive-wholeness-audit-title",
@@ -11953,6 +11976,12 @@
     },
     {
       "source": "miraplug-custom-sender-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "miraplug-custom-sender-title",
       "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
@@ -11995,6 +12024,18 @@
     },
     {
       "source": "anycast-fixed-caster-appliance-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "vanek-maps-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "vanek-maps-title",
       "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
