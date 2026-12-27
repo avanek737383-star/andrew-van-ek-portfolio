@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T16:00:09+00:00",
+  "generatedAt": "2026-12-27T19:38:45+00:00",
   "stats": {
-    "totalProjects": 186,
-    "totalNodes": 674,
-    "totalLinks": 1358,
+    "totalProjects": 187,
+    "totalNodes": 679,
+    "totalLinks": 1365,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,93 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "anycast-fixed-caster-appliance-title",
+      "name": "Fixed Caster Appliance \u2014 A Dumb Terminal for a Stubborn AnyCast Dongle",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 27, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "Think of it as a dumb terminal with a TV attached. An old device that never moves sits by the television and does exactly one job: cast its screen to the AnyCast dongle. What is on that screen is not a local app struggling to keep up \u2014 it is a remote window into a modern brows...",
+      "tech": [
+        "AnyCast",
+        "Miracast",
+        "AirPlay",
+        "DLNA",
+        "Design Only"
+      ],
+      "tasks": [
+        {
+          "title": "It is a 2.4 GHz-only radio",
+          "desc": "the settings page offers Wi-Fi channels 1, 6, and 11 \u2014 the three non-overlapping 2.4 GHz channels \u2014 and no 5 GHz option at all. It was sitti..."
+        },
+        {
+          "title": "One casting language at a time",
+          "desc": "Miracast for Windows and Android, AirPlay for Apple devices, DLNA for media files \u2014 but only one mode at once. A Mac AirPlay session means W..."
+        },
+        {
+          "title": "Windows Miracast kept failing the handshake",
+          "desc": "\u201cCouldn\u2019t connect,\u201d repeatedly, even with the PC joined to the same extender network as the dongle while keeping its wired connection primar..."
+        },
+        {
+          "title": "Mac AirPlay extending does work",
+          "desc": "after a power cycle, the Mac extended its desktop to the dongle and the kelp-forest wallpaper proved the path end to end \u2014 \u201cCurrently Extend..."
+        }
+      ],
+      "url": "projects.html#anycast-fixed-caster-appliance-title"
+    },
+    {
+      "id": "task-anycast-fixed-caster-appliance-title-0",
+      "name": "It is a 2.4 GHz-only radio",
+      "type": "task",
+      "parentProject": "Fixed Caster Appliance \u2014 A Dumb Terminal for a Stubborn AnyCast Dongle",
+      "parentId": "anycast-fixed-caster-appliance-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "the settings page offers Wi-Fi channels 1, 6, and 11 \u2014 the three non-overlapping 2.4 GHz channels \u2014 and no 5 GHz option at all. It was sitti...",
+      "url": "projects.html#anycast-fixed-caster-appliance-title"
+    },
+    {
+      "id": "task-anycast-fixed-caster-appliance-title-1",
+      "name": "One casting language at a time",
+      "type": "task",
+      "parentProject": "Fixed Caster Appliance \u2014 A Dumb Terminal for a Stubborn AnyCast Dongle",
+      "parentId": "anycast-fixed-caster-appliance-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Miracast for Windows and Android, AirPlay for Apple devices, DLNA for media files \u2014 but only one mode at once. A Mac AirPlay session means W...",
+      "url": "projects.html#anycast-fixed-caster-appliance-title"
+    },
+    {
+      "id": "task-anycast-fixed-caster-appliance-title-2",
+      "name": "Windows Miracast kept failing the handshake",
+      "type": "task",
+      "parentProject": "Fixed Caster Appliance \u2014 A Dumb Terminal for a Stubborn AnyCast Dongle",
+      "parentId": "anycast-fixed-caster-appliance-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "\u201cCouldn\u2019t connect,\u201d repeatedly, even with the PC joined to the same extender network as the dongle while keeping its wired connection primar...",
+      "url": "projects.html#anycast-fixed-caster-appliance-title"
+    },
+    {
+      "id": "task-anycast-fixed-caster-appliance-title-3",
+      "name": "Mac AirPlay extending does work",
+      "type": "task",
+      "parentProject": "Fixed Caster Appliance \u2014 A Dumb Terminal for a Stubborn AnyCast Dongle",
+      "parentId": "anycast-fixed-caster-appliance-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "after a power cycle, the Mac extended its desktop to the dongle and the kelp-forest wallpaper proved the path end to end \u2014 \u201cCurrently Extend...",
+      "url": "projects.html#anycast-fixed-caster-appliance-title"
     },
     {
       "id": "drive-wholeness-audit-title",
@@ -11843,6 +11930,48 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "anycast-fixed-caster-appliance-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "task-anycast-fixed-caster-appliance-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "task-anycast-fixed-caster-appliance-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "task-anycast-fixed-caster-appliance-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "task-anycast-fixed-caster-appliance-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "anycast-fixed-caster-appliance-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-homelab-infra",
       "target": "drive-wholeness-audit-title",

@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 393 Workbench Captures across 6 Curated Categories
+ * - 394 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "anycast-extending-works",
+        title: "AnyCast — “Currently Extending” the Kelp Forest — December 27, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/anycast-extending-works.jpg",
+        thumb: "images/gallery/anycast-extending-works-thumb.jpg",
+        downloadFilename: "anycast-extending-works-2026-12-27.jpg",
+        tags: ["AnyCast", "AirPlay", "screen mirroring", "extending", "casting", "Living Room TV"],
+        summary: "December 27, 2026: after a power cycle, the Mac finally extended its desktop to the AnyCast dongle — “Currently Extending,” kelp forest and all, with the Living Room TV listed underneath. Proof the AirPlay path works end to end, on the same afternoon Windows Miracast repeatedly could not connect. That contrast is what turned a football-on-the-TV idea into the fixed caster appliance project.",
+        sandboxObservation: "A macOS Screen Mirroring panel showing “Mirror or Extend to: Anycast-6A02-itv,” a “Currently Extending” preview of a kelp-forest wallpaper, Change and Stop Extending buttons, the Living Room TV as another destination, and Display Settings below. No network names, addresses, or passwords are visible in the capture.",
+        technicalBreakdown: "The dongle speaks Miracast, AirPlay, and DLNA but only one mode at a time, over a 2.4 GHz-only radio (channels 1/6/11). AirPlay extending from the Mac works after a power cycle; Windows Miracast handshakes failed repeatedly the same day, even on the same network. The appliance design that followed gives the dongle one stationary, era-appropriate caster displaying a remote window into a modern browser on a fixed host — a dumb terminal with a TV attached.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 27, 2026, during the AnyCast debugging session.", "Checked before publication: no passwords, network names, or local addresses visible; EXIF and other metadata stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "No sensitive details were visible to scrub. EXIF stripped from published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;", observationHeading: "Visible in the Capture", technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek ran the December 27 debugging, power-cycled the dongle, got Mac extending working, and supplied the screenshot. Muse (Meta) checked it for sensitive details, stripped metadata, and authored this entry."
+    },
 {
         id: "anycast-settings-reboot-device",
         title: "AnyCast Settings \u2014 \u201cWill Take Effect After Reboot the Device\u201d \u2014 December 27, 2026",
