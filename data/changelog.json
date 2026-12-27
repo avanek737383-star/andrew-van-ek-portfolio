@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T20:17:03+00:00",
-  "sourceHead": "5e89ce1ab9c1656cd749a17564f7bccdba4bfade",
-  "count": 3416,
+  "generatedAt": "2026-12-27T21:17:03+00:00",
+  "sourceHead": "e936d6cfa51af184e0b0e3630a104f74294dd29d",
+  "count": 3422,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e936d6cfa51af184e0b0e3630a104f74294dd29d",
+      "date": "2026-12-27T15:44:31-05:00",
+      "subject": "MiraPlug Phase 1 follow-up: Phase 0 verified live, protocol mapped, Diag 0.2.0 (Dec 27)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8ba1304f7da69c649dde83e4d468299941d64db5",
+      "date": "2026-12-27T15:26:17-05:00",
+      "subject": "MiraPlug Diag 0.1.0 Phase 0 follow-up (Dec 27)",
+      "category": "Feature"
+    },
+    {
+      "sha": "442a35ec68fd6208bb1e2b4cba35fa39f2da0965",
+      "date": "2026-12-27T15:17:30-05:00",
+      "subject": "Fix MiraPlug Sender stamp to rebased commit bcf70bc3",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1479ad8e794650f7cd3903ac509bcf035a12fe75",
+      "date": "2026-12-27T15:17:18-05:00",
+      "subject": "Stamp MiraPlug Sender entry with site commit 2a7897ac",
+      "category": "Feature"
+    },
+    {
+      "sha": "bcf70bc31250d19530c6e262fcfa2c749470bb14",
+      "date": "2026-12-27T15:17:09-05:00",
+      "subject": "New project entry: MiraPlug Sender custom app (in progress); knowledge map 188",
+      "category": "Feature"
+    },
+    {
+      "sha": "697a87c4e553d189ec555f93f561a92eb326c7af",
+      "date": "2026-12-27T15:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "5e89ce1ab9c1656cd749a17564f7bccdba4bfade",
       "date": "2026-12-27T15:11:26-05:00",
