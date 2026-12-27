@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T17:17:02+00:00",
-  "sourceHead": "dcc9661518364728f96ec183e2c47c4a6cfbcbbb",
-  "count": 3405,
+  "generatedAt": "2026-12-27T18:17:02+00:00",
+  "sourceHead": "65b3c2c3aae72db5c9727285593489a80aa9b5fb",
+  "count": 3407,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "65b3c2c3aae72db5c9727285593489a80aa9b5fb",
+      "date": "2026-12-27T12:41:19-05:00",
+      "subject": "Maintenance log: Mac emoji skin-tone default fixed (953)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6253db880190e35cb14bf108890a3f12d30c3f11",
+      "date": "2026-12-27T12:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "dcc9661518364728f96ec183e2c47c4a6cfbcbbb",
       "date": "2026-12-27T11:27:49-05:00",
