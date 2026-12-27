@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T19:17:02+00:00",
-  "sourceHead": "e9279dace6c128c5e26b69e3190c0d02be7896e1",
-  "count": 3410,
+  "generatedAt": "2026-12-27T20:17:03+00:00",
+  "sourceHead": "5e89ce1ab9c1656cd749a17564f7bccdba4bfade",
+  "count": 3416,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "5e89ce1ab9c1656cd749a17564f7bccdba4bfade",
+      "date": "2026-12-27T15:11:26-05:00",
+      "subject": "Stamp MiraPlug follow-up with site commit 8fb7d255",
+      "category": "Feature"
+    },
+    {
+      "sha": "8fb7d25581c1ce52d9335fe4704707dbfbcbac5e",
+      "date": "2026-12-27T15:11:16-05:00",
+      "subject": "Follow-up: MiraPlug pivot, build own sender app (Dec 27)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fde534f04ffdc68438fa0bbaaa04ff217f560c17",
+      "date": "2026-12-27T15:01:24-05:00",
+      "subject": "Follow-ups: Legacy File Vault rediscovered, EZCast APK staged, launcher service #50 (09050d4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "31ff4d41f81f7c87a59197990dac76aaffdd7a85",
+      "date": "2026-12-27T14:42:03-05:00",
+      "subject": "Project status flips: 11 On Hold, new Cancelled status (2), PXE + Windows VM Completed; maintenance 954",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "6edae876cf15d96aaf52b58bca5898c014466045",
+      "date": "2026-12-27T14:39:21-05:00",
+      "subject": "Fixed Caster Appliance project entry (in progress, design only) + AnyCast extending gallery 394; knowledge map 187",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "c37b7a353feed2b9c72d62e3615c990c80c7f58f",
+      "date": "2026-12-27T14:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "e9279dace6c128c5e26b69e3190c0d02be7896e1",
       "date": "2026-12-27T14:05:03-05:00",
