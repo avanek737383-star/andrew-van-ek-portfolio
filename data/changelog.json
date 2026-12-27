@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T21:17:03+00:00",
-  "sourceHead": "e936d6cfa51af184e0b0e3630a104f74294dd29d",
-  "count": 3422,
+  "generatedAt": "2026-12-27T23:17:03+00:00",
+  "sourceHead": "88255f3c44f510537a6ee4a48d96833a38bf60d7",
+  "count": 3425,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "88255f3c44f510537a6ee4a48d96833a38bf60d7",
+      "date": "2026-12-27T17:55:53-05:00",
+      "subject": "Move MiraPlug Phase 2 follow-up into existing MiraPlug Sender entry, drop duplicate",
+      "category": "Feature"
+    },
+    {
+      "sha": "aa77517b7600f427b0c769de66dd2d367bb4da14",
+      "date": "2026-12-27T17:54:56-05:00",
+      "subject": "Add MiraPlug Sender entry with Phase 2 handshake follow-up (Diag v0.3.0, 237ff23)",
+      "category": "Feature"
+    },
+    {
+      "sha": "02c27496a5b6e6bc94c60312dce297c8d4bbd7d4",
+      "date": "2026-12-27T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "e936d6cfa51af184e0b0e3630a104f74294dd29d",
       "date": "2026-12-27T15:44:31-05:00",
