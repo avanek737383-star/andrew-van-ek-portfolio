@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T08:17:02+00:00",
-  "sourceHead": "b19bd1c36ffaaa0544537e1020a0e5e7bf05b1b6",
-  "count": 3403,
+  "generatedAt": "2026-12-27T17:17:02+00:00",
+  "sourceHead": "dcc9661518364728f96ec183e2c47c4a6cfbcbbb",
+  "count": 3405,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "dcc9661518364728f96ec183e2c47c4a6cfbcbbb",
+      "date": "2026-12-27T11:27:49-05:00",
+      "subject": "Fix theme-audit critical failures: theme triggers, drawer, clock EST, map/globe states",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "41ae23849d6524521b38f346ae6e60f10afe3256",
+      "date": "2026-12-27T03:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b19bd1c36ffaaa0544537e1020a0e5e7bf05b1b6",
       "date": "2026-12-27T03:00:03-05:00",
