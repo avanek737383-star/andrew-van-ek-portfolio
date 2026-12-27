@@ -201,7 +201,11 @@ for pid, pbody in proj_blocks:
 
     status_match = re.search(r"<span\s+class=\"[^\"]*status-badge[^\"]*\">([\s\S]*?)</span>", pbody)
     status_raw = clean_html(status_match.group(1)) if status_match else "Completed"
-    is_in_progress = "in progress" in status_raw.lower()
+    _sl = status_raw.lower()
+    status_key = ("cancelled" if "cancelled" in _sl or "canceled" in _sl
+                  else "on-hold" if "on hold" in _sl
+                  else "in-progress" if "in progress" in _sl
+                  else "completed")
 
     date_match = re.search(r"<time\s+datetime=\"[^\"]*\">([\s\S]*?)</time>", pbody)
     date_str = clean_html(date_match.group(1)) if date_match else ""
@@ -218,7 +222,7 @@ for pid, pbody in proj_blocks:
         parts = [p.strip() for p in re.split(r"&middot;|·|&bull;|•", text)]
         tech_tags = [
             p for p in parts
-            if p and not re.search(r"(Completed|In Progress|Active|January|February|March|April|May|June|July|August|September|October|November|December|202[0-9])", p, re.I)
+            if p and not re.search(r"(Completed|In Progress|On Hold|Cancelled|Canceled|Active|January|February|March|April|May|June|July|August|September|October|November|December|202[0-9])", p, re.I)
         ]
 
     tasks = []
@@ -234,7 +238,7 @@ for pid, pbody in proj_blocks:
     parsed_projects.append({
         "id": pid,
         "title": title,
-        "status": "in-progress" if is_in_progress else "completed",
+        "status": status_key,
         "statusLabel": status_raw,
         "date": date_str,
         "domain": domain_key,
@@ -248,7 +252,7 @@ for pid, pbody in proj_blocks:
 
 for p in parsed_projects:
     d_node_id = domains[p["domain"]]["id"]
-    base_color = "#f59e0b" if p["status"] == "in-progress" else domains[p["domain"]]["color"]
+    base_color = {"in-progress": "#f59e0b", "on-hold": "#94a3b8", "cancelled": "#f87171"}.get(p["status"], domains[p["domain"]]["color"])
 
     nodes.append({
         "id": p["id"],
@@ -284,7 +288,7 @@ for p in parsed_projects:
             "parentId": p["id"],
             "status": p["status"],
             "val": 5,
-            "color": "#10b981" if p["status"] == "completed" else "#facc15",
+            "color": {"completed": "#10b981", "in-progress": "#facc15", "on-hold": "#94a3b8", "cancelled": "#f87171"}.get(p["status"], "#facc15"),
             "summary": t["desc"],
             "url": p["url"]
         })

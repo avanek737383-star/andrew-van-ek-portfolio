@@ -370,8 +370,12 @@
 
         if (node.statusLabel) {
             drawerStatusBadge.style.display = "inline-flex";
-            drawerStatusBadge.className = "drawer-status-badge " + (node.status === "in-progress" ? "in-progress" : "completed");
-            drawerStatusBadge.innerHTML = (node.status === "in-progress" ? "<span>&#9679;</span> In Progress" : "<span>&#10003;</span> Completed");
+            var _st = node.status || "completed";
+            drawerStatusBadge.className = "drawer-status-badge " + _st;
+            drawerStatusBadge.innerHTML = (_st === "in-progress" ? "<span>&#9679;</span> In Progress"
+                : _st === "on-hold" ? "<span>&#10074;&#10074;</span> On Hold"
+                : _st === "cancelled" ? "<span>&#10005;</span> Cancelled"
+                : "<span>&#10003;</span> Completed");
         } else {
             drawerStatusBadge.style.display = "none";
         }

@@ -4,7 +4,7 @@
 		<title>Andrew Van Ek Portfolio | Projects</title>
 		<meta charset="utf-8">
 		<link rel="stylesheet" href="css/coin-predictor.css?v=20261103-clock-weather-fix-1">
-	<link rel="stylesheet" href="css/styles.css?v=20261227-themeaudit">
+	<link rel="stylesheet" href="css/styles.css?v=20261227-statusflips">
 		<link rel="icon" href="favicon.ico" sizes="any">
 		<link rel="icon" href="favicon.svg" type="image/svg+xml">
 		<link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -531,7 +531,7 @@
 
 <section class="project-entry" aria-labelledby="pxe-fleet-title">
 <h2 id="pxe-fleet-title">PXE Fleet Boot &mdash; the OS lives on the NUC, runs on the 3668</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Homelab Fleet &middot; PXE &middot; iPXE &middot; Alpine Linux &middot; NUC &middot; Inspiron 3668 &middot; <time datetime="2026-12-18">Started December 18, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed</span> <span>Homelab Fleet &middot; PXE &middot; iPXE &middot; Alpine Linux &middot; NUC &middot; Inspiron 3668 &middot; <time datetime="2026-12-18">Started December 18, 2026</time></span></p>
 <p>On December 18, 2026, the OptiPlex greeted Andrew with &ldquo;Selected boot device failed&rdquo; &mdash; extra USB sticks had confused the Dell boot order, and the Slax USB itself was innocent. But the scare surfaced the real problem: the Inspiron 3668 still boots from a worn SanDisk USB with known filesystem corruption, and Andrew&rsquo;s call was immediate &mdash; set up PXE boot from the NUC, switch the 3668 over, and chuck that USB. PXE is like a library book that lives on the NUC&rsquo;s shelf but is read on the 3668: the operating system files are stored on the NUC, downloaded over the Ethernet cable at power-on, and then run entirely on the 3668&rsquo;s own CPU and RAM. The NUC is the librarian, not the computer doing the work.</p>
 <ul>
 <li><strong>Proxy-DHCP, no DHCP fight:</strong> the home router stays the only DHCP server handing out addresses; dnsmasq on the NUC runs in proxy mode, adding only the PXE boot information for machines that ask for it, plus TFTP for the first-stage iPXE bootloader</li>
@@ -557,6 +557,9 @@
 <h3 id="pxe-fleet-completed-20261218">Follow-up: it boots &mdash; the 3668 is a diskless fleet node now &mdash; v1.0.8 (December 18, 2026)</h3>
 <p>The retry landed. The Inspiron 3668 PXE-booted <strong>Alpine 3.25.1 diskless from the NUC</strong> &mdash; no boot USB in the loop &mdash; and after Andrew approved the device on the tailnet at 8:42 PM it joined as <code>inspiron-3668</code> (<code>inspiron-3668</code>), with <strong>Docker 29.10.2 and sshd running</strong> on the RAM-root node. The part that makes it a fleet node instead of a party trick is baked into the overlay: a <strong>modloop self-heal and the xmrig configuration</strong> now live in <code>inspiron-3668.apkovl.tar.gz</code> (sha256 <code>0dee6f09711b5b564c978a762d52f9979b0eb9ebd6596182be93ea80c15526b8</code>), so a PXE reboot reapplies them from the NUC instead of relying on hand setup that evaporates with RAM &mdash; like a hotel room that resets itself to exactly how you left it, every check-in. Monero mining (heavy, 3 threads) measured about <strong>1,867 H/s</strong>. Version <strong>1.0.8</strong> (project repo commit <code>f2cd023</code>, pushed to <a href="https://github.com/avanek737383-star/pxe-fleet">avanek737383-star/pxe-fleet</a>) documents the completed boot; the wallet and miner secrets stay only in the deployed overlay on the NUC, never in the public repo. Honest limits unchanged: diskless still means Tailscale/Docker state resets on reboot until a persistent volume exists, and the worn SanDisk USB stays as a labeled fallback through a week of PXE running before it is retired. The lesson in Andrew&rsquo;s shape: the onion-peeling paid off layer by layer, and the fix that matters most is the one baked into the overlay &mdash; because on a diskless box, anything not in the overlay is just a rumor after reboot. The 3D knowledge map was checked and rebuilt with this follow-up.</p>
 <p><em>Credit:</em> Andrew Van Ek ran the physical boot attempts, approved the Inspiron on the tailnet, and made the PXE-over-USB call. Muse (Meta) built the proxy-DHCP/iPXE/Alpine server and overlay, baked in the modloop self-heal and xmrig config, verified Docker, sshd, tailnet join, and mining rate, bumped the repo to v1.0.8 at <code>f2cd023</code>, and documented this follow-up.</p>
+<h3 id="pxe-fleet-completed-20261227">Follow-up: Completed &mdash; Rebooted and Working Great (December 27, 2026)</h3>
+<p>Andrew rebooted the diskless 3668 and reported on December 27, 2026 that it is working great now &mdash; the boot path survives a real restart, which was the last open question. Marked Completed. Like a library book that reshelves itself, the machine can now be turned off and trusted to come back as itself.</p>
+<p>Status set to Completed at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="optiplex-9020-title">
@@ -902,7 +905,7 @@
 
 <section class="project-entry" aria-labelledby="windows-vm-stream-title">
 <h2 id="windows-vm-stream-title">Cloud Gaming: Windows VM &mdash; a whole Windows desktop on his iPhone</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Cloud Gaming Fleet &middot; VMware Workstation &middot; noVNC &middot; Tailscale &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed</span> <span>Cloud Gaming Fleet &middot; VMware Workstation &middot; noVNC &middot; Tailscale &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
 <p>Andrew&rsquo;s same-evening addition to the <a href="#cloud-gaming-fleet-title">Cloud Gaming Fleet</a> &mdash; &ldquo;then we can do the same thing for the Windows VM and macOS one too on the Windows PC, then my iPhone is really next level&rdquo; &mdash; turned out to be literally true: a Windows 11 virtual machine already lived on FREEHPGAMER in VMware Workstation (2 vCPU, about 5.8 GB RAM, suspended since December 11). This entry is its seat in the fleet: the VM runs on the PC, and his phone becomes its screen, mouse, and keyboard through a Tailscale webpage &mdash; a baby monitor for a computer in another room, except the baby can also be started, suspended, and shut down from the monitor.</p>
 <ul>
 <li><strong>The stream:</strong> VMware&rsquo;s own hypervisor-level VNC console, bound to the PC&rsquo;s Tailscale address only and firewalled so only the NUC can reach it, bridged to the browser by a small stdlib WebSocket proxy in the new VM Stream service on the NUC (tailnet-only at <a href="https://nucwol3-ssd.taile72a68.ts.net:8494/?vm=windows">nucwol3-ssd.taile72a68.ts.net:8494/?vm=windows</a>), with noVNC in the page, touch as the mouse, a software-keyboard capture, fullscreen, and Esc/Tab/Windows-key/Ctrl+Alt+Del buttons</li>
@@ -914,6 +917,9 @@
 <h3 id="macos-vm-marked-complete-20261216">Follow-up: Marked Complete (December 16, 2026)</h3>
 <p>Andrew marked this entry complete on December 16, 2026. The seat does what it was built to do &mdash; a macOS 26 desktop on the Windows PC, started and tapped from his iPhone over the tailnet &mdash; and like the rest of the fleet it will keep evolving in place rather than sitting unfinished. Completed does not mean frozen; it means the thing works and further changes are improvements, not construction.</p>
 <p><em>Credit:</em> Andrew Van Ek conceived the fleet and added the VM seats the same evening. Muse (Meta) inventoried the existing VMs, built the VM Stream service, control channel, and launcher entries, and diagnosed the encryption-password blocker instead of leaving a silent hang; storing the password and Andrew&rsquo;s phone test remain.</p>
+<h3 id="windows-vm-badge-completed-20261227">Follow-up: Badge Corrected to Completed (December 27, 2026)</h3>
+<p>Housekeeping only: this was marked complete on December 16, 2026, but the badge at the top of the entry still said In Progress. The badge now matches the record.</p>
+<p>Status set to Completed at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="macos-vm-stream-title">
@@ -1522,7 +1528,7 @@
 
 <section class="project-entry" aria-labelledby="watch-wake-title">
 <h2 id="watch-wake-title">Watch Wake &mdash; One Sun to Tap While the Watch Redeploys</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Self-Hosted Web App &middot; Screen Wake Lock &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-cancelled">Cancelled</span> <span>Self-Hosted Web App &middot; Screen Wake Lock &middot; NUC &middot; Tailscale &middot; <time datetime="2026-12-15">Started December 15, 2026</time></span></p>
 <p>Andrew asked for this one on December 15, 2026, and it does exactly one job: while his Apple Watch SE is redeploying, tap the sun and the screen showing the page stays awake; tap it again and it can sleep. Like propping a door open with one finger &mdash; no settings spelunking, no remembering to wiggle something every thirty seconds, just a sun that is either on or off.</p>
 <ul>
 <li><strong>Tap the sun, hold the wake:</strong> one tap requests a Screen Wake Lock (<code>navigator.wakeLock</code>) and the sun shows it is holding; tap again to release it</li>
@@ -1540,6 +1546,9 @@
 <h3 id="watch-wake-gold-screen-off-20261215">Follow-up: Correction &mdash; gold sun, screen still sleeps (December 15, 2026)</h3>
 <p>Minutes after the &ldquo;completed&rdquo; follow-up above, Andrew finished the test and the arc bent back. Yes, he could toggle the sun on and it turned gold &mdash; the page opens on the Watch, the Wake Lock API is there, and the lock is granted. But the screen turned off anyway, gold and all, and rotating his wrist away turned it off too. So the honest split is: <strong>loading works, holding does not</strong>. Gold means the browser granted the lock; watchOS still owns the display and overrides the page, wrist-down included. That supersedes the &ldquo;it works on the Watch&rdquo; / &ldquo;screen stays awake&rdquo; wording above and retires the Completed badge &mdash; the page is live and does its one job on iPhone and Mac Safari, but for the Watch itself the working trick remains the settings pairing: Wake Duration at 70 seconds and Return to Clock after 1 hour. The page itself now says exactly this in its held state (&ldquo;Lock held,&rdquo; not &ldquo;Awake&rdquo;), version <strong>1.0.1</strong>, project repo commit <code>c989f89</code>. It stays tailnet-only, per Andrew&rsquo;s call &mdash; a public copy would not change what watchOS does with the screen. Like propping a door open with one finger, it turns out, on a door with its own closer that does not care about your finger.</p>
 <p><em>Credit:</em> Andrew Van Ek ran the full on-Watch test &mdash; toggle, gold sun, screen off, wrist rotate, screen off &mdash; and reported the unflattering half instead of stopping at the good headline. Muse (Meta) corrected the page wording and this entry, and shipped v1.0.1.</p>
+<h3 id="watch-wake-cancelled-20261227">Follow-up: Cancelled (December 27, 2026)</h3>
+<p>Andrew&rsquo;s verdict, December 27, 2026: this never actually worked. The December 15 correction already showed watchOS overriding the page and sleeping the screen anyway, so the entry is closed as Cancelled rather than left pretending. The tailnet page remains as a small experiment; the working trick is still the Watch settings pairing noted above.</p>
+<p>Status set to Cancelled at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="flappy-bird-web-title">
@@ -1563,7 +1572,7 @@
 
 <section class="project-entry" aria-labelledby="graduation-photo-creation-title">
 <h2 id="graduation-photo-creation-title">Graduation Photo Creation &mdash; Iterative Development, One Wonky Letter at a Time</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Image Editing &middot; Gemini &middot; ChatGPT &middot; Codex &middot; Prompt Engineering &middot; <time datetime="2026-12-14">Started December 14, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>AI Image Editing &middot; Gemini &middot; ChatGPT &middot; Codex &middot; Prompt Engineering &middot; <time datetime="2026-12-14">Started December 14, 2026</time></span></p>
 <div class="project-previews" aria-label="Graduation photo previews">
 <button type="button" class="project-preview" data-full="images/gallery/approved/graduation-muse-high-five.jpg" data-alt="Andrew in graduation gown high-fiving the Muse mascot in front of Cook Carillon Tower" data-caption="First graduation photo: high-fiving Muse in front of Cook Carillon Tower. Click the X to close."><img src="images/gallery/approved/graduation-muse-high-five-thumb.jpg" alt="Andrew in graduation gown high-fiving the Muse mascot in front of Cook Carillon Tower" loading="lazy"></button>
 </div>
@@ -1577,11 +1586,14 @@
 </ul>
 <p>Andrew saved the best-so-far version as <code>_sitting_draft_2.jpeg</code> and paused there &mdash; a usable draft with correct sign proportions and pose, slight pasted-on feel remaining. Next step when he picks it back up: direct layer adjustments to lighting, edges, and contact shadows, where each change stays under his control instead of another generation roll.</p>
 <p><em>Credit:</em> Andrew Van Ek directed the project, spotted every geometry and lighting failure, and came up with the cutout-onto-clean-sign approach. Codex wrote the prompts Andrew used in Gemini and built the cutout and first composite. Gemini and ChatGPT&rsquo;s image editor generated the edits. Muse (Meta) documented it here.</p>
+<h3 id="graduation-photo-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>The next real milestone is the planned May 2, 2027 post. Parked as On Hold until then, with the finished photos held safely in the meantime.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="us-mobile-dual-network-title">
 <h2 id="us-mobile-dual-network-title">US Mobile Dual-Network Plan &mdash; Two Networks, One Phone, No Dead Zones</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Mobile &middot; US Mobile &middot; Dark Star (AT&amp;T) &middot; Warp (T-Mobile) &middot; <time datetime="2026-12-14">Started December 14, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Mobile &middot; US Mobile &middot; Dark Star (AT&amp;T) &middot; Warp (T-Mobile) &middot; <time datetime="2026-12-14">Started December 14, 2026</time></span></p>
 <p>Andrew&rsquo;s phone plan is already a good deal: US Mobile Unlimited Starter on <strong>Dark Star (AT&amp;T)</strong>, paid annually at <strong>$270/year</strong> &mdash; about $22.50 a month &mdash; currently in cycle 5 of 12, renewing <strong>July 24, 2027</strong>, with typical usage of 22&ndash;38 GB a month. The one weakness of any single network is the places it simply does not reach. The fix on the roadmap: US Mobile&rsquo;s <strong>Multi-Network add-on</strong>, a second line on <strong>Warp (T-Mobile)</strong> living on the same phone.</p>
 <ul>
 <li><strong>Two networks, one device:</strong> the add-on is a second number on the same phone, sharing the main plan&rsquo;s data pool</li>
@@ -1592,6 +1604,9 @@
 <p>This entry is the plan, written December 14, 2026, with reminders set for the June start and September cancel dates. The real report comes in summer 2027, when Andrew can answer the only question that matters: did two bars become four where it counts? This entry gets updated then with what the second network actually did.</p>
 <!-- Summer 2027 Completed update: embed screenshot on this listing itself: Control Center showing two signal bars, plus Providers view proof shot. -->
 <p><em>Credit:</em> Andrew Van Ek runs the plan, spotted the Multi-Network option, and set the timing and budget. Muse (Meta) worked through the math and dates with him, set the reminders, and documented the plan here.</p>
+<h3 id="us-mobile-dual-network-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>The second line is not planned until summer 2027. Parked as On Hold until that window gets close enough to act on.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="service-launcher-title">
@@ -2029,7 +2044,7 @@
 
 <section class="project-entry" aria-labelledby="onefive-consolidation-title">
 <h2 id="onefive-consolidation-title">ONEFIVE Consolidation &mdash; One Drive, Finally Sorted</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>ONEFIVE &middot; Storage Audit &middot; Deduplication &middot; File Organization &middot; Canonical Homes &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>ONEFIVE &middot; Storage Audit &middot; Deduplication &middot; File Organization &middot; Canonical Homes &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
 <p>Think of ONEFIVE as a house that kept gaining rooms. Every collection that arrived got a numbered folder and a sensible home &mdash; and then, over years of copying, syncing, zipping, and &ldquo;I will sort this later,&rdquo; extra rooms appeared between the numbered ones, the same theme moved into three of them, and a few things never got a room at all. Andrew asked for an audit of the whole drive and a plan to consolidate the odds and ends, with one hard rule: <strong>nothing is deleted without his permission</strong>.</p>
 <h3>The audit (December 11, 2026)</h3>
 <p>The drive is a 466G volume with 407G used and 60G free &mdash; 88% full, close enough to capacity that sorting is no longer just tidiness. The files themselves total <strong>380.8 GiB across 66,064 files in 3,099 directories</strong>, 231 of those directories empty. The biggest residents explain where the space went:</p>
@@ -2079,11 +2094,14 @@
 <p><strong>Status:</strong> In progress, started December 11, 2026. Andrew&rsquo;s first calls are executed &mdash; Heyboer zip kept, the hash-identical duplicate <code>naomi.zip</code> copy (3.17 GB) and the cursor/wallpaper packs deleted &mdash; and on December 12 the deep-dive reorganization folded the shadow Z folders into a clean banded numbering scheme (root now <code>00</code>&ndash;<code>34</code>, moves only, no deletes), and on December 15 Andrew directed new Gemini song files into the Study Music shelf (<code>00. Study Music XII.VIII</code>) for automatic ONEFIVE Jukebox pickup and called for the 24 GB Tahoe ISO to be deleted, bringing the drive to 382 GiB used of 466 GiB (82% full, 84 GiB free). Still ahead: Andrew&rsquo;s call on the parked hash-identical Z/Z2 root duplicates, and phase two &mdash; migrating the slideshow paths so the iCloud and salvaged photo folders can leave the root. No further deletions will be made without his permission. The goal is the organizing principle behind the rest of this infrastructure: one canonical home for everything, instead of a million things in a million different places &mdash; this time applied to the drive everything else lives on.</p>
 <p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; directed the audit and set the no-deletes-without-permission rule. Muse &mdash; audited the drive, built the consolidation plan, and wrote this entry.</p>
 <ul class="chips"><li>ONEFIVE</li><li>Storage Audit</li><li>Deduplication</li><li>File Organization</li><li>Canonical Homes</li></ul>
+<h3 id="onefive-consolidation-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>Largely sorted, and the December 22, 2026 ONEFIVE/ONETB wholeness audit superseded this as the live drive-integrity work. Parked as On Hold so the audit carries the current story.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="music-reorganization-overhaul-title">
 <h2 id="music-reorganization-overhaul-title">Music Re-organization Overhaul &mdash; One Library, Finally Sorted</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Music Library &middot; ONEFIVE &middot; Apple Music &middot; Metadata &middot; Deduplication &middot; Album Art &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Music Library &middot; ONEFIVE &middot; Apple Music &middot; Metadata &middot; Deduplication &middot; Album Art &middot; <time datetime="2026-12-11">Started December 11, 2026</time></span></p>
 <p>Think of it as several record collections that each grew up in a different house, then all got carried into one room. There is the big playlist archive on ONEFIVE, the established Apple Music library, an older iTunes library, and a LimeWire-era collection &mdash; each with its own folder habits, naming quirks, and duplicates of the others. Nothing is exactly lost, but finding the one good copy of a song, with the right artist, album, and artwork, is harder than it should be. This project is the overhaul: audit everything first, then merge it into one canonical library instead of several overlapping ones.</p>
 <h3>The audit (December 11, 2026)</h3>
 <p>The starting point was counting what is actually there, before moving anything. The main archive is the ONEFIVE folder <code>00. All Music Playlists Revamped LOCAL</code>: <strong>44 GB across 3,797 files</strong>, including 1,739 MP3s, 1,372 M4As, 423 FLACs, 96 WMAs, and 10 Opus files. Its largest pieces show how many different collections are living inside it:</p>
@@ -2164,6 +2182,9 @@
 <p><strong>Status:</strong> In progress, started December 11, 2026. <code>iPodBackup.zip</code> is resolved &mdash; 612 songs checked, 404 duplicates, 208 unique songs extracted, tagged, artworked, and verified, then the zip deleted. AcoustID matching is complete: 2,899 lookups done, 1,556 tracks confidently identified, tagged, and given remade embedded art, and the Suno fallback now covers 945 tracks (413 non-study plus 532 study) as Andrew Van Ek &amp; Suno AI. The remaining 398 tracks are in the Whisper queue, with full transcription running after a 16-of-20 pilot. The goal is the same instinct behind the rest of this site&rsquo;s infrastructure: one canonical home for everything, instead of a million things in a million different places.</p>
 <p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; directed the overhaul, set the rule that metadata is not trusted alone, and made the consolidation calls. Muse &mdash; audited the collections, built this entry, and is carrying out the sorting work.</p>
 <ul class="chips"><li>Music Library</li><li>ONEFIVE</li><li>Apple Music</li><li>Metadata</li><li>Deduplication</li><li>Audio Fingerprinting</li><li>Whisper</li><li>Album Art</li></ul>
+<h3 id="music-reorganization-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>The library shelves are largely sorted after the December 15, 2026 merges. Parked as On Hold until a new pile of music needs a home.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="tiny-packet-donkey-title">
@@ -2561,7 +2582,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="persona-voice-lab-title">
 <h2 id="persona-voice-lab-title">Persona Voice Lab &mdash; Local Cloned Voices for the Scam Defense Dashboard</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Voice Cloning &middot; XTTS v2 &middot; Text-to-Speech &middot; Scam Defense &middot; <time datetime="2026-12-07">Started December 7, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Voice Cloning &middot; XTTS v2 &middot; Text-to-Speech &middot; Scam Defense &middot; <time datetime="2026-12-07">Started December 7, 2026</time></span></p>
 <p>The Scam Defense Dashboard&rsquo;s decoy personas, Helen and Harold, speak through Microsoft&rsquo;s Edge text-to-speech &mdash; good voices, but a cloud dependency on every call. The Persona Voice Lab moves that voice work in-house: a local voice-cloning setup (XTTS v2) on my Windows PC that clones each persona from their existing Edge voice, so Helen still sounds like Helen and Harold still sounds like Harold. Nothing about their identities changes; only where the voice is made. Edge stays wired in as the fallback, and the dashboard will reach the PC service over Tailscale, the same way it already reaches the language models there.</p>
 <h3>Phase 1 &mdash; cloning Helen</h3>
 <p>First, identify the voice precisely: the dashboard&rsquo;s Helen profile resolves to Edge&rsquo;s <strong>en-US-AriaNeural</strong>, spoken at her configured rate. (Harold&rsquo;s is en-US-ChristopherNeural, noted for Phase 2.) A 61-second reference sample of Aria reading phonetically varied, in-character Helen lines was rendered through the dashboard&rsquo;s own Edge pipeline, at her exact dashboard rate &mdash; the clone learns from the real thing, not a studio approximation. XTTS v2 was then stood up on the PC (the maintained coqui-tts fork, torch 2.7.1+cu126) and cloned Helen from that reference. The same four bait lines were rendered through both Edge and the local clone to build an A/B reel, and the clone&rsquo;s line durations and levels tracked the Edge originals closely.</p>
@@ -2574,6 +2595,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>So Edge stays the dashboard&rsquo;s voice, and Phase 2 starts from the diagnosis instead of the switch-over: a longer, cleaner Helen reference &mdash; more source material, including sibilance-heavy lines and the exact words that tripped &mdash; a pass over the synthesis settings, and a re-render of these same test lines for a second A/B before switch-over is reconsidered. In the meantime, the clone remains a candidate for pre-generated lines, where every line gets reviewed before it is ever used.</p>
 <p class="credit"><strong>Credit:</strong> Andrew Van Ek &mdash; the ear test itself, and the verdict. Muse &mdash; the clone and the A/B reel the verdict was rendered on.</p>
 <ul class="chips"><li>XTTS v2</li><li>Voice Cloning</li><li>Coqui TTS</li><li>Tailscale</li><li>Python</li></ul>
+<h3 id="persona-voice-lab-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>The ear test has been waiting on a verdict since December 7, 2026. Parked as On Hold until Andrew&rsquo;s ears give the cloned voices a pass or a fail.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="is-it-still-there-title">
@@ -2596,7 +2620,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="a-christmas-movie-generated-title">
 <h2 id="a-christmas-movie-generated-title">A Christmas Movie, Generated &mdash; a Feature-Style Short from a 4 GB GPU</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Generative Video &middot; LTX-Video &middot; ComfyUI &middot; Christmas &middot; <time datetime="2026-12-06">Started December 6, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-cancelled">Cancelled</span> <span>Generative Video &middot; LTX-Video &middot; ComfyUI &middot; Christmas &middot; <time datetime="2026-12-06">Started December 6, 2026</time></span></p>
 <p>Every December, people make Christmas movies with cameras, crews, and locations. This year I want to make one with none of those &mdash; a Christmas movie generated by AI on the computers already in my house, as a fun project in its own right, with the write-up as part of the point. Think of it as a film studio where the back lot is a gaming PC, the orchestra is a song generator, and the cast is whoever the model dreams up, frame by frame.</p>
 <h3>The format &mdash; a feature in spirit, a short in minutes</h3>
 <p>The target is a feature-style short: roughly thirty minutes, structured like a real film &mdash; acts, characters, a score, credits &mdash; at a length the rendering math can actually finish before the holiday does, and built so it can grow if the pipeline proves faster than feared. It will be landscape, the way a feature is: widescreen framing, not phone-shaped video. Dialogue is part of the plan, but it rides on narration and voices over shots designed for it, not on lip-sync &mdash; generated mouths matching generated words is a fight this hardware does not need.</p>
@@ -2645,6 +2669,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew set the judging criteria &mdash; motion judged on arrival, the foot-contact test, the snow test &mdash; specified the wardrobe fix for the Wan shots, approved the re-renders, and gave the overnight authority to iterate until the set was clean. Muse ran the batches, performed the frame-by-frame review, and executed the fixes. This credit applies to the December 7, 2026 follow-up.</p>
 <p class="credit"><strong>Credit:</strong> The project is Andrew Van Ek&rsquo;s &mdash; the idea, and the format calls: feature-style rather than feature-length, landscape framing, oversized models with RAM spillover accepted, dialogue carried by narration and voices. Muse designed the pipeline, set up ComfyUI and LTX-Video on the Windows PC, and ran the benchmark and its projections. This entry written by Muse (Meta).</p>
 <ul class="chips"><li>Generative Video</li><li>LTX-Video</li><li>ComfyUI</li><li>Christmas</li></ul>
+<h3 id="a-christmas-movie-generated-cancelled-20261227">Follow-up: Cancelled (December 27, 2026)</h3>
+<p>This early production entry is closed as Cancelled, ticketing-system style: the finished film premiered under its own December 24, 2026 entry, the family screening flopped on December 26, and Andrew deleted the film and moved on. The work documented here stays as the honest record of how it was made; the project itself is not coming back.</p>
+<p>Status set to Cancelled at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="a-repo-for-everything-title">
@@ -3252,7 +3279,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="ai-tutor-quiz-prep-title">
 <h2 id="ai-tutor-quiz-prep-title">AI Tutor &mdash; Ask Anything, Then It Quizzes You Back</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>AI Tutoring &middot; Quiz Generation &middot; Exam Prep &middot; Knowledge Base Grounding &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>AI Tutoring &middot; Quiz Generation &middot; Exam Prep &middot; Knowledge Base Grounding &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
 <p>An AI I can ask questions to that behaves like a tutor instead of an answer machine: it explains a concept, then turns around and quizzes me on it, checks my answers, and re-explains whatever I miss. The use case is quiz and pre-exam prep &mdash; the immediate proving ground is finals season, with the CIS 450 final on December 16 and the CIS 458 final on December 17, 2026.</p>
 <p>The grounding already exists: my portfolio chatbot answers from my own class knowledge base, so the tutor does not need to invent a syllabus &mdash; it can teach from the same materials my courses actually use, including the CIS 457/458 final study guide. The new part is the pedagogy loop: explain, quiz, grade, re-teach the misses, at a pace I control.</p>
 <h3>Next steps</h3>
@@ -3308,11 +3335,14 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3 id="ai-tutor-tts-playback-20261205">Follow-up: The Voice That Played Silently &mdash; December 5, 2026</h3>
 <p>The strangest live-test bug: the server log proved the tutor&rsquo;s speech had synthesized fine, Safari showed its audio indicator &mdash; and Andrew heard nothing. A YouTube video in the same Safari played fine, so the Mac and the browser were innocent; the fault was in how the app plays its audio. The tutor routes its voice through a WebAudio analyser (that is what drives the mouth), and Safari keeps an AudioContext suspended unless it was created or resumed inside a user gesture. By the time an answer is ready to speak, the gesture is long past, so the audio played into a suspended graph: the element reported &ldquo;playing&rdquo; while the sound went nowhere. The page now primes its audio context on real taps and keypresses, checks the context is actually running before routing an answer through the graph, and otherwise plays the answer through a plain audio element &mdash; exactly one playback path per answer, so nothing can be silent, doubled, or delayed by a second path. (The Scam Defense Dashboard showed a cousin of this bug the same day: its test sound eventually played, late and twice.) A smaller server fix rode along: the alarming full tracebacks the server printed whenever Safari dropped a connection &mdash; harmless, but noisy &mdash; are now a single log line each.</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek reported the silent playback from live testing, including the YouTube control test that cleared the Mac and Safari. <strong>Muse (Meta)</strong> diagnosed the playback path, fixed it, and verified the behavior in browser tests. This credit applies to this December 5, 2026 follow-up.</p>
+<h3 id="ai-tutor-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>Finals are done and there is no homework until the winter term starts January 11, 2027, so this takes a natural semester pause. Parked as On Hold until classes give it something to quiz.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="football-card-lot-rescue-title">
 <h2 id="football-card-lot-rescue-title">Football Card Lot Rescue — Pricing a Backpack Find for One Bulk Sale</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Football Trading Cards &middot; Card Pricing App &middot; Codex CLI &middot; Facebook Marketplace &middot; eBay &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Football Trading Cards &middot; Card Pricing App &middot; Codex CLI &middot; Facebook Marketplace &middot; eBay &middot; <time datetime="2026-12-01">Started December 1, 2026</time></span></p>
 <p>Thirty-three football trading cards turned up in Andrew&rsquo;s brother&rsquo;s backpack, on their way to being thrown away. Andrew rescued the stack instead. Total cost of the inventory: $0 &mdash; which changes the selling math completely. The project is turning a pile of would-be trash into a few dollars with exactly one transaction.</p>
 <h3>The pricing pass</h3>
 <ul>
@@ -3390,6 +3420,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p class="credit"><strong>Credit for this follow-up:</strong> <strong>Andrew Van Ek</strong> approved the listing details and handled the account sign-in and identity checks during posting; <strong>Muse</strong> prepared the listing copy and collage photo and ran the live-browser posting session.</p>
 <p class="credit"><strong>AI collaboration credit:</strong> Andrew Van Ek rescued the cards and set the priced-to-sell approach; <strong>Codex</strong> helped set up the pricing pipeline and worked through the selling strategy (variant checks first, guide prices vs. bulk reality, and the shipping math against individual listings). <strong>Muse</strong> authored this project entry.</p>
 <ul class="chips"><li>Football Trading Cards</li><li>Card Pricing</li><li>Codex</li><li>Facebook Marketplace</li><li>eBay</li><li>Bulk Lot Sale</li></ul>
+<h3 id="football-card-lot-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>The lot is priced and listed; from here it is simply awaiting a buyer. Parked as On Hold until the sale actually happens.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="realistic-vision-image-generator-2011-title">
@@ -7984,7 +8017,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="samsung-u460-preservation-title">
 <h2 id="samsung-u460-preservation-title">Samsung Intensity II (SCH-U460): Photo Recovery, BREW Preservation &amp; Verified Game Transfers</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Handset validation pending</span> <span>Digital preservation &middot; Qualcomm DIAG &middot; EFS2 &middot; November 14, 2026</span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Digital preservation &middot; Qualcomm DIAG &middot; EFS2 &middot; November 14, 2026</span></p>
 <p>A second vintage-phone preservation project, separate from my <a href="#lg-vx5600-brew-reversing-title">LG Accolade work</a>, turned an old Samsung slider into a small digital time capsule. Before installing games, we recovered accessible photographs, contacts, and message storage, preserved the original device identifiers privately, and saved the driver and tooling needed to repeat the process.</p>
 <div class="project-architecture" aria-label="Samsung preservation workflow"><span>USB driver recovery</span><span aria-hidden="true">&rarr;</span><span>Read-first EFS2 backup</span><span aria-hidden="true">&rarr;</span><span>SHA-256 transfer checks</span><span aria-hidden="true">&rarr;</span><span>Physical gameplay validation</span></div>
 <h3>Recovering the diagnostic interface</h3>
@@ -7997,6 +8030,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>Reference: <a href="https://lpcwiki.miraheze.org/wiki/Running_unsigned_code_on_BREW_devices/Samsung">LPCWiki Samsung unsigned BREW guide</a>. Private photographs, messages, identifiers, and game archives are not published with this portfolio.</p>
 <p class="credit"><strong>AI collaboration credit:</strong> Andrew supplied the hardware and archives, chose games, performed physical restarts and administrator actions, and directed preservation priorities. OpenAI Codex, through ChatGPT, assisted with driver research and authored and executed Python and PowerShell tools for backup, inventory, transfer, hash verification, and USB diagnostics; it also prepared this evidence-based writeup.</p>
 <ul class="chips"><li>Samsung SCH-U460</li><li>Digital Preservation</li><li>BREW</li><li>EFS2</li><li>BitPim</li><li>SHA-256</li><li>OpenAI Codex</li></ul>
+<h3 id="samsung-u460-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>Handset validation is still pending and nothing has moved since November. Parked as On Hold until the Intensity II itself is back on the bench.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="bluefruit-room-telemetry-title">
@@ -8752,7 +8788,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="gvsu-chatbot-testing-title">
 <h2 id="gvsu-chatbot-testing-title">GVSU IT Service Desk: AI-Assisted Chatbot Workflow Testing</h2>
-<p class="project-status"><span class="status-badge project-in-progress">Follow-up in Progress</span> <span>Initial testing &amp; documentation complete &middot; Six test runs &middot; Updated <time datetime="2026-10-20">October 20, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Initial testing &amp; documentation complete &middot; Six test runs &middot; Updated <time datetime="2026-10-20">October 20, 2026</time></span></p>
 <p>During my work at the Grand Valley State University IT Service Desk, I evaluated a support chatbot in a sandbox environment. I focused on whether it could recognize an account-access problem, verify the account holder, and continue into its password-reset capability without requiring the user to name the internal workflow.</p>
 <h3>Testing the conversation, not just the happy path</h3>
 <p>I worked with OpenAI&rsquo;s ChatGPT/Codex across six test runs, including a restart attempt and fresh incognito sessions. Scenarios covered ordinary forgotten-password requests, corrections, malformed input, requests to skip verification, and help requested on someone else&rsquo;s behalf. I supplied the service-desk context, clarified the expected procedures, and selected the account-verification answers; Codex operated the browser and helped capture observations and organize the evidence.</p>
@@ -8763,6 +8799,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>The initial testing and documentation phase is complete, and I am continuing the follow-up. My next steps are to share the findings with professional staff, clarify expected behavior with the responsible team, and support their investigation with the recorded test conditions. Backend investigation and fixes remain with that team. After changes are available, I plan to repeat the affected scenarios and document whether the verification-to-reset flow and account-holder handoff behave as expected.</p>
 <p>This project is strengthening my approach to quality assurance: test realistic user intent, check recovery paths, preserve reproducible evidence, and be precise about what a test does and does not prove.</p>
 <p><strong>AI collaboration credit:</strong> OpenAI&rsquo;s ChatGPT/Codex assisted with browser-based testing, note-taking, and report packaging under my direction. I provided the workplace knowledge and policy guidance. This write-up describes my contribution and does not represent an official GVSU statement.</p>
+<h3 id="gvsu-chatbot-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>No movement since October 20, 2026, so this stops claiming to be active work. Parked as On Hold until the chatbot workflow testing picks back up.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="tailscale-printer-relay-title">
@@ -8804,7 +8843,7 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="retro-computing-xp-title">
 <h2 id="retro-computing-xp-title">Homelab / Retro computing!</h2>
-<p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Vintage Windows XP Integration &middot; Updated <time datetime="2026-10-25">October 25, 2026</time></span></p>
+<p class="project-status"><span class="status-badge project-on-hold">On Hold</span> <span>Vintage Windows XP Integration &middot; Updated <time datetime="2026-10-25">October 25, 2026</time></span></p>
 <p>I enjoy working across different computing eras and exploring how legacy hardware and modern networks interact. As part of my homelab experiments, I brought a vintage Windows XP machine onto my network to serve as a retro workstation and testing node. Integrating a quarter-century-old operating system into a modern infrastructure ecosystem highlights both the durability of early-2000s software and the technical hurdles required to bridge modern security standards with legacy protocols.</p>
 <h3>Solving the modern-to-legacy SSH protocol gap</h3>
 <p>Modern OpenSSH client implementations (like those default in current versions of macOS and Linux) intentionally disable older, deprecated cryptographic primitives such as <code>ssh-rsa</code> (SHA-1 signatures) and legacy ciphers due to security vulnerabilities. Meanwhile, legacy Windows SSH daemons&mdash;in this case, freeSSHd running on the WeOnlyDo 2.4.3 backend&mdash;only negotiate these older standards.</p>
@@ -8836,6 +8875,9 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <p>One of the most fascinating aspects of servicing vintage Windows XP in modern times is watching official security patches with 2018 and 2019 timestamps install on an operating system originally released in 2001. When Microsoft officially ended mainstream consumer support for Windows XP on April 8, 2014, an estimated 95% of the world's automated teller machines (ATMs) and millions of retail point-of-sale (POS) checkout registers were still running on the Windows XP architecture.</p>
 <p>Upgrading those machines to modern versions of Windows was virtually impossible at the time: ATMs were bolted to complex, proprietary motorized cash feeders, encrypted PIN pads, and check scanners whose 32-bit vendor drivers only functioned on Windows NT 5.1. Furthermore, retail checkout registers were fanless, low-power embedded appliances running on 500 MHz processors with 512 MB of RAM and small 4 GB CompactFlash cards&mdash;specs that could never meet Windows 7 or 10 requirements. Because Microsoft had released <em>Windows Embedded POSReady 2009</em> in late 2008 with a standard 10-year enterprise lifecycle agreement, the company was contractually obligated to engineer, compile, and distribute official security updates and .NET cumulative rollups for the 32-bit NT 5.1 architecture all the way through April 9, 2019.</p>
 <p>Shortly after consumer XP was retired in 2014, enthusiasts discovered that POSReady 2009 shared the exact same core kernel (<code>ntoskrnl.exe</code>), memory manager, and system libraries as Windows XP SP3. By adding a single three-line registry entry (<code>[HKLM\SYSTEM\WPA\PosReady] "Installed"=dword:00000001</code>), standard Windows XP installations could identify as POSReady terminals to Windows Update, unlocking an extra five years of critical enterprise patches. Seeing this vintage 256 MB RAM workstation pull and install those late-era security rollups in 2026 brings an extraordinary chapter of enterprise computing history to life.</p>
+<h3 id="retro-computing-xp-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>Quiet since October 25, 2026. Parked as On Hold; restarting the Donkey receiver is the natural trigger to un-park the vintage XP work.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="minecraft-crossplay-tunnel-title">
@@ -10103,7 +10145,10 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 </section>
 
 
-<section class="project-entry" aria-labelledby="mind-reader-ai-title"><h2 id="mind-reader-ai-title">Human Choice Prediction: A Proposed Extension</h2><p class="project-status"><span class="status-badge project-in-progress">Proposal · Not Validated on Human Choices</span></p><p>This earlier proposal explored whether a small sequence model could identify patterns in deliberately chosen binary sequences. No human-choice dataset, ONNX deployment, or claimed 68–78% human-prediction benchmark is established by the current demonstration.</p><p>The implemented <a href="ai-predictor.html">neural sequence lab</a> instead publishes invented generating rules, datasets, and measured model comparisons. Real human-choice research would require its own consent process, study design, baselines, and held-out evaluation before performance claims could be made.</p></section>
+<section class="project-entry" aria-labelledby="mind-reader-ai-title"><h2 id="mind-reader-ai-title">Human Choice Prediction: A Proposed Extension</h2><p class="project-status"><span class="status-badge project-on-hold">On Hold</span></p><p>This earlier proposal explored whether a small sequence model could identify patterns in deliberately chosen binary sequences. No human-choice dataset, ONNX deployment, or claimed 68–78% human-prediction benchmark is established by the current demonstration.</p><p>The implemented <a href="ai-predictor.html">neural sequence lab</a> instead publishes invented generating rules, datasets, and measured model comparisons. Real human-choice research would require its own consent process, study design, baselines, and held-out evaluation before performance claims could be made.</p><h3 id="mind-reader-ai-on-hold-20261227">Follow-up: Parked &mdash; On Hold (December 27, 2026)</h3>
+<p>This stayed a proposal and was never validated on human choices. Parked as On Hold until a real consent-based study design exists to test it honestly.</p>
+<p>Status set to On Hold at Andrew&rsquo;s direction on December 27, 2026; Muse updated the badge and this note.</p>
+</section>
 
 <section class="project-entry" aria-labelledby="phone-ai-title">
 <h2 id="phone-ai-title">Phone AI Gateway: PIN-Free PSTN Bridge, Liquid LFM-2.5 &amp; Real-Time Voice Cloning</h2>

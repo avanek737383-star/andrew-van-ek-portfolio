@@ -332,6 +332,18 @@
     border: 1px solid rgba(245, 158, 11, 0.3);
 }
 
+.drawer-status-badge.on-hold {
+    background: rgba(148, 163, 184, 0.18);
+    color: #cbd5e1;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.drawer-status-badge.cancelled {
+    background: rgba(248, 113, 113, 0.16);
+    color: #fca5a5;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
 .drawer-close-btn {
     background: transparent;
     border: none;

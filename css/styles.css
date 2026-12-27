@@ -381,6 +381,11 @@ footer {
     color: #33475b;
 }
 
+.project-cancelled {
+    background: #f8d7da;
+    color: #842029;
+}
+
 .project-status {
     display: flex;
     flex-wrap: wrap;
