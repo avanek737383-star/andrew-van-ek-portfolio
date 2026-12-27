@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T19:42:17+00:00",
+  "generatedAt": "2026-12-27T20:16:57+00:00",
   "stats": {
-    "totalProjects": 187,
-    "totalNodes": 679,
-    "totalLinks": 1365,
+    "totalProjects": 188,
+    "totalNodes": 680,
+    "totalLinks": 1367,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,28 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "miraplug-custom-sender-title",
+      "name": "MiraPlug Sender \u2014 Writing the App the Cable Never Got",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress",
+      "date": "Started December 27, 2026",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "Andrew\u2019s rule for his MiraPlug USB-to-HDMI cable is absolute: MiraPlug is USB-only \u2014 that is the one thing. The cable has three ends and each has exactly one job: HDMI into the TV, a USB-A leg that is power only (a real 5V adapter, not a TV port), and the phone-end USB connect...",
+      "tech": [
+        "USB",
+        "Android Open Accessory",
+        "AM8268",
+        "Galaxy S4 Mini",
+        "Reverse Engineering"
+      ],
+      "tasks": [],
+      "url": "projects.html#miraplug-custom-sender-title"
     },
     {
       "id": "anycast-fixed-caster-appliance-title",
@@ -11923,6 +11945,18 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-homelab-infra",
+      "target": "miraplug-custom-sender-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "miraplug-custom-sender-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "anycast-fixed-caster-appliance-title",
