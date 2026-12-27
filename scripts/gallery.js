@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 392 Workbench Captures across 6 Curated Categories
+ * - 393 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "anycast-settings-reboot-device",
+        title: "AnyCast Settings \u2014 \u201cWill Take Effect After Reboot the Device\u201d \u2014 December 27, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/anycast-settings-gallery-blurred.jpg",
+        thumb: "images/gallery/anycast-settings-gallery-blurred-thumb.jpg",
+        downloadFilename: "anycast-settings-reboot-device-2026-12-27.jpg",
+        tags: ["AnyCast", "Miracast", "AirPlay", "DLNA", "casting", "Wi-Fi channel 11", "2.4 GHz"],
+        summary: "December 27, 2026: Andrew opened the AnyCast dongle\u2019s settings page while troubleshooting a finicky cast, and the firmware delivered its finest line \u2014 \u201cWill take effect after reboot the device.\u201d The quieter clue sits underneath: Wi-Fi Channel 11, which means this Miracast / AirPlay / DLNA dongle is a 2.4 GHz-only radio whispering through walls, and that explains a lot about the connection quality.",
+        sandboxObservation: "A Safari screenshot of the AnyCast settings page with the Device Name dialog open over rows for Device Password, Wi-Fi Channel 11, Resolution 1080P, Android Mode 16:9, Mirror Mode Standard, and Aircast Mode Mirror only. The device password value, the local network address in the address bar, and the other tab titles are blurred in the published copy.",
+        technicalBreakdown: "These dongles speak three casting languages \u2014 Miracast for Windows and Android, AirPlay for Apple devices, and DLNA for media files \u2014 but usually only one mode at a time. Channel 11 is a 2.4 GHz channel, so the dongle cannot use the faster, less congested 5 GHz band; at one bar of signal through walls, mirroring a whole desktop is asking a lot of it. A Chrome Cast tab to the TV itself remains the steadier route for video, because only that tab\u2019s audio and picture travel.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 27, 2026; he called for it in the gallery and specifically asked for the device password to be scrubbed.", "Checked before publication: device password value, local network address, and unrelated tab titles blurred and verified illegible; EXIF stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Device password, local network address, and unrelated tab titles blurred and verified illegible. EXIF stripped from published copy and thumbnail.",
+        actionText: "View Capture &amp; Details &rarr;", observationHeading: "Visible in the Capture", technicalHeading: "Details &amp; Context",
+        credit: "Andrew Van Ek spotted the settings page and the channel-11 clue, supplied the screenshot, and called for it in the gallery. Muse (Meta) blurred the password and network details, stripped metadata, and authored this entry."
+    },
 {
         id: "mom-porch-camera-home-screen-share",
         title: "Mom's Porch Camera — Share, Then Home Screen — December 24, 2026",
