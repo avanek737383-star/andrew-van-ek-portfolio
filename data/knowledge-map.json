@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T01:48:44+00:00",
+  "generatedAt": "2026-12-28T13:46:57+00:00",
   "stats": {
-    "totalProjects": 190,
-    "totalNodes": 686,
-    "totalLinks": 1377,
+    "totalProjects": 191,
+    "totalNodes": 687,
+    "totalLinks": 1379,
     "domains": 6,
     "techBridges": 10
   },
@@ -502,6 +502,26 @@
       "url": "projects.html#score-videos-title"
     },
     {
+      "id": "dual-camera-title",
+      "name": "Dual Camera \u2014 Front and Back at Once, Without the Paywall",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 28, 2026",
+      "date": "Started December 26, 2026",
+      "val": 16,
+      "color": "#38bdf8",
+      "summary": "Apple\u2019s own Camera app only records front and back at the same time on the newest iPhones, and the third-party apps that do it on older phones mostly hide it behind a paywall or a watermark. In the grand tradition of \u201cI didn\u2019t want to paywall pay, so I made my own,\u201d Dual Camer...",
+      "tech": [
+        "SwiftUI",
+        "AVCaptureMultiCamSession",
+        "Sideloaded"
+      ],
+      "tasks": [],
+      "url": "projects.html#dual-camera-title"
+    },
+    {
       "id": "miraplug-custom-sender-title",
       "name": "MiraPlug Sender \u2014 Writing the App the Cable Never Got",
       "type": "project",
@@ -519,7 +539,7 @@
         "AM8268",
         "Galaxy S4 Mini",
         "Reverse Engineering",
-        "Diag v0.3.0"
+        "Diag v0.4.0"
       ],
       "tasks": [],
       "url": "projects.html#miraplug-custom-sender-title"
@@ -12093,6 +12113,12 @@
     },
     {
       "source": "domain-homelab-infra",
+      "target": "dual-camera-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "domain-homelab-infra",
       "target": "miraplug-custom-sender-title",
       "type": "domain-project",
       "distance": 65
@@ -12156,6 +12182,12 @@
       "target": "vanek-maps-title",
       "type": "domain-project",
       "distance": 65
+    },
+    {
+      "source": "vanek-maps-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
     },
     {
       "source": "vanek-maps-title",
