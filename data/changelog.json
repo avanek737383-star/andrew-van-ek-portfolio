@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T22:17:02+00:00",
-  "sourceHead": "a0b2eac5e89dbcd96604e28b132ac0d1c16c377d",
-  "count": 3589,
+  "generatedAt": "2026-12-28T23:17:02+00:00",
+  "sourceHead": "5d4e8836a427e110e630f9041731ff26f48e0d4e",
+  "count": 3595,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "5d4e8836a427e110e630f9041731ff26f48e0d4e",
+      "date": "2026-12-28T18:02:20-05:00",
+      "subject": "Jukebox v1.2.97 follow-up: 99% stall fix (62fe123)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "232efd215b58668a87f0421341f771ff2d03df8e",
+      "date": "2026-12-28T18:02:07-05:00",
+      "subject": "SkyTrack v1.2.7 follow-up: fixed-width pill, rounded age (aa049f9)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "02f5ed3956fb5951858e6e440886a6881a62449a",
+      "date": "2026-12-28T17:43:54-05:00",
+      "subject": "Porch Camera v0.6.0-v0.6.2 follow-up: Dad speed trap, family snapshots, box follows car (79c172f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "af95af01ed965b0392f9be02790a8be716b4da9e",
+      "date": "2026-12-28T17:34:04-05:00",
+      "subject": "PaceScope v1.2.0 follow-up: stable highway car speed, horizon classification (734807f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8df8b800b6aed245a19db87c1a63c0dd5bf8ec23",
+      "date": "2026-12-28T17:33:43-05:00",
+      "subject": "Porch Camera v0.6.0 vehicle speed follow-up (9409d42)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0a989f9be73a99399aa80185c4e711570219ee31",
+      "date": "2026-12-28T17:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "a0b2eac5e89dbcd96604e28b132ac0d1c16c377d",
       "date": "2026-12-28T17:14:39-05:00",
