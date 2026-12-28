@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 395 Workbench Captures across 6 Curated Categories
+ * - 396 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "dual-camera-gym-pip",
+        title: "Dual Camera at the Gym \u2014 Both Cameras Live, PiP in the Corner \u2014 December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/dual-camera-gym-pip.jpg",
+        thumb: "images/gallery/dual-camera-gym-pip-thumb.jpg",
+        downloadFilename: "dual-camera-gym-pip-2026-12-28.jpg",
+        tags: ["Dual Camera", "iPhone", "PiP", "multi-cam", "sideloading", "gym test"],
+        summary: "December 28, 2026, 10:40 AM: the first real-world Dual Camera test, mid-workout at the leg extension machine. The back camera fills the frame, the front camera rides in the corner as a picture-in-picture, and both run at 1920\u00d71440, 30 fps. This one screenshot drove the day\u2019s fix list: the hint banner overlapping the PiP, the screen sleeping mid-take, music stopping when the app opened, and composite output becoming the only mode \u2014 because that is the whole point of the app.",
+        sandboxObservation: "An iPhone screenshot of Dual Camera in Video mode: a resolution readout (Back 1920\u00d71440, Front 1920\u00d71440, 30 fps), the hint banner overlapping the top of the front-camera PiP window, and the bottom control panel with Video/Photo, PiP, and Composite controls around the record button. The entire back-camera view is heavily blurred and darkened in the published copy at Andrew\u2019s request; the front-camera face shot and all interface elements remain sharp.",
+        technicalBreakdown: "iOS multi-cam capture runs the front and back cameras at once, locked to a shared format \u2014 here 1920\u00d71440 at 30 fps on both sides. The preview layout is the output layout: record in PiP and the saved file is a PiP composite, record in halves and the file is halves. The gym session proved recording and compositing worked, and exposed the polish items \u2014 keep the screen awake, mix with other apps\u2019 audio like the stock Camera app, finish compositing in the background after leaving the app, and remove the hint banner for good.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 28, 2026, 10:40 AM EST, during the leg extension sets; he called for it in the gallery with the back-camera view blurred.", "Published copy: entire back-camera area heavily blurred and darkened so nothing in it is recognizable; front-camera PiP and interface kept sharp. EXIF stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Back-camera view blurred and darkened beyond recognition in the published copy and thumbnail; no other sensitive details visible. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek built the test into his workout, supplied the screenshot, and specified the blur. Muse (Meta) blurred the back-camera view, stripped metadata, and authored this entry."
+    },
 {
         id: "volume-flashlight-swap-success",
         title: "SWAP_RESULT SUCCESS \u2014 WatchMouse out, Volume Flashlight in \u2014 December 28, 2026",
