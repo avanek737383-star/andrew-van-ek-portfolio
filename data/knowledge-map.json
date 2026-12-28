@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T23:39:52+00:00",
+  "generatedAt": "2026-12-28T01:48:44+00:00",
   "stats": {
-    "totalProjects": 189,
-    "totalNodes": 681,
-    "totalLinks": 1370,
+    "totalProjects": 190,
+    "totalNodes": 686,
+    "totalLinks": 1377,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,93 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "score-videos-title",
+      "name": "Score Videos \u2014 A Private Watcher Instead of YouTube",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 27, 2026",
+      "date": "Started December 27, 2026",
+      "val": 24,
+      "color": "#c084fc",
+      "summary": "Andrew\u2019s score videos \u2014 sheet-music-style videos rendered from his own music pipeline \u2014 were scattered: 14 masters in a Mac video_out folder, 3 more in a media-projects folder, and hundreds more in the Z2 output folders still rendering on the Mac. His call on December 27, 2026...",
+      "tech": [
+        "Video Streaming",
+        "NUC",
+        "Tailscale",
+        "ONEFIVE",
+        "ONETB"
+      ],
+      "tasks": [
+        {
+          "title": "One canonical library",
+          "desc": "the 17 stray masters (including Crisp Climb Castle, Lake Lapcat, and the Mario Kart 7 Rainbow Road score) were copied to 32. Score Videos/Sc..."
+        },
+        {
+          "title": "Private by construction",
+          "desc": "the app is reachable only inside Andrew\u2019s tailnet (Tailscale Serve on port 8508, explicitly no Funnel), the code repo is private, and the vi..."
+        },
+        {
+          "title": "Real streaming, not downloads",
+          "desc": "the NUC service answers HTTP Range requests, so seeking in a 542 MB master works on phone and desktop without pulling the whole file first"
+        },
+        {
+          "title": "Built like his other apps",
+          "desc": "no in-app name header, fills the whole Aero window, controls kept clear of the Awake/X overlay, search plus category chips plus sort, previo..."
+        }
+      ],
+      "url": "projects.html#score-videos-title"
+    },
+    {
+      "id": "task-score-videos-title-0",
+      "name": "One canonical library",
+      "type": "task",
+      "parentProject": "Score Videos \u2014 A Private Watcher Instead of YouTube",
+      "parentId": "score-videos-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the 17 stray masters (including Crisp Climb Castle, Lake Lapcat, and the Mario Kart 7 Rainbow Road score) were copied to 32. Score Videos/Sc...",
+      "url": "projects.html#score-videos-title"
+    },
+    {
+      "id": "task-score-videos-title-1",
+      "name": "Private by construction",
+      "type": "task",
+      "parentProject": "Score Videos \u2014 A Private Watcher Instead of YouTube",
+      "parentId": "score-videos-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the app is reachable only inside Andrew\u2019s tailnet (Tailscale Serve on port 8508, explicitly no Funnel), the code repo is private, and the vi...",
+      "url": "projects.html#score-videos-title"
+    },
+    {
+      "id": "task-score-videos-title-2",
+      "name": "Real streaming, not downloads",
+      "type": "task",
+      "parentProject": "Score Videos \u2014 A Private Watcher Instead of YouTube",
+      "parentId": "score-videos-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "the NUC service answers HTTP Range requests, so seeking in a 542 MB master works on phone and desktop without pulling the whole file first",
+      "url": "projects.html#score-videos-title"
+    },
+    {
+      "id": "task-score-videos-title-3",
+      "name": "Built like his other apps",
+      "type": "task",
+      "parentProject": "Score Videos \u2014 A Private Watcher Instead of YouTube",
+      "parentId": "score-videos-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "no in-app name header, fills the whole Aero window, controls kept clear of the Awake/X overlay, search plus category chips plus sort, previo...",
+      "url": "projects.html#score-videos-title"
     },
     {
       "id": "miraplug-custom-sender-title",
@@ -11969,6 +12056,42 @@
   ],
   "links": [
     {
+      "source": "domain-ai-agents",
+      "target": "score-videos-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "score-videos-title",
+      "target": "task-score-videos-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "score-videos-title",
+      "target": "task-score-videos-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "score-videos-title",
+      "target": "task-score-videos-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "score-videos-title",
+      "target": "task-score-videos-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "score-videos-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-homelab-infra",
       "target": "miraplug-custom-sender-title",
       "type": "domain-project",
@@ -12073,6 +12196,12 @@
     {
       "source": "drive-wholeness-audit-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "drive-wholeness-audit-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
