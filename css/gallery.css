@@ -462,12 +462,13 @@
     user-select: none;
 }
 
-/* Floating Zoom Toolbar */
+/* Zoom Toolbar: reserved row above the viewport, never over the image */
 .gallery-zoom-toolbar {
-    position: absolute;
-    top: 16px;
-    left: 50%;
-    transform: translateX(-50%);
+    position: relative;
+    flex: none;
+    align-self: center;
+    margin: 12px 12px 4px;
+    max-width: calc(100% - 24px);
     z-index: 30;
     background: rgba(15, 23, 42, 0.85);
     backdrop-filter: blur(10px);
@@ -550,7 +551,8 @@
 
 /* Image Viewport */
 .gallery-img-viewport {
-    flex: 1;
+    flex: 1 1 auto;
+    min-height: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -582,8 +584,8 @@
 }
 
 .gallery-modal-main-img {
-    max-width: 94%;
-    max-height: 90%;
+    max-width: 96%;
+    max-height: 100%;
     object-fit: contain;
     transform-origin: center center;
     transition: transform 0.08s ease-out;
@@ -631,11 +633,20 @@
     right: 18px;
 }
 
+/* Bottom bar: counter and gesture hint in their own reserved row */
+.gallery-lightbox-bottombar {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 6px 14px 12px;
+    min-width: 0;
+}
+
 /* Image Index Counter */
 .gallery-img-counter {
-    position: absolute;
-    bottom: 14px;
-    left: 20px;
+    flex: none;
     z-index: 20;
     color: #94a3b8;
     font-size: 0.82rem;
@@ -646,9 +657,9 @@
 }
 
 .gallery-gesture-hint {
-    position: absolute;
-    bottom: 14px;
-    right: 20px;
+    flex: 0 1 auto;
+    min-width: 0;
+    text-align: right;
     z-index: 20;
     color: #64748b;
     font-size: 0.78rem;
@@ -827,7 +838,7 @@
     }
 
     .gallery-zoom-toolbar {
-        top: 10px;
+        margin: 8px 8px 2px;
         padding: 4px 10px;
         gap: 8px;
     }
@@ -884,6 +895,15 @@
         width: 36px;
         height: 36px;
         font-size: 1.1rem;
+    }
+
+    .gallery-lightbox-bottombar {
+        padding: 4px 10px 8px;
+    }
+
+    .gallery-gesture-hint {
+        font-size: 0.7rem;
+        line-height: 1.35;
     }
 }
 
@@ -1082,3 +1102,86 @@
     .gallery-pagination { gap: 6px; }
     .gallery-page-btn { padding: 8px 10px; }
 }
+
+
+/* ==========================================================================
+   Lightbox Seasonal Theming
+   The viewer chrome follows the active seasonal palette instead of staying
+   hardcoded navy. Accents mirror each theme's navbar colors in styles.css.
+   ========================================================================== */
+body.christmas-theme .gallery-modal-wrapper { border-color: #065f46; }
+body.christmas-theme .gallery-zoom-toolbar,
+body.christmas-theme .gallery-img-counter,
+body.christmas-theme .gallery-gesture-hint,
+body.christmas-theme .gallery-nav-arrow { border-color: rgba(239, 68, 68, 0.45); }
+body.christmas-theme .gallery-zoom-reset,
+body.christmas-theme .gallery-drawer-category-badge { color: #fca5a5; background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.4); }
+body.christmas-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #34d399; box-shadow: 0 0 6px rgba(52, 211, 153, 0.6); }
+body.christmas-theme .gallery-zoom-btn:hover { color: #34d399; }
+body.christmas-theme .gallery-nav-arrow:hover { background: rgba(6, 78, 59, 0.9); }
+
+body.thanksgiving-theme .gallery-modal-wrapper { border-color: #92400e; }
+body.thanksgiving-theme .gallery-zoom-toolbar,
+body.thanksgiving-theme .gallery-img-counter,
+body.thanksgiving-theme .gallery-gesture-hint,
+body.thanksgiving-theme .gallery-nav-arrow { border-color: rgba(217, 119, 6, 0.5); }
+body.thanksgiving-theme .gallery-zoom-reset,
+body.thanksgiving-theme .gallery-drawer-category-badge { color: #fbbf24; background: rgba(217, 119, 6, 0.14); border-color: rgba(217, 119, 6, 0.4); }
+body.thanksgiving-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #f59e0b; box-shadow: 0 0 6px rgba(245, 158, 11, 0.6); }
+body.thanksgiving-theme .gallery-zoom-btn:hover { color: #f59e0b; }
+body.thanksgiving-theme .gallery-nav-arrow:hover { background: rgba(61, 26, 4, 0.9); }
+
+body.valentines-theme .gallery-modal-wrapper { border-color: #881337; }
+body.valentines-theme .gallery-zoom-toolbar,
+body.valentines-theme .gallery-img-counter,
+body.valentines-theme .gallery-gesture-hint,
+body.valentines-theme .gallery-nav-arrow { border-color: rgba(244, 63, 94, 0.5); }
+body.valentines-theme .gallery-zoom-reset,
+body.valentines-theme .gallery-drawer-category-badge { color: #fda4af; background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.4); }
+body.valentines-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #fb7185; box-shadow: 0 0 6px rgba(251, 113, 133, 0.6); }
+body.valentines-theme .gallery-zoom-btn:hover { color: #fb7185; }
+body.valentines-theme .gallery-nav-arrow:hover { background: rgba(76, 5, 25, 0.9); }
+
+body.halloween-theme .gallery-modal-wrapper { border-color: #7c2d12; }
+body.halloween-theme .gallery-zoom-toolbar,
+body.halloween-theme .gallery-img-counter,
+body.halloween-theme .gallery-gesture-hint,
+body.halloween-theme .gallery-nav-arrow { border-color: rgba(249, 115, 22, 0.5); }
+body.halloween-theme .gallery-zoom-reset,
+body.halloween-theme .gallery-drawer-category-badge { color: #fdba74; background: rgba(249, 115, 22, 0.14); border-color: rgba(249, 115, 22, 0.4); }
+body.halloween-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #fb923c; box-shadow: 0 0 6px rgba(251, 146, 60, 0.6); }
+body.halloween-theme .gallery-zoom-btn:hover { color: #fb923c; }
+body.halloween-theme .gallery-nav-arrow:hover { background: rgba(67, 20, 7, 0.9); }
+
+body.stpatricks-theme .gallery-modal-wrapper { border-color: #166534; }
+body.stpatricks-theme .gallery-zoom-toolbar,
+body.stpatricks-theme .gallery-img-counter,
+body.stpatricks-theme .gallery-gesture-hint,
+body.stpatricks-theme .gallery-nav-arrow { border-color: rgba(34, 197, 94, 0.5); }
+body.stpatricks-theme .gallery-zoom-reset,
+body.stpatricks-theme .gallery-drawer-category-badge { color: #86efac; background: rgba(34, 197, 94, 0.14); border-color: rgba(34, 197, 94, 0.4); }
+body.stpatricks-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #4ade80; box-shadow: 0 0 6px rgba(74, 222, 128, 0.6); }
+body.stpatricks-theme .gallery-zoom-btn:hover { color: #4ade80; }
+body.stpatricks-theme .gallery-nav-arrow:hover { background: rgba(20, 83, 45, 0.9); }
+
+body.patriotic-theme .gallery-modal-wrapper { border-color: #1e3a8a; }
+body.patriotic-theme .gallery-zoom-toolbar,
+body.patriotic-theme .gallery-img-counter,
+body.patriotic-theme .gallery-gesture-hint,
+body.patriotic-theme .gallery-nav-arrow { border-color: rgba(239, 68, 68, 0.5); }
+body.patriotic-theme .gallery-zoom-reset,
+body.patriotic-theme .gallery-drawer-category-badge { color: #fca5a5; background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.4); }
+body.patriotic-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #60a5fa; box-shadow: 0 0 6px rgba(96, 165, 250, 0.6); }
+body.patriotic-theme .gallery-zoom-btn:hover { color: #60a5fa; }
+body.patriotic-theme .gallery-nav-arrow:hover { background: rgba(30, 58, 138, 0.9); }
+
+body.winter-theme .gallery-modal-wrapper { border-color: #155e75; }
+body.winter-theme .gallery-zoom-toolbar,
+body.winter-theme .gallery-img-counter,
+body.winter-theme .gallery-gesture-hint,
+body.winter-theme .gallery-nav-arrow { border-color: rgba(34, 211, 238, 0.45); }
+body.winter-theme .gallery-zoom-reset,
+body.winter-theme .gallery-drawer-category-badge { color: #a5f3fc; background: rgba(34, 211, 238, 0.12); border-color: rgba(34, 211, 238, 0.4); }
+body.winter-theme .gallery-zoom-slider::-webkit-slider-thumb { background: #22d3ee; box-shadow: 0 0 6px rgba(34, 211, 238, 0.6); }
+body.winter-theme .gallery-zoom-btn:hover { color: #22d3ee; }
+body.winter-theme .gallery-nav-arrow:hover { background: rgba(21, 94, 117, 0.9); }
