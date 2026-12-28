@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T21:17:03+00:00",
-  "sourceHead": "999a10db6370b453d7b3b3307b08a7bdb5512ab1",
-  "count": 3578,
+  "generatedAt": "2026-12-28T22:17:02+00:00",
+  "sourceHead": "a0b2eac5e89dbcd96604e28b132ac0d1c16c377d",
+  "count": 3589,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "a0b2eac5e89dbcd96604e28b132ac0d1c16c377d",
+      "date": "2026-12-28T17:14:39-05:00",
+      "subject": "SkyTrack follow-up stamp v1.2.6 db3393f",
+      "category": "Feature"
+    },
+    {
+      "sha": "3f1411e6d0fd19c53545cc14148e87ab706cc887",
+      "date": "2026-12-28T17:12:20-05:00",
+      "subject": "SkyTrack v1.2.4 follow-up: wide feed thousands, 1s single-flight, stale evict (stamp 8bc6683)",
+      "category": "Feature"
+    },
+    {
+      "sha": "05b0d870b4e8a782e172a5d09239425ff59bdbd3",
+      "date": "2026-12-28T17:10:50-05:00",
+      "subject": "PaceScope v1.1.1 follow-up: sky-lock fix, plane target, zoom, persistent reacquire (stamp f182b5d)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "12f618dc1a7271bf39c0ba77d25b3899dcc40800",
+      "date": "2026-12-28T17:03:53-05:00",
+      "subject": "Cloud Gaming v1.0.47 follow-up: Modern Android standalone app (stamp 96b4e46)",
+      "category": "Feature"
+    },
+    {
+      "sha": "03be984fd847a7ff40d2468ba5f16323ac37ebf5",
+      "date": "2026-12-28T16:56:54-05:00",
+      "subject": "SkyTrack v1.1.3 follow-up: 1s polling, interpolation, data age (stamp 7eb6fff)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4c82674a6842b26aba132efd774b13c1bc50a3e4",
+      "date": "2026-12-28T16:55:30-05:00",
+      "subject": "SkyTrack v1.1.2 + Launcher v1.1.39 follow-ups: polling/markers/zoomSnap, iframe motion for compass (stamps 6b49140, 2f71438)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5a6155fcf097fe1eaea3c6a2cffe6de9776660ca",
+      "date": "2026-12-28T16:52:59-05:00",
+      "subject": "Dual Camera v1.0.6 follow-up: gallery grid cells get square frames (stamp 243ed42)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7061980be835afa5cd276b07cc823dbf443fd8a1",
+      "date": "2026-12-28T16:51:37-05:00",
+      "subject": "SkyTrack v1.1.1 follow-up: adsbdb route flyout and knots with MPH subtext (stamp cf0bfa4)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a8c36cdbd6929c5c97c6f071efaa9e27c746ffb6",
+      "date": "2026-12-28T16:49:58-05:00",
+      "subject": "SkyTrack v1.1.0 follow-up: GRR live test, adsb.lol feed and honest ground gaps (stamp 2950056)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7835159b12a739eb764ffe92631abe36d451dd86",
+      "date": "2026-12-28T16:32:31-05:00",
+      "subject": "Speedometer v1.1.11 follow-up: screenshot seek-decline in mini-player (stamp 8dda288)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6354e510e4663f5f1b8322902e80456192344172",
+      "date": "2026-12-28T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "999a10db6370b453d7b3b3307b08a7bdb5512ab1",
       "date": "2026-12-28T15:50:20-05:00",
