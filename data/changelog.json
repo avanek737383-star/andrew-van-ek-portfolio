@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T00:17:02+00:00",
-  "sourceHead": "63b571f80bb55b21b1aad447de5ab30af3ac229b",
-  "count": 3428,
+  "generatedAt": "2026-12-28T02:17:03+00:00",
+  "sourceHead": "3fa0d391fa0109c1c342210bb743e6c2e083f5b5",
+  "count": 3434,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "3fa0d391fa0109c1c342210bb743e6c2e083f5b5",
+      "date": "2026-12-27T20:50:31-05:00",
+      "subject": "Score Videos v1.0.1 follow-up (Dec 27 2026): screenshot check, title ellipsis fix, stamp 1.0.1/2d26e9b. Project-entry-only, no maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "88c9772d06f375b6ad6d51e8ca3a322fa073f1de",
+      "date": "2026-12-27T20:48:47-05:00",
+      "subject": "Score Videos new project entry (Dec 27 2026): private tailnet watcher instead of YouTube, Completed, v1.0.0/f0dd891, 17 stray masters consolidated ONEFIVE+ONETB SHA-verified; project-entry-only, no maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "210e47f03188f3d029151ad01b25cb4be8cb5de2",
+      "date": "2026-12-27T20:36:57-05:00",
+      "subject": "VanEk Maps v1.0.1 follow-up (Dec 27 2026): Jukebox mini-player sync + location prompt fix, compact controls; fallback 1.0.1/2d745fc. Project-entry-only, no maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "1eb63777b1d63c5be953b93223566f481d3ed88b",
+      "date": "2026-12-27T20:21:41-05:00",
+      "subject": "Smash 63h MP3 forensics + both-drives deletion (Dec 27, 2026): wholeness audit recopied it Dec 22, sync innocent; maintenance 955",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "58ffd6f212b8066d7b71157388c35572dcbee56d",
+      "date": "2026-12-27T20:19:39-05:00",
+      "subject": "Speed Check v2.7.0 follow-up (Dec 27, 2026): real video ladder 144p-2160p, header removed, separate video history, location on entry; live-version fallback 2.6.0/d666903 -> 2.7.0/393191d. Project-entry-only, no maintenance entry",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "7d794ef4c3a94904587e4a7727a790936a7085c4",
+      "date": "2026-12-27T19:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "63b571f80bb55b21b1aad447de5ab30af3ac229b",
       "date": "2026-12-27T18:40:23-05:00",
