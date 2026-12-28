@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 396 Workbench Captures across 6 Curated Categories
+ * - 397 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "remote-mac-iphone-pageup",
+        title: "Remote Mac from an iPhone — Signed In to PageUp from the Couch — December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/remote-mac-iphone-pageup.jpg",
+        thumb: "images/gallery/remote-mac-iphone-pageup-thumb.jpg",
+        downloadFilename: "remote-mac-iphone-pageup-2026-12-28.jpg",
+        tags: ["remote access", "iPhone", "Mac", "Chrome", "PageUp", "job search"],
+        summary: "December 28, 2026, 1:06 PM: the Mac at home, driven from an iPhone. After browser-extension interference kept the automated sign-in out of Michigan State University’s PageUp applicant portal, Andrew signed in himself through a remote session from his phone — the remote-control toolbar and Send text bar frame the Mac’s Chrome window, PageUp security settings open, Google social login connected. Sometimes the shortest path through a stuck login form is just reaching over and typing on your own computer from wherever you happen to be.",
+        sandboxObservation: "An iPhone remote-desktop session showing a Mac Chrome window: Michigan State University PageUp security settings with Social Logins (Google connected, LinkedIn available to add) and a Signout button. The remote session controls frame the capture — toolbar icons above, Send text bar below. Name, email address, account button, and the bookmarks bar are blurred in the published copy.",
+        technicalBreakdown: "Remote access turns the phone into a window onto the home Mac: the full desktop browser, saved sessions, and files are all reachable from anywhere, which matters when a job portal only cooperates with a real signed-in browser. The same setup that runs the homelab day to day doubles as the escape hatch when automation hits a wall — sign in by hand from the phone, then hand the session back to the workflow.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 28, 2026, 1:06 PM EST, after signing in to PageUp remotely from his iPhone; he called for it in the gallery with personal info blurred.", "Published copy: name, email, account button, and bookmarks bar blurred beyond readability; EXIF stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Name, email address, account details, and bookmarks blurred in the published copy and thumbnail; no passwords or codes visible. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek signed in to PageUp remotely from his iPhone, supplied the screenshot, and specified the blur. Muse (Meta) blurred the personal details, stripped metadata, and authored this entry."
+    },
 {
         id: "dual-camera-gym-pip",
         title: "Dual Camera at the Gym \u2014 Both Cameras Live, PiP in the Corner \u2014 December 28, 2026",
