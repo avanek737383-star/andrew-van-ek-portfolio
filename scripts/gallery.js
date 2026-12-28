@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 394 Workbench Captures across 6 Curated Categories
+ * - 395 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "volume-flashlight-swap-success",
+        title: "SWAP_RESULT SUCCESS \u2014 WatchMouse out, Volume Flashlight in \u2014 December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/volume-flashlight-swap-success.jpg",
+        thumb: "images/gallery/volume-flashlight-swap-success-thumb.jpg",
+        downloadFilename: "volume-flashlight-swap-success-2026-12-28.jpg",
+        tags: ["Volume Flashlight", "WatchMouse", "sideloading", "iPhone", "provisioning", "Dual Camera", "Infinity Blade"],
+        summary: "December 28, 2026, 8:51 AM: an executive decision, executed. A free Personal Team only allows three sideloaded apps on the iPhone, and Andrew rarely used WatchMouse \u2014 cool in concept, blank icon in practice \u2014 so it gave up its slot to the native Volume Flashlight, the mic-driven crowd-volume flashlight built at the Griffins game, in time for the Michigan State game. The terminal tells the whole story: BUILD SUCCEEDED, WatchMouse uninstalled, Volume Flashlight installed, and the verification list showing exactly Dual Camera, Infinity Blade, and Volume Flashlight. SWAP_RESULT SUCCESS.",
+        sandboxObservation: "A macOS Terminal window showing the swap script output: BUILD SUCCEEDED, profile expiry January 4, 2027, Step 2 uninstalling WatchMouse, Step 3 installing Volume Flashlight (install detail lines pixelated in the published copy), and Step 4 verifying the three installed apps \u2014 Dual Camera 1.0.0, Infinity Blade 1.4.3, Volume Flashlight 1.0.0 \u2014 ending in SWAP_RESULT SUCCESS. The chat window beside the terminal was cropped out before publication.",
+        technicalBreakdown: "Free Personal Team provisioning allows three sideloaded apps per device, each with a seven-day profile. Rotating an app in therefore means rotating one out: the script builds and signs Volume Flashlight first (so a build failure never leaves the slot empty), uninstalls WatchMouse, installs the new app, and verifies the final list with devicectl. The native build matters because iOS Safari cannot control the torch \u2014 the web version uses the screen as the light, while this one drives the real flashlight in stepped brightness levels following crowd volume.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 28, 2026, 8:52 AM EST, right after the swap.", "Cropped to the terminal window; the adjacent chat was removed.", "Install UUIDs pixelated in the published copy and thumbnail; EXIF stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Install UUIDs pixelated and verified illegible; no passwords, codes, or chat content in the published copy. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek made the executive decision to swap WatchMouse for Volume Flashlight, trusted the developer account on-device, and supplied the screenshot. Muse (Meta) ran the swap, scrubbed the capture, and authored this entry."
+    },
 {
         id: "anycast-extending-works",
         title: "AnyCast — “Currently Extending” the Kelp Forest — December 27, 2026",
