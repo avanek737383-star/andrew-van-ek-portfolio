@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T14:17:02+00:00",
-  "sourceHead": "4a101b306b627ef28551ae5e095e38ac623f0808",
-  "count": 3540,
+  "generatedAt": "2026-12-28T15:17:02+00:00",
+  "sourceHead": "2ff4613a7a5b76cacf6cae7d9b072c6e1cca686b",
+  "count": 3551,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2ff4613a7a5b76cacf6cae7d9b072c6e1cca686b",
+      "date": "2026-12-28T09:50:34-05:00",
+      "subject": "VanEk Maps v1.0.3 follow-up: satellite above earth fill, proximity search, compact layout (5ebee4c)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "c582d069a02c28dd9071e554ce4209b6e7611ff7",
+      "date": "2026-12-28T09:42:59-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2022 rendered (SCORE 1007/1007, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "70b23eff4b719bf92900969e087fd281da595f07",
+      "date": "2026-12-28T09:39:31-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2021 rendered (SCORE 1007/1006, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "32d6fe835bfb0932d6a20295757c8092c2018755",
+      "date": "2026-12-28T09:38:19-05:00",
+      "subject": "ONEFIVE Jukebox v1.2.94 follow-up: server-side resume survives iOS eviction (22ec143)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "821eeffaae375f41372785aad6c1d22857a8ba95",
+      "date": "2026-12-28T09:36:04-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2020 rendered (SCORE 1007/1005, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e3ad686c88f2ac94144ebb6c528f04df7892af9",
+      "date": "2026-12-28T09:32:43-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2019 rendered (SCORE 1007/1004, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5165d298316151d7cf41044e3ae63a015819fb67",
+      "date": "2026-12-28T09:29:17-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2018 rendered (SCORE 1007/1003, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a190eb5bfd58169b533d9e52242d902e228006d1",
+      "date": "2026-12-28T09:26:06-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2017 rendered (SCORE 1007/1002, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fb5f0a56c560b2874dab8fd83490864cb100fb10",
+      "date": "2026-12-28T09:23:02-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2016 rendered (SCORE 1007/1001, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "52450b2168edfb99547becb119861e7a7614a148",
+      "date": "2026-12-28T09:19:57-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 2015 rendered (SCORE 1007/1000, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fc5630be1cc07f3088de7d56c146954f7b3d023a",
+      "date": "2026-12-28T09:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "4a101b306b627ef28551ae5e095e38ac623f0808",
       "date": "2026-12-28T09:16:46-05:00",
