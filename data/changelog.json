@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T18:17:03+00:00",
-  "sourceHead": "661ae3e5d4cab95112c53a8b4b7c7dbfb2b29807",
-  "count": 3571,
+  "generatedAt": "2026-12-28T20:17:03+00:00",
+  "sourceHead": "fa1a43d3888c7091c02919cddbfcbd9710bdcdc0",
+  "count": 3573,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fa1a43d3888c7091c02919cddbfcbd9710bdcdc0",
+      "date": "2026-12-28T14:27:45-05:00",
+      "subject": "Dual Camera deploy cleanup follow-up: Flappy Bird uninstall step removed, five steps, v1.0.5 (stamp 94eb46f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "95922f74a4dd2b61ff67a5b456bf889892e63906",
+      "date": "2026-12-28T13:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "661ae3e5d4cab95112c53a8b4b7c7dbfb2b29807",
       "date": "2026-12-28T13:08:31-05:00",
