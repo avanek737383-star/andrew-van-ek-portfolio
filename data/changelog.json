@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T15:17:02+00:00",
-  "sourceHead": "2ff4613a7a5b76cacf6cae7d9b072c6e1cca686b",
-  "count": 3551,
+  "generatedAt": "2026-12-28T16:17:02+00:00",
+  "sourceHead": "b96ab234b68d9c761b271c9874cc9b6b6a0a63fd",
+  "count": 3563,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b96ab234b68d9c761b271c9874cc9b6b6a0a63fd",
+      "date": "2026-12-28T11:06:39-05:00",
+      "subject": "Dual Camera v1.0.5 follow-up: rotation fix, PiP fits landscape, processing ring + non-blocking queue (eb86c35)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ec86e797e5531be2e6d1b84d09e6e27441d35eb9",
+      "date": "2026-12-28T11:01:00-05:00",
+      "subject": "Dual Camera v1.0.4 follow-up: condensed Both resolution pill, left-aligned everywhere (f47021a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a395cf03714603bd20ef316aa6245b0ec932e1b2",
+      "date": "2026-12-28T10:52:54-05:00",
+      "subject": "Restore gallery lightbox fix clobbered in Dual Camera v1.0.3 rebase recovery",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d46e02873f81ffde5b6772f2f47abddf99dc2320",
+      "date": "2026-12-28T10:52:34-05:00",
+      "subject": "Dual Camera v1.0.3 follow-up: resume-from-Recents freeze fix, watchdog (4162beb)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "97563417acd776e41637e4656886ae8ef7e13483",
+      "date": "2026-12-28T10:51:25-05:00",
+      "subject": "Gallery lightbox: reserved toolbar/bottom rows end overlaps, seasonal chrome (Dec 28)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fa317a7600594d435eff66f8620ba828ac45dcb9",
+      "date": "2026-12-28T10:44:52-05:00",
+      "subject": "Gallery 396: Dual Camera gym PiP test, back camera blurred (Dec 28)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e535f44b75536b23555c686f1765dad1d41c27be",
+      "date": "2026-12-28T10:43:51-05:00",
+      "subject": "Dual Camera v1.0.2 follow-up: background compositing queue, hint banner removed (8d8a7cf)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9082f87ba7547b641831a92ba03aa63c557b7461",
+      "date": "2026-12-28T10:38:33-05:00",
+      "subject": "Dual Camera v1.0.1: in-app Photos gallery with stock-Camera thumbnail (7130b23)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4cac55a81ab997de5743a54128dc4a4940ad6e3d",
+      "date": "2026-12-28T10:36:54-05:00",
+      "subject": "Dual Camera: architecture line reflects Composite-only output (56dafec)",
+      "category": "Feature"
+    },
+    {
+      "sha": "76d5e29ca71c0a1423e2b650c4b7cce6d77aa49f",
+      "date": "2026-12-28T10:34:55-05:00",
+      "subject": "Dual Camera v1.0.1 correction: Composite is the only mode, selector removed (56dafec)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ce4ca1ceb0e82123acb806beed63ca0ab92b3d1f",
+      "date": "2026-12-28T10:32:54-05:00",
+      "subject": "Dual Camera v1.0.1 follow-up: gym test fixes for screen sleep, music, PiP export (4dca27a)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "39a0ec146c65a00d5f3e9b6fa37ec354837146da",
+      "date": "2026-12-28T10:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "2ff4613a7a5b76cacf6cae7d9b072c6e1cca686b",
       "date": "2026-12-28T09:50:34-05:00",
