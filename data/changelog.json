@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T16:17:02+00:00",
-  "sourceHead": "b96ab234b68d9c761b271c9874cc9b6b6a0a63fd",
-  "count": 3563,
+  "generatedAt": "2026-12-28T17:17:03+00:00",
+  "sourceHead": "2166cbfd7e5531837c6b8407e9b61136a76fc83d",
+  "count": 3567,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "2166cbfd7e5531837c6b8407e9b61136a76fc83d",
+      "date": "2026-12-28T11:43:24-05:00",
+      "subject": "Jukebox v1.2.96 follow-up: same-folder click clears search, expands queue scope (stamp ff8baa7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "305e8afa073ce8ca7ce03dd6a564e26debede498",
+      "date": "2026-12-28T11:27:52-05:00",
+      "subject": "Service Launcher Aero phone landscape follow-up v1.1.36 (stamp 451da6e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6ec652771776c1b12bf616e52edcf21eea0e1993",
+      "date": "2026-12-28T11:22:50-05:00",
+      "subject": "Jukebox v1.2.95 follow-up: seek before play on resume, search autocapitalize (stamp 10f635d)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d44e86ab0e6867a784a9d05482427d0f74c0a545",
+      "date": "2026-12-28T11:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b96ab234b68d9c761b271c9874cc9b6b6a0a63fd",
       "date": "2026-12-28T11:06:39-05:00",
