@@ -1,11 +1,53 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T08:17:03+00:00",
-  "sourceHead": "de7b25365cd15b42b7efdee56ed444f707540347",
-  "count": 3509,
+  "generatedAt": "2026-12-28T13:17:02+00:00",
+  "sourceHead": "943e5eb97b5e8d55fa9a352f488198d5e637d34b",
+  "count": 3516,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "943e5eb97b5e8d55fa9a352f488198d5e637d34b",
+      "date": "2026-12-28T08:15:35-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1993 rendered (SCORE 1007/990, EDM 1015/1003)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c28815aa9486d8fdf2c70e199cdd69e76c8a02a5",
+      "date": "2026-12-28T08:12:54-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1992 rendered (SCORE 1007/990, EDM 1015/1002)",
+      "category": "Feature"
+    },
+    {
+      "sha": "66153e94660fe983a5f15a2320874b4b3e07d12f",
+      "date": "2026-12-28T08:10:24-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1991 rendered (SCORE 1007/990, EDM 1015/1001)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0d42ab4682fa87212ba0fa88cd1a2b0d3d159be1",
+      "date": "2026-12-28T08:07:53-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1990 rendered (SCORE 1007/990, EDM 1015/1000)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3a9789160f8c8a74c9501370ae7e09ff4d369c6c",
+      "date": "2026-12-28T08:05:31-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1989 rendered (SCORE 1007/990, EDM 1015/999)",
+      "category": "Feature"
+    },
+    {
+      "sha": "12cbc24a120f28efecf69bf30026d0aad615b2f5",
+      "date": "2026-12-28T08:03:00-05:00",
+      "subject": "Update live Gemini song counts: 2022 created, 1988 rendered (SCORE 1007/990, EDM 1015/998)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7fc9ead8a8377bb96ef49df49283b8f72402deec",
+      "date": "2026-12-28T03:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "de7b25365cd15b42b7efdee56ed444f707540347",
       "date": "2026-12-28T03:00:04-05:00",
