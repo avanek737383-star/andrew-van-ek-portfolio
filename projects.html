@@ -263,6 +263,19 @@
 <ul class="chips"><li>OpenStreetMap</li><li>Valhalla</li><li>PMTiles</li><li>MapLibre</li><li>Zero Telemetry</li><li>Aero Launcher #52</li><li>United States + Canada</li><li>In Progress Project</li></ul>
 </section>
 
+<section class="project-entry" aria-labelledby="highway-cam-hub-title">
+<h2 id="highway-cam-hub-title">Highway Cam Hub &mdash; Michigan&rsquo;s traffic cameras in one feed</h2>
+<p class="project-status"><span class="status-badge project-completed">Completed</span> <span>MDOT &middot; Traffic Cameras &middot; Aero Launcher &middot; Python &middot; OpenCV &middot; <time datetime="2026-12-28">December 28, 2026</time></span></p>
+<p>Andrew saw a TV sky-cam showing cars on different parts of the highway and wanted that as his own app: public highway cameras aggregated into one hub. Highway Cam Hub pulls 28 live MDOT public camera stills &mdash; Grand Rapids and Detroit Metro &mdash; into a photo-feed grid in the Aero Launcher, each preview carrying an approximate live vehicle count in its upper-right corner. Tap a camera to enlarge it, tap the &lt; in the upper-left to go back, swipe between cameras, and pinch or double-tap to zoom. Like a wall of windows onto the freeway, except the windows fit in a phone.</p>
+<ul>
+<li><strong>Counts are honest estimates:</strong> motion difference between stills at least 20 seconds apart (MDOT stills refresh slowly), smoothed &mdash; labeled with a ~ everywhere, never presented as official counts</li>
+<li><strong>Own service:</strong> NUC OpenRC service proxying and caching the public stills, Tailscale Serve tailnet-only, Aero tile #54 with the short phone label &ldquo;Highway Cams&rdquo;</li>
+</ul>
+<p>Source: <a href="https://github.com/avanek737383-star/highway-cam-hub">github.com/avanek737383-star/highway-cam-hub</a>, version 1.0.0 (project repo commit <code>76057a2</code>).</p>
+<p><em>Credit:</em> Andrew Van Ek had the idea and specified the feed, count badge, enlarge/back/swipe/zoom interaction. Muse (Meta) built and deployed the service and documented it here.</p>
+<ul class="chips"><li>MDOT</li><li>Traffic Cameras</li><li>Aero</li><li>OpenCV</li><li>Python</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="drive-wholeness-audit-title">
 <h2 id="drive-wholeness-audit-title">ONEFIVE Is Master &mdash; The ONETB Wholeness Audit</h2>
 <p class="project-status"><span class="status-badge project-in-progress">In Progress</span> <span>Homelab Storage &middot; Data Integrity &middot; ONEFIVE &middot; ONETB &middot; Python &middot; <time datetime="2026-12-22">Started December 22, 2026</time></span></p>
