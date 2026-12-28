@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T20:17:03+00:00",
-  "sourceHead": "fa1a43d3888c7091c02919cddbfcbd9710bdcdc0",
-  "count": 3573,
+  "generatedAt": "2026-12-28T21:17:03+00:00",
+  "sourceHead": "999a10db6370b453d7b3b3307b08a7bdb5512ab1",
+  "count": 3578,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "999a10db6370b453d7b3b3307b08a7bdb5512ab1",
+      "date": "2026-12-28T15:50:20-05:00",
+      "subject": "Service Launcher v1.1.37 follow-up: tinted Liquid Glass pill behind Aero phone labels (stamp 97aa53e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ce4b9a82987373f0afc6aed178c2038c80df96fc",
+      "date": "2026-12-28T15:47:20-05:00",
+      "subject": "Score Videos v1.0.2 follow-up: auto light/dark, top-hat safe-area search fix (stamp f4bb205)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f13d876c9abc0f4f0d2a22caf1eb8ec15fd9e312",
+      "date": "2026-12-28T15:42:54-05:00",
+      "subject": "Speedometer v1.1.10 follow-up: equal tick spacing, minor tick every 1 mph (stamp cc2194c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "13462868c76d08fc140740e9a1ee7317b59e63b8",
+      "date": "2026-12-28T15:34:55-05:00",
+      "subject": "VanEk Maps v1.0.4 follow-up: search staged pools, hamlets excluded, monotonic timer, satellite isStyleLoaded fix (stamp dcf7360)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "614bf1f436a9fa481c04130a3900c1a8ed4ea629",
+      "date": "2026-12-28T15:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "fa1a43d3888c7091c02919cddbfcbd9710bdcdc0",
       "date": "2026-12-28T14:27:45-05:00",
