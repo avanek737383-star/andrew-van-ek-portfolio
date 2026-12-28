@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T17:17:03+00:00",
-  "sourceHead": "2166cbfd7e5531837c6b8407e9b61136a76fc83d",
-  "count": 3567,
+  "generatedAt": "2026-12-28T18:17:03+00:00",
+  "sourceHead": "661ae3e5d4cab95112c53a8b4b7c7dbfb2b29807",
+  "count": 3571,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "661ae3e5d4cab95112c53a8b4b7c7dbfb2b29807",
+      "date": "2026-12-28T13:08:31-05:00",
+      "subject": "Gallery 397: remote Mac from iPhone PageUp sign-in, personal info blurred",
+      "category": "Feature"
+    },
+    {
+      "sha": "595b19cb7b150a10bcc0f1cffb47934c81d2e84b",
+      "date": "2026-12-28T13:06:27-05:00",
+      "subject": "SMS weather follow-up: Codex round 2 passes 4/4 (stamp 128af65)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ba2037483fb067a4668e3b7e4565c02820f81201",
+      "date": "2026-12-28T12:52:41-05:00",
+      "subject": "SMS weather clarification follow-up: Hudsonville MI completes the question (Dec 28, stamp 6b3bba9)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5e36f671a5f4702e0a96b4c74fd5d3435e6eb6db",
+      "date": "2026-12-28T12:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "2166cbfd7e5531837c6b8407e9b61136a76fc83d",
       "date": "2026-12-28T11:43:24-05:00",
