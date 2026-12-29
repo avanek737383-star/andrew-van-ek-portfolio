@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 397 Workbench Captures across 6 Curated Categories
+ * - 398 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "volume-flashlight-live-level8",
+        title: "Volume Flashlight Live \u2014 Level 8/10 at \u224884 dB, This Is HYPE \u2014 December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/volume-flashlight-live-level8.jpg",
+        thumb: "images/gallery/volume-flashlight-live-level8-thumb.jpg",
+        downloadFilename: "volume-flashlight-live-level8-2026-12-28.jpg",
+        tags: ["Volume Flashlight", "iPhone", "torch", "microphone", "sideloading", "live test"],
+        summary: "December 28, 2026: the native Volume Flashlight, live and working the room. Andrew screen-recorded the sideloaded app mid-song and caught it at \u224884 dB, level 8/10, peak 84 \u2014 eight of the ten bars lit amber and the real torch stepping with the sound. His verdict on the recording was short: \u201cthis is HYPE.\u201d This frame was pulled from the middle of the action, not the polite beginning. It is also the before picture: the same live test drove the v1.1.0 redesign that night (twin tachometers, no demo swell, no numeric readout), staged for sideload with Andrew\u2019s retest still to come.",
+        sandboxObservation: "An iPhone screen recording frame of Volume Flashlight on a warm amber background: \u224884 dB \u00b7 level 8/10 \u00b7 peak 84 across the top, eight ascending amber bars lit with two dimmed, a red Stop button, Demo swell (no mic) switched off, Sensitivity at +0 dB, and the status line \u201cListening \u2014 real torch, 10 brightness steps.\u201d The status bar and home indicator were cropped out of the published copy.",
+        technicalBreakdown: "The native app listens through the microphone and maps the room\u2019s volume onto 10 real torch brightness steps \u2014 the thing the web version could never do, because iOS Safari exposes no torch control at all. Like a VU meter where the needle is a flashlight: louder room, brighter light, swelling and settling with the crowd instead of strobing on every clap. The v1.1.0 redesign this test inspired splits the display into two tachometers \u2014 amber for the sound coming in, cyan for the torch step going out \u2014 and adds a silence gate so the light drops straight to zero when a song cuts out instead of coasting down.",
+        defensePlaybook: ["Frame extracted mid-action from Andrew\u2019s December 28, 2026 screen recording of the native app at level 8/10; he called for a gallery image from the recording.", "Published copy: status bar (time, battery, recording indicator) and home indicator cropped out; no personal data in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "No personal data, notifications, or account details in the published copy; status bar and home indicator cropped out. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek live-tested the native Volume Flashlight, recorded it at level 8/10, called it HYPE, and specified the v1.1.0 redesign. Muse (Meta) extracted and scrubbed the frame, built the redesign, and authored this entry."
+    },
 {
         id: "remote-mac-iphone-pageup",
         title: "Remote Mac from an iPhone — Signed In to PageUp from the Couch — December 28, 2026",
