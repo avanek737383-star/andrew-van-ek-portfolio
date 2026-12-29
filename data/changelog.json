@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T09:17:03+00:00",
-  "sourceHead": "bad94723587296448ffdbf5367c5eee0fb66f40d",
-  "count": 3620,
+  "generatedAt": "2026-12-29T17:17:02+00:00",
+  "sourceHead": "09b2314ed8dccff42191526b91c7001410acd1aa",
+  "count": 3623,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "09b2314ed8dccff42191526b91c7001410acd1aa",
+      "date": "2026-12-29T12:13:00-05:00",
+      "subject": "Ventoy Passport: new In Progress project entry (Dec 29, 2026) \u2014 Ventoy 1.1.19 GPT Secure Boot on ex-Wii WD Passport, layout fenced around the bad patch, six publisher-hash-verified ISOs, project repo commit e599f3b; 3D knowledge map rebuilt (191 to 193 projects). Project-entry-only, no maintenance entry",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "8ce8864ebf82d52d2e2cdbd159bac89473134080",
+      "date": "2026-12-29T11:56:02-05:00",
+      "subject": "Gallery 401: BlueStacks Air Amazon Message Centre hunt, maintenance 963",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a086d3f86f1681a4dd03e8b6863dd1ce903e15b0",
+      "date": "2026-12-29T04:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "bad94723587296448ffdbf5367c5eee0fb66f40d",
       "date": "2026-12-29T04:13:11-05:00",
