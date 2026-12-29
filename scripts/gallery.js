@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 400 Workbench Captures across 6 Curated Categories
+ * - 401 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "bluestacks-amazon-message-hunt",
+        title: "Hunting Amazon\u2019s Message Centre in BlueStacks Air \u2014 December 29, 2026",
+        category: "vms",
+        categoryLabel: "Android Virtualization",
+        badgeClass: "badge-info",
+        image: "images/gallery/bluestacks-amazon-message-hunt.jpg",
+        thumb: "images/gallery/bluestacks-amazon-message-hunt-thumb.jpg",
+        downloadFilename: "bluestacks-amazon-message-hunt-2026-12-29.jpg",
+        tags: ["BlueStacks Air", "Amazon Shopping", "Android virtualization", "Message Centre", "AnyCast"],
+        summary: "December 29, 2026, 11:53 AM: Amazon Shopping signed in inside BlueStacks Air on the Mac, \u201cHello, Andrew\u201d over the Orders, Buy Again, Account, and Lists shortcuts. The hunt was for Amazon\u2019s Message Centre \u2014 the order page does not surface seller messages where you would expect them, so checking on the AnyCast seller meant going in through the Android app in an emulator window instead. Andrew supplied the screenshot and called it for the gallery: \u201cGallery image! All yours boss.\u201d",
+        sandboxObservation: "A cropped screenshot of the BlueStacks Air window (version 5.21.795.7549) running Amazon Shopping: Android status bar at 11:53, Search Amazon bar, \u201cHello, Andrew\u201d greeting, and Orders / Buy Again / Account / Lists shortcut pills. The browser tabs and remote-session frame around the window in the original capture are cropped out of the published copy; no order details, addresses, or account identifiers are visible.",
+        technicalBreakdown: "BlueStacks Air runs Android apps in a window on the Mac, which makes it a handy side door when a service hides a feature in one client and shows it in another. Here the desktop order page was not showing the seller-message thread, so the Android Amazon app \u2014 signed in and one tap from Orders \u2014 was the route to the Message Centre to check on the AnyCast seller. Same account, different doorway, and the doorway is the whole trick.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 29, 2026; he called for it in the gallery (\u201cGallery image! All yours boss\u201d).", "Published copy: cropped to the BlueStacks Air Amazon window only \u2014 surrounding browser tabs, video-studio page, and remote-session controls removed; first name only, no order, address, or account details in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the BlueStacks window; surrounding tabs and session frame removed. No order details, addresses, email, or account identifiers in the published copy or thumbnail; first name only. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek ran Amazon Shopping in BlueStacks Air hunting the Message Centre for the AnyCast seller check, supplied the screenshot, and called for the gallery. Muse (Meta) cropped and scrubbed the capture and authored this entry."
+    },
 {
         id: "volume-flashlight-fresh-clean",
         title: "Volume Flashlight \u2014 Fresh and Clean, Status Bar and Labeled Graph \u2014 December 28, 2026",
