@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 398 Workbench Captures across 6 Curated Categories
+ * - 399 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "volume-flashlight-twin-tachometers",
+        title: "Volume Flashlight \u2014 Twin Tachometers, Segmented Arc \u2014 December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/volume-flashlight-twin-tachometers.jpg",
+        thumb: "images/gallery/volume-flashlight-twin-tachometers-thumb.jpg",
+        downloadFilename: "volume-flashlight-twin-tachometers-2026-12-28.jpg",
+        tags: ["Volume Flashlight", "iPhone", "torch", "tachometer", "sideloading"],
+        summary: "December 28, 2026: the v1.1.x redesign on Andrew\u2019s phone \u2014 two speedometer-style tachometers, amber SOUND dB on top ticked every 2 dB and numbered every 10, cyan FLASHLIGHT below with every level 0\u201310 numbered and its arc split into 10 segments that light with the torch step, the old level bars merged into the dial itself. Andrew supplied the screenshot and called for the gallery; the same night v1.2.0 took both arcs full RGB, added a scrubbable history graph, and gave the app a landscape layout.",
+        sandboxObservation: "An iPhone screenshot of Volume Flashlight at rest on a near-black background: amber SOUND dB tachometer (40\u2013100, needle at rest), cyan FLASHLIGHT tachometer (0\u201310, segmented arc unlit), green Start listening button, Sensitivity at +0 dB. Status bar, assistive-touch button, and home indicator cropped out of the published copy.",
+        technicalBreakdown: "Twin gauges like a dashboard: one needle for the sound coming in, one locked to the torch step going out, so the room and the light can be read at a glance. The segmented arc is the level bars bent around the dial \u2014 segments ignite behind the needle as it climbs. v1.2.0 (project repo commit 8c656e3) colors every segment its own RGB hue on both gauges, graphs the last 60 seconds of sound and light with hold-to-scrub history, and rotates into a landscape layout with the gauges side by side and the graph scrolling top-to-bottom.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 28, 2026; he called for it in the gallery.", "Published copy: status bar (time, battery, assistive-touch button) and home indicator cropped out; no personal data in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "No personal data, notifications, or account details in the published copy; status bar and home indicator cropped out. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek specified the twin-tachometer redesign, supplied the screenshot, and called for the gallery. Muse (Meta) scrubbed the capture, built v1.2.0, and authored this entry."
+    },
 {
         id: "volume-flashlight-live-level8",
         title: "Volume Flashlight Live \u2014 Level 8/10 at \u224884 dB, This Is HYPE \u2014 December 28, 2026",
