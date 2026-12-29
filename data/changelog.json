@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T08:17:02+00:00",
-  "sourceHead": "930858cad6d9d0417be142eca850388ba5d03c4c",
-  "count": 3614,
+  "generatedAt": "2026-12-29T09:17:03+00:00",
+  "sourceHead": "bad94723587296448ffdbf5367c5eee0fb66f40d",
+  "count": 3620,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "bad94723587296448ffdbf5367c5eee0fb66f40d",
+      "date": "2026-12-29T04:13:11-05:00",
+      "subject": "Update live Gemini song counts: 2027 created, 2027 rendered (SCORE 1010/1010, EDM 1017/1017)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ed56747eccefb2daa6d1c7536e3a1be69c86caca",
+      "date": "2026-12-29T04:07:22-05:00",
+      "subject": "Update live Gemini song counts: 2026 created, 2026 rendered (SCORE 1009/1009, EDM 1017/1017)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2a6d51a87c04a18b392fd04d2b105d461c4774d8",
+      "date": "2026-12-29T04:03:21-05:00",
+      "subject": "Update live Gemini song counts: 2025 created, 2025 rendered (SCORE 1009/1009, EDM 1016/1016)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e23cbf5cd1b91f55e7a445be7a166a0fb1438c16",
+      "date": "2026-12-29T03:56:59-05:00",
+      "subject": "Update live Gemini song counts: 2024 created, 2024 rendered (SCORE 1008/1008, EDM 1016/1016)",
+      "category": "Feature"
+    },
+    {
+      "sha": "191c6434450be20808499d08d8ac093c7f497390",
+      "date": "2026-12-29T03:53:25-05:00",
+      "subject": "Update live Gemini song counts: 2023 created, 2023 rendered (SCORE 1008/1008, EDM 1015/1015)",
+      "category": "Feature"
+    },
+    {
+      "sha": "64e4f2b280fa3f30fb9441153818979bd1f8a144",
+      "date": "2026-12-29T03:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "930858cad6d9d0417be142eca850388ba5d03c4c",
       "date": "2026-12-29T03:00:05-05:00",
