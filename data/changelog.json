@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T23:17:02+00:00",
-  "sourceHead": "5d4e8836a427e110e630f9041731ff26f48e0d4e",
-  "count": 3595,
+  "generatedAt": "2026-12-29T00:17:03+00:00",
+  "sourceHead": "e6bd668e46fef630a73609fc0dd3e71a4807d0b2",
+  "count": 3601,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e6bd668e46fef630a73609fc0dd3e71a4807d0b2",
+      "date": "2026-12-28T19:03:25-05:00",
+      "subject": "Dual Camera v1.0.9 trash confirmation cleanup follow-up (04b69cd)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0099408955c735ba977edd4a13ddb8f7269bdde8",
+      "date": "2026-12-28T19:03:01-05:00",
+      "subject": "Highway Cam Hub v1.0.1 real interchange labels follow-up (89991e5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "39b10539b80921fc40a7059ad2bec3084b8f283e",
+      "date": "2026-12-28T18:26:20-05:00",
+      "subject": "Dual Camera v1.0.8 viewer trash button follow-up (38f7911)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d6383f12f00f26ba6495b9489acd025143926a7d",
+      "date": "2026-12-28T18:22:51-05:00",
+      "subject": "Dual Camera v1.0.7 gallery viewer follow-up (22ba230)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1662f4804b1551b5f936cc00d7291685a9487d61",
+      "date": "2026-12-28T18:18:38-05:00",
+      "subject": "Highway Cam Hub entry v1.0.0 (76057a2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "44d6a6bf0d7b7b363b17841c6c15713de6123496",
+      "date": "2026-12-28T18:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "5d4e8836a427e110e630f9041731ff26f48e0d4e",
       "date": "2026-12-28T18:02:20-05:00",
