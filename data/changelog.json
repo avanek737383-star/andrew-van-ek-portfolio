@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T00:17:03+00:00",
-  "sourceHead": "e6bd668e46fef630a73609fc0dd3e71a4807d0b2",
-  "count": 3601,
+  "generatedAt": "2026-12-29T03:17:03+00:00",
+  "sourceHead": "75325caa6d7777c9179e61af1b477d2e077f3132",
+  "count": 3606,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "75325caa6d7777c9179e61af1b477d2e077f3132",
+      "date": "2026-12-28T22:16:03-05:00",
+      "subject": "Volume Flashlight v1.2.1 follow-up: top-to-bottom graph, separate lanes (6b61c9e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8883468d242723f8702793a9f2abb2c07a9217c0",
+      "date": "2026-12-28T22:13:23-05:00",
+      "subject": "Gallery 399: Volume Flashlight twin tachometers + v1.2.0 follow-up (8c656e3), maintenance 961",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "caf0071f1c2fd11471af268892acc9f98884e1d7",
+      "date": "2026-12-28T22:07:56-05:00",
+      "subject": "Volume Flashlight v1.1.1-v1.1.2 follow-up: speedometer markings, segmented arc (bf9e978, af8f081)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7b68e69890d9ec86dd96ebd3328d94d0d6687f23",
+      "date": "2026-12-28T21:53:26-05:00",
+      "subject": "Gallery 398: Volume Flashlight live level 8/10 + v1.1.0 follow-up (05f4a92), maintenance 960",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "f00180e71dfb57a42c9011c7b0321234d1cfb7c7",
+      "date": "2026-12-28T19:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "e6bd668e46fef630a73609fc0dd3e71a4807d0b2",
       "date": "2026-12-28T19:03:25-05:00",
