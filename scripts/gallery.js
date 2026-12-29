@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 399 Workbench Captures across 6 Curated Categories
+ * - 400 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "volume-flashlight-fresh-clean",
+        title: "Volume Flashlight \u2014 Fresh and Clean, Status Bar and Labeled Graph \u2014 December 28, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/volume-flashlight-fresh-clean.jpg",
+        thumb: "images/gallery/volume-flashlight-fresh-clean-thumb.jpg",
+        downloadFilename: "volume-flashlight-fresh-clean-2026-12-28.jpg",
+        tags: ["Volume Flashlight", "iPhone", "torch", "tachometer", "sideloading"],
+        summary: "December 28, 2026, after a long evening of redesign rounds: Andrew\u2019s verdict on the portrait layout was \u201cfresh and clean.\u201d A slim status bar across the top (\u201cReady \u2014 tap Start listening\u201d), the twin SOUND dB and FLASHLIGHT tachometers with RGB segmented arcs, and the history graph finally wearing its numbers \u2014 dB up the side, \u221220s to now along the bottom, sound/sensitivity/light lines in yellow, magenta, and cyan. Sensitivity sits at +0 dB, graphed even at zero.",
+        sandboxObservation: "An iPhone screenshot of Volume Flashlight at rest on a near-black background: status pill at top, SOUND dB tachometer (40\u2013100) over FLASHLIGHT tachometer (0\u201310), both needles at rest with violet tips, LIVE history graph labeled 40\u2013100 dB and \u221220s\u2026now, green Start listening button, Sensitivity +0 dB. Phone status bar, assistive-touch button, and home indicator cropped out of the published copy.",
+        technicalBreakdown: "The same dashboard idea, finished: one needle for the sound coming in, one locked to the torch step going out, segmented arcs igniting behind each needle in RGB as levels climb, and a 20-second scrubbable history graph underneath with labeled axes so the levels can actually be read. v1.2.4 (project repo commit d825193) added the status bar and blew the landscape gauges up to fill their space; Andrew supplied this portrait screenshot and called it for the gallery.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 28, 2026; he called for it in the gallery (\u201cfresh and clean\u201d).", "Published copy: phone status bar (time, battery, assistive-touch button) and home indicator cropped out; no personal data in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "No personal data, notifications, or account details in the published copy; phone status bar and home indicator cropped out. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek specified the redesign rounds, supplied the screenshot, and called for the gallery. Muse (Meta) scrubbed the capture and authored this entry."
+    },
 {
         id: "volume-flashlight-twin-tachometers",
         title: "Volume Flashlight \u2014 Twin Tachometers, Segmented Arc \u2014 December 28, 2026",
