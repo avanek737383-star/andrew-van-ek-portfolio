@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T03:17:03+00:00",
-  "sourceHead": "75325caa6d7777c9179e61af1b477d2e077f3132",
-  "count": 3606,
+  "generatedAt": "2026-12-29T04:17:03+00:00",
+  "sourceHead": "e8ee523eda179c74deb8fb9c7334b5c1dd2f83a0",
+  "count": 3611,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e8ee523eda179c74deb8fb9c7334b5c1dd2f83a0",
+      "date": "2026-12-28T22:29:02-05:00",
+      "subject": "Gallery 400: Volume Flashlight fresh and clean portrait (d825193), maintenance 962",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "5bacac01c0d7ecae5df187dabc4f31402751a97d",
+      "date": "2026-12-28T22:27:49-05:00",
+      "subject": "Volume Flashlight v1.2.4 follow-up: bigger landscape gauges, status bar (d825193)",
+      "category": "Feature"
+    },
+    {
+      "sha": "defae75cd781fd039d20579e46c7c09df35314db",
+      "date": "2026-12-28T22:24:28-05:00",
+      "subject": "Volume Flashlight v1.2.3 follow-up: labeled axes, 20s window (cf996b7)",
+      "category": "Feature"
+    },
+    {
+      "sha": "039de81266d37de30ee77836f654dc450a9ee003",
+      "date": "2026-12-28T22:19:48-05:00",
+      "subject": "Volume Flashlight v1.2.2 follow-up: one left-to-right graph (b5cdefb)",
+      "category": "Feature"
+    },
+    {
+      "sha": "602edcf5c6fddb4817774db881701dc5ff4f4d6e",
+      "date": "2026-12-28T22:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "75325caa6d7777c9179e61af1b477d2e077f3132",
       "date": "2026-12-28T22:16:03-05:00",
