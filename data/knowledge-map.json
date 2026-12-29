@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T13:46:57+00:00",
+  "generatedAt": "2026-12-29T17:12:38+00:00",
   "stats": {
-    "totalProjects": 191,
-    "totalNodes": 687,
-    "totalLinks": 1379,
+    "totalProjects": 193,
+    "totalNodes": 695,
+    "totalLinks": 1402,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,6 +415,94 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
+      "id": "ventoy-passport-title",
+      "name": "Ventoy Passport \u2014 One Pocket Drive That Boots Six Systems, Built Around a Bad Patch",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "in-progress",
+      "statusLabel": "In Progress \u00b7 December 29, 2026",
+      "date": "Started December 29, 2026",
+      "val": 24,
+      "color": "#f59e0b",
+      "summary": "The drive had a previous life: this 250 GB WD Passport was a Wii WBFS drive until Andrew\u2019s December 28, 2026 USB fleet audit turned it up and he gave it a second job instead of a drawer. On December 29, 2026 it became a Ventoy boot drive \u2014 one pocketable toolbox that boots an ...",
+      "tech": [
+        "Ventoy 1.1.19",
+        "GPT",
+        "Secure Boot",
+        "WD Passport 250 GB",
+        "exFAT",
+        "commit e599f3b"
+      ],
+      "tasks": [
+        {
+          "title": "Layout",
+          "desc": "partition 1, VENTOY_PASS, 0\u201370 GiB exFAT for the ISOs; partition 2, VTOYEFI, 32 MiB for Ventoy\u2019s EFI boot files; an unallocated 70\u2013110 GiB g..."
+        },
+        {
+          "title": "Boot setup",
+          "desc": "Ventoy 1.1.19 on a GPT partition table with Secure Boot support, so modern UEFI machines can boot it without turning their firmware protecti..."
+        },
+        {
+          "title": "The ISO shelf",
+          "desc": "Windows 11 26H2 x64 (build 26300.9457, official hash beginning bd4307), Windows 7 Professional SP1 x86 (August 2018), Windows 98 SE, Linux M..."
+        },
+        {
+          "title": "Verified, not just downloaded",
+          "desc": "every ISO was checked against its publisher\u2019s hash before it went on the drive, so a corrupt download cannot masquerade as a broken machine ..."
+        }
+      ],
+      "url": "projects.html#ventoy-passport-title"
+    },
+    {
+      "id": "task-ventoy-passport-title-0",
+      "name": "Layout",
+      "type": "task",
+      "parentProject": "Ventoy Passport \u2014 One Pocket Drive That Boots Six Systems, Built Around a Bad Patch",
+      "parentId": "ventoy-passport-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "partition 1, VENTOY_PASS, 0\u201370 GiB exFAT for the ISOs; partition 2, VTOYEFI, 32 MiB for Ventoy\u2019s EFI boot files; an unallocated 70\u2013110 GiB g...",
+      "url": "projects.html#ventoy-passport-title"
+    },
+    {
+      "id": "task-ventoy-passport-title-1",
+      "name": "Boot setup",
+      "type": "task",
+      "parentProject": "Ventoy Passport \u2014 One Pocket Drive That Boots Six Systems, Built Around a Bad Patch",
+      "parentId": "ventoy-passport-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Ventoy 1.1.19 on a GPT partition table with Secure Boot support, so modern UEFI machines can boot it without turning their firmware protecti...",
+      "url": "projects.html#ventoy-passport-title"
+    },
+    {
+      "id": "task-ventoy-passport-title-2",
+      "name": "The ISO shelf",
+      "type": "task",
+      "parentProject": "Ventoy Passport \u2014 One Pocket Drive That Boots Six Systems, Built Around a Bad Patch",
+      "parentId": "ventoy-passport-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "Windows 11 26H2 x64 (build 26300.9457, official hash beginning bd4307), Windows 7 Professional SP1 x86 (August 2018), Windows 98 SE, Linux M...",
+      "url": "projects.html#ventoy-passport-title"
+    },
+    {
+      "id": "task-ventoy-passport-title-3",
+      "name": "Verified, not just downloaded",
+      "type": "task",
+      "parentProject": "Ventoy Passport \u2014 One Pocket Drive That Boots Six Systems, Built Around a Bad Patch",
+      "parentId": "ventoy-passport-title",
+      "status": "in-progress",
+      "val": 5,
+      "color": "#facc15",
+      "summary": "every ISO was checked against its publisher\u2019s hash before it went on the drive, so a corrupt download cannot masquerade as a broken machine ...",
+      "url": "projects.html#ventoy-passport-title"
+    },
+    {
       "id": "score-videos-title",
       "name": "Score Videos \u2014 A Private Watcher Instead of YouTube",
       "type": "project",
@@ -516,7 +604,9 @@
       "tech": [
         "SwiftUI",
         "AVCaptureMultiCamSession",
-        "Sideloaded"
+        "Sideloaded",
+        "v1.0.6",
+        "commit 243ed42"
       ],
       "tasks": [],
       "url": "projects.html#dual-camera-title"
@@ -652,6 +742,60 @@
       ],
       "tasks": [],
       "url": "projects.html#vanek-maps-title"
+    },
+    {
+      "id": "highway-cam-hub-title",
+      "name": "Highway Cam Hub \u2014 Michigan\u2019s traffic cameras in one feed",
+      "type": "project",
+      "domain": "homelab-infra",
+      "domainName": "Homelab & Networking",
+      "status": "completed",
+      "statusLabel": "Completed",
+      "date": "December 28, 2026",
+      "val": 20,
+      "color": "#38bdf8",
+      "summary": "Andrew saw a TV sky-cam showing cars on different parts of the highway and wanted that as his own app: public highway cameras aggregated into one hub. Highway Cam Hub pulls 28 live MDOT public camera stills \u2014 Grand Rapids and Detroit Metro \u2014 into a photo-feed grid in the Aero ...",
+      "tech": [
+        "Traffic Cameras",
+        "Aero Launcher",
+        "Python",
+        "OpenCV"
+      ],
+      "tasks": [
+        {
+          "title": "Counts are honest estimates",
+          "desc": "motion difference between stills at least 20 seconds apart (MDOT stills refresh slowly), smoothed \u2014 labeled with a ~ everywhere, never prese..."
+        },
+        {
+          "title": "Own service",
+          "desc": "NUC OpenRC service proxying and caching the public stills, Tailscale Serve tailnet-only, Aero tile #54 with the short phone label \u201cHighway C..."
+        }
+      ],
+      "url": "projects.html#highway-cam-hub-title"
+    },
+    {
+      "id": "task-highway-cam-hub-title-0",
+      "name": "Counts are honest estimates",
+      "type": "task",
+      "parentProject": "Highway Cam Hub \u2014 Michigan\u2019s traffic cameras in one feed",
+      "parentId": "highway-cam-hub-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "motion difference between stills at least 20 seconds apart (MDOT stills refresh slowly), smoothed \u2014 labeled with a ~ everywhere, never prese...",
+      "url": "projects.html#highway-cam-hub-title"
+    },
+    {
+      "id": "task-highway-cam-hub-title-1",
+      "name": "Own service",
+      "type": "task",
+      "parentProject": "Highway Cam Hub \u2014 Michigan\u2019s traffic cameras in one feed",
+      "parentId": "highway-cam-hub-title",
+      "status": "completed",
+      "val": 5,
+      "color": "#10b981",
+      "summary": "NUC OpenRC service proxying and caching the public stills, Tailscale Serve tailnet-only, Aero tile #54 with the short phone label \u201cHighway C...",
+      "url": "projects.html#highway-cam-hub-title"
     },
     {
       "id": "drive-wholeness-audit-title",
@@ -12076,6 +12220,48 @@
   ],
   "links": [
     {
+      "source": "domain-homelab-infra",
+      "target": "ventoy-passport-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "task-ventoy-passport-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "task-ventoy-passport-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "task-ventoy-passport-title-2",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "task-ventoy-passport-title-3",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ventoy-passport-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-ai-agents",
       "target": "score-videos-title",
       "type": "domain-project",
@@ -12112,10 +12298,40 @@
       "distance": 85
     },
     {
+      "source": "score-videos-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "score-videos-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-homelab-infra",
       "target": "dual-camera-title",
       "type": "domain-project",
       "distance": 65
+    },
+    {
+      "source": "dual-camera-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "dual-camera-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "dual-camera-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
     },
     {
       "source": "domain-homelab-infra",
@@ -12191,7 +12407,55 @@
     },
     {
       "source": "vanek-maps-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "vanek-maps-title",
       "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-homelab-infra",
+      "target": "highway-cam-hub-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "task-highway-cam-hub-title-0",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "task-highway-cam-hub-title-1",
+      "type": "project-task",
+      "distance": 26
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "highway-cam-hub-title",
+      "target": "tech-openrc-daemons",
       "type": "project-tech",
       "distance": 85
     },
@@ -15197,7 +15461,19 @@
     },
     {
       "source": "pacescope-target-car-speed-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
       "target": "tech-antigravity",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "pacescope-target-car-speed-title",
+      "target": "tech-forensics-reversing",
       "type": "project-tech",
       "distance": 85
     },
@@ -15210,6 +15486,12 @@
     {
       "source": "ad-free-gps-speedometer-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ad-free-gps-speedometer-title",
+      "target": "tech-python-fastapi",
       "type": "project-tech",
       "distance": 85
     },
