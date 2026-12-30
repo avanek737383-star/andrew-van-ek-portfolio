@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T17:12:38+00:00",
+  "generatedAt": "2026-12-30T23:08:03+00:00",
   "stats": {
-    "totalProjects": 193,
-    "totalNodes": 695,
-    "totalLinks": 1402,
+    "totalProjects": 195,
+    "totalNodes": 697,
+    "totalLinks": 1412,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,46 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "air-horn-title",
+      "name": "Air Horn \u2014 One Hold-to-Blast Stadium Horn",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 29, 2026",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "Andrew wanted the classic stadium air horn without buying an app or a can: one big button, tap for short blasts, hold for the long one. Like a real can, the sound is made on the spot in the browser and stops the moment he lets go.",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #56"
+      ],
+      "tasks": [],
+      "url": "projects.html#air-horn-title"
+    },
+    {
+      "id": "weight-tracker-title",
+      "name": "Weight Tracker \u2014 Like Blood Pressure, but for Weight",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 29, 2026",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "Andrew asked for a weight tracker in the same shape as his blood-pressure tracker: private, phone-first, and honest about the trend instead of worshipping one number. Entries stay on the NUC inside the tailnet.",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #57"
+      ],
+      "tasks": [],
+      "url": "projects.html#weight-tracker-title"
     },
     {
       "id": "ventoy-passport-title",
@@ -12220,6 +12260,60 @@
   ],
   "links": [
     {
+      "source": "domain-ai-agents",
+      "target": "air-horn-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "air-horn-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "air-horn-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "air-horn-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "air-horn-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "weight-tracker-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "weight-tracker-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "weight-tracker-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "weight-tracker-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
       "source": "domain-homelab-infra",
       "target": "ventoy-passport-title",
       "type": "domain-project",
@@ -12408,6 +12502,12 @@
     {
       "source": "vanek-maps-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "vanek-maps-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },

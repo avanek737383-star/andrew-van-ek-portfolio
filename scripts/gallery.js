@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 401 Workbench Captures across 6 Curated Categories
+ * - 402 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "porch-dad-truck-21mph",
+        title: "Dad’s Truck, Caught at 21 MPH — December 30, 2026",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-30/porch-dad-truck-21mph.jpg",
+        thumb: "images/gallery/additions-2026-12-30/porch-dad-truck-21mph-thumb.jpg",
+        downloadFilename: "porch-dad-truck-21mph-2026-12-30.jpg",
+        tags: ["porch camera", "vehicle speed", "calibration", "Dad"],
+        summary: "December 30, 2026: Dad drove the truck past the porch camera holding 20 mph, and the speed trap read 21. That known-speed pass helped refine the far-lane calibration so the same pass now rounds to 20.",
+        sandboxObservation: "The truck and green tracking box stay sharp while the houses, yard, timestamp, and surroundings are heavily blurred.",
+        technicalBreakdown: "The tracker timestamps the vehicle across a calibrated stretch of road and converts distance over time to mph. Known-speed drive-bys turned the first estimate into a measured calibration.",
+        defensePlaybook: ["Surroundings, houses, timestamp, and identifying background heavily blurred before publication.", "EXIF stripped by re-encoding as JPEG."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Surroundings blurred; no address, plate, timestamp, or identifying background is legible. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek and Dad ran the known-speed pass; Muse (Meta) calibrated the tracker, blurred the surroundings, and authored this entry."
+    },
 {
         id: "bluestacks-amazon-message-hunt",
         title: "Hunting Amazon\u2019s Message Centre in BlueStacks Air \u2014 December 29, 2026",
