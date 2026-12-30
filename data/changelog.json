@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T08:17:02+00:00",
-  "sourceHead": "c171242d2ec7aa3b306cd84709c8451b32b258b5",
-  "count": 3673,
+  "generatedAt": "2026-12-30T21:17:03+00:00",
+  "sourceHead": "44d8028e305e64821afb627b5699d6746644de19",
+  "count": 3675,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "44d8028e305e64821afb627b5699d6746644de19",
+      "date": "2026-12-30T16:06:28-05:00",
+      "subject": "Update resume GPA to 3.675",
+      "category": "Feature"
+    },
+    {
+      "sha": "5d350ed3ed83ff8a1cba7137c2d62a43edf958e1",
+      "date": "2026-12-30T03:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "c171242d2ec7aa3b306cd84709c8451b32b258b5",
       "date": "2026-12-30T03:00:07-05:00",
