@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 405 Workbench Captures across 6 Curated Categories
+ * - 406 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-7-32bit-setup",
+        title: "Windows 7 32-Bit Setup — Time and Date — December 30, 2026",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-30/windows-7-32bit-setup.jpg",
+        thumb: "images/gallery/additions-2026-12-30/windows-7-32bit-setup-thumb.jpg",
+        downloadFilename: "windows-7-32bit-setup-2026-12-30.jpg",
+        tags: ["Windows 7", "32-Bit", "Setup", "Retro OS", "Virtual Machine"],
+        summary: "December 30, 2026, 11:05 PM: a Windows 7 32-bit virtual machine reaches the Set Up Windows time-and-date screen, Eastern Time selected, December 30 highlighted on the calendar, and the analog clock sitting beside the time field. Same evening the Windows 11 VM reached its desktop, the retro side of the fleet was getting a fresh install too.",
+        sandboxObservation: "The Windows 7 setup window asks to review time and date settings over the classic blue-green setup wallpaper, with the Eastern Time zone dropdown, daylight-saving checkbox, December 2026 calendar, and analog clock all visible.",
+        technicalBreakdown: "A 32-bit Windows 7 guest in first-run setup, captured at the time-and-date step before the desktop. It joins the Virtual Machines & Retro OS shelf alongside the Windows 11 VM captures from earlier the same evening.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 30, 2026; he called for it in the gallery.", "Published copy cropped to the virtual machine display only — the host window title bar and controls removed; no account, address, or personal identifiers in frame.", "EXIF and XMP stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the VM display; surrounding host window removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek ran the Windows 7 install, supplied the screenshot, and called for the gallery. Muse (Meta) cropped and scrubbed the capture and authored this entry."
+    },
 {
         id: "windows-vm-desktop",
         title: "Windows 11 Desktop, Live in Aero — December 30, 2026",
