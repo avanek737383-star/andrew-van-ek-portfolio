@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T03:17:03+00:00",
-  "sourceHead": "c6276d621171bcbd926e7ccf2e4e029a932a8911",
-  "count": 3700,
+  "generatedAt": "2026-12-31T04:17:03+00:00",
+  "sourceHead": "d43b981f912fd3715238436a77e95ca50dfd7fa8",
+  "count": 3702,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "d43b981f912fd3715238436a77e95ca50dfd7fa8",
+      "date": "2026-12-30T23:07:31-05:00",
+      "subject": "Gallery 406: Windows 7 32-bit setup, maintenance 969",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9c375cba8e2ba8ea3134bb0c59e2111357daa309",
+      "date": "2026-12-30T22:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "c6276d621171bcbd926e7ccf2e4e029a932a8911",
       "date": "2026-12-30T21:43:28-05:00",
