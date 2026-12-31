@@ -1,11 +1,101 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T17:17:03+00:00",
-  "sourceHead": "fbb170490dfa80d644a4de11be0b0f3e59266494",
-  "count": 3772,
+  "generatedAt": "2026-12-31T18:17:03+00:00",
+  "sourceHead": "b4c6f464cf407aa8a5b861c839e6ed749ba79fe7",
+  "count": 3787,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b4c6f464cf407aa8a5b861c839e6ed749ba79fe7",
+      "date": "2026-12-31T13:16:10-05:00",
+      "subject": "Jukebox v1.3.13 follow-up: Baby Girl 2004 year + real cover (9893d1f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b2e847eff80875bc8a289ba3ae952211e7f4c6e",
+      "date": "2026-12-31T13:15:13-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2124 rendered (SCORE 1063/1055, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c941b222ff927919a5affb26ce919ae2953aa60",
+      "date": "2026-12-31T13:09:16-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2123 rendered (SCORE 1063/1054, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "58d60027bf946e1d1d0eb749992f2715b59c3b6f",
+      "date": "2026-12-31T13:08:13-05:00",
+      "subject": "Jukebox v1.3.12 follow-up: Heartbreaker Idol label + cover (8ebecf5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "21f80f74889ea4a1b71a8cc5f16a1c62679e204f",
+      "date": "2026-12-31T13:03:14-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2122 rendered (SCORE 1063/1053, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ade50c507a7bf2f09c7487ac7ce507552f864b8e",
+      "date": "2026-12-31T12:57:10-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2121 rendered (SCORE 1063/1052, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b3fa4ce5d692cbd3f937a48d2dea2f0391fb6e07",
+      "date": "2026-12-31T12:51:12-05:00",
+      "subject": "Jukebox v1.3.11 follow-up: Ain/Prince Ali duplicates + cover (627a6bd)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bdbc71899f761c210bdcedf08d78cca310b1d48c",
+      "date": "2026-12-31T12:51:01-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2120 rendered (SCORE 1063/1051, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1c8bb58f629640cf71756c586580a8b2f18f3a64",
+      "date": "2026-12-31T12:42:21-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2119 rendered (SCORE 1063/1050, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8fe2f9a2e10e926ada19fe260b4fdacb1846c9f6",
+      "date": "2026-12-31T12:36:19-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2118 rendered (SCORE 1063/1049, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5adaf081a9920032a8bca31fb7ce2ebef7451cac",
+      "date": "2026-12-31T12:30:11-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2117 rendered (SCORE 1063/1048, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1f2d2ae65baae642988ebcb59f839e1c43559e55",
+      "date": "2026-12-31T12:24:00-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2116 rendered (SCORE 1063/1048, EDM 1069/1068)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b9cb08eab0cefd91dfe2e7ce26b8a0b4370d72d",
+      "date": "2026-12-31T12:19:07-05:00",
+      "subject": "Jukebox v1.3.10 follow-up: loose modest clothes under Ultra Dance blur (4c6d095)",
+      "category": "Feature"
+    },
+    {
+      "sha": "82be094d68d5b46a35f86fb01fdffdf0f0bfc570",
+      "date": "2026-12-31T12:18:00-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2115 rendered (SCORE 1063/1048, EDM 1069/1067)",
+      "category": "Feature"
+    },
+    {
+      "sha": "107d9545557dc3256772b633ed8d17792c0a834a",
+      "date": "2026-12-31T12:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "fbb170490dfa80d644a4de11be0b0f3e59266494",
       "date": "2026-12-31T12:11:56-05:00",
