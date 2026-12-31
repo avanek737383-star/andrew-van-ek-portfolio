@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T23:17:04+00:00",
-  "sourceHead": "61a8247e17b2727d6002c919fd86415e1267ef53",
-  "count": 3677,
+  "generatedAt": "2026-12-31T00:17:02+00:00",
+  "sourceHead": "e73c493e4165352ec54fb871f696407962b0d272",
+  "count": 3679,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "e73c493e4165352ec54fb871f696407962b0d272",
+      "date": "2026-12-30T18:17:58-05:00",
+      "subject": "Publish Android explicit-launch follow-up",
+      "category": "Feature"
+    },
+    {
+      "sha": "e3ba63b488bfa6043c4a19a7faf528fff6218787",
+      "date": "2026-12-30T18:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "61a8247e17b2727d6002c919fd86415e1267ef53",
       "date": "2026-12-30T18:08:38-05:00",
