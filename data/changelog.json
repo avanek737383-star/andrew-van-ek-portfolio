@@ -1,11 +1,113 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T16:17:03+00:00",
-  "sourceHead": "b6141e216d8b83636fa7f40994f66f5967801d99",
-  "count": 3755,
+  "generatedAt": "2026-12-31T17:17:03+00:00",
+  "sourceHead": "fbb170490dfa80d644a4de11be0b0f3e59266494",
+  "count": 3772,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fbb170490dfa80d644a4de11be0b0f3e59266494",
+      "date": "2026-12-31T12:11:56-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2114 rendered (SCORE 1063/1048, EDM 1069/1066)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ee95326be7cb600705115a7fd6c6eeff7c296d0f",
+      "date": "2026-12-31T12:11:26-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.8/v1.3.9 follow-ups: All Your Life title, Ultra Dance 10 cover blur (e2c69c7, 40c5626)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d8ad8947abff743d47370b878902eec64898c406",
+      "date": "2026-12-31T12:05:56-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2113 rendered (SCORE 1063/1048, EDM 1069/1065)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5c7f64f249662d0394de4a11f6cbb8810e6803d8",
+      "date": "2026-12-31T11:59:44-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2112 rendered (SCORE 1063/1048, EDM 1069/1064)",
+      "category": "Feature"
+    },
+    {
+      "sha": "1f452a6931c3b41051a28a82de112e8c59e976a1",
+      "date": "2026-12-31T11:52:46-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2111 rendered (SCORE 1063/1048, EDM 1069/1063)",
+      "category": "Feature"
+    },
+    {
+      "sha": "85cd81e79a51565077061abb4f260b1696c40d73",
+      "date": "2026-12-31T11:48:43-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.7 follow-up: Angels Among Us Alabama art, Angry Chair Unplugged named (80844f1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a0819522b9a80dca49a9ac10277bd8e2977595e8",
+      "date": "2026-12-31T11:46:43-05:00",
+      "subject": "Aero v1.1.68 follow-up: phone nav spread Recents left Home right (973f5f1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d098decf83b93a1b54a17805da40cbe84faacf83",
+      "date": "2026-12-31T11:46:49-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2110 rendered (SCORE 1063/1048, EDM 1069/1062)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ab2c67ccb0e1e5ebdf9e8704f69035b21deb99f9",
+      "date": "2026-12-31T11:45:07-05:00",
+      "subject": "Jukebox v1.3.6 follow-up: toast no longer overlays folder picker",
+      "category": "Feature"
+    },
+    {
+      "sha": "46e5446ee38539fc5d48dd9b76ae7f834a81d50b",
+      "date": "2026-12-31T11:40:36-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2109 rendered (SCORE 1063/1048, EDM 1069/1061)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b0db39c291e380ddd517c657120c2f3490026c28",
+      "date": "2026-12-31T11:34:28-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2108 rendered (SCORE 1063/1048, EDM 1069/1060)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2034996b7dad0050467c238bc50c34c5cd098e49",
+      "date": "2026-12-31T11:32:03-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.5 follow-up: tap play never self-cancels (392a886)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ada26180bab54f61d83364a7e417e71a90c11590",
+      "date": "2026-12-31T11:29:57-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.4 follow-up: Yanking Out My Heart second duration case (fbc47e8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a060d9c01d2dbda55ae03bd73b33cb1f76daab1b",
+      "date": "2026-12-31T11:28:49-05:00",
+      "subject": "Jukebox v1.3.3 follow-up: shuffle Previous pops actual play history (d50221e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3e2b248d2126f98a2cc3e49644e4ed11b84f9205",
+      "date": "2026-12-31T11:28:02-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2107 rendered (SCORE 1063/1048, EDM 1069/1059)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d5ad785933b448b3be72142e5b00ce06b7e454e1",
+      "date": "2026-12-31T11:21:48-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2106 rendered (SCORE 1063/1048, EDM 1069/1058)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cd6b9599338336473de34fcb1be7920624fd9549",
+      "date": "2026-12-31T11:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b6141e216d8b83636fa7f40994f66f5967801d99",
       "date": "2026-12-31T11:15:44-05:00",
