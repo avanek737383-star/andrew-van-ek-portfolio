@@ -1,11 +1,95 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T15:17:03+00:00",
-  "sourceHead": "5391a7d5b5e90c9e9cc24d3d4a4f9ad77fc5f271",
-  "count": 3741,
+  "generatedAt": "2026-12-31T16:17:03+00:00",
+  "sourceHead": "b6141e216d8b83636fa7f40994f66f5967801d99",
+  "count": 3755,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b6141e216d8b83636fa7f40994f66f5967801d99",
+      "date": "2026-12-31T11:15:44-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2105 rendered (SCORE 1063/1048, EDM 1069/1057)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e03ddf7953f9f194fd4095e3c3add5e0f5cc6ca1",
+      "date": "2026-12-31T11:10:50-05:00",
+      "subject": "Windows VM v1.3.1 follow-up: trackpad mode, edge-to-edge, 1366x768 (7a4d34e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b64a10ed7f4d1010b5563ec10a31089f0f214723",
+      "date": "2026-12-31T11:09:39-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2104 rendered (SCORE 1063/1048, EDM 1069/1056)",
+      "category": "Feature"
+    },
+    {
+      "sha": "16f47fd20e204ee4e62889df91e2325489f101fc",
+      "date": "2026-12-31T11:03:31-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2103 rendered (SCORE 1063/1048, EDM 1069/1055)",
+      "category": "Feature"
+    },
+    {
+      "sha": "fcc2cd0fb5aa42d1ec3c98795e916d85b812e287",
+      "date": "2026-12-31T10:55:07-05:00",
+      "subject": "Cloud Gaming v1.0.60 follow-up: iPhone Android repair loop (22051b1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2bb496b30e56dd70ed8da1131e713b055f808d7f",
+      "date": "2026-12-31T10:51:21-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.2 follow-up: duration truth, stall reload at spot (2bd05f1)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6019a5c3212969ac59ec3caf482fe534b21cf275",
+      "date": "2026-12-31T10:47:59-05:00",
+      "subject": "Restore Jukebox v1.3.1 + Speedometer v1.2.1 follow-ups (sync race) in correct entries",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "cb57fd59d72baa3331b5b04b696e6b4a1ae6d389",
+      "date": "2026-12-31T10:43:48-05:00",
+      "subject": "VanEk Maps v1.5.2 follow-up: red Sonata car marker (960a296)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c6731b2df22e13233e8a248958a1e95da773f06",
+      "date": "2026-12-31T10:42:50-05:00",
+      "subject": "Jukebox v1.3.1 + Speedometer v1.2.1 follow-ups: Now Playing identity, posted-limit sign",
+      "category": "Feature"
+    },
+    {
+      "sha": "dff39bca7ce36da4fd1b212a666e6f4639cc3c7f",
+      "date": "2026-12-31T10:32:54-05:00",
+      "subject": "CellRadar v1.4.0 follow-up: compass auto re-enable, honest signal estimate, pinch-zoom pop fix (6486659)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "b11de1597585bd1f49b6c1998f54b5fa794217a3",
+      "date": "2026-12-31T10:31:06-05:00",
+      "subject": "ONEFIVE Jukebox v1.3.0 follow-up: header on the Awake line, no wasted gap (dc5f211)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7097479566a1a0a1c547bb0b7ef7b52d94b56581",
+      "date": "2026-12-31T10:31:23-05:00",
+      "subject": "VanEk Maps v1.5.1 follow-up: Dec 31 drive fixes (f9f4c3f)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "734c36820fe40ccdc1aa6098b83c566d200530b0",
+      "date": "2026-12-31T10:29:59-05:00",
+      "subject": "Aero v1.1.65 follow-up: phone nav Rotate removed, Recents + Home only (eaa1d14)",
+      "category": "Feature"
+    },
+    {
+      "sha": "074be4cfb212cf71ccaeec9a3d3a63a32beb5850",
+      "date": "2026-12-31T10:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "5391a7d5b5e90c9e9cc24d3d4a4f9ad77fc5f271",
       "date": "2026-12-31T09:27:38-05:00",
