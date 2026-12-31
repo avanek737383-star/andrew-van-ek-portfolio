@@ -103,6 +103,17 @@
 			<h1>Projects</h1>
 			<main><section class="evidence-note" aria-labelledby="project-evidence-scope"><h2 id="project-evidence-scope">How to read these project notes</h2><p>Current interactive demos, reproduced measurements, historical observations, and proposed work are different kinds of evidence. A past project note records the setup and results reported for that session; it is not a product guarantee or an independently reproduced benchmark unless a method and artifact are linked.</p><p>The sequence experiment now links its data and calculations. Other precise timings, clinical interpretations, and lifetime/performance claims should be treated as reported observations when their underlying test evidence is not published. AI collaboration credit identifies assistance, not external validation.</p></section>
 
+<section class="project-entry" aria-labelledby="antenna-tv-title">
+<h2 id="antenna-tv-title">Antenna TV &mdash; Live Tablo Channels in Aero</h2>
+<p class="project-status"><span class="status-badge project-completed">Completed &middot; December 30, 2026</span> <span>Self-Hosted Web App &middot; NUC &middot; Tailscale &middot; Aero Service #59</span></p>
+<div class="project-architecture" aria-label="Antenna TV architecture"><span>Explicit Play</span><span aria-hidden="true">&rarr;</span><span>Tablo tuner guard</span><span aria-hidden="true">&rarr;</span><span>NUC HLS transcode</span><span aria-hidden="true">&rarr;</span><span>Browser video</span></div>
+<p>Andrew asked whether the same Tablo signing that fed Local TV Guide could stream the antenna channels themselves, as a separate app so the working guide would not be messed up. It can: the signed watch endpoint returns an HLS playlist, but allocating a tuner is not read-only, so Antenna TV only tunes on an explicit Play click.</p>
+<h3 id="antenna-tv-v1-0-0-commit-ab6460c-dec-30-2026">Follow-up: Antenna TV v1.0.0 commit ab6460c (December 30, 2026)</h3>
+<p>Antenna TV v1.0.0 commit <code>ab6460c</code>: Aero service #59 on the NUC, tailnet :8537, registered by Aero v1.1.64. The guide side stays read-only signed requests with no Tablo account, pairing, or device slot. Play checks tuner availability first and refuses if no tuner is free, or if a recording is active and only one tuner remains, so Dad&rsquo;s watching and recordings are not stolen. One shared session only; Stop kills the transcoder and the Tablo watch session expires by keepalive. The Tablo sends MPEG-2 video with AC-3 audio, which browsers will not play directly, so the NUC transcodes to H.264/AAC HLS with ffmpeg. Verified live on 8.1 WOODLD1 (NBC): real 1920x1080 frame captured, HLS segments served through the app, Chicago Fire now/next shown in the guide, and Stop released the session back to one tuner in use. Tests pass. Project-entry-only, so no maintenance entry.</p>
+<p><em>Credit:</em> Andrew Van Ek proposed streaming from the Tablo signing and directed the separate-app, read-only-first approach; Muse (Meta) implemented, verified, and documented it.</p>
+<ul class="chips"><li>Antenna TV</li><li>Tablo</li><li>Live TV</li><li>NUC</li><li>Tailscale</li><li>Completed Project</li></ul>
+</section>
+
 <section class="project-entry" aria-labelledby="local-tv-guide-title">
 <h2 id="local-tv-guide-title">Local TV Guide &mdash; Antenna, Cable, and Stream Listings</h2>
 <p class="project-status"><span class="status-badge project-completed">Completed &middot; December 30, 2026</span> <span>Self-Hosted Web App &middot; NUC &middot; Tailscale &middot; Aero Service #58</span></p>

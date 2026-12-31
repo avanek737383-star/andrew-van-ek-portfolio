@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T01:29:13+00:00",
+  "generatedAt": "2026-12-31T01:34:04+00:00",
   "stats": {
-    "totalProjects": 196,
-    "totalNodes": 698,
-    "totalLinks": 1415,
+    "totalProjects": 197,
+    "totalNodes": 699,
+    "totalLinks": 1418,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,26 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "antenna-tv-title",
+      "name": "Antenna TV \u2014 Live Tablo Channels in Aero",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 30, 2026",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "Andrew asked whether the same Tablo signing that fed Local TV Guide could stream the antenna channels themselves, as a separate app so the working guide would not be messed up. It can: the signed watch endpoint returns an HLS playlist, but allocating a tuner is not read-only, ...",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #59"
+      ],
+      "tasks": [],
+      "url": "projects.html#antenna-tv-title"
     },
     {
       "id": "local-tv-guide-title",
@@ -12279,6 +12299,24 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "antenna-tv-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "antenna-tv-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "antenna-tv-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "local-tv-guide-title",
