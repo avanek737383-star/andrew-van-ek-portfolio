@@ -1,11 +1,47 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T01:17:03+00:00",
-  "sourceHead": "7400b5e3d6831748a15486754418b7a9d28e8359",
-  "count": 3691,
+  "generatedAt": "2026-12-31T02:17:03+00:00",
+  "sourceHead": "fd0e0b5d0bc9baa2541339d6c077f144df2f516d",
+  "count": 3697,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "fd0e0b5d0bc9baa2541339d6c077f144df2f516d",
+      "date": "2026-12-30T20:44:08-05:00",
+      "subject": "Windows VM v1.2.1 follow-up: Tools installed, idle unload (b6e8045)",
+      "category": "Feature"
+    },
+    {
+      "sha": "35006715abf2c4df5bc2bfc33e56d1e2b04c503d",
+      "date": "2026-12-30T20:34:19-05:00",
+      "subject": "Antenna TV v1.0.0 project entry (ab6460c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d09098e47283c2d20a61feede90d422111568af5",
+      "date": "2026-12-30T20:29:47-05:00",
+      "subject": "Windows VM v1.2.0 follow-up: Aero sound via Headphones loopback (8c2c0f2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "370fa727fe87c00fbf5fbcca7666b846a8718358",
+      "date": "2026-12-30T20:23:39-05:00",
+      "subject": "Windows VM v1.1.0 follow-up: Take Snapshot/Restore tiles, honest load progress (6d18202)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2de9967dfb75632f74622867d399b5e1204445f9",
+      "date": "2026-12-30T20:22:33-05:00",
+      "subject": "Gallery 405: Windows 11 desktop live in Aero, install complete",
+      "category": "Feature"
+    },
+    {
+      "sha": "1295e4220bd7628ff116d2fec267e61486e10615",
+      "date": "2026-12-30T20:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "7400b5e3d6831748a15486754418b7a9d28e8359",
       "date": "2026-12-30T20:12:08-05:00",
