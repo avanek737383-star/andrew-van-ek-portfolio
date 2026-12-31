@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T08:17:03+00:00",
-  "sourceHead": "a2ac04d14afec586ee398883dba1991bec7d1066",
-  "count": 3739,
+  "generatedAt": "2026-12-31T15:17:03+00:00",
+  "sourceHead": "5391a7d5b5e90c9e9cc24d3d4a4f9ad77fc5f271",
+  "count": 3741,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "5391a7d5b5e90c9e9cc24d3d4a4f9ad77fc5f271",
+      "date": "2026-12-31T09:27:38-05:00",
+      "subject": "Scam Defense Dashboard v0.3.14 follow-up: stale inbound ghost reaper + OCR gibberish scrub (15b2313)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e7b9ae2922647f3e904ff5711b19818c3c196f0c",
+      "date": "2026-12-31T03:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "a2ac04d14afec586ee398883dba1991bec7d1066",
       "date": "2026-12-31T03:00:05-05:00",
