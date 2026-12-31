@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 404 Workbench Captures across 6 Curated Categories
+ * - 405 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-vm-desktop",
+        title: "Windows 11 Desktop, Live in Aero — December 30, 2026",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-30/windows-vm-desktop.jpg",
+        thumb: "images/gallery/additions-2026-12-30/windows-vm-desktop-thumb.jpg",
+        downloadFilename: "windows-vm-desktop-2026-12-30.jpg",
+        tags: ["Windows VM", "Windows 11", "Desktop", "Aero", "VM Stream"],
+        summary: "December 30, 2026, 8:16 PM: the fresh Windows 11 install is complete and sitting on its desktop inside Aero — Recycle Bin, Edge, taskbar, and the Connected chip all live. Andrew called it for the gallery on sight: another gallery image, and a very cool one.",
+        sandboxObservation: "The Aero Windows VM window shows a Connected status chip and the Windows 11 desktop with its pier wallpaper, Recycle Bin and Microsoft Edge icons, Search taskbar, and the right-side control rail.",
+        technicalBreakdown: "Minutes after the Checking for updates capture, setup finished and the VM reached a real desktop, streamed from FREEHPGAMER through VM Stream into Aero. The move-in checklist is done; the tenant is home.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 30, 2026; he called for it in the gallery.", "Published copy cropped to the Aero Windows VM window only — Safari tabs, address bar, macOS dock, and side panel removed; no account, address, or personal identifiers in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Windows VM window; surrounding browser and desktop removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek drove the Windows install, supplied the screenshot, and called for the gallery. Muse (Meta) cropped and scrubbed the capture and authored this entry."
+    },
 {
         id: "windows-vm-checking-updates",
         title: "Connected — Windows VM Reaches Checking for Updates — December 30, 2026",
