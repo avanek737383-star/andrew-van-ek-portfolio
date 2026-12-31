@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T04:17:03+00:00",
-  "sourceHead": "d43b981f912fd3715238436a77e95ca50dfd7fa8",
-  "count": 3702,
+  "generatedAt": "2026-12-31T05:17:03+00:00",
+  "sourceHead": "59fdceb15e04fa34d83aa16dc17cc7d5404969b4",
+  "count": 3705,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "59fdceb15e04fa34d83aa16dc17cc7d5404969b4",
+      "date": "2026-12-31T00:03:16-05:00",
+      "subject": "VanEk Maps v1.5.0 follow-up: Dec 30 drive-video fixes (project commit e809de2), search index + knowledge map rebuilt; project-entry-only, no maintenance bump",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "3faf894096cd7b428adb71af861d8525a29e530b",
+      "date": "2026-12-30T23:25:49-05:00",
+      "subject": "Resume SQL wording: consolidated items, maintenance 970",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "0e4a9f1213dacc8130674858315e3cd1c43699ca",
+      "date": "2026-12-30T23:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "d43b981f912fd3715238436a77e95ca50dfd7fa8",
       "date": "2026-12-30T23:07:31-05:00",
