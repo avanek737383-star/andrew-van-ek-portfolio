@@ -1,11 +1,83 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T00:17:02+00:00",
-  "sourceHead": "e73c493e4165352ec54fb871f696407962b0d272",
-  "count": 3679,
+  "generatedAt": "2026-12-31T01:17:03+00:00",
+  "sourceHead": "7400b5e3d6831748a15486754418b7a9d28e8359",
+  "count": 3691,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7400b5e3d6831748a15486754418b7a9d28e8359",
+      "date": "2026-12-30T20:12:08-05:00",
+      "subject": "Gallery 404: Windows VM Connected, Checking for updates (OOBE)",
+      "category": "Feature"
+    },
+    {
+      "sha": "bd430e96ef2ea7c75180dd477d2d83a46122a2d4",
+      "date": "2026-12-30T20:12:34-05:00",
+      "subject": "Restore snap gallery and keep Local TV Guide v1.2.0 follow-up (228d284)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9f3e873c843f14d0a4e2294b6c262c7c7b6482a7",
+      "date": "2026-12-30T20:12:13-05:00",
+      "subject": "Local TV Guide v1.2.0 follow-up: 24-hour default, sports matchups (228d284)",
+      "category": "Feature"
+    },
+    {
+      "sha": "509a4aa1c24e20b122405bf2ed46c94622090307",
+      "date": "2026-12-30T20:10:47-05:00",
+      "subject": "Aero v1.1.63 follow-up: snap layout arrows + gallery item 403 (287cfbb)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "e432ec1c7c301b5dd784bab0d62221a885a52d55",
+      "date": "2026-12-30T20:09:42-05:00",
+      "subject": "Cloud Gaming v1.0.59 + VM Stream v1.0.14 follow-ups: async claim, single-flight control (f80968c, d750c29)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c22894ea813919201557033029a60df397340c00",
+      "date": "2026-12-30T20:03:40-05:00",
+      "subject": "Local TV Guide v1.1.0 follow-up: live Tablo LAN EPG (ee26901)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b6d4ad50d248c589409a53e941386d0020fee310",
+      "date": "2026-12-30T19:55:05-05:00",
+      "subject": "Aero v1.1.62 follow-up: empty desktop dropped-brace fix (5415dd5)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "d66c4f5eb41381025167688f305705bd4e4cf3de",
+      "date": "2026-12-30T19:51:22-05:00",
+      "subject": "Add Local TV Guide project entry (b3d20f5)",
+      "category": "Feature"
+    },
+    {
+      "sha": "ef3ea47fc7d4964cf48fcded927553e23212b47f",
+      "date": "2026-12-30T19:34:43-05:00",
+      "subject": "Windows VM v1.0.13 follow-up: connect never silent (85cd34c)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3883cb8104c774c013ead8b71d0e45b9e653a3bd",
+      "date": "2026-12-30T19:33:26-05:00",
+      "subject": "Porch Camera v0.6.7 follow-up: Vehicles tab grid/viewer/tab highlight (85606ec)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5d2f9d5c773813ad30ed053fad00aa83c5faa82b",
+      "date": "2026-12-30T19:29:47-05:00",
+      "subject": "Aero v1.1.60 follow-up: Task Manager Performance history graphs (83e99ff)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2c7a4e9db50701c6ecaccc58d610f2c29efef0f0",
+      "date": "2026-12-30T19:17:02-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "e73c493e4165352ec54fb871f696407962b0d272",
       "date": "2026-12-30T18:17:58-05:00",
