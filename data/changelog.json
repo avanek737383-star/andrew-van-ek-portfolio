@@ -1,11 +1,77 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T18:17:03+00:00",
-  "sourceHead": "b4c6f464cf407aa8a5b861c839e6ed749ba79fe7",
-  "count": 3787,
+  "generatedAt": "2026-12-31T19:17:03+00:00",
+  "sourceHead": "4b8e4132635e694c996f33b7fb0248819fe98879",
+  "count": 3798,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "4b8e4132635e694c996f33b7fb0248819fe98879",
+      "date": "2026-12-31T14:03:59-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2132 rendered (SCORE 1063/1063, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "abccbd39a2192176c95697c2ac6c0de891ac09bd",
+      "date": "2026-12-31T13:58:02-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2131 rendered (SCORE 1063/1062, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3b34ff55085450709c80e88579baaa977f7088d6",
+      "date": "2026-12-31T13:57:10-05:00",
+      "subject": "Jukebox v1.3.15 follow-up: Never Say Never year + album (1235082)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8fd885881476b477b6094eefb2ba9f5accaa9606",
+      "date": "2026-12-31T13:52:12-05:00",
+      "subject": "Jukebox v1.3.14 follow-up: Picture to Burn art, E.T. modest cover (7dab2da)",
+      "category": "Feature"
+    },
+    {
+      "sha": "280817b7d200c6c13ae5107f26f7927b0fc8ff36",
+      "date": "2026-12-31T13:51:25-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2130 rendered (SCORE 1063/1061, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b8726e0c119824d0ec64bd70f79381183cd77386",
+      "date": "2026-12-31T13:45:29-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2129 rendered (SCORE 1063/1060, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9579162ffc05187bf2ce88888d0401838864cb20",
+      "date": "2026-12-31T13:39:16-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2128 rendered (SCORE 1063/1059, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "cdd8ead5f9644c1ee1d204b0eab4bdd64d74bd10",
+      "date": "2026-12-31T13:33:20-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2127 rendered (SCORE 1063/1058, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "c578b0a59baddb33a8c7b314547a51a816bd7e50",
+      "date": "2026-12-31T13:27:18-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2126 rendered (SCORE 1063/1057, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7ee3c79eb883f6fc95d8d45b8e8e9ed163d86626",
+      "date": "2026-12-31T13:21:11-05:00",
+      "subject": "Update live Gemini song counts: 2132 created, 2125 rendered (SCORE 1063/1056, EDM 1069/1069)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2d7a9d12e59bf7d11ca47c2968294a5cda8732a8",
+      "date": "2026-12-31T13:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "b4c6f464cf407aa8a5b861c839e6ed749ba79fe7",
       "date": "2026-12-31T13:16:10-05:00",
