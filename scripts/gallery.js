@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 403 Workbench Captures across 6 Curated Categories
+ * - 404 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-vm-checking-updates",
+        title: "Connected — Windows VM Reaches Checking for Updates — December 30, 2026",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2026-12-30/windows-vm-checking-updates.jpg",
+        thumb: "images/gallery/additions-2026-12-30/windows-vm-checking-updates-thumb.jpg",
+        downloadFilename: "windows-vm-checking-updates-2026-12-30.jpg",
+        tags: ["Windows VM", "Windows 11", "OOBE", "Aero", "VM Stream"],
+        summary: "December 30, 2026, 8:09 PM: the fresh Windows 11 VM is connected inside Aero and Windows setup has reached the out-of-box “Checking for updates” screen. Andrew’s verdict was immediate: “DUDE gallery image!”",
+        sandboxObservation: "The Aero Windows VM window shows a Connected status chip, the Windows setup card with its blue-and-teal shapes, a spinner beside “Checking for updates,” and the right-side Keys / Full / Esc / Tab / Win / Ctrl+Alt+Del / Start / Suspend / Off / Exit rail.",
+        technicalBreakdown: "This is the install proving it landed: the VM booted from the installer, Windows setup finished its copy-and-configure phases, and first-run setup is now checking for updates while streamed through VM Stream into Aero. Like a new tenant finally turning the lights on in the apartment — the building work is done and the move-in checklist has started.",
+        defensePlaybook: ["Screenshot supplied by Andrew December 30, 2026; he called for it in the gallery (“DUDE gallery image!”).", "Published copy cropped to the Aero Windows VM window only — Safari tabs, address bar, macOS dock, and side panel removed; no account, address, or personal identifiers in frame.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Windows VM window; surrounding browser and desktop removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek drove the Windows install, supplied the screenshot, and called for the gallery. Muse (Meta) cropped and scrubbed the capture and authored this entry."
+    },
 {
         id: "aero-snap-layout",
         title: "Aero Snap Layout Picker — December 30, 2026",
