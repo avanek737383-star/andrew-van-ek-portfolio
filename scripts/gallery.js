@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 403 Workbench Captures across 6 Curated Categories
+ * - 402 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,25 +16,6 @@
     "use strict";
 
     var galleryItems = [
-{
-        id: "aero-snap-layout",
-        title: "Aero Snap Layout Picker — December 30, 2026",
-        category: "homelab",
-        categoryLabel: "Homelab, Cloud & Linux Fleet",
-        badgeClass: "badge-info",
-        image: "images/gallery/additions-2026-12-30/aero-snap-layout.jpg",
-        thumb: "images/gallery/additions-2026-12-30/aero-snap-layout-thumb.jpg",
-        downloadFilename: "aero-snap-layout-2026-12-30.jpg",
-        tags: ["Aero Launcher", "snap layouts", "window management"],
-        summary: "December 30, 2026: hovering Maximize in Aero opens the snap layout picker over the Modern Android window. Andrew flagged this screenshot as a gallery image and asked for directional arrows with the divider pipe after the tip; v1.1.63 rebuilt each preview as a screen diagram with the chosen half filled, the pipe at the center divider, and an arrow tip pointing into the side the window will take.",
-        sandboxObservation: "The picker offers Left half, Right half, and Full above the Android 16 launch screen.",
-        technicalBreakdown: "The preview diagrams had collapsed to a stray pipe because they were inline elements; making them block diagrams restored the filled-half screens, and CSS arrows now run from the center pipe toward the chosen side.",
-        defensePlaybook: ["Browser tabs cropped out before publication.", "EXIF stripped by re-encoding as JPEG."],
-        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
-        containment: "Cropped to the Aero window; no browser tabs or personal data are visible. EXIF stripped.",
-        actionText: "View Capture &amp; Details",
-        credit: "Andrew Van Ek supplied the screenshot and the arrow-and-pipe direction; Muse (Meta) implemented v1.1.63 and authored this entry."
-    },
 {
         id: "porch-dad-truck-21mph",
         title: "Dad’s Truck, Caught at 21 MPH — December 30, 2026",
