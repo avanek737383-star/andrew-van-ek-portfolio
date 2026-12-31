@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T00:34:32+00:00",
+  "generatedAt": "2026-12-31T00:51:16+00:00",
   "stats": {
-    "totalProjects": 195,
-    "totalNodes": 697,
-    "totalLinks": 1413,
+    "totalProjects": 196,
+    "totalNodes": 698,
+    "totalLinks": 1415,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,26 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "local-tv-guide-title",
+      "name": "Local TV Guide \u2014 Antenna, Cable, and Stream Listings",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 30, 2026",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "Andrew wanted to watch Family Feud and found no good local channel listing guide, so he made his own for Hudsonville and Grand Rapids. Like a TV Guide magazine that admits which listings are penciled in, it labels typical antenna slots instead of pretending to have a live over...",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #58"
+      ],
+      "tasks": [],
+      "url": "projects.html#local-tv-guide-title"
     },
     {
       "id": "air-horn-title",
@@ -12259,6 +12279,18 @@
     }
   ],
   "links": [
+    {
+      "source": "domain-ai-agents",
+      "target": "local-tv-guide-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "local-tv-guide-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
     {
       "source": "domain-ai-agents",
       "target": "air-horn-title",
