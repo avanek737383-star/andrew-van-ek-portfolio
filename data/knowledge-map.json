@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:54:49+00:00",
+  "generatedAt": "2026-12-31T01:03:24+00:00",
   "stats": {
     "totalProjects": 196,
     "totalNodes": 698,
@@ -425,7 +425,7 @@
       "date": "",
       "val": 16,
       "color": "#c084fc",
-      "summary": "Andrew wanted to watch Family Feud and found no good local channel listing guide, so he made his own for Hudsonville and Grand Rapids. Like a TV Guide magazine that admits which listings are penciled in, it labels typical antenna slots instead of pretending to have a live over...",
+      "summary": "Andrew wanted to watch Family Feud and found no good local channel listing guide, so he made his own for Hudsonville and Grand Rapids. Antenna listings now come from the live guide already on Dad's Tablo, read over the home network without using his account or a device slot.",
       "tech": [
         "NUC",
         "Tailscale",
