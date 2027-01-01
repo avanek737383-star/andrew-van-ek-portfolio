@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T08:17:04+00:00",
-  "sourceHead": "14f100d95bca61a1e82515b6d21db1ed09500537",
-  "count": 3809,
+  "generatedAt": "2027-01-01T17:17:03+00:00",
+  "sourceHead": "7d6b6af78537effedaa385b157538e2e31e20d39",
+  "count": 3812,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "7d6b6af78537effedaa385b157538e2e31e20d39",
+      "date": "2027-01-01T11:36:27-05:00",
+      "subject": "MiraPlug v0.5.0 breakthrough + v0.6.0 follow-ups, gallery 407 screenshot-this-log (c278725), maintenance 971",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ab26c82e87c9c007ebcff63936c4012a09cd6e69",
+      "date": "2027-01-01T11:20:41-05:00",
+      "subject": "Home Net Clock v1.3.12 follow-up: lifetime strip wraps to second line (fa727c2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d2d56f553d82753437b14c2c8daf5ad4b9ff0b51",
+      "date": "2027-01-01T03:17:05-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "14f100d95bca61a1e82515b6d21db1ed09500537",
       "date": "2027-01-01T03:00:06-05:00",
