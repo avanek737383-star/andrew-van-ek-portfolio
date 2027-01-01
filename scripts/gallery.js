@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 410 Workbench Captures across 6 Curated Categories
+ * - 411 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-vm-clipboard-doubled-notepad",
+        title: "guestcopy42guestcopy42 \u2014 The Double Paste That Fixed Clipboard \u2014 January 1, 2027",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/windows-vm-clipboard-doubled-notepad.jpg",
+        thumb: "images/gallery/additions-2027-01-01/windows-vm-clipboard-doubled-notepad-thumb.jpg",
+        downloadFilename: "windows-vm-clipboard-doubled-notepad-2027-01-01.jpg",
+        tags: ["Windows VM", "Clipboard", "Notepad", "Aero", "VM Stream"],
+        summary: "January 1, 2027, 2:09 PM: Andrew disconnecting from the Windows VM found the clipboard test had pasted twice \u2014 guestcopy42guestcopy42 in Notepad, a save dialog asking about guestcopy42guestcopy42.txt, and a stack of test windows. That screenshot is the bug report that fixed it: two delivery paths were firing for one paste. VM Stream v1.3.5 makes one paste deliver once, installs the guest clipboard agent from a fetched file instead of typed PowerShell, and creeps startup progress gradually through each stage instead of jumping to 50% and sitting there.",
+        sandboxObservation: "The Aero Windows VM window shows Connected over the guest desktop, stacked Notepad windows, the doubled guestcopy42guestcopy42 text, and the Notepad save dialog with Save, Don\u2019t save, and Cancel.",
+        technicalBreakdown: "Paste was delivered both through the VNC cut-text channel and the clipboard bridge, so the guest received it twice. The fix removes the duplicate path, adds a same-text guard, sends Shift with shifted characters when typing is the fallback, and gives the guest agent its own clipboard-only door on the NUC. Verified single exact paste into the guest, guest copy back to the browser, Clip toggle off stopping sync, and the agent surviving suspend/resume.",
+        defensePlaybook: ["Screenshot supplied by Andrew January 1, 2027; he called for it in the gallery.", "Published copy cropped to the Aero Windows VM window only \u2014 Safari tabs, address bar, macOS dock, and host details removed; the only text in frame is the test string.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Windows VM window; surrounding browser and desktop removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek caught the doubled paste, supplied the screenshot, and called for the gallery. Muse (Meta) fixed the duplicate delivery, installed and verified the guest agent, cropped and scrubbed the capture, and authored this entry."
+    },
 {
         id: "miraplug-phase3-tv-output",
         title: "MiraPlug Phase 3 \u2014 Actual Video Output on the TV \u2014 January 1, 2027",
