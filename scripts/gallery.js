@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 406 Workbench Captures across 6 Curated Categories
+ * - 407 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "miraplug-videoformat-ok-log",
+        title: "MiraPlug Diag v0.5.0 — \u201cScreenshot This Log!\u201d — January 1, 2027",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/miraplug-videoformat-ok-log.jpg",
+        thumb: "images/gallery/additions-2027-01-01/miraplug-videoformat-ok-log-thumb.jpg",
+        downloadFilename: "miraplug-videoformat-ok-log-2027-01-01.jpg",
+        tags: ["MiraPlug", "Galaxy S4 Mini", "Android Open Accessory", "Reverse Engineering", "USB", "HDMI"],
+        summary: "January 1, 2027, 11:23 AM: MiraPlug Diag v0.5.0 on the Galaxy S4 Mini logs the breakthrough — a framed 48-byte reply, {\"jsonrpc\":\"2.0\",\"result\":\"ok\",\"id\":2}, matched to the videoformat request, followed by the app's own instruction: \u201cVIDEOFORMAT REPLY — next step is a canned H.264 test pattern (Phase 3). Screenshot this log!\u201d Andrew did. The TV had left its blue instruction screen for black/flashing, waiting for frames that did not exist yet.",
+        sandboxObservation: "The S4 Mini screen shows the v0.5.0 diagnostic button grid above a hex dump of the dongle's reply and the parsed log lines: FRAMED IN (48 bytes), Reply id=2 -> method=videoformat, and the Phase 3 instruction to screenshot the log.",
+        technicalBreakdown: "After four silent versions, the official-app sequence — Bluetooth off before opening the accessory, one handshake, then videoformat at the dongle's preferred 1280x720 — finally got answers: a handshake reply and a videoformat OK. That makes the black TV screen good news, because the AM8268 display chip had switched into video mode and was waiting for H.264 frames. Diag v0.6.0 (project commit c278725) answers with a canned 1280x720 test pattern and a cleaned-up screen; Andrew's TV test is the proof still to come, so no picture is claimed yet.",
+        defensePlaybook: ["Photo supplied by Andrew January 1, 2027; he called for it in the gallery, twice.", "Published copy cropped to the phone and log; no device serials, MAC addresses, account details, or personal identifiers in frame.", "EXIF and XMP stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the S4 Mini and its log. No personal data or device identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek owns the MiraPlug cable and Galaxy S4 Mini, ran and filmed the live v0.5.0 test, photographed the log, and called for the gallery. Muse (Meta) cropped and scrubbed the photo and authored this entry."
+    },
 {
         id: "windows-7-32bit-setup",
         title: "Windows 7 32-Bit Setup — Time and Date — December 30, 2026",
