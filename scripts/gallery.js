@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 407 Workbench Captures across 6 Curated Categories
+ * - 408 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "windows-vm-resumed-session",
+        title: "Windows VM, Resumed Straight Into the Session \u2014 January 1, 2027",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/windows-vm-resumed-session.jpg",
+        thumb: "images/gallery/additions-2027-01-01/windows-vm-resumed-session-thumb.jpg",
+        downloadFilename: "windows-vm-resumed-session-2027-01-01.jpg",
+        tags: ["Windows VM", "Windows 11", "Aero", "VM Stream", "Microsoft Store"],
+        summary: "January 1, 2027, 1:27 PM: the Windows VM is working well inside Aero \u2014 Microsoft Store open over Settings, Connected chip live, control rail on the right. Andrew noticed it launched him straight into the session with no username or boot loading screen, because the VM resumes its saved (suspended) session instead of cold-booting. The guest clock reads 10:27 AM Pacific against Aero\u2019s 1:27 PM Eastern; Andrew is fixing the timezone himself.",
+        sandboxObservation: "The Aero Windows VM window shows a Connected status chip, the Microsoft Store Games Countdown Sale over a Settings window, the Windows taskbar with 32\u00b0F mostly cloudy weather, and the VM Stream control rail (Keys, Touch, Full, Esc, Tab, Win, Snap, Rest, Off, Exit).",
+        technicalBreakdown: "VM Stream suspends the Windows guest after five idle minutes so the host gets its resources back, and starting a suspended VMware guest resumes the saved session exactly where it left off \u2014 no firmware, boot spinner, or sign-in screen to watch. That is why the desktop appeared instantly. The three-hour clock gap is the guest still set to Pacific Time; Andrew will correct it manually, so it was left untouched.",
+        defensePlaybook: ["Screenshot supplied by Andrew January 1, 2027; he called for it in the gallery.", "Published copy cropped to the Aero Windows VM window only \u2014 Safari tabs, address bar, and macOS dock removed; no account name, address, or personal identifiers in frame.", "EXIF and XMP stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Windows VM window; surrounding browser and desktop removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek ran the Windows VM, supplied the screenshot, spotted the instant-session resume and Pacific clock, and called for the gallery. Muse (Meta) cropped and scrubbed the capture, explained the suspend/resume behavior, and authored this entry."
+    },
 {
         id: "miraplug-videoformat-ok-log",
         title: "MiraPlug Diag v0.5.0 — \u201cScreenshot This Log!\u201d — January 1, 2027",
