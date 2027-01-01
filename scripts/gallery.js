@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 412 Workbench Captures across 6 Curated Categories
+ * - 413 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "miraplug-v100-log-only",
+        title: "MiraPlug v1.0.0 \u2014 The Phone App Becomes Just a Log \u2014 January 1, 2027",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/miraplug-v100-log-only.jpg",
+        thumb: "images/gallery/additions-2027-01-01/miraplug-v100-log-only-thumb.jpg",
+        downloadFilename: "miraplug-v100-log-only-2027-01-01.jpg",
+        tags: ["MiraPlug", "Galaxy S4 Mini", "Web Window", "Android Open Accessory", "HDMI"],
+        summary: "January 1, 2027: a frame from Andrew\u2019s video of the S4 Mini plugged into the MiraPlug, Web Window clock on the Emerson TV above it. This is the cluttered diagnostic grid he retired the same hour: MiraPlug v1.0.0 is literally just a log \u2014 version left, Clear log right, log below, auto dark/light \u2014 with Web Window as the always-default output and all control external in the MiraPlug Director, Fleet page preset included.",
+        sandboxObservation: "The television shows the blue Web Window clock page; below it the Galaxy S4 Mini sits plugged in, its screen a grid of diagnostic buttons (Web Window, Stream, Clock, Photos, Camera, fallbacks) that v1.0.0 deletes. The phone screen is blurred in the published copy.",
+        technicalBreakdown: "The same pass fixed three TV-side bugs from his videos: the fetch stats line was cut off at the bottom edge and shifting, now a centered fixed-width pill in the safe area; the clock appeared twice, overlay clock removed; and switching output froze the display because interrupting the USB channel writer closes the channel, so source switching is cooperative now.",
+        defensePlaybook: ["Frame extracted from Andrew\u2019s January 1, 2027 video; gallery addition directed in the v1.0.0 pass.", "Published copy cropped to TV and phone; phone screen blurred so no addresses or log text are readable.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to television and S4 Mini, phone screen blurred. No personal data or identifiers readable. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek filmed the test and directed the log-only redesign. Muse (Meta) rebuilt the app as v1.0.0, fixed the overlay and freeze, extracted and scrubbed the frame, and authored this entry."
+    },
 {
         id: "tv-cast-big-buck-bunny",
         title: "Big Buck Bunny on the Living Room TV — TV Cast Works — January 1, 2027",
