@@ -1,11 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T02:17:03+00:00",
-  "sourceHead": "110afd9b68955936ef00e8483b00d492a165176a",
-  "count": 3804,
+  "generatedAt": "2027-01-01T03:17:03+00:00",
+  "sourceHead": "1dcffb6be630ae1ca993ba55e9bbfeb9c49371e9",
+  "count": 3807,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "1dcffb6be630ae1ca993ba55e9bbfeb9c49371e9",
+      "date": "2026-12-31T21:57:43-05:00",
+      "subject": "Porch Camera v0.6.9 follow-up: sun-forced night mode (8e225da)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b6ff02645957248bf3239a116012f393d6a65f80",
+      "date": "2026-12-31T21:28:02-05:00",
+      "subject": "Sky Fireworks v1.0.1 follow-up: strict sky-only launching (5a0c225)",
+      "category": "Feature"
+    },
+    {
+      "sha": "f06cfa7610abcfe011a3a9f30f7294d89a5aa6c3",
+      "date": "2026-12-31T21:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "110afd9b68955936ef00e8483b00d492a165176a",
       "date": "2026-12-31T21:15:10-05:00",
