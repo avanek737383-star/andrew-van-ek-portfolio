@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 411 Workbench Captures across 6 Curated Categories
+ * - 412 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "tv-cast-big-buck-bunny",
+        title: "Big Buck Bunny on the Living Room TV — TV Cast Works — January 1, 2027",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/tv-cast-big-buck-bunny.jpg",
+        thumb: "images/gallery/additions-2027-01-01/tv-cast-big-buck-bunny-thumb.jpg",
+        downloadFilename: "tv-cast-big-buck-bunny-2027-01-01.jpg",
+        tags: ["TV Cast", "Living Room TV", "Chromecast", "Dan PC", "Aero", "Streaming"],
+        summary: "January 1, 2027: a frame from Andrew’s video of the first TV Cast test — Big Buck Bunny playing on the Living Room TV, sent from Dan straight to the TV’s built-in Cast receiver. No mirroring, no re-encode: the TV decodes the original stream itself. Andrew rated the smoothness 9/10 over pure Wi-Fi and noted streams can now be pulled up remotely with one paste.",
+        sandboxObservation: "The television fills the frame with the Big Buck Bunny burrow scene, the test stream name and a 0:27 progress bar burned into the cast player overlay.",
+        technicalBreakdown: "TV Cast is Aero service #61, a persistent control service on Dan. Paste a YouTube, HLS, or MP4 link and Dan hands it to the TV receiver with catt; play, pause, stop, and volume are verified on the real TV, and a 1080p30 HLS fallback covers browser-only streams. Chrome tab mirroring re-encoded live and went pixelly on football motion; letting the TV decode the original stream is the whole fix.",
+        defensePlaybook: ["Frame extracted from Andrew’s January 1, 2027 video; he called for it in the gallery.", "Published copy cropped to the television only — mantel, stockings, and room details below the TV removed.", "EXIF stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the television only. No names, personal data, or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek caught the test on video, rated it 9/10 over Wi-Fi, and called for the gallery. Muse (Meta) built TV Cast, verified it on the TV, extracted and scrubbed the frame, and authored this entry."
+    },
 {
         id: "windows-vm-clipboard-doubled-notepad",
         title: "guestcopy42guestcopy42 \u2014 The Double Paste That Fixed Clipboard \u2014 January 1, 2027",
