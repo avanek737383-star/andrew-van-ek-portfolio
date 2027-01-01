@@ -1,11 +1,95 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T20:17:03+00:00",
-  "sourceHead": "af12e62a26095dd5e2b49248bce204847c3c51d3",
-  "count": 3840,
+  "generatedAt": "2027-01-01T21:17:03+00:00",
+  "sourceHead": "5cd582a9865627f0c841ed22ac8fbbaf34822e39",
+  "count": 3854,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "5cd582a9865627f0c841ed22ac8fbbaf34822e39",
+      "date": "2027-01-01T16:05:32-05:00",
+      "subject": "TV Cast v1.3.2 follow-up: dead page script + embedded player prep (916deab)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0a38e3f8b0b37cd8e2503cc55eca7781e3c590d0",
+      "date": "2027-01-01T15:55:47-05:00",
+      "subject": "MiraPlug Director follow-up: loading bar + letterbox clicks (aad3ec6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "12f0cfe848d647a350dc44fee355a05d77f56775",
+      "date": "2027-01-01T15:49:03-05:00",
+      "subject": "TV Cast v1.3.1 follow-up: loading bar + letterbox clicks (15d6f01)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0049705e21ed235d82db5fc9d52b8802a1cce66e",
+      "date": "2027-01-01T15:45:00-05:00",
+      "subject": "MyApps follow-up Jan 1: Media flyout renamed Media & Updaters, both updater launchers copied in (1fc1b7f)",
+      "category": "Feature"
+    },
+    {
+      "sha": "65bc113221f46fadd47b1a3024b5e65d2298783c",
+      "date": "2027-01-01T15:40:03-05:00",
+      "subject": "Restore TV Cast v1.3.0 follow-up dropped in rebase reset",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c85a55fe7ce8c3c4bbf3a2e88f69b38f88afa6c",
+      "date": "2027-01-01T15:39:36-05:00",
+      "subject": "Aero v1.1.80 follow-up: Task Manager graph DPR smoothing (a86edbf)",
+      "category": "Feature"
+    },
+    {
+      "sha": "25aa195ef89e447be09e998874cf249086491ef8",
+      "date": "2027-01-01T15:38:50-05:00",
+      "subject": "TV Cast browser-only v1.3.0 follow-up (d6cc4f8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "93d763399b70f64cbbd484eb78494ad32f8b56a5",
+      "date": "2027-01-01T15:37:43-05:00",
+      "subject": "MiraPlug Director browser-only no-scroll follow-up (483116a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5502e1f072c3eee62d99ae2f6540c131c825aa6f",
+      "date": "2027-01-01T15:35:56-05:00",
+      "subject": "Gallery 413 frame: proper phone-screen blur",
+      "category": "Feature"
+    },
+    {
+      "sha": "f6dfbe5ef1618c5a4f4a249ac4c83b77477d34a1",
+      "date": "2027-01-01T15:34:14-05:00",
+      "subject": "MiraPlug v1.0.0 log-only follow-up, gallery 413, maintenance 978 (42f9636)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "e2c84c0e657a0f66142b636c7aaf332ede0096d0",
+      "date": "2027-01-01T15:33:34-05:00",
+      "subject": "Aero v1.1.79 follow-up: UI chrome not text-selectable (f827624)",
+      "category": "Feature"
+    },
+    {
+      "sha": "7b9f6a11752a58ae412ed7ade2be4deb641d07a8",
+      "date": "2027-01-01T15:24:14-05:00",
+      "subject": "Modern Android v1.0.14 follow-up: mask desktop, center phone, stop flashing (3b954a2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4f7bef708686fc22025cb343f88ae26e3ab3d76f",
+      "date": "2027-01-01T15:23:06-05:00",
+      "subject": "TV Cast v1.2.1 + MiraPlug Director interactive browser follow-ups (f0bb6ea, 50a673a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5ca6a8870959e0ea2200d1862cc20bfcaf3bd210",
+      "date": "2027-01-01T15:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "af12e62a26095dd5e2b49248bce204847c3c51d3",
       "date": "2027-01-01T15:12:34-05:00",
