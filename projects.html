@@ -3502,6 +3502,39 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 <h3>Follow-up: Sharing One Graphics Card &mdash; Chat, Texts, and Folding in Tandem (December 22, 2026)</h3>
 <p>VanEk-1.5B does not have the RTX A2000 to itself: the SMS assistant&rsquo;s Liquid model and Folding@home share the same 4 GB card, and Andrew&rsquo;s rule is that they run in tandem whenever the combined footprint fits. The gateway now enforces exactly that. It reads the card&rsquo;s actual free memory &mdash; a number that already accounts for every resident model &mdash; and pauses website chat only on true overflow: below 320 MiB free with the model loaded, reopening once 640 MiB free is sustained, and refusing a cold load that would not fit (2,750 MiB free required, or 2,500 MiB when Liquid is already resident, so an active text conversation never blocks a load that genuinely fits). While gated, the widget shows an honest busy notice with a disabled composer and reopens on its own; nothing is ever unloaded or killed to make room, and the SMS path does not consult the gate at all. The folding watchdog learned the same lesson: a resident model&rsquo;s footprint is not a busy GPU, so folding now pauses only for flagged jobs, true overflow, unknown graphics processes, or sustained compute. The analogy is a shared apartment kitchen: nobody gets evicted for owning a shelf in the fridge &mdash; cooking pauses only when the counters are genuinely full. Thresholds were proven with simulated memory readings on both sides of every line, and live chat stayed open at 1,598 MiB free with the model resident. Gateway commit <code>734e698</code> (local-only repository; the gateway code is not published).</p>
 <p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek set the tandem principle and approved the thresholds. <strong>Muse</strong> (Meta) implemented the gate, watchdog logic, and widget state, verified them with simulated readings, and wrote this follow-up.</p>
+<h3 id="vanek-hf-downloads-20270101">Follow-up: People Are Actually Downloading the Models &mdash; Live Hugging Face Counters (January 1, 2027)</h3>
+<p>Andrew spotted something good on his Hugging Face profile on January 1, 2027: the two public VanEk models are not just sitting there, people are pulling them down. At the time he checked, <strong>VanEk-1.5B had 202 downloads</strong> and <strong>VanEk-100M had 169</strong>, for <strong>371 combined</strong>. Think of it like a guest book that fills itself in &mdash; so instead of freezing those numbers in a sentence that goes stale, this entry now asks Hugging Face for the current counts every time the page loads and shows them live below. If Hugging Face ever fails to answer, the counters fall back to the January 1 figures rather than sitting blank.</p>
+<div class="hf-download-counters" style="display:flex; flex-wrap:wrap; gap:12px; margin:20px 0;" aria-label="Live Hugging Face download counts for the VanEk models">
+<div style="flex:1 1 160px; background:#0d1117; border:1px solid #30363d; border-radius:12px; padding:16px; text-align:center;"><div id="hf-downloads-15b" style="font-size:2rem; font-weight:700;">202</div><div style="color:#8b949e;">VanEk-1.5B downloads</div></div>
+<div style="flex:1 1 160px; background:#0d1117; border:1px solid #30363d; border-radius:12px; padding:16px; text-align:center;"><div id="hf-downloads-100m" style="font-size:2rem; font-weight:700;">169</div><div style="color:#8b949e;">VanEk-100M downloads</div></div>
+<div style="flex:1 1 160px; background:#0d1117; border:1px solid #30363d; border-radius:12px; padding:16px; text-align:center;"><div id="hf-downloads-total" style="font-size:2rem; font-weight:700;">371</div><div style="color:#8b949e;">Combined downloads</div></div>
+</div>
+<p id="hf-downloads-note" style="color:#8b949e; font-size:0.9rem;">Live from Hugging Face when the page loads; showing the January 1, 2027 counts (202 / 169 / 371) until the live numbers arrive.</p>
+<script>
+(function () {
+  var models = [
+    { id: 'avanek737383/VanEk-1.5B', el: 'hf-downloads-15b', fallback: 202 },
+    { id: 'avanek737383/VanEk-100M', el: 'hf-downloads-100m', fallback: 169 }
+  ];
+  var counts = models.map(function (m) { return m.fallback; });
+  function render(live) {
+    models.forEach(function (m, i) {
+      document.getElementById(m.el).textContent = counts[i].toLocaleString('en-US');
+    });
+    document.getElementById('hf-downloads-total').textContent = (counts[0] + counts[1]).toLocaleString('en-US');
+    if (live) {
+      document.getElementById('hf-downloads-note').textContent = 'Live from Hugging Face, fetched when this page loaded.';
+    }
+  }
+  Promise.all(models.map(function (m, i) {
+    return fetch('https://huggingface.co/api/models/' + m.id)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { if (typeof d.downloads === 'number') counts[i] = d.downloads; return true; })
+      .catch(function () { return false; });
+  })).then(function (results) { render(results.every(Boolean)); });
+})();
+</script>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek &mdash; spotted the download numbers on his Hugging Face profile and asked for them live on the website. <strong>Muse</strong> (Meta) &mdash; verified the public Hugging Face counts, built the live counters with the January 1 fallback, and wrote this follow-up. Project-entry-only, so no maintenance entry; the 3D knowledge map already carries this project&rsquo;s node and needed no structural change.</p>
 <p class="credit"><strong>Credit:</strong> Project designed and directed by Andrew Van Ek, who set the two-step plan and the hardware rules. The benchmark, data preparation, and training launch were carried out by Muse (Meta), with the run launched and monitored over SSH to the PC; this entry written by Muse (Meta).</p>
 <ul class="chips"><li>PyTorch</li><li>CUDA</li><li>BPE Tokenizer</li><li>QLoRA</li><li>TinyStories</li></ul>
 </section>
