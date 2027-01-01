@@ -1,11 +1,71 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T19:17:03+00:00",
-  "sourceHead": "c004c811aab151bb90ddfd201124424302dd2e65",
-  "count": 3830,
+  "generatedAt": "2027-01-01T20:17:03+00:00",
+  "sourceHead": "af12e62a26095dd5e2b49248bce204847c3c51d3",
+  "count": 3840,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "af12e62a26095dd5e2b49248bce204847c3c51d3",
+      "date": "2027-01-01T15:12:34-05:00",
+      "subject": "Modern Android v1.0.13 follow-up: Launch button upper-right (8e8d4f0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "d42dc7d54a222f14db1cd628c69b6975c78102e8",
+      "date": "2027-01-01T15:11:49-05:00",
+      "subject": "MiraPlug Director Take Screenshot follow-up (8a8b9a2)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9778f7a45da3d2245a1dc74a7ae214d8639c2788",
+      "date": "2027-01-01T15:11:10-05:00",
+      "subject": "TV Cast v1.1.0 buffering visibility follow-up (1274d32, Aero 4987e95)",
+      "category": "Feature"
+    },
+    {
+      "sha": "39384f168c06ea007dd69355266ef5695ec6621e",
+      "date": "2027-01-01T14:48:00-05:00",
+      "subject": "TV Cast Big Buck Bunny gallery item 412 + maintenance 977",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "a748937bca9dc33d219c10f57adc58a3986142b8",
+      "date": "2027-01-01T14:46:46-05:00",
+      "subject": "Aero v1.1.74 TV Cast service #61 follow-up (8ab52e6)",
+      "category": "Feature"
+    },
+    {
+      "sha": "404e4f65b80c2ce2e1fc7b5c9cc4397773c55217",
+      "date": "2027-01-01T14:46:44-05:00",
+      "subject": "MiraPlug v0.9.0 Stream mode follow-up (4c467a0) + Aero Director #62",
+      "category": "Feature"
+    },
+    {
+      "sha": "147889612491dd84e407cb5b03e907d12a27c8ce",
+      "date": "2027-01-01T14:35:32-05:00",
+      "subject": "VM Stream v1.3.5 follow-up (ab8aa95) + gallery item 411 double-paste Notepad",
+      "category": "Feature"
+    },
+    {
+      "sha": "27983a37fa34555f2f387c22d1a730db853fa725",
+      "date": "2027-01-01T14:29:03-05:00",
+      "subject": "Jukebox v1.3.16 follow-up: fullscreen X mirrors Awake (d9c3774)",
+      "category": "Feature"
+    },
+    {
+      "sha": "67608a2fa1d48b5d829e0fa548956de27ad1bc4e",
+      "date": "2027-01-01T14:25:22-05:00",
+      "subject": "MiraPlug actual video output gallery 410 + v0.7/v0.8 Web Window follow-up (f59954e), maintenance 975",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "8eaa82ac035418f391f969585939ad78e34fea13",
+      "date": "2027-01-01T14:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "c004c811aab151bb90ddfd201124424302dd2e65",
       "date": "2027-01-01T14:15:30-05:00",
