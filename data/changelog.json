@@ -1,11 +1,89 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T18:17:02+00:00",
-  "sourceHead": "2e3ea7f1c51a3b3e61c123e447a6d58e0c88afa0",
-  "count": 3817,
+  "generatedAt": "2027-01-01T19:17:03+00:00",
+  "sourceHead": "c004c811aab151bb90ddfd201124424302dd2e65",
+  "count": 3830,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "c004c811aab151bb90ddfd201124424302dd2e65",
+      "date": "2027-01-01T14:15:30-05:00",
+      "subject": "Modern Android v1.0.12 edge-to-edge/input follow-up (6e2b548)",
+      "category": "Feature"
+    },
+    {
+      "sha": "84c94dd5ccaa7eb58db7f3fcbda8f6e2d62d95e3",
+      "date": "2027-01-01T14:12:00-05:00",
+      "subject": "Android VM checking-for-update gallery 409 + Teams GVSU TPM broker-cache maintenance 973-974",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "53e6267c995befc174420db7fb457c3db6eb2c9c",
+      "date": "2027-01-01T14:01:06-05:00",
+      "subject": "VM Stream v1.3.4 clipboard/sound/flash follow-up (9d0c907)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2f867f15b8c38eb2f0056b32b3f62f51f1485643",
+      "date": "2027-01-01T13:39:32-05:00",
+      "subject": "Modern Android v1.0.11 capture-display fix follow-up (cd30fb4)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "9b851f2233689a36b74d1c50a7bd758ce98a8b11",
+      "date": "2027-01-01T13:34:35-05:00",
+      "subject": "Windows VM resumed session gallery 408 + VM Stream v1.3.3 calm reconnect follow-up (d386739)",
+      "category": "Feature"
+    },
+    {
+      "sha": "206bbb116c696554a864acbbc33332c9ec9b15b1",
+      "date": "2027-01-01T13:31:34-05:00",
+      "subject": "Aero v1.1.73 snap pointer-tight (9674473) + VM Stream v1.3.2 Sound tile (2be6fed) follow-ups",
+      "category": "Feature"
+    },
+    {
+      "sha": "fe652a64c0850bbb27a6228e84a48e0b99894772",
+      "date": "2027-01-01T13:26:39-05:00",
+      "subject": "Porch Camera v0.6.11 follow-up: Family tag 48h expiry (d1b0e70)",
+      "category": "Feature"
+    },
+    {
+      "sha": "0b1c3e3d64ec5411108d1ea3e92f4a2d0903606e",
+      "date": "2027-01-01T13:24:55-05:00",
+      "subject": "Aero v1.1.72 follow-up: Jellyfin embedded same-origin proxy (e9a6dda)",
+      "category": "Feature"
+    },
+    {
+      "sha": "2f44588f29d95f18cff2423011caa29f22cc44bf",
+      "date": "2027-01-01T13:23:49-05:00",
+      "subject": "Modern Android v1.0.10 follow-up: desktop landscape layout (c88e32b)",
+      "category": "UI & UX"
+    },
+    {
+      "sha": "5818c598bf960e877e2d645adaf926a6ecd3abf8",
+      "date": "2027-01-01T13:21:20-05:00",
+      "subject": "Sky Fireworks v1.1.0 follow-up: phone-camera remote for desktop (fa8e009)",
+      "category": "Feature"
+    },
+    {
+      "sha": "6fb512809d3382f73d20163185b09a02c16f913a",
+      "date": "2027-01-01T13:20:34-05:00",
+      "subject": "Porch Camera v0.6.10 follow-up: red over-25 MPH (20b790e)",
+      "category": "Feature"
+    },
+    {
+      "sha": "68ebbce3164acd2dfded4014a75d2f537dacff10",
+      "date": "2027-01-01T13:19:01-05:00",
+      "subject": "Aero v1.1.71 follow-up: drag-to-unmaximize, taskbar glass (d26c157)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a25dd117475ccb4ff5b717c81596f560ee980e62",
+      "date": "2027-01-01T13:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "2e3ea7f1c51a3b3e61c123e447a6d58e0c88afa0",
       "date": "2027-01-01T13:14:38-05:00",
