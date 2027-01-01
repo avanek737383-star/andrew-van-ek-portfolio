@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 408 Workbench Captures across 6 Curated Categories
+ * - 409 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "android-vm-checking-for-update",
+        title: "Android VM Checking for an Update \u2014 January 1, 2027",
+        category: "vms",
+        categoryLabel: "Virtual Machines & Retro OS",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/android-vm-checking-for-update.jpg",
+        thumb: "images/gallery/additions-2027-01-01/android-vm-checking-for-update-thumb.jpg",
+        downloadFilename: "android-vm-checking-for-update-2027-01-01.jpg",
+        tags: ["Android VM", "Modern Android VM", "Android 16", "Aero", "System update"],
+        summary: "January 1, 2027, 2:04 PM: a frame from near the end of Andrew\u2019s Mac screen recording, with the Modern Android VM window open inside Aero and Android Settings caught mid-check \u2014 \u201cChecking for update\u2026\u201d with its spinner turning. A second later the VM reported \u201cYour system is up to date\u201d: Android 16, Android security update July 5, 2025, last successful check for update 2:04 PM.",
+        sandboxObservation: "The Aero Modern Android VM window shows the landscape Android display letterboxed in black on the left, Settings reading \u201cChecking for update\u2026\u201d at 2:04, beside the Niagara Falls Aero desktop with its orange clock, December 2026 calendar, CPU/RAM gauges, and Gyro and Awake pills.",
+        technicalBreakdown: "The update check runs inside the Android emulator image, so \u201cup to date\u201d means no newer system image is being offered to this VM \u2014 the July 5, 2025 security patch level shown a second later is whatever the emulator image carries, not a phone-style monthly patch. The landscape, letterboxed display is the Modern Android VM desktop layout doing its thing inside Aero.",
+        defensePlaybook: ["Frame extracted at 2:36 into Andrew\u2019s January 1, 2027 Mac screen recording; he called for it in the gallery.", "Published copy cropped to the Aero Modern Android VM window only \u2014 browser tabs, address bar, and macOS dock removed; no email addresses, codes, passwords, or notifications in frame.", "EXIF and XMP stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Modern Android VM window; surrounding browser and desktop removed. No personal data or identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek ran the Android VM, recorded the session, checked for updates, and called for the gallery. Muse (Meta) extracted and picked the checking-for-update frame, cropped and scrubbed it, and authored this entry."
+    },
 {
         id: "windows-vm-resumed-session",
         title: "Windows VM, Resumed Straight Into the Session \u2014 January 1, 2027",
