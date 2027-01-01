@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T21:17:03+00:00",
-  "sourceHead": "5cd582a9865627f0c841ed22ac8fbbaf34822e39",
-  "count": 3854,
+  "generatedAt": "2027-01-01T22:17:03+00:00",
+  "sourceHead": "516ab4af32bb237b0eee20b6e0cb548a997d3438",
+  "count": 3858,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "516ab4af32bb237b0eee20b6e0cb548a997d3438",
+      "date": "2027-01-01T16:40:33-05:00",
+      "subject": "TV Cast v1.3.5 follow-up: 720p60 profile implemented, TV test pending (c6e6f11)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9c8e6f077dc0df3d0c955dd9ae0e0547f63c010a",
+      "date": "2027-01-01T16:32:44-05:00",
+      "subject": "TV Cast v1.3.4 follow-up: Cast toggle persistent, live-HLS CORS fix (66d8726)",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "74866bdd4d91797fc7292cc88bd1ad34bff2da51",
+      "date": "2027-01-01T16:24:48-05:00",
+      "subject": "Weather cache/retry/fallback for Open-Meteo 429 + MiraPlug lag follow-up (c73224a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "917c81a698e933a00705447c73be3409e055952a",
+      "date": "2027-01-01T16:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "5cd582a9865627f0c841ed22ac8fbbaf34822e39",
       "date": "2027-01-01T16:05:32-05:00",
