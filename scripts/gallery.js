@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 409 Workbench Captures across 6 Curated Categories
+ * - 410 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "miraplug-phase3-tv-output",
+        title: "MiraPlug Phase 3 \u2014 Actual Video Output on the TV \u2014 January 1, 2027",
+        category: "hardware",
+        categoryLabel: "Hardware Repair & Maintenance",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/miraplug-phase3-tv-output.jpg",
+        thumb: "images/gallery/additions-2027-01-01/miraplug-phase3-tv-output-thumb.jpg",
+        downloadFilename: "miraplug-phase3-tv-output-2027-01-01.jpg",
+        tags: ["MiraPlug", "Galaxy S4 Mini", "Android Open Accessory", "H.264", "USB", "HDMI"],
+        summary: "January 1, 2027, about 2:14 PM: a frame from Andrew\u2019s video of the MiraPlug Diag v0.6.0 TV test. The television shows MIRAPLUG PHASE 3 color bars with FRAME 216 advancing, while the Galaxy S4 Mini in his hand logs \u201cPattern sending: 150 frames (Official)\u201d. That is actual video output: H.264 encoded by our app on a 2013 phone, shipped over USB to a dongle whose official app never supported Android 4.4, and decoded onto the TV.",
+        sandboxObservation: "The TV fills the background with saturated color bars, the MIRAPLUG PHASE 3 title, a diagonal sweep line, a checkerboard patch, and FRAME 216. In the foreground the S4 Mini shows MiraPlug Diag 0.6.0 with its Start/Stop pattern buttons and the log of the winning handshake, videoformat OK, and pattern frames sent.",
+        technicalBreakdown: "The canned 1280x720@30 test pattern goes out one access unit at a time as official h264 data-length notifications followed by raw Annex-B bytes, SPS/PPS and a keyframe every second. The advancing counter proves the AM8268 dongle is decoding continuously, not showing a still. That unlocked the next builds the same day: v0.7.0 Live Display (clock, photos, camera rendered and encoded on the phone) and v0.8.0 Web Window, where the Inspiron 3668 renders a modern webpage and the S4 Mini is a fullscreen window onto it.",
+        defensePlaybook: ["Frame extracted at 36 seconds into Andrew\u2019s January 1, 2027 video; he called for it in the gallery.", "Published copy cropped to the TV and phone; the log shows only MiraPlug diagnostic lines, no account details, serials, or personal identifiers.", "EXIF and XMP stripped by re-encoding as JPEG; thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the television and S4 Mini. No personal data or device identifiers in the published copy or thumbnail. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek owns the MiraPlug cable and Galaxy S4 Mini, ran and filmed the live v0.6.0 TV test, and called for the gallery. Muse (Meta) extracted and picked the frame, cropped and scrubbed it, and authored this entry."
+    },
 {
         id: "android-vm-checking-for-update",
         title: "Android VM Checking for an Update \u2014 January 1, 2027",
