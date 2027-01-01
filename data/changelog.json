@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T23:17:03+00:00",
-  "sourceHead": "214514e25c12b3638417c785d7209c1f5690e032",
-  "count": 3802,
+  "generatedAt": "2027-01-01T02:17:03+00:00",
+  "sourceHead": "110afd9b68955936ef00e8483b00d492a165176a",
+  "count": 3804,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "110afd9b68955936ef00e8483b00d492a165176a",
+      "date": "2026-12-31T21:15:10-05:00",
+      "subject": "Sky Fireworks v1.0.0 (866c92c) new project entry: AR tap-the-sky fireworks, Aero service #60",
+      "category": "Feature"
+    },
+    {
+      "sha": "7093dbb6f03145a75a45fec6e4a7a80866b9423e",
+      "date": "2026-12-31T18:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "214514e25c12b3638417c785d7209c1f5690e032",
       "date": "2026-12-31T17:55:31-05:00",
