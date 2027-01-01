@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T05:03:00+00:00",
+  "generatedAt": "2027-01-01T02:14:38+00:00",
   "stats": {
-    "totalProjects": 197,
-    "totalNodes": 699,
-    "totalLinks": 1418,
+    "totalProjects": 198,
+    "totalNodes": 700,
+    "totalLinks": 1425,
     "domains": 6,
     "techBridges": 10
   },
@@ -413,6 +413,27 @@
         "flashing"
       ],
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
+    },
+    {
+      "id": "sky-fireworks-title",
+      "name": "Sky Fireworks \u2014 AR Fireworks You Tap Into the Sky",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 December 31, 2026",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "New Year\u2019s Eve idea, built the same evening: real fireworks cost money, so Andrew asked for AR ones instead. Point the phone at the night sky, tap where a burst should go, and a rocket launches from the bottom of the screen and explodes right there over the live camera view \u2014 ...",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #60",
+        "v1.0.0"
+      ],
+      "tasks": [],
+      "url": "projects.html#sky-fireworks-title"
     },
     {
       "id": "antenna-tv-title",
@@ -12301,6 +12322,36 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "sky-fireworks-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "sky-fireworks-title",
+      "target": "tech-alpine",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sky-fireworks-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sky-fireworks-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "sky-fireworks-title",
+      "target": "tech-openrc-daemons",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "antenna-tv-title",
       "type": "domain-project",
       "distance": 65
@@ -13658,6 +13709,12 @@
     {
       "source": "cloud-gaming-fleet-title",
       "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cloud-gaming-fleet-title",
+      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
@@ -17414,6 +17471,12 @@
     {
       "source": "cellradar-directional-hunter-title",
       "target": "tech-docker-containers",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "cellradar-directional-hunter-title",
+      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
