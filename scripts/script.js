@@ -2489,27 +2489,76 @@
 			}
 		}
 
-		async function fetchWeather() {
+		var WEATHER_CACHE_PREFIX = "portfolio_weather_cache_v1:";
+		var WEATHER_CACHE_FRESH_MS = 15 * 60 * 1000;
+		var WEATHER_CACHE_MAX_AGE_MS = 12 * 60 * 60 * 1000;
+		var weatherFetchInFlight = false;
+		var weatherRetryTimer = null;
+		var weatherRetryAttempt = 0;
+
+		function weatherCacheKey(loc, unit) {
+			return WEATHER_CACHE_PREFIX + Number(loc.lat).toFixed(3) + "," + Number(loc.lon).toFixed(3) + ":" + unit;
+		}
+
+		function isWeatherData(data) {
+			return !!(data && data.current && data.daily &&
+				Array.isArray(data.daily.temperature_2m_max) &&
+				Array.isArray(data.daily.temperature_2m_min));
+		}
+
+		function readWeatherCache(key) {
 			try {
-				var tempUnitParam = currentUnit === "F" ? "fahrenheit" : "celsius";
-				var windUnitParam = currentUnit === "F" ? "mph" : "kmh";
-				var precipUnitParam = currentUnit === "F" ? "inch" : "mm";
+				var parsed = JSON.parse(localStorage.getItem(key) || "null");
+				if (!parsed || typeof parsed.savedAt !== "number" || !isWeatherData(parsed.data)) return null;
+				if (Date.now() - parsed.savedAt > WEATHER_CACHE_MAX_AGE_MS) {
+					localStorage.removeItem(key);
+					return null;
+				}
+				return parsed;
+			} catch (e) {
+				return null;
+			}
+		}
 
-				var url = "https://api.open-meteo.com/v1/forecast?latitude=" + currentLoc.lat +
-					"&longitude=" + currentLoc.lon +
-					"&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,is_day" +
-					"&hourly=temperature_2m,precipitation_probability,weather_code,is_day" +
-					"&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
-					"&temperature_unit=" + tempUnitParam +
-					"&wind_speed_unit=" + windUnitParam +
-					"&precipitation_unit=" + precipUnitParam +
-					"&timezone=auto";
+		function writeWeatherCache(key, data) {
+			try {
+				localStorage.setItem(key, JSON.stringify({ savedAt: Date.now(), data: data }));
+			} catch (e) {}
+		}
 
-				var res = await fetch(url);
-				if (!res.ok) return;
-				var data = await res.json();
-				if (!data || !data.current) return;
+		function showWeatherFallback(status) {
+			if (currentTempEl) currentTempEl.textContent = "--\u00B0";
+			if (currentConditionEl) currentConditionEl.textContent = "Weather temporarily unavailable";
+			if (currentFeelsEl) {
+				currentFeelsEl.textContent = status === 429 ?
+					"Open-Meteo is rate-limiting requests \u2014 retrying shortly." :
+					"The forecast service did not answer \u2014 retrying shortly.";
+			}
+			if (currentIconEl) currentIconEl.innerHTML = getWeatherIconSvg("cloudy", 72);
+			if (currentHiLowEl) currentHiLowEl.textContent = "H: --\u00B0 \u2022 L: --\u00B0";
+			if (currentHumidityEl) currentHumidityEl.textContent = "--%";
+			if (currentWindEl) currentWindEl.textContent = "--";
+			if (currentPrecipEl) currentPrecipEl.textContent = "--";
+			if (hourlyTrack) hourlyTrack.textContent = "Hourly forecast unavailable right now.";
+			if (dailyList) dailyList.textContent = "Extended forecast unavailable right now.";
+		}
 
+		function scheduleWeatherRetry(status, retryAfterSeconds) {
+			if (weatherRetryAttempt >= 3 || weatherRetryTimer) return;
+			var delays = status === 429 ? [60, 180, 300] : [30, 90, 240];
+			var delaySeconds = delays[weatherRetryAttempt];
+			if (retryAfterSeconds > 0) {
+				delaySeconds = Math.min(300, Math.max(delaySeconds, retryAfterSeconds));
+			}
+			weatherRetryAttempt += 1;
+			weatherRetryTimer = window.setTimeout(function() {
+				weatherRetryTimer = null;
+				fetchWeather(true, true);
+			}, delaySeconds * 1000);
+		}
+
+		function renderWeather(data, cachedAt) {
+			if (!isWeatherData(data)) return false;
 				var current = data.current;
 				var hourly = data.hourly;
 				var daily = data.daily;
@@ -2518,7 +2567,10 @@
 				var curTemp = Math.round(current.temperature_2m);
 				if (currentTempEl) currentTempEl.textContent = curTemp + "°";
 				var curFeels = Math.round(current.apparent_temperature);
-				if (currentFeelsEl) currentFeelsEl.textContent = "Feels like " + curFeels + "°" + currentUnit;
+				if (currentFeelsEl) {
+					currentFeelsEl.textContent = "Feels like " + curFeels + "°" + currentUnit +
+						(cachedAt ? " \u00B7 cached " + new Date(cachedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "");
+				}
 
 				var weatherInfo = getWeatherInfo(current.weather_code, current.is_day);
 				if (currentConditionEl) currentConditionEl.textContent = weatherInfo.label;
@@ -2603,7 +2655,67 @@
 					}
 					dailyList.innerHTML = dailyHtml;
 				}
-			} catch (e) {}
+			return true;
+		}
+
+		async function fetchWeather(forceRefresh, isRetry) {
+			if (!isRetry) {
+				if (weatherRetryTimer) window.clearTimeout(weatherRetryTimer);
+				weatherRetryTimer = null;
+				weatherRetryAttempt = 0;
+			}
+			if (weatherFetchInFlight) return;
+
+			var requestLoc = currentLoc;
+			var requestUnit = currentUnit;
+			var requestKey = weatherCacheKey(requestLoc, requestUnit);
+			var cached = readWeatherCache(requestKey);
+			var renderedCache = cached ? renderWeather(cached.data, cached.savedAt) : false;
+			if (renderedCache && !forceRefresh && Date.now() - cached.savedAt < WEATHER_CACHE_FRESH_MS) {
+				weatherRetryAttempt = 0;
+				return;
+			}
+
+			weatherFetchInFlight = true;
+			try {
+				var tempUnitParam = requestUnit === "F" ? "fahrenheit" : "celsius";
+				var windUnitParam = requestUnit === "F" ? "mph" : "kmh";
+				var precipUnitParam = requestUnit === "F" ? "inch" : "mm";
+				var url = "https://api.open-meteo.com/v1/forecast?latitude=" + requestLoc.lat +
+					"&longitude=" + requestLoc.lon +
+					"&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,is_day" +
+					"&hourly=temperature_2m,precipitation_probability,weather_code,is_day" +
+					"&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+					"&temperature_unit=" + tempUnitParam +
+					"&wind_speed_unit=" + windUnitParam +
+					"&precipitation_unit=" + precipUnitParam +
+					"&timezone=auto";
+
+				var res = await fetch(url, { cache: "no-store" });
+				if (!res.ok) {
+					if (!renderedCache) showWeatherFallback(res.status);
+					if (res.status === 429 || res.status >= 500) {
+						var retryAfter = parseInt(res.headers.get("Retry-After") || "0", 10);
+						scheduleWeatherRetry(res.status, isNaN(retryAfter) ? 0 : retryAfter);
+					}
+					return;
+				}
+				var data = await res.json();
+				if (!isWeatherData(data)) throw new Error("Incomplete weather response");
+				writeWeatherCache(requestKey, data);
+				weatherRetryAttempt = 0;
+				if (weatherCacheKey(currentLoc, currentUnit) === requestKey) {
+					renderWeather(data, null);
+				}
+			} catch (e) {
+				if (!renderedCache) showWeatherFallback(0);
+				scheduleWeatherRetry(0, 0);
+			} finally {
+				weatherFetchInFlight = false;
+				if (weatherCacheKey(currentLoc, currentUnit) !== requestKey) {
+					fetchWeather();
+				}
+			}
 		}
 
 		// Tab and slide switching
@@ -2801,7 +2913,7 @@
 		updateLocationUI();
 		updateUnitUI();
 		fetchWeather();
-		window.setInterval(fetchWeather, 300000); // 5 min interval
+		window.setInterval(fetchWeather, 900000); // 15 min interval; fresh cache skips the network
 	}
 
 
