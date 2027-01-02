@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 415 Workbench Captures across 6 Curated Categories
+ * - 416 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "room-stacker-v120-unbounded",
+        title: "Room Stacker v1.2.0 \u2014 Furniture Anywhere in the Real Room \u2014 January 1, 2027",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/room-stacker-v120-unbounded.jpg",
+        thumb: "images/gallery/additions-2027-01-01/room-stacker-v120-unbounded-thumb.jpg",
+        downloadFilename: "room-stacker-v120-unbounded-2027-01-01.jpg",
+        tags: ["Room Stacker", "AR", "3D", "Physics", "Aero", "NUC"],
+        summary: "January 1, 2027: Andrew\u2019s phone screenshot of Room Stacker in his living room \u2014 a virtual sofa, table, box, and chair stacked over the real carpet in front of the TV, with the catalog carousel below. He liked the AR but asked why drops were limited to the bounded virtual plane, and flagged the upper-left hint and the selected-chair stats box overlaying the Awake button; v1.2.0 (commit f984788) made drops land anywhere the camera ray hits the real floor and removed both overlays.",
+        sandboxObservation: "The gold 14x14 ft grid still bounds the play area in this capture, the Chair stats card covers the Awake sun at upper right, and the tap-floor hint sits at upper left \u2014 the three things Andrew flagged. The carousel already shows every piece\u2019s size, making the stats card redundant.",
+        technicalBreakdown: "Room Stacker is Aero service #66 on the NUC. Catalog pieces carry real-world sizes; gravity, support fraction, and tipping decide whether a stack stays or topples. v1.2.0 casts each tap as a camera ray onto an unbounded floor plane with perspective scaling, keeps the 1 ft grid as an optional distance-faded reference with no boundary, and removes the hint and stats overlays.",
+        defensePlaybook: ["Andrew\u2019s January 1, 2027 phone screenshot; he called for it in the gallery.", "Published copy cropped to trim the iOS status bar and Aero navigation; EXIF stripped by re-encoding as JPEG.", "Thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Room Stacker page. No personal data or identifiers readable. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek tested Room Stacker in his living room, flagged the bounded plane and overlays, and called for the gallery. Muse (Meta) built Room Stacker, shipped the unbounded floor in v1.2.0, scrubbed the screenshot, and authored this entry."
+    },
 {
         id: "fleet-status-v122-loaded",
         title: "Fleet Status v1.2.2 \u2014 8 of 8 Online, Centered \u2014 January 1, 2027",

@@ -122,7 +122,7 @@
 
 <section class="project-entry" aria-labelledby="room-stacker-title">
 <h2 id="room-stacker-title">Room Stacker &mdash; Virtual Furniture That Obeys Gravity</h2>
-<p class="project-status"><span class="status-badge project-completed">Completed &middot; January 1, 2027</span> <span>Self-Hosted Web App &middot; NUC &middot; Tailscale &middot; Aero Service #66 &middot; v1.0.0</span></p>
+<p class="project-status"><span class="status-badge project-completed">Completed &middot; January 1, 2027</span> <span>Self-Hosted Web App &middot; NUC &middot; Tailscale &middot; Aero Service #66 &middot; v1.2.0</span></p>
 <div class="project-architecture" aria-label="Room Stacker architecture"><span>Camera / room photo</span><span aria-hidden="true">&rarr;</span><span>True-size catalog + product import</span><span aria-hidden="true">&rarr;</span><span>Gravity, support, tipping</span></div>
 <p>Andrew wanted to fill a real room with virtual stuff &mdash; place objects on top of real furniture, then stack more virtual objects on those, with everything behaving like it would in real life. Room Stacker is that room, built the same evening he asked.</p>
 <h3 id="room-stacker-v1-0-0-commit-e828980-jan-1-2027">Room Stacker v1.0.0 commit e828980 (January 1, 2027)</h3>
@@ -130,6 +130,8 @@
 <p><em>Credit:</em> Andrew Van Ek specified the room placer and the stacking physics; Muse (Meta) implemented, verified, and documented it.</p>
 <h3 id="room-stacker-v1-1-0-commit-20f4162-jan-1-2027">Room Stacker v1.1.0 commit 20f4162 (January 1, 2027)</h3>
 <p>Andrew asked for simpler and AR by default, so v1.1.0 commit <code>20f4162</code> starts the live camera on open (the first tap retries if the browser wants a gesture first), keeps the painted room only as the fallback when no camera is available, and moves the secondary controls &mdash; camera/photo/painted room, product import, drop test, clear, save picture &mdash; behind a More button. Rotate, Duplicate and Delete stay on the main row under the catalog. Verified: tests pass, live health v1.1.0, phone-width layout screenshot.</p>
+<h3 id="room-stacker-v1-2-0-commit-f984788-jan-1-2027">Room Stacker v1.2.0 commit f984788 (January 1, 2027)</h3>
+<p>Andrew liked the AR but asked why he could only drop furniture on the bounded virtual plane instead of anywhere in the real room, and flagged the upper-left hint plus the selected-item stats box awkwardly overlaying the Awake button. v1.2.0 commit <code>f984788</code> removes the bounded 14&times;14 ft gold plane: a tap now casts a camera ray through that screen point onto an unbounded floor plane, so pieces can land by the far wall, in corners, or at his feet, with dragging and the stacking physics using the same unbounded coordinates and mild perspective scaling far versus near. The grid is off by default; More &rarr; Grid turns on a distance-faded 1 ft grid with no boundary when a scale reference helps. The hint and stats overlay are gone, so nothing covers Awake and the catalog carousel remains the size display. His screenshot is <a href="gallery.html#room-stacker-v120-unbounded">gallery item 416</a>, cropped and EXIF-stripped. Verified: project tests pass including a new unbounded-ray/no-overlays test, ray projection round-trips for near and far floor points, live health v1.2.0, phone-size screenshot with no hint, stats card, or default grid. Andrew dropping furniture by the far wall is the live test.</p>
 <ul class="chips"><li>Room Stacker</li><li>3D</li><li>Physics</li><li>AR</li><li>NUC</li><li>Completed Project</li></ul>
 </section>
 
