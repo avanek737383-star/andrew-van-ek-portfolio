@@ -1,11 +1,23 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T22:17:03+00:00",
-  "sourceHead": "516ab4af32bb237b0eee20b6e0cb548a997d3438",
-  "count": 3858,
+  "generatedAt": "2027-01-02T00:17:04+00:00",
+  "sourceHead": "62a27f457d787f9fa36be5fe7733c0ef8f6321b8",
+  "count": 3860,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "62a27f457d787f9fa36be5fe7733c0ef8f6321b8",
+      "date": "2027-01-01T18:59:07-05:00",
+      "subject": "Jukebox v1.3.17 follow-up: Glee Cast moved PVIII - S to GGP (e2279c8)",
+      "category": "Feature"
+    },
+    {
+      "sha": "9138e5cc1dc875dd6bccc0a64fa0c3ebc5ab8167",
+      "date": "2027-01-01T17:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "516ab4af32bb237b0eee20b6e0cb548a997d3438",
       "date": "2027-01-01T16:40:33-05:00",
