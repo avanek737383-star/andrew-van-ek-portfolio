@@ -10877,10 +10877,13 @@ Windows XP &mdash; receiver agent: listen, receive, save</code></pre>
 
 <section class="project-entry" aria-labelledby="xp-remote-title">
 <h2 id="xp-remote-title">Windows XP Remote Administration</h2>
-<p class="project-status"><span class="status-badge project-completed">RDP &amp; Audio Troubleshooting Completed</span> <span class="status-badge project-in-progress">SSH In Progress</span></p>
+<p class="project-status"><span class="status-badge project-completed">RDP &amp; Audio Troubleshooting Completed</span> <span class="status-badge project-cancelled">SSH Cancelled</span></p>
 <p>I established Remote Desktop access from my Mac to a Windows XP computer. I used Nmap and Netcat to check network connectivity and service ports, worked through Windows Firewall settings, and verified that the Remote Desktop service was available before connecting.</p>
 <p>After connecting, music played through my Mac instead of the speakers attached to the XP computer. I traced this to Remote Desktop audio redirection and changed the client’s audio setting to play sound on the remote PC. That kept playback on the XP computer’s own speakers.</p>
 <p>I also installed freeSSHd and verified that it was listening on TCP port 22. Remote SSH connection attempts were still blocked or filtered in my last tests, so command-line access through SSH remains unfinished.</p>
+<h3 id="xp-remote-ssh-cancelled-20270101">Follow-up: SSH Cancelled (January 1, 2027)</h3>
+<p>Andrew directed that the SSH portion be closed as Cancelled rather than left In Progress. The completed RDP and audio troubleshooting record above stands; SSH access to the XP machine is no longer an open follow-up.</p>
+<p class="credit"><strong>Credit for this follow-up:</strong> Andrew Van Ek made the status call. <strong>Muse</strong> updated the badge and this note.</p>
 </section>
 
 <section class="project-entry" aria-labelledby="remote-wake-title">
