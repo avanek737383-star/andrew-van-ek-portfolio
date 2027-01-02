@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 413 Workbench Captures across 6 Curated Categories
+ * - 415 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,44 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "fleet-status-v122-loaded",
+        title: "Fleet Status v1.2.2 \u2014 8 of 8 Online, Centered \u2014 January 1, 2027",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/fleet-status-v122-loaded.jpg",
+        thumb: "images/gallery/additions-2027-01-01/fleet-status-v122-loaded-thumb.jpg",
+        downloadFilename: "fleet-status-v122-loaded-2027-01-01.jpg",
+        tags: ["Fleet Status", "Aero", "NUC", "Tailscale", "Reboot", "Monitoring"],
+        summary: "January 1, 2027: Andrew\u2019s phone screenshot of Fleet Status loaded \u2014 8 of 8 online, the NUC card with its service tags and the greyed Reboot blocked \u2014 never button, Dan PC below it at 9d 22h up. This is the screenshot he sent flagging the messy left alignment, which v1.2.2 (commit 4b3b614) then centered: header on the Awake row, centered tags, consistent card widths, and a real FREEHPGAMER uptime instead of a dash.",
+        sandboxObservation: "The summary pill reads 8 of 8 online beside the checked time, with Refresh dropped to its own row and the Awake sun floating right \u2014 the misalignment Andrew flagged. The NUC card explains why it can never reboot from here: the diskless Inspiron 3668 PXE-boots from it.",
+        technicalBreakdown: "Fleet Status is Aero service #63 on the NUC. Online state comes from Tailscale plus SSH probes; reboot buttons double-confirm and log every attempt, while the Inspiron 3668 and the NUC it PXE-boots from are hard-blocked server-side. The v1.2.2 pass centered the header, tags, and schedule button, and fixed FREEHPGAMER\u2019s missing uptime by reading the Windows tick count its SSH account is allowed to see.",
+        defensePlaybook: ["Andrew\u2019s January 1, 2027 phone screenshot; he called for it in the gallery.", "Published copy cropped to trim the status bar and Aero navigation; EXIF stripped by re-encoding as JPEG.", "Thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Fleet Status page. No personal data or identifiers readable. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek caught the alignment problems on his phone and called for the gallery. Muse (Meta) built Fleet Status, fixed the alignment and uptime in v1.2.2, scrubbed the screenshot, and authored this entry."
+    },
+{
+        id: "fleet-status-v122-loading",
+        title: "Fleet Status v1.2.2 \u2014 Checking Fleet, Sunday Reboot Panel \u2014 January 1, 2027",
+        category: "homelab",
+        categoryLabel: "Homelab, Cloud & Linux Fleet",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/fleet-status-v122-loading.jpg",
+        thumb: "images/gallery/additions-2027-01-01/fleet-status-v122-loading-thumb.jpg",
+        downloadFilename: "fleet-status-v122-loading-2027-01-01.jpg",
+        tags: ["Fleet Status", "Sunday 3 AM Fleet Reboot", "Aero", "NUC", "Scheduling"],
+        summary: "January 1, 2027: Andrew\u2019s phone screenshot of Fleet Status while it was still checking the fleet \u2014 the Sunday 3 AM Fleet Reboot panel and empty reboot log below the Checking fleet pill. He flagged that everything sat left-aligned and out of line with the Awake button; v1.2.2 (commit 4b3b614) replaced this with a centered checking card and centered panels, and made Turn schedule off span the full portrait width.",
+        sandboxObservation: "The Checking fleet pill and Refresh sit left of the Awake sun, and the Sunday 3 AM Fleet Reboot text names the proven machines and the hard exclusions: never the Inspiron 3668, the NUC it PXE-boots from, or the MacBook Air, with FREEHPGAMER skipped while a VM or GPU job is active.",
+        technicalBreakdown: "The Sunday 3 AM Fleet Reboot is NUC cron for the five proven machines only, toggleable from Fleet Status with confirmation; the exclusions are hard-coded so no config edit can add the Inspiron, NUC, or MacBook Air. Every scheduled decision lands in the reboot log shown here, still empty on the first evening.",
+        defensePlaybook: ["Andrew\u2019s January 1, 2027 phone screenshot; he called for it in the gallery.", "Published copy cropped to trim the status bar and Aero navigation; EXIF stripped by re-encoding as JPEG.", "Thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the Fleet Status page. No personal data or identifiers readable. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek caught the loading-state alignment on his phone and called for the gallery. Muse (Meta) built Fleet Status and the Sunday reboot schedule, fixed the alignment in v1.2.2, scrubbed the screenshot, and authored this entry."
+    },
 {
         id: "miraplug-v100-log-only",
         title: "MiraPlug v1.0.0 \u2014 The Phone App Becomes Just a Log \u2014 January 1, 2027",
