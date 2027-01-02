@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T00:22:08+00:00",
+  "generatedAt": "2027-01-02T03:16:08+00:00",
   "stats": {
-    "totalProjects": 202,
-    "totalNodes": 704,
-    "totalLinks": 1438,
+    "totalProjects": 206,
+    "totalNodes": 708,
+    "totalLinks": 1449,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,6 +415,67 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
+      "id": "local-agent-title",
+      "name": "Local Agent \u2014 A Full Agent That Never Leaves the House",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress \u00b7 January 1, 2027",
+      "date": "Started January 1, 2027",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "The goal is a full agent \u2014 not just a chatbot that answers, but something that can plan a task, use tools, check its own work, and report back \u2014 running 100% locally on Andrew\u2019s own hardware, with no cloud model in the loop. Like hiring help who works in the house instead of p...",
+      "tech": [
+        "Research & Benchmarking",
+        "100% Local",
+        "Not Built Yet"
+      ],
+      "tasks": [],
+      "url": "projects.html#local-agent-title"
+    },
+    {
+      "id": "andrew-voice-clone-training-title",
+      "name": "Andrew Voice Clone Training \u2014 Teaching XTTS to Sound Like Me",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress \u00b7 January 1, 2027",
+      "date": "Updated January 1, 2027",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "This project is about cloning Andrew\u2019s own voice locally with XTTS. The scaffold that exists today is zero-shot: hand the model a short reference recording and it imitates from that alone, like a good impressionist who has only heard you say a few sentences. That gets surprisi...",
+      "tech": [
+        "XTTS",
+        "Zero-Shot Scaffold",
+        "Private"
+      ],
+      "tasks": [],
+      "url": "projects.html#andrew-voice-clone-training-title"
+    },
+    {
+      "id": "andrew-photograph-lora-training-title",
+      "name": "Andrew Photograph LoRA Training \u2014 Learning My Face Without Publishing It",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "in-progress",
+      "statusLabel": "In Progress \u00b7 January 1, 2027",
+      "date": "Updated January 1, 2027",
+      "val": 16,
+      "color": "#f59e0b",
+      "summary": "A LoRA is a small add-on trained on top of an image model \u2014 like handing a portrait painter a folder of reference photos until \u201ca man with glasses\u201d starts meaning one specific person. This project trains that add-on on photographs of Andrew, for image and video generation, ent...",
+      "tech": [
+        "Image & Video",
+        "Dataset of 28 Photographs",
+        "Checkpoint 1500",
+        "Private"
+      ],
+      "tasks": [],
+      "url": "projects.html#andrew-photograph-lora-training-title"
+    },
+    {
       "id": "ar-measure-title",
       "name": "AR Measure \u2014 Tap Two Points, Get the Distance",
       "type": "project",
@@ -430,10 +491,31 @@
         "NUC",
         "Tailscale",
         "Aero Service #65",
-        "v1.0.0"
+        "v1.3.0"
       ],
       "tasks": [],
       "url": "projects.html#ar-measure-title"
+    },
+    {
+      "id": "room-stacker-title",
+      "name": "Room Stacker \u2014 Virtual Furniture That Obeys Gravity",
+      "type": "project",
+      "domain": "ai-agents",
+      "domainName": "AI & Agentic Systems",
+      "status": "completed",
+      "statusLabel": "Completed \u00b7 January 1, 2027",
+      "date": "",
+      "val": 16,
+      "color": "#c084fc",
+      "summary": "Andrew wanted to fill a real room with virtual stuff \u2014 place objects on top of real furniture, then stack more virtual objects on those, with everything behaving like it would in real life. Room Stacker is that room, built the same evening he asked.",
+      "tech": [
+        "NUC",
+        "Tailscale",
+        "Aero Service #66",
+        "v1.2.0"
+      ],
+      "tasks": [],
+      "url": "projects.html#room-stacker-title"
     },
     {
       "id": "fleet-status-title",
@@ -451,7 +533,7 @@
         "NUC",
         "Tailscale",
         "Aero Service #63",
-        "v1.2.0"
+        "v1.2.2"
       ],
       "tasks": [],
       "url": "projects.html#fleet-status-title"
@@ -12404,12 +12486,72 @@
   "links": [
     {
       "source": "domain-ai-agents",
+      "target": "local-agent-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "andrew-voice-clone-training-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "andrew-photograph-lora-training-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "andrew-photograph-lora-training-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
       "target": "ar-measure-title",
       "type": "domain-project",
       "distance": 65
     },
     {
       "source": "ar-measure-title",
+      "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ar-measure-title",
+      "target": "tech-python-fastapi",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ar-measure-title",
+      "target": "tech-threejs-webgl",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ar-measure-title",
+      "target": "tech-apple-metal",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "ar-measure-title",
+      "target": "tech-forensics-reversing",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "domain-ai-agents",
+      "target": "room-stacker-title",
+      "type": "domain-project",
+      "distance": 65
+    },
+    {
+      "source": "room-stacker-title",
       "target": "tech-tailscale",
       "type": "project-tech",
       "distance": 85
@@ -12423,6 +12565,12 @@
     {
       "source": "fleet-status-title",
       "target": "tech-tailscale",
+      "type": "project-tech",
+      "distance": 85
+    },
+    {
+      "source": "fleet-status-title",
+      "target": "tech-python-fastapi",
       "type": "project-tech",
       "distance": 85
     },

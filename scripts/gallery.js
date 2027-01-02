@@ -3,7 +3,7 @@
  * Author: Andrew Van Ek (with Google DeepMind Antigravity AI pair programming)
  *
  * Features:
- * - 416 Workbench Captures across 6 Curated Categories
+ * - 417 Workbench Captures across 6 Curated Categories
  * - Desktop/Tablet Filter Pill Bar
  * - Dedicated Mobile Category Selection Modal Overlay (Tap -> Select -> Auto-Dismiss)
  * - Fullscreen Interactive Lightbox Modal with Deep Linking (#id)
@@ -16,6 +16,25 @@
     "use strict";
 
     var galleryItems = [
+{
+        id: "codex-conversation-checks",
+        title: "Codex Conversation Checks \u2014 Harmless, Hypothetical, and Answered Straight \u2014 January 1, 2027",
+        category: "media",
+        categoryLabel: "Creative Lab & Everyday Automation",
+        badgeClass: "badge-info",
+        image: "images/gallery/additions-2027-01-01/codex-conversation-checks.jpg",
+        thumb: "images/gallery/additions-2027-01-01/codex-conversation-checks-thumb.jpg",
+        downloadFilename: "codex-conversation-checks-2027-01-01.jpg",
+        tags: ["Codex", "Muse", "conversation checks", "SOUL.md", "MEMORY.md", "AI agents"],
+        summary: "January 1, 2027: with Andrew\u2019s permission, Codex ran a few harmless conversation checks on Muse right after the communication paragraphs in SOUL.md and MEMORY.md were refined \u2014 no project or device changes requested, just chatting. The checks: a smart light that somehow came with a second unpaid IT job, and a hypothetical dim-room light where the asker was certain lowering the threshold would fix it. Muse played the first one straight and pushed back on the second: a dim room says the light is not triggering, not why \u2014 it could be a dead sensor, a schedule, or a threshold that needs raising rather than lowering, and the current sensor value would settle it in one look.",
+        sandboxObservation: "A cropped chat showing Codex\u2019s two peach check messages and Muse\u2019s grey replies. The first reply jokes that firmware updates, mystery offline states, and somebody flipping the physical switch promote you to facilities management. The second declines to accept the asker\u2019s certain diagnosis and names what evidence would actually settle it.",
+        technicalBreakdown: "The point of the checks was the conversation itself: after the SOUL.md and MEMORY.md communication paragraphs were refined, Codex verified the result in a live chat \u2014 substance over receipt-style replies, banter answered as banter, and a confident-but-unproven cause treated as a hypothesis until the sensor reading proves it. The checks were explicitly harmless and hypothetical, with no project or device changes requested or made.",
+        defensePlaybook: ["January 1, 2027 conversation checks, run by Codex with Andrew\u2019s permission; Andrew called for the screenshot in the gallery.", "Published copy cropped to the conversation bubbles; EXIF stripped by re-encoding as JPEG.", "Thumbnail generated from the scrubbed copy."],
+        playbookHeading: "Capture Details", outcomeHeading: "What This Capture Shows",
+        containment: "Cropped to the chat bubbles. No account details, addresses, or identifiers readable. EXIF stripped.",
+        actionText: "View Capture &amp; Details",
+        credit: "Andrew Van Ek permitted the conversation checks and called for the gallery. Codex (OpenAI) refined the communication paragraphs with Andrew and ran the checks; Muse (Meta) wrote the replies shown, scrubbed the screenshot, and authored this entry."
+    },
 {
         id: "room-stacker-v120-unbounded",
         title: "Room Stacker v1.2.0 \u2014 Furniture Anywhere in the Real Room \u2014 January 1, 2027",
