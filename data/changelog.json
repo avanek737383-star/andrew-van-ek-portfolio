@@ -1,11 +1,41 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T01:17:03+00:00",
-  "sourceHead": "00c2522bc639416839dad5cb07b279340d8def14",
-  "count": 3877,
+  "generatedAt": "2027-01-02T03:17:03+00:00",
+  "sourceHead": "b54f75da84a0da52983b2306478ce36ef8ddd5dc",
+  "count": 3882,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "b54f75da84a0da52983b2306478ce36ef8ddd5dc",
+      "date": "2027-01-01T22:16:35-05:00",
+      "subject": "Local Agent, Voice Clone, Photograph LoRA In Progress + gallery 417, maintenance 984",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "beb49e13028f3fea8adf697f0f651671dce0bd07",
+      "date": "2027-01-01T22:07:42-05:00",
+      "subject": "Bluefruit dim-gaming pulse follow-up (293206a0)",
+      "category": "Feature"
+    },
+    {
+      "sha": "293206a057c1a0bf33eb98354fa50f38a0c83d1e",
+      "date": "2027-01-01T22:07:07-05:00",
+      "subject": "Bluefruit: dim-gaming pulse below the auto-brightness latch",
+      "category": "Feature"
+    },
+    {
+      "sha": "5f3145fd3389f92a13a49124e23ae595cd3452e3",
+      "date": "2027-01-01T21:21:48-05:00",
+      "subject": "Room Stacker v1.2.0 follow-up (f984788) + gallery 416, maintenance 983",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "44528cdbe11381b7578c7c99cb0ef745f5a98feb",
+      "date": "2027-01-01T20:17:03-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "00c2522bc639416839dad5cb07b279340d8def14",
       "date": "2027-01-01T20:11:42-05:00",
