@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T00:22:08+00:00",
+  "generatedAt": "2027-01-01T16:35:06+00:00",
   "stats": {
-    "totalProjects": 202,
-    "totalNodes": 704,
-    "totalLinks": 1438,
+    "totalProjects": 198,
+    "totalNodes": 700,
+    "totalLinks": 1425,
     "domains": 6,
     "techBridges": 10
   },
@@ -415,88 +415,6 @@
       "summary": "Binary protocol extraction, diagnostic mode firmware manipulation, and non-destructive storage recovery."
     },
     {
-      "id": "ar-measure-title",
-      "name": "AR Measure \u2014 Tap Two Points, Get the Distance",
-      "type": "project",
-      "domain": "ai-agents",
-      "domainName": "AI & Agentic Systems",
-      "status": "completed",
-      "statusLabel": "Completed \u00b7 January 1, 2027",
-      "date": "",
-      "val": 16,
-      "color": "#c084fc",
-      "summary": "Andrew wanted the iPhone Measure app experience as his own Aero service: tap a spot in the camera view, tap another spot, and the distance shows up right there \u2014 with points that stay virtually where he placed them as he moves the phone, and as many measurements at once as he ...",
-      "tech": [
-        "NUC",
-        "Tailscale",
-        "Aero Service #65",
-        "v1.0.0"
-      ],
-      "tasks": [],
-      "url": "projects.html#ar-measure-title"
-    },
-    {
-      "id": "fleet-status-title",
-      "name": "Fleet Status \u2014 Every Machine, One Screen, Safe Reboot Buttons",
-      "type": "project",
-      "domain": "ai-agents",
-      "domainName": "AI & Agentic Systems",
-      "status": "completed",
-      "statusLabel": "Completed \u00b7 January 1, 2027",
-      "date": "",
-      "val": 16,
-      "color": "#c084fc",
-      "summary": "Andrew wanted one place to see whether every fleet machine is online, when it was last seen, what it runs, and a reboot button for each \u2014 with the dangerous ones impossible to press. Fleet Status is that screen, built the same evening he asked.",
-      "tech": [
-        "NUC",
-        "Tailscale",
-        "Aero Service #63",
-        "v1.2.0"
-      ],
-      "tasks": [],
-      "url": "projects.html#fleet-status-title"
-    },
-    {
-      "id": "fleet-updater-title",
-      "name": "Fleet Updater \u2014 Check vs Apply, With an Honest Log",
-      "type": "project",
-      "domain": "ai-agents",
-      "domainName": "AI & Agentic Systems",
-      "status": "completed",
-      "statusLabel": "Completed \u00b7 January 1, 2027",
-      "date": "",
-      "val": 16,
-      "color": "#c084fc",
-      "summary": "The Mac and Windows updater shortcuts already existed; the Linux fleet had no equivalent. Fleet Updater puts the whole fleet in one place with explicit logging for what updated, what was already current, what failed, and what was skipped and why.",
-      "tech": [
-        "NUC",
-        "Tailscale",
-        "Aero Service #64",
-        "v1.0.2"
-      ],
-      "tasks": [],
-      "url": "projects.html#fleet-updater-title"
-    },
-    {
-      "id": "sunday-reboot-title",
-      "name": "Sunday 3 AM Fleet Reboot \u2014 Proven Machines Only",
-      "type": "project",
-      "domain": "homelab-infra",
-      "domainName": "Homelab & Networking",
-      "status": "completed",
-      "statusLabel": "Completed \u00b7 January 1, 2027",
-      "date": "",
-      "val": 16,
-      "color": "#38bdf8",
-      "summary": "Andrew asked for a weekly 3 AM Sunday reboot for the fleet \u2014 everything except the Inspiron. The schedule that shipped is narrower on purpose: only machines already proven to come back cleanly, with the exclusions enforced in code.",
-      "tech": [
-        "NUC cron",
-        "Fleet Status v1.2.0"
-      ],
-      "tasks": [],
-      "url": "projects.html#sunday-reboot-title"
-    },
-    {
       "id": "sky-fireworks-title",
       "name": "Sky Fireworks \u2014 AR Fireworks You Tap Into the Sky",
       "type": "project",
@@ -512,7 +430,7 @@
         "NUC",
         "Tailscale",
         "Aero Service #60",
-        "v1.1.0"
+        "v1.0.1"
       ],
       "tasks": [],
       "url": "projects.html#sky-fireworks-title"
@@ -12404,66 +12322,6 @@
   "links": [
     {
       "source": "domain-ai-agents",
-      "target": "ar-measure-title",
-      "type": "domain-project",
-      "distance": 65
-    },
-    {
-      "source": "ar-measure-title",
-      "target": "tech-tailscale",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "domain-ai-agents",
-      "target": "fleet-status-title",
-      "type": "domain-project",
-      "distance": 65
-    },
-    {
-      "source": "fleet-status-title",
-      "target": "tech-tailscale",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "fleet-status-title",
-      "target": "tech-apple-metal",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "domain-ai-agents",
-      "target": "fleet-updater-title",
-      "type": "domain-project",
-      "distance": 65
-    },
-    {
-      "source": "fleet-updater-title",
-      "target": "tech-tailscale",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "fleet-updater-title",
-      "target": "tech-apple-metal",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "fleet-updater-title",
-      "target": "tech-forensics-reversing",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "domain-homelab-infra",
-      "target": "sunday-reboot-title",
-      "type": "domain-project",
-      "distance": 65
-    },
-    {
-      "source": "domain-ai-agents",
       "target": "sky-fireworks-title",
       "type": "domain-project",
       "distance": 65
@@ -12698,19 +12556,7 @@
     },
     {
       "source": "miraplug-custom-sender-title",
-      "target": "tech-tailscale",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "miraplug-custom-sender-title",
       "target": "tech-python-fastapi",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "miraplug-custom-sender-title",
-      "target": "tech-apple-metal",
       "type": "project-tech",
       "distance": 85
     },
@@ -15627,12 +15473,6 @@
     {
       "source": "vanek-1-5b-title",
       "target": "tech-python-fastapi",
-      "type": "project-tech",
-      "distance": 85
-    },
-    {
-      "source": "vanek-1-5b-title",
-      "target": "tech-threejs-webgl",
       "type": "project-tech",
       "distance": 85
     },
