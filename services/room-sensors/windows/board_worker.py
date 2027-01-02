@@ -81,7 +81,9 @@ cached_level = 0
 pixels_off = False
 # Auto-brightness controller state (see update_brightness_state).
 brightness_state = {'smoothed': None, 'latch_on': False,
-                    'target': 0.0, 'factor': 0.0, 'effective': 0.0}
+                    'target': 0.0, 'factor': 0.0, 'effective': 0.0,
+                    'dim_on': False, 'dim_timer': 0.0, 'dim_age': 0.0,
+                    'blank_timer': 0.0, 'pulse_phase': 0.0}
 
 cp.pixels.brightness = current_brightness
 for i in range(10):
@@ -130,6 +132,20 @@ def update_brightness_state(state, raw_level, switch_on,
     mode; the latch and compensation apply before inversion, which
     is what steadies that mode too. Returns the target brightness
     and records the accepted factor/effective level in `state`.
+
+    January 1, 2027 dim-gaming pulse: downstairs with Austin gaming
+    and the lights on, the sensor read only 0-1 counts (10:02 PM
+    live sample: level 1, ring 0%) -- real occupied-room light, but
+    far below the >6 latch, so the ring sat dark. True 4 AM
+    darkness reads a sustained 0. A sustained smoothed level of
+    0.65+ for 10 s (mostly 1s with occasional 0s) now enters a
+    gentle breathing pulse (3-12% brightness, ~4.5 s period)
+    instead of nothing. Because the ring's own light can feed the
+    sensor at these counts, every 10 minutes the pulse blanks for
+    3 s and re-measures true ambient: below 0.35 it exits (real
+    darkness), otherwise it resumes. It also exits after 30 s of
+    sustained near-zero, and brighter rooms hand over to the
+    normal latch/curve above.
     """
     if state['smoothed'] is None:
         state['smoothed'] = float(raw_level)
@@ -154,6 +170,59 @@ def update_brightness_state(state, raw_level, switch_on,
         factor = math.pow(norm, 0.75)
     else:
         factor = 0.0
+
+    # Dim-gaming pulse (direct mode only; see docstring). Timers use
+    # the clamped sample dt so a stalled loop cannot fast-forward.
+    dt = min(max(dt_sample, 0.0), 0.5)
+    dim_target = None
+    if not switch_on or state['latch_on']:
+        state['dim_on'] = False
+        state['dim_timer'] = 0.0
+        state['blank_timer'] = 0.0
+    elif not state['dim_on']:
+        if state['smoothed'] >= 0.65:
+            state['dim_timer'] += dt
+            if state['dim_timer'] >= 10.0:
+                state['dim_on'] = True
+                state['dim_timer'] = 0.0
+                state['dim_age'] = 0.0
+                state['blank_timer'] = 0.0
+        else:
+            state['dim_timer'] = 0.0
+    if state['dim_on']:
+        state['pulse_phase'] += dt
+        if state['blank_timer'] > 0.0:
+            # Periodic true-ambient re-check with the ring blanked.
+            state['blank_timer'] -= dt
+            dim_target = 0.0
+            if state['blank_timer'] <= 0.0:
+                if state['smoothed'] < 0.35:
+                    state['dim_on'] = False
+                    state['dim_timer'] = 0.0
+                else:
+                    state['dim_age'] = 0.0
+        elif state['smoothed'] <= 0.1:
+            state['dim_timer'] += dt
+            dim_target = 0.0
+            if state['dim_timer'] >= 30.0:
+                state['dim_on'] = False
+                state['dim_timer'] = 0.0
+        else:
+            state['dim_timer'] = 0.0
+            state['dim_age'] += dt
+            if state['dim_age'] >= 600.0:
+                state['blank_timer'] = 3.0
+                dim_target = 0.0
+            else:
+                dim_target = 0.075 + 0.045 * math.sin(
+                    2.0 * math.pi * state['pulse_phase'] / 4.5)
+
+    if dim_target is not None:
+        # Pulse/blank targets bypass the deadband: the breathing
+        # itself is the point, and blanking must actually blank.
+        state['target'] = dim_target
+        state['factor'] = dim_target
+        return state['target']
 
     if not switch_on:
         factor = 1.0 - factor
