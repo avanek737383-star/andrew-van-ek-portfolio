@@ -1,11 +1,113 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T00:17:04+00:00",
-  "sourceHead": "62a27f457d787f9fa36be5fe7733c0ef8f6321b8",
-  "count": 3860,
+  "generatedAt": "2027-01-02T01:17:03+00:00",
+  "sourceHead": "00c2522bc639416839dad5cb07b279340d8def14",
+  "count": 3877,
   "releaseLabel": "v2.6.446",
   "scope": "All Git commits reachable from sourceHead. This is a generated snapshot; a later metadata-only commit may follow it. Author dates are not deployment dates.",
   "commits": [
+    {
+      "sha": "00c2522bc639416839dad5cb07b279340d8def14",
+      "date": "2027-01-01T20:11:42-05:00",
+      "subject": "VanEk Maps v1.5.4 follow-up: inspect while guiding, 8s snap-back (dabdb6a)",
+      "category": "Feature"
+    },
+    {
+      "sha": "5ed9fa4f95f87ed857d57c3abe810a3ed660733b",
+      "date": "2027-01-01T20:08:25-05:00",
+      "subject": "Modern Android v1.0.17 follow-up: reconnect/back/monotonic percent, auto-launch every entry (a615b29)",
+      "category": "Feature"
+    },
+    {
+      "sha": "8a9fbfcf7b4fd9cc1fda144da55e4a24727e8677",
+      "date": "2027-01-01T20:07:53-05:00",
+      "subject": "Restore Aero v1.1.85 follow-up clobbered by AR Measure rebase (2165796)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b11d481dc5e2386ec2505efd3adc6d5cf9bf5a9d",
+      "date": "2027-01-01T20:07:20-05:00",
+      "subject": "AR Measure v1.3.0 follow-up: black-camera restart, one-tap New, visual anchors, calibration gate (ce65cf3)",
+      "category": "Feature"
+    },
+    {
+      "sha": "4c76dd644641ebf452ae9dd5002cd7e5c55a1d70",
+      "date": "2027-01-01T20:06:45-05:00",
+      "subject": "Aero v1.1.85 follow-up: pull-down search from top of phone home (2165796)",
+      "category": "Feature"
+    },
+    {
+      "sha": "dabdbecaec9396699a19c1e518db230369a2c0db",
+      "date": "2027-01-01T19:57:38-05:00",
+      "subject": "AR Measure v1.2.0 follow-up: scale/calibration/state overhaul (d4f6543)",
+      "category": "Feature"
+    },
+    {
+      "sha": "3018e4495ecb972678c54ad878eb3f083ad27f34",
+      "date": "2027-01-01T19:50:26-05:00",
+      "subject": "Restore parallel XP SSH Cancelled update clobbered by search-index rebase",
+      "category": "Feature"
+    },
+    {
+      "sha": "3ae474aaca7f464d315c236db342d8355aef4af7",
+      "date": "2027-01-01T19:49:55-05:00",
+      "subject": "Modern Android v1.0.16 follow-up: autolaunch probe, fast resume, black-frame curtain (61a9614)",
+      "category": "Feature"
+    },
+    {
+      "sha": "a223467191f878a1e9ed4c8561410936fb35575c",
+      "date": "2027-01-01T19:49:25-05:00",
+      "subject": "Windows XP Remote Administration: SSH Cancelled, maintenance 982",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "318c78bf083d4aa26da7314c6cb0849a107270e8",
+      "date": "2027-01-01T19:45:44-05:00",
+      "subject": "Fleet Status v1.2.2 follow-up (4b3b614) + gallery 414/415, maintenance 981",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "1a9a7f360334a11612c2c43d416acb03be6e81d1",
+      "date": "2027-01-01T19:37:56-05:00",
+      "subject": "AR Measure v1.1.0 + Room Stacker v1.1.0 follow-ups (8fc8884, 20f4162)",
+      "category": "Feature"
+    },
+    {
+      "sha": "e707ab85af004a5bbb4f04d3240928363e9642c5",
+      "date": "2027-01-01T19:34:12-05:00",
+      "subject": "Modern Android v1.0.15 / Cloud Gaming v1.0.65 + Aero v1.1.84 follow-ups: auto-launch on open, controls clear (075b2cf, 279cefa)",
+      "category": "Feature"
+    },
+    {
+      "sha": "931b92ac07c94dc7958c4e5861bd959d28e432cc",
+      "date": "2027-01-01T19:23:29-05:00",
+      "subject": "Restore AR Measure entry + knowledge map/maintenance clobbered by rebase race; Room Stacker stays",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "2e723306464b6a4ed609202f0fedd226c81b5b1e",
+      "date": "2027-01-01T19:23:07-05:00",
+      "subject": "Room Stacker entry (e828980)",
+      "category": "Feature"
+    },
+    {
+      "sha": "b32d91c7e8bfbc90728f4351105a84d3fd81a887",
+      "date": "2027-01-01T19:22:42-05:00",
+      "subject": "AR Measure entry (74fdbf4) + knowledge map nodes, maintenance 980",
+      "category": "Maintenance"
+    },
+    {
+      "sha": "ebaed75d08df8caf29c9c36be7b4c11a77a2e2d5",
+      "date": "2027-01-01T19:19:12-05:00",
+      "subject": "Fleet Status, Fleet Updater, Sunday 3 AM Fleet Reboot entries (68e6ad1, 80d501b)",
+      "category": "Fleet & Infra"
+    },
+    {
+      "sha": "5f17a74e703fa1baaf1beb5a8ec7d9a6f55190cd",
+      "date": "2027-01-01T19:17:04-05:00",
+      "subject": "[data] Refresh primary-source release checks and Git snapshot",
+      "category": "Maintenance"
+    },
     {
       "sha": "62a27f457d787f9fa36be5fe7733c0ef8f6321b8",
       "date": "2027-01-01T18:59:07-05:00",
